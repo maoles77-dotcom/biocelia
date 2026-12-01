@@ -1,7 +1,7 @@
 /* ══════════════════════════════════════════════════════════════
    Generado por tools/generar_banco_historico.py el 2026-12-01.
    NO editar a mano: se regenera desde data/historico/pau-*.json.
-   1805 preguntas para Entrenamiento y 1416 para Simulacro,
+   1851 preguntas para Entrenamiento y 1456 para Simulacro,
    de exámenes PAU oficiales con sus criterios de corrección.
    ══════════════════════════════════════════════════════════════ */
 window.BIOCELIA_HISTORICO = {
@@ -44188,14 +44188,14 @@ window.BIOCELIA_HISTORICO = {
    "hasImg": true,
    "puntos": 2,
    "competencial": true,
-   "q": "La figura representa una parte del metabolismo celular. a. ¿Son procesos anabólicos o catabólicos? ¿Por qué? b. ¿Cuál es el nombre y la función de cada uno de los procesos señalados con los números 1-2-3? c. ¿Está presente en organismos fotosintéticos? ¿En qué partes de la célula ocurren los procesos 1-2-3? d. ¿Cuál es el nombre del proceso número 4? e. ¿En qué condiciones se produce el proceso número 4? f. Describa la estructura del orgánulo donde se realiza parte de este proceso. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "q": "<b>La figura representa una parte del metabolismo celular.</b><br>a) ¿Son procesos anabólicos o catabólicos? ¿Por qué? <span class=\"redactado\">[0,35]</span><br>b) ¿Cuál es el nombre y la función de cada uno de los procesos señalados con los números 1-2-3? <span class=\"redactado\">[0,35]</span><br>c) ¿Está presente en organismos fotosintéticos? ¿En qué partes de la célula ocurren los procesos 1-2-3? <span class=\"redactado\">[0,35]</span><br>d) ¿Cuál es el nombre del proceso número 4? <span class=\"redactado\">[0,35]</span><br>e) ¿En qué condiciones se produce el proceso número 4? <span class=\"redactado\">[0,3]</span><br>f) Describa la estructura del orgánulo donde se realiza parte de este proceso. <span class=\"redactado\">[0,3]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
    "c": [
-    "<span class=\"redactado\">a. Son procesos catabólicos, porque degradan la glucosa (una molécula compleja) a moléculas más sencillas (CO₂, H₂O, lactato), con liberación de energía, parte de la cual se recoge como ATP.</span>",
-    "<span class=\"redactado\">b. 1: glucólisis, degrada la glucosa a dos moléculas de ácido pirúvico y produce ATP y NADH. 2: descarboxilación oxidativa del piruvato, que lo transforma en acetil-CoA, con liberación de CO₂ y formación de NADH. 3: ciclo de Krebs y cadena respiratoria con fosforilación oxidativa, que oxidan por completo el acetil-CoA a CO₂ y H₂O y producen la mayor parte del ATP.</span>",
-    "<span class=\"redactado\">c. Sí: los organismos fotosintéticos también respiran, porque tienen mitocondrias. 1 ocurre en el citosol; 2 y el ciclo de Krebs en la matriz mitocondrial; la cadena respiratoria y la fosforilación oxidativa, en la membrana interna (crestas) de las mitocondrias.</span>",
-    "<span class=\"redactado\">d. Fermentación láctica.</span>",
-    "<span class=\"redactado\">e. En ausencia o escasez de oxígeno (anaerobiosis), por ejemplo, en el músculo durante un ejercicio intenso, o en las bacterias lácticas.</span>",
-    "<span class=\"redactado\">f. La mitocondria tiene dos membranas: una externa lisa y una interna con pliegues (crestas), donde están la cadena de transporte de electrones y la ATP sintasa; entre ellas, el espacio intermembrana; dentro, la matriz, con ADN circular, ribosomas y las enzimas del ciclo de Krebs y de la β-oxidación.</span>"
+    "a) <span class=\"redactado\">Son procesos catabólicos, porque degradan la glucosa (una molécula compleja) a moléculas más sencillas (CO₂, H₂O, lactato), con liberación de energía, parte de la cual se recoge como ATP.</span>",
+    "b) <span class=\"redactado\">1: glucólisis, degrada la glucosa a dos moléculas de ácido pirúvico y produce ATP y NADH. 2: descarboxilación oxidativa del piruvato, que lo transforma en acetil-CoA, con liberación de CO₂ y formación de NADH. 3: ciclo de Krebs y cadena respiratoria con fosforilación oxidativa, que oxidan por completo el acetil-CoA a CO₂ y H₂O y producen la mayor parte del ATP.</span>",
+    "c) <span class=\"redactado\">Sí: los organismos fotosintéticos también respiran, porque tienen mitocondrias. 1 ocurre en el citosol; 2 y el ciclo de Krebs en la matriz mitocondrial; la cadena respiratoria y la fosforilación oxidativa, en la membrana interna (crestas) de las mitocondrias.</span>",
+    "d) <span class=\"redactado\">Fermentación láctica.</span>",
+    "e) <span class=\"redactado\">En ausencia o escasez de oxígeno (anaerobiosis), por ejemplo, en el músculo durante un ejercicio intenso, o en las bacterias lácticas.</span>",
+    "f) <span class=\"redactado\">La mitocondria tiene dos membranas: una externa lisa y una interna con pliegues (crestas), donde están la cadena de transporte de electrones y la ATP sintasa; entre ellas, el espacio intermembrana; dentro, la matriz, con ADN circular, ribosomas y las enzimas del ciclo de Krebs y de la β-oxidación.</span>"
    ],
    "origen": {
     "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque D · Metabolismo",
@@ -44702,6 +44702,1181 @@ window.BIOCELIA_HISTORICO = {
    "imageDesc": "Dos gráficas frente al tiempo (0-60 min, con oxígeno hasta 30 y sin oxígeno después): el CO2 sube hasta los 30 minutos y luego se mantiene; la glucosa baja poco a poco y después de los 30 minutos más deprisa.",
    "isNew": false,
    "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque D · Metabolismo, pregunta 73 (recogida de la PAU de Cataluña), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-4",
+   "block": "Biotecnología",
+   "topic": "La fabricación de la cerveza: hidrólisis del almidón y fermentación alcohólica",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Lea atentamente este texto y conteste a las preguntas indicadas al final: La cerveza es un producto industrial procedente de la cebada. Las semillas de cebada se humedecen para que germinen, de forma que al iniciarse la germinación sus propias enzimas hidrolíticas rompen los polisacáridos de reserva, (almidón fundamentalmente), en monosacáridos. Tras detener este proceso por calor, se obtiene la malta. La malta obtenida se somete a la acción de levaduras, que inicialmente se multiplican utilizando los azúcares del medio como fuente de carbono y de energía. Cuando se consume el oxígeno presente, las levaduras inician el proceso que conduce a la producción de la cerveza.</b><br>a) ¿Qué monosácarido se originará como resultado de la hidrólisis del almidón? ¿Qué tipos de enlaces deberán romper las enzimas hidrolíticas de las que se habla? <span class=\"redactado\">[0,7]</span><br>b) ¿Cuáles serán los productos finales de la utilización de los azúcares por las levaduras, una vez consumido el oxígeno? <span class=\"redactado\">[0,65]</span><br>c) Compare la eficacia desde el punto de vista energético, de la etapa en que las levaduras tienen oxígeno disponible y la etapa en la que ya se ha consumido. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Glucosa (la hidrólisis del almidón da maltosa y, finalmente, glucosa). Las enzimas (amilasas y maltasas) rompen enlaces O-glucosídicos α(1→4) y α(1→6).</span>",
+    "b) <span class=\"redactado\">Etanol y CO₂ (fermentación alcohólica), con una pequeña producción de ATP.</span>",
+    "c) <span class=\"redactado\">Con oxígeno, las levaduras hacen respiración aerobia y oxidan por completo la glucosa a CO₂ y H₂O, obteniendo unos 30-38 ATP por glucosa, lo que les permite multiplicarse. Sin oxígeno, hacen fermentación alcohólica: la oxidación es incompleta, el etanol aún contiene mucha energía y solo obtienen 2 ATP por glucosa (los de la glucólisis), por lo que es mucho menos eficaz.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 4",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 4, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-5",
+   "block": "Biotecnología",
+   "topic": "Fermentaciones industriales, CO₂ en las bodegas y fermentación en el músculo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda:</b><br>a) Indique dos fermentaciones industriales y qué tipo de fermentación se trata <span class=\"redactado\">[0,7]</span><br>b) ¿Por qué es peligroso entrar en una bodega donde se esté produciendo la fermentación del mosto de la uva? <span class=\"redactado\">[0,65]</span><br>c) En determinadas circunstancias en los músculos se pueden dar fermentaciones. ¿Por qué? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Por ejemplo, la elaboración del vino, la cerveza o el pan (fermentación alcohólica, por levaduras) y la del yogur o el queso (fermentación láctica, por bacterias lácticas).</span>",
+    "b) <span class=\"redactado\">Porque en la fermentación alcohólica del mosto se desprende mucho CO₂, un gas más denso que el aire que se acumula en la bodega y desplaza al oxígeno: puede causar asfixia.</span>",
+    "c) <span class=\"redactado\">Porque durante un ejercicio intenso no llega suficiente oxígeno a las células musculares: la respiración aerobia no basta y obtienen ATP de forma rápida por glucólisis, reduciendo el piruvato a ácido láctico (fermentación láctica) para regenerar el NAD⁺.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 5",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 5, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-6",
+   "block": "Biotecnología",
+   "topic": "El plásmido: qué es y su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "<b>Responda:</b><br>a) ¿Qué es un plásmido? <span class=\"redactado\">[0,5]</span><br>b) ¿Cuál es su función? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es una molécula de ADN bicatenario, circular y pequeña, que se encuentra en el citoplasma de muchas bacterias (también en levaduras), separada del cromosoma bacteriano y capaz de replicarse de forma independiente.</span>",
+    "b) <span class=\"redactado\">Lleva genes no esenciales pero útiles para la bacteria, como los de resistencia a antibióticos, de producción de toxinas o de conjugación, y puede transferirse entre bacterias. En ingeniería genética se usan como vectores de clonación para introducir genes en otras células.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 6",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 6, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-7",
+   "block": "Biotecnología",
+   "topic": "La fermentación alcohólica: proceso, rendimiento y aplicaciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Observe la secuencia de las reacciones expresadas en el esquema y responda a las siguientes preguntas:</b><br>a) ¿De qué proceso se trata? <span class=\"redactado\">[0,35]</span><br>b) ¿En qué circunstancias tiene lugar? <span class=\"redactado\">[0,35]</span><br>c) Describa el proceso y comente la secuencia de reacciones <span class=\"redactado\">[0,35]</span><br>d) ¿Puede establecer alguna comparación de la energía obtenida en este caso, con la que se obtendría en otras formas de catabolizar la glucosa? <span class=\"redactado\">[0,35]</span><br>e) Cite procesos industriales en que estas transformaciones ocurren. <span class=\"redactado\">[0,3]</span><br>f) En las transformaciones señaladas con número 1 y el 2 se originan ATP y NAD+. ¿Qué tipo de moléculas son? ¿cuál es su papel? ¿En que se diferencian la reacción 1 y la reacción 2 desde el punto de vista energético? <span class=\"redactado\">[0,3]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La fermentación alcohólica.</span>",
+    "b) <span class=\"redactado\">En ausencia de oxígeno (condiciones anaerobias), en levaduras y algunas bacterias.</span>",
+    "c) <span class=\"redactado\">En la reacción 1, la glucólisis, la glucosa se degrada a dos moléculas de ácido pirúvico, con formación neta de 2 ATP (y 2 NADH). Después, una descarboxilasa elimina CO₂ del piruvato y lo transforma en acetaldehído; en la reacción 2, la alcohol deshidrogenasa reduce el acetaldehído a etanol con el NADH, que se reoxida a NAD⁺ y puede volver a la glucólisis.</span>",
+    "d) <span class=\"redactado\">Solo se obtienen 2 ATP por glucosa, mientras que en la respiración aerobia se obtienen unos 30-38, porque la oxidación es incompleta: el etanol aún conserva mucha energía.</span>",
+    "e) <span class=\"redactado\">La elaboración del pan, el vino, la cerveza y otras bebidas alcohólicas, y la producción de bioetanol.</span>",
+    "f) <span class=\"redactado\">El ATP es un nucleótido (adenosín trifosfato) que almacena y transfiere energía; el NAD⁺ es una coenzima (dinucleótido) que acepta y transporta electrones e hidrógenos. La reacción 1 libera energía (exergónica), parte de la cual se almacena como ATP; la reacción 2 no produce ATP: es una reducción, cuya función es regenerar el NAD⁺.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 7",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-e-7.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-e-7.thumb.webp",
+   "imageDesc": "Glucosa → (1, con formación de 2 ATP) → 2 ácido pirúvico → (descarboxilasa) → 2 acetaldehído + CO2 → (2, alcohol deshidrogenasa, NADH → NAD+) → 2 etanol.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 7, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-8",
+   "block": "Biotecnología",
+   "topic": "Por qué el mosto deja de ser dulce",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": true,
+   "q": "Durante la vendimia, se recoge uva y se tritura, dando lugar a un líquido muy dulce llamado mosto. Sin embargo, unos meses después, cuando se vuelve a probar, ya no es nada dulce. ¿A qué se debe? ¿Cuál es la causa? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Porque las levaduras presentes en la uva (Saccharomyces) realizan la fermentación alcohólica: consumen los azúcares del mosto (glucosa y fructosa) y los transforman en etanol y CO₂. Al desaparecer los azúcares, el líquido deja de ser dulce y se convierte en vino.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 8",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 8, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-12",
+   "block": "Biotecnología",
+   "topic": "Definición de biotecnología",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Defina biotecnología. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos. Por ejemplo, la elaboración de pan, vino o yogur, la producción de antibióticos o de insulina humana por bacterias modificadas, o la biorremediación.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 12",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 12, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-14",
+   "block": "Biotecnología",
+   "topic": "Una aplicación de la biotecnología alimentaria con microorganismos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Ponga un ejemplo de una aplicación de la biotecnología a la industria alimentaria en la que se empleen microorganismos para producir o transformar alimentos. Con respecto a ella:<br>a) Indique en qué consiste la aplicación tecnológica y los productos de interés obtenidos. <span class=\"redactado\">[0,7]</span><br>b) Indique el microorganismo implicado. <span class=\"redactado\">[0,65]</span><br>c) Explique el proceso metabólico implicado. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Por ejemplo, la elaboración del yogur.</span>",
+    "a) <span class=\"redactado\">Consiste en añadir bacterias a la leche y mantenerla a unos 40 °C; las bacterias transforman la lactosa en ácido láctico, que baja el pH y coagula las proteínas de la leche (caseína). Se obtiene el yogur, más digerible y que se conserva mejor.</span>",
+    "b) <span class=\"redactado\">Bacterias lácticas: Lactobacillus bulgaricus y Streptococcus thermophilus.</span>",
+    "c) <span class=\"redactado\">Fermentación láctica: la lactosa se hidroliza en glucosa y galactosa; la glucosa se degrada por glucólisis a piruvato, con 2 ATP, y el piruvato se reduce a ácido láctico con el NADH, regenerando el NAD⁺. Es un proceso anaerobio.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 14",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 14, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-15",
+   "block": "Biotecnología",
+   "topic": "La elaboración del pan: fermentación alcohólica y levaduras",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>La obtención de determinados productos alimentarios se basa en algunos procesos metabólicos celulares.</b><br>a) Explique la transformación que sigue la glucosa durante el proceso de elaboración del pan ¿Cómo se denomina el proceso? ¿En qué etapa se produce la síntesis de ATP? <span class=\"redactado\">[1]</span><br>b) ¿Qué organismos están relacionados con la elaboración del pan? ¿A qué tipo de organización celular pertenecen estos organismos? Indique sus componentes estructurales. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Las amilasas degradan el almidón de la harina a azúcares; la glucosa se degrada por glucólisis a piruvato, que se descarboxila a acetaldehído (liberando CO₂) y se reduce a etanol. El CO₂ queda atrapado en la masa y la hace subir; el etanol se evapora en la cocción. Es la fermentación alcohólica. El ATP se sintetiza en la glucólisis (2 ATP por glucosa, por fosforilación a nivel de sustrato).</span>",
+    "b) <span class=\"redactado\">Las levaduras (Saccharomyces cerevisiae), que son hongos unicelulares, eucariotas. Tienen pared celular de quitina y glucanos, membrana plasmática, núcleo con envoltura, citoplasma con mitocondrias, retículo endoplasmático, aparato de Golgi, vacuolas y ribosomas 80S.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 15",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 15, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-17",
+   "block": "Biotecnología",
+   "topic": "Biotecnología, ADN recombinante, transgénicos, CRISPR y biorremediación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Francisco Martínez Mojica es un investigador español precursor de la técnica de edición genética CRISPR. Según sus palabras, “está técnica es una herramienta que permite editar un genoma, actuando como unas tijeras que son capaces de cortar y pegar cualquier secuencia del genoma para reparar y curar, en un futuro, enfermedades como algún tipo de cáncer”.</b><br>a) Defina Biotecnología y ADN recombinante. <span class=\"redactado\">[0,7]</span><br>b) ¿Qué diferencia hay entre un organismo transgénico y otro en el que se haya utilizado la técnica CRISPR? <span class=\"redactado\">[0,65]</span><br>c) ¿Qué relación existe entre la biorremediación y los organismos transgénicos? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos. ADN recombinante: molécula de ADN formada uniendo in vitro fragmentos de ADN de distinto origen (por ejemplo, un gen humano y un plásmido bacteriano).</span>",
+    "b) <span class=\"redactado\">Un organismo transgénico tiene introducido un gen de otra especie, unido a un vector (ADN recombinante). Con la técnica CRISPR-Cas se edita el propio genoma del organismo, cortando y modificando secuencias concretas (eliminando, cambiando o corrigiendo genes), sin necesidad de introducir genes de otra especie, aunque el resultado también es un organismo modificado genéticamente.</span>",
+    "c) <span class=\"redactado\">La biorremediación es el uso de seres vivos, sobre todo microorganismos, para eliminar contaminantes del medio. Se pueden obtener microorganismos transgénicos con genes que les permitan degradar contaminantes concretos (hidrocarburos, plásticos, metales pesados) de forma más eficaz.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 17",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 17, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-18",
+   "block": "Biotecnología",
+   "topic": "ADN recombinante, clonación de un gen y enzimas de restricción",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>La Ingeniería Genética.</b><br>a) Explica qué es un ADN recombinante. <span class=\"redactado\">[0,7]</span><br>b) Explica cómo se clona un gen y cómo se obtiene un ADN recombinante. <span class=\"redactado\">[0,65]</span><br>c) ¿Qué son y qué función tienen las enzimas de restricción en la ingeniería genética? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">ADN recombinante: molécula de ADN formada uniendo in vitro fragmentos de ADN de distinto origen (por ejemplo, un gen humano y un plásmido bacteriano).</span>",
+    "b) <span class=\"redactado\">Se aísla el gen de interés (o se obtiene ADN complementario a partir de su ARNm con la transcriptasa inversa); se corta el gen y un vector (por ejemplo, un plásmido) con la misma enzima de restricción, de modo que tengan extremos cohesivos complementarios; se unen con la ADN ligasa, formando el ADN recombinante; se introduce en una célula hospedadora (por ejemplo, una bacteria, por transformación); y se seleccionan las células que lo han incorporado (por ejemplo, por resistencia a un antibiótico) y se cultivan. Al dividirse, el gen se copia muchas veces (clonación).</span>",
+    "c) <span class=\"redactado\">Enzima de restricción: enzima bacteriana que reconoce una secuencia corta y específica del ADN (diana, normalmente palindrómica) y corta el ADN por ella, a menudo dejando extremos cohesivos. Sirven para cortar el ADN en lugares concretos y obtener fragmentos que se pueden unir a vectores, y para analizar el ADN.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 18",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 18, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-20",
+   "block": "Biotecnología",
+   "topic": "Biotecnología e ingeniería genética; la PCR",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Diga, razonando la respuesta, si los términos biotecnología e ingeniería genética son equivalentes. En los últimos meses la prensa y los políticos hablan continuamente de prueba PCR. ¿Qué es la PCR y para qué se utiliza? <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">No son equivalentes: la biotecnología es el uso de seres vivos para obtener productos o servicios útiles, y es muy antigua (pan, vino, queso); la ingeniería genética es un conjunto de técnicas para modificar directamente el ADN, más reciente, que es una herramienta de la biotecnología moderna, pero no la única. La PCR (reacción en cadena de la polimerasa) es una técnica que permite obtener in vitro millones de copias de un fragmento concreto de ADN a partir de muy poca cantidad, mediante ciclos de desnaturalización, unión de los cebadores y extensión con una ADN polimerasa resistente al calor (Taq polimerasa). Se utiliza para diagnosticar infecciones (como la prueba de la COVID-19, que detecta el material genético del virus), en medicina forense, en pruebas de paternidad y en investigación.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 20",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 20, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-21",
+   "block": "Biotecnología",
+   "topic": "Obtención de ADN recombinante: pasos y enzimas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Margarita Salas Falgueras (1938-2019) fue una científica que trabajó en el campo de la bioquímica y de la biología molecular. Destaca su contribución al descubrimiento y la caracterización de la ADN polimerasa del fago Φ29, una enzima que interviene en la replicación del ADN. Esta enzima se utiliza mucho en biotecnología, ya que permite obtener un elevado número de copias de ADN en muy poco tiempo, cuando se replica ADN in vitro.<br>a) Las ADN polimerasas y las enzimas de restricción se utilizan para obtener ADN recombinante. La siguiente figura muestra parte de este procedimiento: ¿qué representa? <span class=\"redactado\">[1]</span><br>b) Escribe la acción que corresponde a cada número de la imagen anterior y di, en su caso, el tipo de enzimas implicadas en el procedimiento. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La figura muestra la obtención de ADN recombinante: se combina un gen humano con un plásmido bacteriano.</span>",
+    "b) <span class=\"redactado\">1: aislamiento del gen de interés del ADN de una célula humana. 2: extracción del plásmido de una célula bacteriana. 3: corte del gen y del plásmido con la misma enzima de restricción, que deja extremos cohesivos complementarios. 4: unión del gen y el plásmido con la ADN ligasa, formando el ADN recombinante. 5: replicación o clonación del ADN recombinante (en una bacteria hospedadora, o in vitro con ADN polimerasas), obteniéndose muchas copias.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 21",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-e-21.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-e-21.thumb.webp",
+   "imageDesc": "De una célula humana se extrae un gen (1) y de una bacteria un plásmido (2); ambos se cortan (3), se unen formando ADN recombinante (4) y este se copia muchas veces (5).",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 21, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-22",
+   "block": "Biotecnología",
+   "topic": "Microorganismos del yogur, el pan y la cerveza: metabolismo y energía",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Aplicaciones de los microorganismos en biotecnología a escala industrial:</b><br>a) ¿Qué microorganismos se utilizan para producir yogur, pan y cerveza? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué tipo de organismos son en cada caso, procarióticos o eucarióticos? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué tipo de metabolismo (aeróbico o anaeróbico) realizan estos organismos para obtener estos productos? Razona la respuesta <span class=\"redactado\">[0,5]</span><br>d) ¿Indica qué beneficio energético sacan los organismos que realizan estas transformaciones, indicando qué sustrato utilizan y qué producto químico aparece al final? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Yogur: bacterias lácticas (Lactobacillus bulgaricus y Streptococcus thermophilus). Pan y cerveza: levaduras (Saccharomyces cerevisiae).</span>",
+    "b) <span class=\"redactado\">Las bacterias lácticas son procariotas; las levaduras son eucariotas (hongos unicelulares).</span>",
+    "c) <span class=\"redactado\">Anaeróbico: realizan fermentaciones, en las que el aceptor final de electrones es una molécula orgánica y no el oxígeno (las bacterias lácticas son anaerobias aerotolerantes; las levaduras son anaerobias facultativas y fermentan cuando falta oxígeno).</span>",
+    "d) <span class=\"redactado\">Obtienen 2 ATP por cada glucosa, en la glucólisis. En el yogur, el sustrato es la lactosa (glucosa y galactosa) y el producto final el ácido láctico; en el pan y la cerveza, el sustrato es la glucosa (procedente del almidón) y los productos el etanol y el CO₂.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 22",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 22, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-24",
+   "block": "Biotecnología",
+   "topic": "El yogur: microorganismos, fermentación láctica e intolerancia a la lactosa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "El yogur es un alimento lácteo ampliamente consumido por la sociedad.<br>a) ¿Qué microorganismos intervienen en su producción? <span class=\"redactado\">[0,7]</span><br>b) ¿Qué proceso metabólico es el responsable? <span class=\"redactado\">[0,65]</span><br>c) Si una persona es intolerante a la lactosa, ¿podría consumir yogur hecho con leche con lactosa? Razona la respuesta. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Bacterias lácticas: Lactobacillus bulgaricus y Streptococcus thermophilus.</span>",
+    "b) <span class=\"redactado\">La fermentación láctica: la lactosa de la leche se transforma en ácido láctico.</span>",
+    "c) <span class=\"redactado\">Por lo general sí, en cantidades moderadas: las bacterias del yogur han transformado buena parte de la lactosa en ácido láctico, y además aportan su propia lactasa, que sigue hidrolizando lactosa en el intestino. Aun así, el yogur conserva algo de lactosa, por lo que una persona muy intolerante podría notar síntomas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 24",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 24, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-26",
+   "block": "Biotecnología",
+   "topic": "Árboles modificados genéticamente: definiciones y ejemplos de OMG",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En agosto de 2019, un grupo de 15 científicos líderes en investigación de biotecnología forestal publicó una carta en la revista Science, donde pedían a los programas internacionales de certificación forestal que revisaran sus protocolos, ya que excluyen el uso de los árboles modificados genéticamente. Según los autores de la carta, hay evidencias científicas para permitir el uso de estos árboles, además que creen que podrían traer beneficios a la sociedad, pero en especial a pequeños y medianos agricultores.</b><br>a) Defina biotecnología, organismo modificado genéticamente y enzima de restricción. <span class=\"redactado\">[0,5]</span><br>b) Cite dos ejemplos de la aplicación de plantas modificadas genéticamente. <span class=\"redactado\">[0,5]</span><br>c) Cite un ejemplo de la aplicación de un animal modificado genéticamente. <span class=\"redactado\">[0,5]</span><br>d) Cite un ejemplo de la aplicación de un microorganismo modificado genéticamente. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos. Organismo modificado genéticamente (OMG): organismo cuyo material genético se ha alterado mediante ingeniería genética; si se le ha introducido un gen de otra especie, es un organismo transgénico (un tipo de OMG). Enzima de restricción: enzima bacteriana que reconoce una secuencia corta y específica del ADN (diana, normalmente palindrómica) y corta el ADN por ella, a menudo dejando extremos cohesivos.</span>",
+    "b) <span class=\"redactado\">Por ejemplo, el maíz Bt, resistente a insectos por llevar el gen de una toxina de Bacillus thuringiensis; la soja resistente a herbicidas; o el arroz dorado, enriquecido en β-caroteno (provitamina A).</span>",
+    "c) <span class=\"redactado\">Por ejemplo, ratones transgénicos usados como modelos de enfermedades humanas, o animales que producen proteínas humanas (fármacos) en su leche.</span>",
+    "d) <span class=\"redactado\">Por ejemplo, la bacteria Escherichia coli modificada para producir insulina humana u hormona del crecimiento, o bacterias modificadas para degradar contaminantes.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 26",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 26, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-27",
+   "block": "Biotecnología",
+   "topic": "Hormona del crecimiento recombinante: biotecnología y microorganismos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En los últimos treinta años, más de un centenar de jóvenes han muerto en Francia por la enfermedad de Creutzfeldt-Jakob, debido a que en los años 80 fueron tratados con hormona del crecimiento contaminada obtenida de cadáveres, una práctica habitual hasta que dicha hormona pudo ser sintetizada de manera artificial en el laboratorio:</b><br>a) Defina biotecnología. <span class=\"redactado\">[0,7]</span><br>b) Cite tres ejemplos concretos (distintos al ejemplo del enunciado) en los que se utilicen microorganismos en diferentes ámbitos de la biotecnología. <span class=\"redactado\">[0,65]</span><br>c) Defina los siguientes conceptos: ingeniería genética, ADN recombinante y enzima de restricción. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos.</span>",
+    "b) <span class=\"redactado\">Alimentación: levaduras en la elaboración del pan, el vino y la cerveza, o bacterias lácticas en el yogur. Medicina e industria farmacéutica: hongos del género Penicillium para obtener penicilina, o bacterias modificadas para producir insulina. Medio ambiente: bacterias que degradan hidrocarburos en las mareas negras (biorremediación) o que depuran aguas residuales.</span>",
+    "c) <span class=\"redactado\">Ingeniería genética: conjunto de técnicas que permiten modificar de forma directa el material genético de un organismo, aislando, cortando, uniendo y transfiriendo genes de un organismo a otro. ADN recombinante: molécula de ADN formada uniendo in vitro fragmentos de ADN de distinto origen (por ejemplo, un gen humano y un plásmido bacteriano). Enzima de restricción: enzima bacteriana que reconoce una secuencia corta y específica del ADN (diana, normalmente palindrómica) y corta el ADN por ella, a menudo dejando extremos cohesivos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 27",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 27, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-28",
+   "block": "Biotecnología",
+   "topic": "Ingeniería genética y biotecnología: un ejemplo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Defina brevemente en qué consiste la ingeniería genética. ¿Por qué decimos que la ingeniería genética supone un apoyo importante en el desarrollo de la Biotecnología? Ponga un ejemplo de proceso biotecnológico explicando en qué parte del mismo se ha utilizado la ingeniería genética en la preparación del producto descrito. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La ingeniería genética es el conjunto de técnicas que permiten modificar directamente el material genético de los organismos (aislar, cortar, unir y transferir genes). Supone un apoyo importante porque permite obtener organismos con características nuevas, diseñadas, que producen sustancias que antes no podían obtenerse o eran muy caras y escasas. Ejemplo: la insulina humana. Se aísla el gen humano de la insulina (o su ADN complementario), se une a un plásmido con enzimas de restricción y ADN ligasa (ADN recombinante) y se introduce en la bacteria E. coli; esta parte del proceso es ingeniería genética. Después, las bacterias se cultivan en grandes fermentadores y producen insulina, que se purifica (esto es la parte biotecnológica industrial).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 28",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 28, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-30",
+   "block": "Biotecnología",
+   "topic": "Un ejemplo de microorganismos en biomedicina",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Ponga un ejemplo de utilización de microorganismos en biomedicina. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Por ejemplo, la producción de antibióticos, como la penicilina, obtenida del hongo Penicillium, o la estreptomicina de bacterias del género Streptomyces. También la producción de insulina humana o de vacunas recombinantes (como la de la hepatitis B) por bacterias o levaduras modificadas genéticamente.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 30",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 30, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-33",
+   "block": "Biotecnología",
+   "topic": "Tres procesos industriales con microorganismos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Cita tres procesos industriales relacionados con los microorganismos, indica los microorganismos implicados en cada uno de ellos y los sustratos y productos que se generan. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Elaboración del pan, el vino y la cerveza: levaduras (Saccharomyces cerevisiae); sustrato, glucosa y otros azúcares (de la harina, la uva o la cebada); productos, etanol y CO₂ (fermentación alcohólica). Elaboración del yogur y el queso: bacterias lácticas (Lactobacillus, Streptococcus); sustrato, lactosa de la leche; producto, ácido láctico (fermentación láctica). Producción de antibióticos: hongos como Penicillium; sustratos, azúcares y otros nutrientes del medio de cultivo; producto, la penicilina. También: producción de insulina por E. coli modificada, o de ácido cítrico por el hongo Aspergillus niger.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 33",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 33, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-34",
+   "block": "Biotecnología",
+   "topic": "Biotecnología y microorganismos en medicina y alimentación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Defina el concepto de Biotecnología ¿Qué utilidad tienen los microorganismos en Biotecnología? Cite ejemplos de productos biotecnológicos de utilidad en medicina y alimentación respectivamente que utilicen microorganismos en su elaboración, indicando en cada caso el tipo y papel de dichos microorganismos en la misma. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos. Los microorganismos son muy útiles porque crecen deprisa, son fáciles de cultivar a gran escala, tienen un metabolismo muy variado y se pueden modificar genéticamente. Medicina: la penicilina, producida por el hongo Penicillium, que la sintetiza como metabolito secundario; o la insulina humana, producida por la bacteria E. coli modificada genéticamente, que expresa el gen humano. Alimentación: el pan, el vino y la cerveza, en los que la levadura Saccharomyces cerevisiae (hongo eucariota) realiza la fermentación alcohólica; o el yogur, en el que bacterias lácticas (procariotas) fermentan la lactosa a ácido láctico.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 34",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 34, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-35",
+   "block": "Biotecnología",
+   "topic": "Ingeniería genética y biotecnología: relación y ejemplo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "¿En qué consiste la ingeniería genética? Comente la relación existente entre Biotecnología e Ingeniería genética. Cite un ejemplo de producto biotecnológico obtenido utilizando la ingeniería genética. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La ingeniería genética es el conjunto de técnicas que permiten manipular directamente el ADN: aislar genes, cortarlos y unirlos (ADN recombinante) e introducirlos en otros organismos. La biotecnología es más amplia: es el uso de organismos vivos para obtener productos útiles; la ingeniería genética es una de sus herramientas (la base de la biotecnología moderna), que permite obtener organismos modificados que fabrican productos nuevos. Ejemplo: la insulina humana producida por bacterias E. coli a las que se ha introducido el gen humano (también la hormona del crecimiento, la vacuna de la hepatitis B o el maíz Bt).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 35",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 35, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-36",
+   "block": "Biotecnología",
+   "topic": "ADN recombinante, plásmidos, pasos para construirlo y transgénicos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación con la Ingeniería Genética:</b><br>a) ¿Qué es una molécula de ADN recombinante?, ¿qué es un plásmido bacteriano? Explique con qué finalidad se introduce una molécula de ADN recombinante fabricada \"in vitro\" dentro de un organismo huésped (por ejemplo E. coli). <span class=\"redactado\">[0,7]</span><br>b) Indique los pasos necesarios para construir \"in vitro\" una molécula de ADN recombinante. <span class=\"redactado\">[0,65]</span><br>c) Explique qué es un organismo transgénico y cite dos aplicaciones de la ingeniería genética. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">ADN recombinante: molécula de ADN formada uniendo in vitro fragmentos de ADN de distinto origen (por ejemplo, un gen humano y un plásmido bacteriano). Un plásmido bacteriano es una pequeña molécula de ADN circular, separada del cromosoma, que se replica de forma independiente. El ADN recombinante se introduce en un organismo huésped como E. coli para que se replique (obteniendo muchas copias del gen, es decir, clonándolo) y para que exprese el gen y produzca la proteína de interés.</span>",
+    "b) <span class=\"redactado\">Aislar el gen de interés y el vector (plásmido); cortar ambos con la misma enzima de restricción, para obtener extremos cohesivos complementarios; unirlos con la ADN ligasa; introducir el ADN recombinante en la célula huésped; y seleccionar las células transformadas (por ejemplo, con un gen de resistencia a un antibiótico del plásmido).</span>",
+    "c) <span class=\"redactado\">Un organismo transgénico es aquel al que se le ha introducido un gen de otra especie, que transmite a su descendencia. Aplicaciones: producción de insulina humana por bacterias; plantas resistentes a plagas, como el maíz Bt (también terapia génica o animales modelo de enfermedades).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 36",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 36, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-37",
+   "block": "Biotecnología",
+   "topic": "Biotecnología y dos aplicaciones en la industria farmacéutica",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "En relación con los microorganismos y la biotecnología: Defina biotecnología y exponga dos ejemplos de aplicación biotecnológica en la industria farmacéutica. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos. Dos aplicaciones farmacéuticas: la producción de antibióticos (penicilina, por el hongo Penicillium) y la producción de proteínas humanas por microorganismos modificados genéticamente, como la insulina o la hormona del crecimiento (por E. coli), o vacunas recombinantes (como la de la hepatitis B, producida por levaduras).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 37",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 37, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-38",
+   "block": "Biotecnología",
+   "topic": "Aplicaciones de la biotecnología en la industria agropecuaria, farmacéutica y alimentaria",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación con la Biotecnología, indique:</b><br>a) Tres aplicaciones en la industria agropecuaria. <span class=\"redactado\">[0,7]</span><br>b) Tres aplicaciones en la industria farmacéutica. <span class=\"redactado\">[0,65]</span><br>c) Dos aplicaciones en la industria alimentaria. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Plantas transgénicas resistentes a plagas (maíz Bt), a herbicidas o a enfermedades; plantas con mejor valor nutritivo (arroz dorado); animales modificados genéticamente para mejorar la producción, o el uso de bacterias fijadoras de nitrógeno como biofertilizantes.</span>",
+    "b) <span class=\"redactado\">Producción de antibióticos (penicilina); de hormonas recombinantes (insulina, hormona del crecimiento); de vacunas recombinantes (hepatitis B).</span>",
+    "c) <span class=\"redactado\">Elaboración de pan, vino y cerveza con levaduras (fermentación alcohólica) y de yogur y queso con bacterias lácticas (fermentación láctica).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 38",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 38, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-39",
+   "block": "Biotecnología",
+   "topic": "Fermentaciones en la industria alimentaria",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En muchos procesos relacionados con la industria alimentaria se producen fermentaciones por microorganismos.</b><br>a) Pon dos ejemplos de dichos procesos y mencione el tipo de microorganismos implicados. <span class=\"redactado\">[1]</span><br>b) Comenta la función metabólica que desempeñan los microorganismos citados e indica los productos iniciales y finales del proceso. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La elaboración del pan, el vino o la cerveza, con levaduras (hongos unicelulares, eucariotas), y la del yogur o el queso, con bacterias lácticas (procariotas).</span>",
+    "b) <span class=\"redactado\">Los microorganismos obtienen energía por fermentación, sin oxígeno: degradan los azúcares por glucólisis (2 ATP por glucosa) y reducen el piruvato para regenerar el NAD⁺. En la fermentación alcohólica, el producto inicial es la glucosa (del almidón de la harina, de la uva o de la cebada) y los finales, etanol y CO₂. En la láctica, el producto inicial es la lactosa (glucosa) de la leche y el final, ácido láctico, que coagula las proteínas de la leche.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 39",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 39, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-40",
+   "block": "Biotecnología",
+   "topic": "La PCR y la ingeniería genética",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En 1993 se otorgó el premio nobel de química a Kary Mullís inventor del sistema PCR.</b><br>a) ¿En qué consiste esta técnica? <span class=\"redactado\">[0,7]</span><br>b) ¿Por qué crees que esta técnica revolucionó la biología molecular? <span class=\"redactado\">[0,65]</span><br>c) ¿Qué es la ingeniería genética? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La PCR (reacción en cadena de la polimerasa) permite obtener in vitro millones de copias de un fragmento concreto de ADN. Se mezclan el ADN molde, dos cebadores complementarios de los extremos del fragmento, desoxirribonucleótidos y una ADN polimerasa resistente al calor (Taq polimerasa), y se repiten ciclos de tres etapas: desnaturalización (unos 95 °C, se separan las cadenas), hibridación (unos 50-65 °C, se unen los cebadores) y extensión (unos 72 °C, la polimerasa sintetiza las nuevas cadenas). En cada ciclo se duplica el número de copias.</span>",
+    "b) <span class=\"redactado\">Porque permite amplificar ADN de forma muy rápida, barata, específica y sensible a partir de cantidades mínimas, lo que hizo posible analizar el ADN en muchos campos: diagnóstico de enfermedades e infecciones, medicina forense, pruebas de paternidad, secuenciación, clonación de genes o estudio de ADN antiguo.</span>",
+    "c) <span class=\"redactado\">Ingeniería genética: conjunto de técnicas que permiten modificar de forma directa el material genético de un organismo, aislando, cortando, uniendo y transfiriendo genes de un organismo a otro.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 40",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 40, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-41",
+   "block": "Biotecnología",
+   "topic": "Rechazo social a los OMG: características, causas y ventajas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En Europa existe un amplio rechazo social al uso de organismos genéticamente modificados (OGMs) en productos destinados a la alimentación humana.</b><br>a) ¿Qué características tienen este tipo de organismos? <span class=\"redactado\">[0,7]</span><br>b) ¿Por qué consideras que existe este rechazo? <span class=\"redactado\">[0,65]</span><br>c) ¿Qué ventajas, si las hay, aportan este tipo de organismos en la industria o en la agricultura? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Organismo modificado genéticamente (OMG): organismo cuyo material genético se ha alterado mediante ingeniería genética; si se le ha introducido un gen de otra especie, es un organismo transgénico (un tipo de OMG). Tienen características nuevas que no tenían por sí mismos, como la resistencia a plagas o a herbicidas, o la producción de una sustancia.</span>",
+    "b) <span class=\"redactado\">Por miedo a posibles efectos sobre la salud (alergias, transferencia de resistencias a antibióticos), a efectos sobre el medio ambiente (transferencia de genes a especies silvestres, pérdida de biodiversidad, efectos sobre otros insectos), por la dependencia económica de unas pocas empresas que tienen las patentes, por desconocimiento de la técnica y por razones éticas.</span>",
+    "c) <span class=\"redactado\">Sí: plantas resistentes a plagas, que necesitan menos insecticidas; resistentes a sequía o a heladas; con más valor nutritivo (arroz dorado); mayor producción; y en la industria, microorganismos que fabrican fármacos (insulina), enzimas o biocombustibles, y que degradan contaminantes.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 41",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 41, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-42",
+   "block": "Biotecnología",
+   "topic": "Ingeniería genética: definición y aplicaciones médicas e industriales",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "En relación con la biotecnología: A) Defina ingeniería genética. B) Explique dos aplicaciones médicas y dos aplicaciones industriales de la ingeniería genética. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">A) Ingeniería genética: conjunto de técnicas que permiten modificar de forma directa el material genético de un organismo, aislando, cortando, uniendo y transfiriendo genes de un organismo a otro.</span>",
+    "<span class=\"redactado\">B) Médicas: producción de insulina humana por bacterias modificadas, para tratar la diabetes; y la terapia génica, que introduce genes sanos para tratar enfermedades genéticas (también la producción de vacunas recombinantes o el diagnóstico con PCR). Industriales: producción de enzimas para detergentes o para la industria alimentaria por microorganismos modificados; y plantas transgénicas resistentes a plagas o herbicidas (o microorganismos para producir biocombustibles o degradar contaminantes).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 42",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 42, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-43",
+   "block": "Biotecnología",
+   "topic": "Organismo transgénico, clonación de un gen y productos de la ingeniería genética",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Defina el concepto de organismo transgénico, y explique el proceso de clonar un gen. Ponga dos ejemplos de productos biotecnológicos obtenidos mediante ingeniería genética. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Un organismo transgénico es aquel al que se le ha introducido un gen de otra especie mediante ingeniería genética, que puede expresar y transmitir a su descendencia. Clonar un gen es obtener muchas copias idénticas de él: se aísla el gen y se corta con una enzima de restricción, junto con un vector (plásmido o virus), cortado con la misma enzima; se unen con la ADN ligasa (ADN recombinante); el vector se introduce en una célula hospedadora (una bacteria), que al multiplicarse copia el gen; y se seleccionan las células que lo llevan. Productos: insulina humana y hormona del crecimiento producidas por bacterias; vacuna de la hepatitis B producida por levaduras; maíz Bt resistente a insectos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 43",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 43, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-47",
+   "block": "Biotecnología",
+   "topic": "Tomatera que produce L-DOPA: transgénesis, ADN recombinante y terapia génica",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Se ha obtenido una planta tomatera, Solanum lycopersicum, que produce levodopa, también denominado L-DOPA, que se utiliza como fármaco para tratar la enfermedad de Parkinson, un trastorno neurodegenerativo que produce pérdida del control de los movimientos.</b><br>a) ¿Qué hay que hacer para que una planta, como la tomatera que se nombra en el texto, pueda sintetizar una molécula que no está en su genoma? <span class=\"redactado\">[0,5]</span><br>b) ¿Cómo se llama la técnica que permite obtener una molécula de ADN artificial con secuencias de ADN de dos organismos distintos? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué es la terapia génica? <span class=\"redactado\">[0,5]</span><br>d) Indica dos aplicaciones de los organismos modificados genéticamente distintos a la descrita en el texto. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Hay que introducir en su genoma el gen o los genes que codifican las enzimas necesarias para sintetizar esa molécula, procedentes de otro organismo, mediante ingeniería genética (con un vector, como el plásmido Ti de Agrobacterium tumefaciens); la planta se convierte así en un organismo transgénico.</span>",
+    "b) <span class=\"redactado\">La tecnología del ADN recombinante (ingeniería genética).</span>",
+    "c) <span class=\"redactado\">Es una estrategia para tratar enfermedades, sobre todo genéticas, mediante la introducción, modificación o reemplazo de material genético en las células del paciente; por ejemplo, introducir con un vector (virus modificado) una copia sana de un gen defectuoso.</span>",
+    "d) <span class=\"redactado\">Por ejemplo, plantas resistentes a plagas (maíz Bt) o con más valor nutritivo (arroz dorado), y bacterias que producen insulina humana.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 47",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 47, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-49",
+   "block": "Biotecnología",
+   "topic": "Fermentación: concepto y dos tipos con sus aplicaciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Defina el concepto de fermentación. Explique brevemente dos tipos de productos derivados de la fermentación de la glucosa, citando sus aplicaciones (industriales). <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Una fermentación es un proceso catabólico anaerobio en el que la glucosa (u otra molécula orgánica) se oxida de forma incompleta y el aceptor final de electrones es una molécula orgánica; se obtiene poca energía (2 ATP por glucosa). Fermentación alcohólica: el piruvato se transforma en etanol y CO₂; la realizan las levaduras y se aplica en la elaboración del pan (el CO₂ hace subir la masa), del vino y la cerveza, y en la producción de bioetanol. Fermentación láctica: el piruvato se reduce a ácido láctico; la realizan bacterias lácticas y se aplica en la elaboración del yogur, el queso y otros derivados lácteos, y de encurtidos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 49",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 49, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-50",
+   "block": "Biotecnología",
+   "topic": "Microorganismos del yogur, pan y cerveza; biorremediación, terapia génica y PCR",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación con la biotecnología:</b><br>a) Indique los microorganismos que se utilizan en los procesos de fabricación del yogurt, el pan y la cerveza. ¿Qué procesos metabólicos tienen lugar en cada caso? <span class=\"redactado\">[0,7]</span><br>b) Indique otro uso de los microorganismos de utilidad para el hombre. <span class=\"redactado\">[0,65]</span><br>c) Indique en qué consiste los siguientes procesos: biorremediación, terapia génica, PCR. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Yogur: bacterias lácticas (Lactobacillus bulgaricus y Streptococcus thermophilus), que realizan la fermentación láctica. Pan y cerveza: levaduras (Saccharomyces cerevisiae), que realizan la fermentación alcohólica.</span>",
+    "b) <span class=\"redactado\">Por ejemplo, la producción de antibióticos por hongos como Penicillium, o la depuración de aguas residuales.</span>",
+    "c) <span class=\"redactado\">Biorremediación: uso de seres vivos, sobre todo microorganismos, para eliminar contaminantes del medio (por ejemplo, bacterias que degradan el petróleo de las mareas negras). Terapia génica: tratamiento de enfermedades mediante la introducción, modificación o reemplazo de genes en las células del paciente. PCR: técnica para obtener in vitro millones de copias de un fragmento de ADN, mediante ciclos de desnaturalización, unión de cebadores y extensión con una ADN polimerasa resistente al calor.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 50",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 50, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-51",
+   "block": "Biotecnología",
+   "topic": "Vector de clonación y enzima de restricción",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "En relación con la ingeniería genética, explique qué es y para qué se utiliza: A) Vector de clonación. B) Enzima de restricción. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">A) Un vector de clonación es una molécula de ADN capaz de replicarse en una célula hospedadora (plásmidos, bacteriófagos u otros virus) a la que se une el gen que se quiere clonar. Se utiliza para introducir ese gen en la célula hospedadora, donde se replica (se obtienen muchas copias) y, en su caso, se expresa.</span>",
+    "<span class=\"redactado\">B) Enzima de restricción: enzima bacteriana que reconoce una secuencia corta y específica del ADN (diana, normalmente palindrómica) y corta el ADN por ella, a menudo dejando extremos cohesivos. Se utiliza para cortar el gen de interés y el vector en lugares concretos, con extremos compatibles, para poder unirlos y formar ADN recombinante.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 51",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 51, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-52",
+   "block": "Biotecnología",
+   "topic": "Insulina humana por ingeniería genética; plásmido recombinante",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En un instituto de investigación de Nueva Zelanda que trabaja en proyectos de biotecnología para el beneficio del sector agrícola, han creado unos “superterneros” usando la herramienta de edición genética CRISPR-Cas9, con la que han logrado modificar un gen de pigmentación, PMEL, en embriones de ganado. Gracias a este cambio han conseguido que los terneros tengan un pelaje más oscuro con el que aguantan mejor el calor.</b><br>a) Describa brevemente mediante un esquema las etapas necesarias para obtener insulina humana mediante ingeniería genética. <span class=\"redactado\">[0,7]</span><br>b) ¿Qué es un plásmido recombinante? ¿Qué enzimas se necesitan para su obtención? <span class=\"redactado\">[0,65]</span><br>c) Indique dos compuestos que se obtienen actualmente mediante ingeniería genética. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Esquema: se aísla el ARNm de la insulina de células del páncreas y se obtiene su ADN complementario con la transcriptasa inversa (o se aísla el gen) → se corta el gen y un plásmido con la misma enzima de restricción → se unen con la ADN ligasa (plásmido recombinante) → se introduce el plásmido en la bacteria E. coli (transformación) → se seleccionan las bacterias transformadas y se cultivan en fermentadores → las bacterias expresan el gen y producen insulina humana → se extrae y se purifica la insulina.</span>",
+    "b) <span class=\"redactado\">Es un plásmido al que se ha unido un fragmento de ADN de otro origen (por ejemplo, un gen humano). Para obtenerlo se necesitan enzimas de restricción, que cortan el plásmido y el gen, y la ADN ligasa, que los une (y, si se parte de ARNm, la transcriptasa inversa).</span>",
+    "c) <span class=\"redactado\">Por ejemplo, la insulina humana y la hormona del crecimiento (también la vacuna de la hepatitis B, factores de coagulación o el interferón).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 52",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 52, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-54",
+   "block": "Biotecnología",
+   "topic": "Plásmidos con resistencia a antibióticos como vectores",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En ingeniería genética a menudo se utilizan como vectores para la incorporación de genes a ciertos organismos, plásmidos con resistencia a antibióticos.</b><br>a) ¿Qué ventajas ofrece este uso? <span class=\"redactado\">[1]</span><br>b) ¿Qué consecuencias no deseadas cree que puede tener? <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El gen de resistencia sirve como marcador de selección: tras introducir el plásmido en las bacterias, se cultivan en un medio con ese antibiótico, de modo que solo sobreviven las que lo han incorporado y se seleccionan fácilmente.</span>",
+    "b) <span class=\"redactado\">Que el gen de resistencia pase, por transferencia horizontal (conjugación, transformación), a bacterias del medio o patógenas, lo que contribuiría a la extensión de las resistencias a antibióticos y dificultaría el tratamiento de las infecciones.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 54",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 54, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-55",
+   "block": "Biotecnología",
+   "topic": "Cuatro aplicaciones de la biotecnología",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "La Biotecnología está desarrollándose a gran velocidad y cada vez tenemos más ejemplos en nuestro entorno de aplicaciones de la biotecnología, cite y describa muy brevemente cuatro de estas aplicaciones. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Medicina: producción de insulina humana y de vacunas por microorganismos modificados genéticamente, y terapia génica. Agricultura: plantas transgénicas resistentes a plagas o herbicidas, como el maíz Bt. Medio ambiente: biorremediación, por ejemplo con bacterias que degradan el petróleo de las mareas negras, y depuración de aguas residuales. Alimentación: elaboración de pan, vino, cerveza, yogur y queso mediante fermentaciones. También la PCR en el diagnóstico y la medicina forense, o la edición genética con CRISPR-Cas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 55",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 55, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-56",
+   "block": "Biotecnología",
+   "topic": "Biotecnología, organismo transgénico, ingeniería genética y biorremediación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "En relación con la biotecnología, defina: A) Biotecnología. B) Organismo transgénico. C) Ingeniería genética. D) Biorremediación. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">A) Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos.</span>",
+    "<span class=\"redactado\">B) Organismo al que se le ha introducido un gen de otra especie mediante ingeniería genética, que expresa y puede transmitir a su descendencia (un tipo de OMG).</span>",
+    "<span class=\"redactado\">C) Ingeniería genética: conjunto de técnicas que permiten modificar de forma directa el material genético de un organismo, aislando, cortando, uniendo y transfiriendo genes de un organismo a otro.</span>",
+    "<span class=\"redactado\">D) Uso de seres vivos, sobre todo microorganismos, para eliminar o reducir contaminantes del medio ambiente (por ejemplo, degradación de hidrocarburos en mareas negras o depuración de aguas).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 56",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 56, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-57",
+   "block": "Biotecnología",
+   "topic": "Fotosíntesis de microorganismos y aplicaciones industriales de levaduras y procariotas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Con relación a la diversidad metabólica de los microorganismos y sus aplicaciones industriales:<br>a) Identifique el proceso al que corresponde la siguiente reacción general: 6 CO₂ + 12 H₂O + luz → C₆H₁₂O₆ + 6 O₂ + 6 H₂O. <span class=\"redactado\">[0,5]</span><br>b) Cite un tipo de microorganismo que pueda llevar a cabo esa reacción. <span class=\"redactado\">[0,5]</span><br>c) Indique una aplicación industrial en la que intervenga una especie de levadura, mencionando el tipo de reacción que llevaría a cabo en dicha aplicación. <span class=\"redactado\">[0,5]</span><br>d) Indique una aplicación industrial en la que intervengan especies procariotas, mencionando el tipo de reacción que llevarían a cabo en dicha aplicación. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es la fotosíntesis oxigénica (con el agua como dador de electrones y desprendimiento de O₂).</span>",
+    "b) <span class=\"redactado\">Por ejemplo, las cianobacterias o las microalgas.</span>",
+    "c) <span class=\"redactado\">La elaboración del pan, el vino o la cerveza por la levadura Saccharomyces cerevisiae, que realiza la fermentación alcohólica: glucosa → 2 etanol + 2 CO₂.</span>",
+    "d) <span class=\"redactado\">La elaboración del yogur por bacterias lácticas, que realizan la fermentación láctica: glucosa (de la lactosa) → 2 ácido láctico.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 57",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 57, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-58",
+   "block": "Biotecnología",
+   "topic": "Bacterias quimioautótrofas en la biorremediación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "En relación con las aplicaciones biotecnológicas e industriales de los microorganismos: a) En la biorremediación y descomposición de metales pesados es frecuente el uso de bacterias quimioautótrofas; cite dos tipos o ejemplos de tales bacterias y diga qué proceso quimioautótrofo realizan. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Por ejemplo, las bacterias del hierro (como Acidithiobacillus ferrooxidans), que oxidan Fe²⁺ a Fe³⁺, y las bacterias del azufre (como Acidithiobacillus thiooxidans), que oxidan compuestos de azufre a sulfato. Realizan la quimiosíntesis: obtienen el ATP y el poder reductor de la oxidación de compuestos inorgánicos y los usan para fijar el CO₂ en materia orgánica (ciclo de Calvin). Se usan en la biolixiviación para extraer metales y en la eliminación de metales de aguas y suelos contaminados.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 58",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 58, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-59",
+   "block": "Biotecnología",
+   "topic": "Fermentación láctica y elaboración del queso",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Referente al metabolismo celular:</b><br>a) Explique la relación que hay entre la fermentación y la elaboración de queso ¿Cuál es el sustrato y los productos finales? <span class=\"redactado\">[1]</span><br>b) ¿Qué microorganismos intervienen? <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Para hacer queso, la leche se fermenta: las bacterias lácticas transforman la lactosa en ácido láctico, lo que baja el pH y, junto con el cuajo (enzima), hace que la caseína coagule y forme la cuajada, que después se prensa y se madura. El sustrato es la lactosa y el producto final, el ácido láctico (fermentación láctica).</span>",
+    "b) <span class=\"redactado\">Bacterias lácticas de los géneros Lactobacillus, Lactococcus y Streptococcus; en algunos quesos, también hongos como Penicillium (roquefort, camembert).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 59",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 59, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-67",
+   "block": "Biotecnología",
+   "topic": "Levaduras del pan frente a bacterias del yogur",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "En las panaderías tradicionales la elaboración del pan esponjoso y tierno requiere la participación de microorganismos. Identifique qué tipo de microorganismos participa en la elaboración de ese pan, explicando sus características más importantes. ¿Es del mismo tipo que el utilizado en la fabricación del yogurt? Justifique la respuesta. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">En el pan intervienen levaduras (Saccharomyces cerevisiae): hongos unicelulares eucariotas, con núcleo, mitocondrias y pared de quitina y glucanos, que se reproducen por gemación. Son anaerobias facultativas: con oxígeno respiran y sin él realizan la fermentación alcohólica, que produce etanol y CO₂, que hace esponjar la masa. No son del mismo tipo que los del yogur: en este intervienen bacterias lácticas (Lactobacillus, Streptococcus), procariotas, que realizan la fermentación láctica (producen ácido láctico, no CO₂).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 67",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 67, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-68",
+   "block": "Biotecnología",
+   "topic": "ADN recombinante, plásmido, pasos y una aplicación de la ingeniería genética",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "¿Qué es una molécula de ADN recombinante? ¿Qué es un plásmido bacteriano? Cite los pasos necesarios para construir in vitro una molécula de ADN recombinante. Explique una de las aplicaciones de la ingeniería genética que considere importante. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">ADN recombinante: molécula de ADN formada uniendo in vitro fragmentos de ADN de distinto origen (por ejemplo, un gen humano y un plásmido bacteriano). Un plásmido bacteriano es una pequeña molécula de ADN circular, separada del cromosoma bacteriano, que se replica de forma independiente y se usa como vector. Pasos para construir ADN recombinante in vitro: aislar el gen de interés y el plásmido; cortar ambos con la misma enzima de restricción, que deja extremos cohesivos complementarios; unirlos con la ADN ligasa; e introducir el plásmido recombinante en una bacteria, seleccionando las que lo incorporan. Aplicación: la producción de insulina humana por bacterias E. coli que llevan el gen humano, para tratar la diabetes de forma segura y abundante.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 68",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 68, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-70",
+   "block": "Biotecnología",
+   "topic": "Pan, vino y cerveza: fermentación alcohólica por levaduras",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) Indica qué tienen en común, a nivel de proceso bioquímico la obtención de pan y de vino. Razona tu respuesta. <span class=\"redactado\">[0,7]</span><br>b) ¿Qué biomolécula se utiliza en ambos procesos como material de partida y en qué producto se convierte? ¿Qué efecto tendría la presencia de aire en estos procesos? Razona tus respuestas. <span class=\"redactado\">[0,65]</span><br>c) Indica qué tipo de microorganismo es responsable de las transformaciones bioquímicas necesarias para la obtención de pan y de cerveza. ¿Es procariota o eucariota? Razona tu respuesta. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">En ambos se produce la fermentación alcohólica: las levaduras transforman los azúcares en etanol y CO₂. En el pan interesa el CO₂, que hace subir la masa (el etanol se evapora en la cocción); en el vino, el etanol.</span>",
+    "b) <span class=\"redactado\">La glucosa (u otros azúcares: los del almidón de la harina o los de la uva), que se convierte en etanol y CO₂. Con aire (oxígeno), las levaduras harían respiración aerobia, obtendrían más energía y transformarían los azúcares en CO₂ y agua, sin producir etanol: se multiplicarían, pero no habría vino.</span>",
+    "c) <span class=\"redactado\">Las levaduras (Saccharomyces cerevisiae), hongos unicelulares. Son eucariotas, porque tienen núcleo rodeado de envoltura y orgánulos membranosos, como las mitocondrias.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 70",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 70, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-72",
+   "block": "Biotecnología",
+   "topic": "Pan con levaduras: de azúcares a etanol",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) Indica brevemente qué tipo de microorganismos se utilizan para la elaboración industrial del pan. <span class=\"redactado\">[0,7]</span><br>b) Describe el proceso bioquímico por el que los azúcares se convierten en etanol. ¿A qué tipo de rutas metabólicas corresponde? <span class=\"redactado\">[0,65]</span><br>c) ¿Se trata de reacciones aeróbicas o anaeróbicas? Razona tus respuestas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Levaduras: hongos unicelulares eucariotas (Saccharomyces cerevisiae).</span>",
+    "b) <span class=\"redactado\">Los azúcares se degradan por glucólisis a piruvato (con 2 ATP y 2 NADH por glucosa); el piruvato se descarboxila a acetaldehído, liberando CO₂, y el acetaldehído se reduce a etanol con el NADH, que se reoxida a NAD⁺. Es una ruta catabólica: la fermentación alcohólica.</span>",
+    "c) <span class=\"redactado\">Anaeróbicas: no interviene el oxígeno, y el aceptor final de electrones es una molécula orgánica (el acetaldehído). Si hay oxígeno, las levaduras respiran en lugar de fermentar.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 72",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 72, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-76",
+   "block": "Biotecnología",
+   "topic": "Fermentación alcohólica en el pan: sustrato, ATP y productos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "<b>Durante la elaboración de la masa del pan, el almidón se hidroliza de forma natural. A partir del producto de esta hidrólisis, las levaduras Saccharomyces cerevisiae realizan la fermentación alcohólica, que produce las burbujas de gas que hinchan el pan. Responda a las siguientes preguntas sobre el proceso de fermentación del pan.</b><br>a) ¿Cuál es el sustrato de la fermentación? <span class=\"redactado\">[0,25]</span><br>b) Esta fermentación permite a las levaduras generar una molécula indispensable: ¿cuál? <span class=\"redactado\">[0,25]</span><br>c) ¿Cuál es el producto final de la fermentación alcohólica? <span class=\"redactado\">[0,25]</span><br>d) ¿Qué gas se produce durante la fermentación? <span class=\"redactado\">[0,25]</span> <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La glucosa (procedente de la hidrólisis del almidón).</span>",
+    "b) <span class=\"redactado\">El ATP (2 por glucosa, en la glucólisis).</span>",
+    "c) <span class=\"redactado\">El etanol.</span>",
+    "d) <span class=\"redactado\">El dióxido de carbono (CO₂), que forma las burbujas que hinchan el pan.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 76",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 76, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-e-77",
+   "block": "Biotecnología",
+   "topic": "Esquema de la fermentación alcohólica en la cerveza",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "En el proceso de fabricación de la cerveza, la cebada debe someterse a una maceración, durante la cual las amilasas de las levaduras degradan el almidón y lo transforman en monosacáridos y, posteriormente, otras enzimas degradan estos monosacáridos y los transforman en etanol. Complete el siguiente esquema con el nombre de la vía metabólica y de los compuestos que faltan en las casillas correspondientes. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La vía metabólica es la fermentación alcohólica. Del almidón se obtiene glucosa (casilla bajo el almidón). La glucosa se degrada por glucólisis a piruvato (casilla inferior), con formación de ATP a partir de ADP + Pi (casillas de la izquierda) y reducción del NAD⁺ a NADH (casillas centrales). El piruvato se descarboxila a acetaldehído, desprendiendo CO₂ (casilla de la derecha), y el acetaldehído se reduce a etanol con el NADH, que vuelve a NAD⁺ y regresa a la glucólisis.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 77",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-e-77.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-e-77.thumb.webp",
+   "imageDesc": "Esquema con casillas vacías: almidón → una casilla; dentro de un recuadro, flechas con casillas para los cofactores, una casilla inferior y el paso a etanol, con otra casilla a la derecha; un recuadro para el nombre de la vía.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque E · Biotecnología, pregunta 77, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
   },
   {
    "id": "pau2025-aragon-evau-2021-13",
@@ -84362,14 +85537,14 @@ window.BIOCELIA_HISTORICO = {
    "hasImg": true,
    "puntos": 2,
    "competencial": true,
-   "q": "La figura representa una parte del metabolismo celular. a. ¿Son procesos anabólicos o catabólicos? ¿Por qué? b. ¿Cuál es el nombre y la función de cada uno de los procesos señalados con los números 1-2-3? c. ¿Está presente en organismos fotosintéticos? ¿En qué partes de la célula ocurren los procesos 1-2-3? d. ¿Cuál es el nombre del proceso número 4? e. ¿En qué condiciones se produce el proceso número 4? f. Describa la estructura del orgánulo donde se realiza parte de este proceso. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "q": "<b>La figura representa una parte del metabolismo celular.</b><br>a) ¿Son procesos anabólicos o catabólicos? ¿Por qué? <span class=\"redactado\">[0,35]</span><br>b) ¿Cuál es el nombre y la función de cada uno de los procesos señalados con los números 1-2-3? <span class=\"redactado\">[0,35]</span><br>c) ¿Está presente en organismos fotosintéticos? ¿En qué partes de la célula ocurren los procesos 1-2-3? <span class=\"redactado\">[0,35]</span><br>d) ¿Cuál es el nombre del proceso número 4? <span class=\"redactado\">[0,35]</span><br>e) ¿En qué condiciones se produce el proceso número 4? <span class=\"redactado\">[0,3]</span><br>f) Describa la estructura del orgánulo donde se realiza parte de este proceso. <span class=\"redactado\">[0,3]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
    "c": [
-    "<span class=\"redactado\">a. Son procesos catabólicos, porque degradan la glucosa (una molécula compleja) a moléculas más sencillas (CO₂, H₂O, lactato), con liberación de energía, parte de la cual se recoge como ATP.</span>",
-    "<span class=\"redactado\">b. 1: glucólisis, degrada la glucosa a dos moléculas de ácido pirúvico y produce ATP y NADH. 2: descarboxilación oxidativa del piruvato, que lo transforma en acetil-CoA, con liberación de CO₂ y formación de NADH. 3: ciclo de Krebs y cadena respiratoria con fosforilación oxidativa, que oxidan por completo el acetil-CoA a CO₂ y H₂O y producen la mayor parte del ATP.</span>",
-    "<span class=\"redactado\">c. Sí: los organismos fotosintéticos también respiran, porque tienen mitocondrias. 1 ocurre en el citosol; 2 y el ciclo de Krebs en la matriz mitocondrial; la cadena respiratoria y la fosforilación oxidativa, en la membrana interna (crestas) de las mitocondrias.</span>",
-    "<span class=\"redactado\">d. Fermentación láctica.</span>",
-    "<span class=\"redactado\">e. En ausencia o escasez de oxígeno (anaerobiosis), por ejemplo, en el músculo durante un ejercicio intenso, o en las bacterias lácticas.</span>",
-    "<span class=\"redactado\">f. La mitocondria tiene dos membranas: una externa lisa y una interna con pliegues (crestas), donde están la cadena de transporte de electrones y la ATP sintasa; entre ellas, el espacio intermembrana; dentro, la matriz, con ADN circular, ribosomas y las enzimas del ciclo de Krebs y de la β-oxidación.</span>"
+    "a) <span class=\"redactado\">Son procesos catabólicos, porque degradan la glucosa (una molécula compleja) a moléculas más sencillas (CO₂, H₂O, lactato), con liberación de energía, parte de la cual se recoge como ATP.</span>",
+    "b) <span class=\"redactado\">1: glucólisis, degrada la glucosa a dos moléculas de ácido pirúvico y produce ATP y NADH. 2: descarboxilación oxidativa del piruvato, que lo transforma en acetil-CoA, con liberación de CO₂ y formación de NADH. 3: ciclo de Krebs y cadena respiratoria con fosforilación oxidativa, que oxidan por completo el acetil-CoA a CO₂ y H₂O y producen la mayor parte del ATP.</span>",
+    "c) <span class=\"redactado\">Sí: los organismos fotosintéticos también respiran, porque tienen mitocondrias. 1 ocurre en el citosol; 2 y el ciclo de Krebs en la matriz mitocondrial; la cadena respiratoria y la fosforilación oxidativa, en la membrana interna (crestas) de las mitocondrias.</span>",
+    "d) <span class=\"redactado\">Fermentación láctica.</span>",
+    "e) <span class=\"redactado\">En ausencia o escasez de oxígeno (anaerobiosis), por ejemplo, en el músculo durante un ejercicio intenso, o en las bacterias lácticas.</span>",
+    "f) <span class=\"redactado\">La mitocondria tiene dos membranas: una externa lisa y una interna con pliegues (crestas), donde están la cadena de transporte de electrones y la ATP sintasa; entre ellas, el espacio intermembrana; dentro, la matriz, con ADN circular, ribosomas y las enzimas del ciclo de Krebs y de la β-oxidación.</span>"
    ],
    "origen": {
     "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque D · Metabolismo",
@@ -84786,6 +85961,1019 @@ window.BIOCELIA_HISTORICO = {
    }
   },
   {
+   "id": "pau2025-aragon-e-4",
+   "block": "Biotecnología",
+   "topic": "La fabricación de la cerveza: hidrólisis del almidón y fermentación alcohólica",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Lea atentamente este texto y conteste a las preguntas indicadas al final: La cerveza es un producto industrial procedente de la cebada. Las semillas de cebada se humedecen para que germinen, de forma que al iniciarse la germinación sus propias enzimas hidrolíticas rompen los polisacáridos de reserva, (almidón fundamentalmente), en monosacáridos. Tras detener este proceso por calor, se obtiene la malta. La malta obtenida se somete a la acción de levaduras, que inicialmente se multiplican utilizando los azúcares del medio como fuente de carbono y de energía. Cuando se consume el oxígeno presente, las levaduras inician el proceso que conduce a la producción de la cerveza.</b><br>a) ¿Qué monosácarido se originará como resultado de la hidrólisis del almidón? ¿Qué tipos de enlaces deberán romper las enzimas hidrolíticas de las que se habla? <span class=\"redactado\">[0,7]</span><br>b) ¿Cuáles serán los productos finales de la utilización de los azúcares por las levaduras, una vez consumido el oxígeno? <span class=\"redactado\">[0,65]</span><br>c) Compare la eficacia desde el punto de vista energético, de la etapa en que las levaduras tienen oxígeno disponible y la etapa en la que ya se ha consumido. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Glucosa (la hidrólisis del almidón da maltosa y, finalmente, glucosa). Las enzimas (amilasas y maltasas) rompen enlaces O-glucosídicos α(1→4) y α(1→6).</span>",
+    "b) <span class=\"redactado\">Etanol y CO₂ (fermentación alcohólica), con una pequeña producción de ATP.</span>",
+    "c) <span class=\"redactado\">Con oxígeno, las levaduras hacen respiración aerobia y oxidan por completo la glucosa a CO₂ y H₂O, obteniendo unos 30-38 ATP por glucosa, lo que les permite multiplicarse. Sin oxígeno, hacen fermentación alcohólica: la oxidación es incompleta, el etanol aún contiene mucha energía y solo obtienen 2 ATP por glucosa (los de la glucólisis), por lo que es mucho menos eficaz.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 4",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-e-5",
+   "block": "Biotecnología",
+   "topic": "Fermentaciones industriales, CO₂ en las bodegas y fermentación en el músculo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda:</b><br>a) Indique dos fermentaciones industriales y qué tipo de fermentación se trata <span class=\"redactado\">[0,7]</span><br>b) ¿Por qué es peligroso entrar en una bodega donde se esté produciendo la fermentación del mosto de la uva? <span class=\"redactado\">[0,65]</span><br>c) En determinadas circunstancias en los músculos se pueden dar fermentaciones. ¿Por qué? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Por ejemplo, la elaboración del vino, la cerveza o el pan (fermentación alcohólica, por levaduras) y la del yogur o el queso (fermentación láctica, por bacterias lácticas).</span>",
+    "b) <span class=\"redactado\">Porque en la fermentación alcohólica del mosto se desprende mucho CO₂, un gas más denso que el aire que se acumula en la bodega y desplaza al oxígeno: puede causar asfixia.</span>",
+    "c) <span class=\"redactado\">Porque durante un ejercicio intenso no llega suficiente oxígeno a las células musculares: la respiración aerobia no basta y obtienen ATP de forma rápida por glucólisis, reduciendo el piruvato a ácido láctico (fermentación láctica) para regenerar el NAD⁺.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 5",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-7",
+   "block": "Biotecnología",
+   "topic": "La fermentación alcohólica: proceso, rendimiento y aplicaciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Observe la secuencia de las reacciones expresadas en el esquema y responda a las siguientes preguntas:</b><br>a) ¿De qué proceso se trata? <span class=\"redactado\">[0,35]</span><br>b) ¿En qué circunstancias tiene lugar? <span class=\"redactado\">[0,35]</span><br>c) Describa el proceso y comente la secuencia de reacciones <span class=\"redactado\">[0,35]</span><br>d) ¿Puede establecer alguna comparación de la energía obtenida en este caso, con la que se obtendría en otras formas de catabolizar la glucosa? <span class=\"redactado\">[0,35]</span><br>e) Cite procesos industriales en que estas transformaciones ocurren. <span class=\"redactado\">[0,3]</span><br>f) En las transformaciones señaladas con número 1 y el 2 se originan ATP y NAD+. ¿Qué tipo de moléculas son? ¿cuál es su papel? ¿En que se diferencian la reacción 1 y la reacción 2 desde el punto de vista energético? <span class=\"redactado\">[0,3]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La fermentación alcohólica.</span>",
+    "b) <span class=\"redactado\">En ausencia de oxígeno (condiciones anaerobias), en levaduras y algunas bacterias.</span>",
+    "c) <span class=\"redactado\">En la reacción 1, la glucólisis, la glucosa se degrada a dos moléculas de ácido pirúvico, con formación neta de 2 ATP (y 2 NADH). Después, una descarboxilasa elimina CO₂ del piruvato y lo transforma en acetaldehído; en la reacción 2, la alcohol deshidrogenasa reduce el acetaldehído a etanol con el NADH, que se reoxida a NAD⁺ y puede volver a la glucólisis.</span>",
+    "d) <span class=\"redactado\">Solo se obtienen 2 ATP por glucosa, mientras que en la respiración aerobia se obtienen unos 30-38, porque la oxidación es incompleta: el etanol aún conserva mucha energía.</span>",
+    "e) <span class=\"redactado\">La elaboración del pan, el vino, la cerveza y otras bebidas alcohólicas, y la producción de bioetanol.</span>",
+    "f) <span class=\"redactado\">El ATP es un nucleótido (adenosín trifosfato) que almacena y transfiere energía; el NAD⁺ es una coenzima (dinucleótido) que acepta y transporta electrones e hidrógenos. La reacción 1 libera energía (exergónica), parte de la cual se almacena como ATP; la reacción 2 no produce ATP: es una reducción, cuya función es regenerar el NAD⁺.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 7",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-e-7.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-e-7.thumb.webp",
+   "imageDesc": "Glucosa → (1, con formación de 2 ATP) → 2 ácido pirúvico → (descarboxilasa) → 2 acetaldehído + CO2 → (2, alcohol deshidrogenasa, NADH → NAD+) → 2 etanol.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-e-14",
+   "block": "Biotecnología",
+   "topic": "Una aplicación de la biotecnología alimentaria con microorganismos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Ponga un ejemplo de una aplicación de la biotecnología a la industria alimentaria en la que se empleen microorganismos para producir o transformar alimentos. Con respecto a ella:<br>a) Indique en qué consiste la aplicación tecnológica y los productos de interés obtenidos. <span class=\"redactado\">[0,7]</span><br>b) Indique el microorganismo implicado. <span class=\"redactado\">[0,65]</span><br>c) Explique el proceso metabólico implicado. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Por ejemplo, la elaboración del yogur.</span>",
+    "a) <span class=\"redactado\">Consiste en añadir bacterias a la leche y mantenerla a unos 40 °C; las bacterias transforman la lactosa en ácido láctico, que baja el pH y coagula las proteínas de la leche (caseína). Se obtiene el yogur, más digerible y que se conserva mejor.</span>",
+    "b) <span class=\"redactado\">Bacterias lácticas: Lactobacillus bulgaricus y Streptococcus thermophilus.</span>",
+    "c) <span class=\"redactado\">Fermentación láctica: la lactosa se hidroliza en glucosa y galactosa; la glucosa se degrada por glucólisis a piruvato, con 2 ATP, y el piruvato se reduce a ácido láctico con el NADH, regenerando el NAD⁺. Es un proceso anaerobio.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 14",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-15",
+   "block": "Biotecnología",
+   "topic": "La elaboración del pan: fermentación alcohólica y levaduras",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>La obtención de determinados productos alimentarios se basa en algunos procesos metabólicos celulares.</b><br>a) Explique la transformación que sigue la glucosa durante el proceso de elaboración del pan ¿Cómo se denomina el proceso? ¿En qué etapa se produce la síntesis de ATP? <span class=\"redactado\">[1]</span><br>b) ¿Qué organismos están relacionados con la elaboración del pan? ¿A qué tipo de organización celular pertenecen estos organismos? Indique sus componentes estructurales. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Las amilasas degradan el almidón de la harina a azúcares; la glucosa se degrada por glucólisis a piruvato, que se descarboxila a acetaldehído (liberando CO₂) y se reduce a etanol. El CO₂ queda atrapado en la masa y la hace subir; el etanol se evapora en la cocción. Es la fermentación alcohólica. El ATP se sintetiza en la glucólisis (2 ATP por glucosa, por fosforilación a nivel de sustrato).</span>",
+    "b) <span class=\"redactado\">Las levaduras (Saccharomyces cerevisiae), que son hongos unicelulares, eucariotas. Tienen pared celular de quitina y glucanos, membrana plasmática, núcleo con envoltura, citoplasma con mitocondrias, retículo endoplasmático, aparato de Golgi, vacuolas y ribosomas 80S.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 15",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-17",
+   "block": "Biotecnología",
+   "topic": "Biotecnología, ADN recombinante, transgénicos, CRISPR y biorremediación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Francisco Martínez Mojica es un investigador español precursor de la técnica de edición genética CRISPR. Según sus palabras, “está técnica es una herramienta que permite editar un genoma, actuando como unas tijeras que son capaces de cortar y pegar cualquier secuencia del genoma para reparar y curar, en un futuro, enfermedades como algún tipo de cáncer”.</b><br>a) Defina Biotecnología y ADN recombinante. <span class=\"redactado\">[0,7]</span><br>b) ¿Qué diferencia hay entre un organismo transgénico y otro en el que se haya utilizado la técnica CRISPR? <span class=\"redactado\">[0,65]</span><br>c) ¿Qué relación existe entre la biorremediación y los organismos transgénicos? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos. ADN recombinante: molécula de ADN formada uniendo in vitro fragmentos de ADN de distinto origen (por ejemplo, un gen humano y un plásmido bacteriano).</span>",
+    "b) <span class=\"redactado\">Un organismo transgénico tiene introducido un gen de otra especie, unido a un vector (ADN recombinante). Con la técnica CRISPR-Cas se edita el propio genoma del organismo, cortando y modificando secuencias concretas (eliminando, cambiando o corrigiendo genes), sin necesidad de introducir genes de otra especie, aunque el resultado también es un organismo modificado genéticamente.</span>",
+    "c) <span class=\"redactado\">La biorremediación es el uso de seres vivos, sobre todo microorganismos, para eliminar contaminantes del medio. Se pueden obtener microorganismos transgénicos con genes que les permitan degradar contaminantes concretos (hidrocarburos, plásticos, metales pesados) de forma más eficaz.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 17",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-e-18",
+   "block": "Biotecnología",
+   "topic": "ADN recombinante, clonación de un gen y enzimas de restricción",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>La Ingeniería Genética.</b><br>a) Explica qué es un ADN recombinante. <span class=\"redactado\">[0,7]</span><br>b) Explica cómo se clona un gen y cómo se obtiene un ADN recombinante. <span class=\"redactado\">[0,65]</span><br>c) ¿Qué son y qué función tienen las enzimas de restricción en la ingeniería genética? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">ADN recombinante: molécula de ADN formada uniendo in vitro fragmentos de ADN de distinto origen (por ejemplo, un gen humano y un plásmido bacteriano).</span>",
+    "b) <span class=\"redactado\">Se aísla el gen de interés (o se obtiene ADN complementario a partir de su ARNm con la transcriptasa inversa); se corta el gen y un vector (por ejemplo, un plásmido) con la misma enzima de restricción, de modo que tengan extremos cohesivos complementarios; se unen con la ADN ligasa, formando el ADN recombinante; se introduce en una célula hospedadora (por ejemplo, una bacteria, por transformación); y se seleccionan las células que lo han incorporado (por ejemplo, por resistencia a un antibiótico) y se cultivan. Al dividirse, el gen se copia muchas veces (clonación).</span>",
+    "c) <span class=\"redactado\">Enzima de restricción: enzima bacteriana que reconoce una secuencia corta y específica del ADN (diana, normalmente palindrómica) y corta el ADN por ella, a menudo dejando extremos cohesivos. Sirven para cortar el ADN en lugares concretos y obtener fragmentos que se pueden unir a vectores, y para analizar el ADN.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 18",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-20",
+   "block": "Biotecnología",
+   "topic": "Biotecnología e ingeniería genética; la PCR",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Diga, razonando la respuesta, si los términos biotecnología e ingeniería genética son equivalentes. En los últimos meses la prensa y los políticos hablan continuamente de prueba PCR. ¿Qué es la PCR y para qué se utiliza? <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">No son equivalentes: la biotecnología es el uso de seres vivos para obtener productos o servicios útiles, y es muy antigua (pan, vino, queso); la ingeniería genética es un conjunto de técnicas para modificar directamente el ADN, más reciente, que es una herramienta de la biotecnología moderna, pero no la única. La PCR (reacción en cadena de la polimerasa) es una técnica que permite obtener in vitro millones de copias de un fragmento concreto de ADN a partir de muy poca cantidad, mediante ciclos de desnaturalización, unión de los cebadores y extensión con una ADN polimerasa resistente al calor (Taq polimerasa). Se utiliza para diagnosticar infecciones (como la prueba de la COVID-19, que detecta el material genético del virus), en medicina forense, en pruebas de paternidad y en investigación.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 20",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-e-21",
+   "block": "Biotecnología",
+   "topic": "Obtención de ADN recombinante: pasos y enzimas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Margarita Salas Falgueras (1938-2019) fue una científica que trabajó en el campo de la bioquímica y de la biología molecular. Destaca su contribución al descubrimiento y la caracterización de la ADN polimerasa del fago Φ29, una enzima que interviene en la replicación del ADN. Esta enzima se utiliza mucho en biotecnología, ya que permite obtener un elevado número de copias de ADN en muy poco tiempo, cuando se replica ADN in vitro.<br>a) Las ADN polimerasas y las enzimas de restricción se utilizan para obtener ADN recombinante. La siguiente figura muestra parte de este procedimiento: ¿qué representa? <span class=\"redactado\">[1]</span><br>b) Escribe la acción que corresponde a cada número de la imagen anterior y di, en su caso, el tipo de enzimas implicadas en el procedimiento. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La figura muestra la obtención de ADN recombinante: se combina un gen humano con un plásmido bacteriano.</span>",
+    "b) <span class=\"redactado\">1: aislamiento del gen de interés del ADN de una célula humana. 2: extracción del plásmido de una célula bacteriana. 3: corte del gen y del plásmido con la misma enzima de restricción, que deja extremos cohesivos complementarios. 4: unión del gen y el plásmido con la ADN ligasa, formando el ADN recombinante. 5: replicación o clonación del ADN recombinante (en una bacteria hospedadora, o in vitro con ADN polimerasas), obteniéndose muchas copias.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 21",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-e-21.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-e-21.thumb.webp",
+   "imageDesc": "De una célula humana se extrae un gen (1) y de una bacteria un plásmido (2); ambos se cortan (3), se unen formando ADN recombinante (4) y este se copia muchas veces (5).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-e-22",
+   "block": "Biotecnología",
+   "topic": "Microorganismos del yogur, el pan y la cerveza: metabolismo y energía",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Aplicaciones de los microorganismos en biotecnología a escala industrial:</b><br>a) ¿Qué microorganismos se utilizan para producir yogur, pan y cerveza? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué tipo de organismos son en cada caso, procarióticos o eucarióticos? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué tipo de metabolismo (aeróbico o anaeróbico) realizan estos organismos para obtener estos productos? Razona la respuesta <span class=\"redactado\">[0,5]</span><br>d) ¿Indica qué beneficio energético sacan los organismos que realizan estas transformaciones, indicando qué sustrato utilizan y qué producto químico aparece al final? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Yogur: bacterias lácticas (Lactobacillus bulgaricus y Streptococcus thermophilus). Pan y cerveza: levaduras (Saccharomyces cerevisiae).</span>",
+    "b) <span class=\"redactado\">Las bacterias lácticas son procariotas; las levaduras son eucariotas (hongos unicelulares).</span>",
+    "c) <span class=\"redactado\">Anaeróbico: realizan fermentaciones, en las que el aceptor final de electrones es una molécula orgánica y no el oxígeno (las bacterias lácticas son anaerobias aerotolerantes; las levaduras son anaerobias facultativas y fermentan cuando falta oxígeno).</span>",
+    "d) <span class=\"redactado\">Obtienen 2 ATP por cada glucosa, en la glucólisis. En el yogur, el sustrato es la lactosa (glucosa y galactosa) y el producto final el ácido láctico; en el pan y la cerveza, el sustrato es la glucosa (procedente del almidón) y los productos el etanol y el CO₂.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 22",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-24",
+   "block": "Biotecnología",
+   "topic": "El yogur: microorganismos, fermentación láctica e intolerancia a la lactosa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "El yogur es un alimento lácteo ampliamente consumido por la sociedad.<br>a) ¿Qué microorganismos intervienen en su producción? <span class=\"redactado\">[0,7]</span><br>b) ¿Qué proceso metabólico es el responsable? <span class=\"redactado\">[0,65]</span><br>c) Si una persona es intolerante a la lactosa, ¿podría consumir yogur hecho con leche con lactosa? Razona la respuesta. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Bacterias lácticas: Lactobacillus bulgaricus y Streptococcus thermophilus.</span>",
+    "b) <span class=\"redactado\">La fermentación láctica: la lactosa de la leche se transforma en ácido láctico.</span>",
+    "c) <span class=\"redactado\">Por lo general sí, en cantidades moderadas: las bacterias del yogur han transformado buena parte de la lactosa en ácido láctico, y además aportan su propia lactasa, que sigue hidrolizando lactosa en el intestino. Aun así, el yogur conserva algo de lactosa, por lo que una persona muy intolerante podría notar síntomas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 24",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-26",
+   "block": "Biotecnología",
+   "topic": "Árboles modificados genéticamente: definiciones y ejemplos de OMG",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En agosto de 2019, un grupo de 15 científicos líderes en investigación de biotecnología forestal publicó una carta en la revista Science, donde pedían a los programas internacionales de certificación forestal que revisaran sus protocolos, ya que excluyen el uso de los árboles modificados genéticamente. Según los autores de la carta, hay evidencias científicas para permitir el uso de estos árboles, además que creen que podrían traer beneficios a la sociedad, pero en especial a pequeños y medianos agricultores.</b><br>a) Defina biotecnología, organismo modificado genéticamente y enzima de restricción. <span class=\"redactado\">[0,5]</span><br>b) Cite dos ejemplos de la aplicación de plantas modificadas genéticamente. <span class=\"redactado\">[0,5]</span><br>c) Cite un ejemplo de la aplicación de un animal modificado genéticamente. <span class=\"redactado\">[0,5]</span><br>d) Cite un ejemplo de la aplicación de un microorganismo modificado genéticamente. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos. Organismo modificado genéticamente (OMG): organismo cuyo material genético se ha alterado mediante ingeniería genética; si se le ha introducido un gen de otra especie, es un organismo transgénico (un tipo de OMG). Enzima de restricción: enzima bacteriana que reconoce una secuencia corta y específica del ADN (diana, normalmente palindrómica) y corta el ADN por ella, a menudo dejando extremos cohesivos.</span>",
+    "b) <span class=\"redactado\">Por ejemplo, el maíz Bt, resistente a insectos por llevar el gen de una toxina de Bacillus thuringiensis; la soja resistente a herbicidas; o el arroz dorado, enriquecido en β-caroteno (provitamina A).</span>",
+    "c) <span class=\"redactado\">Por ejemplo, ratones transgénicos usados como modelos de enfermedades humanas, o animales que producen proteínas humanas (fármacos) en su leche.</span>",
+    "d) <span class=\"redactado\">Por ejemplo, la bacteria Escherichia coli modificada para producir insulina humana u hormona del crecimiento, o bacterias modificadas para degradar contaminantes.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 26",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-e-27",
+   "block": "Biotecnología",
+   "topic": "Hormona del crecimiento recombinante: biotecnología y microorganismos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En los últimos treinta años, más de un centenar de jóvenes han muerto en Francia por la enfermedad de Creutzfeldt-Jakob, debido a que en los años 80 fueron tratados con hormona del crecimiento contaminada obtenida de cadáveres, una práctica habitual hasta que dicha hormona pudo ser sintetizada de manera artificial en el laboratorio:</b><br>a) Defina biotecnología. <span class=\"redactado\">[0,7]</span><br>b) Cite tres ejemplos concretos (distintos al ejemplo del enunciado) en los que se utilicen microorganismos en diferentes ámbitos de la biotecnología. <span class=\"redactado\">[0,65]</span><br>c) Defina los siguientes conceptos: ingeniería genética, ADN recombinante y enzima de restricción. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos.</span>",
+    "b) <span class=\"redactado\">Alimentación: levaduras en la elaboración del pan, el vino y la cerveza, o bacterias lácticas en el yogur. Medicina e industria farmacéutica: hongos del género Penicillium para obtener penicilina, o bacterias modificadas para producir insulina. Medio ambiente: bacterias que degradan hidrocarburos en las mareas negras (biorremediación) o que depuran aguas residuales.</span>",
+    "c) <span class=\"redactado\">Ingeniería genética: conjunto de técnicas que permiten modificar de forma directa el material genético de un organismo, aislando, cortando, uniendo y transfiriendo genes de un organismo a otro. ADN recombinante: molécula de ADN formada uniendo in vitro fragmentos de ADN de distinto origen (por ejemplo, un gen humano y un plásmido bacteriano). Enzima de restricción: enzima bacteriana que reconoce una secuencia corta y específica del ADN (diana, normalmente palindrómica) y corta el ADN por ella, a menudo dejando extremos cohesivos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 27",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-e-28",
+   "block": "Biotecnología",
+   "topic": "Ingeniería genética y biotecnología: un ejemplo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Defina brevemente en qué consiste la ingeniería genética. ¿Por qué decimos que la ingeniería genética supone un apoyo importante en el desarrollo de la Biotecnología? Ponga un ejemplo de proceso biotecnológico explicando en qué parte del mismo se ha utilizado la ingeniería genética en la preparación del producto descrito. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La ingeniería genética es el conjunto de técnicas que permiten modificar directamente el material genético de los organismos (aislar, cortar, unir y transferir genes). Supone un apoyo importante porque permite obtener organismos con características nuevas, diseñadas, que producen sustancias que antes no podían obtenerse o eran muy caras y escasas. Ejemplo: la insulina humana. Se aísla el gen humano de la insulina (o su ADN complementario), se une a un plásmido con enzimas de restricción y ADN ligasa (ADN recombinante) y se introduce en la bacteria E. coli; esta parte del proceso es ingeniería genética. Después, las bacterias se cultivan en grandes fermentadores y producen insulina, que se purifica (esto es la parte biotecnológica industrial).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 28",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-33",
+   "block": "Biotecnología",
+   "topic": "Tres procesos industriales con microorganismos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Cita tres procesos industriales relacionados con los microorganismos, indica los microorganismos implicados en cada uno de ellos y los sustratos y productos que se generan. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Elaboración del pan, el vino y la cerveza: levaduras (Saccharomyces cerevisiae); sustrato, glucosa y otros azúcares (de la harina, la uva o la cebada); productos, etanol y CO₂ (fermentación alcohólica). Elaboración del yogur y el queso: bacterias lácticas (Lactobacillus, Streptococcus); sustrato, lactosa de la leche; producto, ácido láctico (fermentación láctica). Producción de antibióticos: hongos como Penicillium; sustratos, azúcares y otros nutrientes del medio de cultivo; producto, la penicilina. También: producción de insulina por E. coli modificada, o de ácido cítrico por el hongo Aspergillus niger.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 33",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-34",
+   "block": "Biotecnología",
+   "topic": "Biotecnología y microorganismos en medicina y alimentación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Defina el concepto de Biotecnología ¿Qué utilidad tienen los microorganismos en Biotecnología? Cite ejemplos de productos biotecnológicos de utilidad en medicina y alimentación respectivamente que utilicen microorganismos en su elaboración, indicando en cada caso el tipo y papel de dichos microorganismos en la misma. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos. Los microorganismos son muy útiles porque crecen deprisa, son fáciles de cultivar a gran escala, tienen un metabolismo muy variado y se pueden modificar genéticamente. Medicina: la penicilina, producida por el hongo Penicillium, que la sintetiza como metabolito secundario; o la insulina humana, producida por la bacteria E. coli modificada genéticamente, que expresa el gen humano. Alimentación: el pan, el vino y la cerveza, en los que la levadura Saccharomyces cerevisiae (hongo eucariota) realiza la fermentación alcohólica; o el yogur, en el que bacterias lácticas (procariotas) fermentan la lactosa a ácido láctico.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 34",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-36",
+   "block": "Biotecnología",
+   "topic": "ADN recombinante, plásmidos, pasos para construirlo y transgénicos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación con la Ingeniería Genética:</b><br>a) ¿Qué es una molécula de ADN recombinante?, ¿qué es un plásmido bacteriano? Explique con qué finalidad se introduce una molécula de ADN recombinante fabricada \"in vitro\" dentro de un organismo huésped (por ejemplo E. coli). <span class=\"redactado\">[0,7]</span><br>b) Indique los pasos necesarios para construir \"in vitro\" una molécula de ADN recombinante. <span class=\"redactado\">[0,65]</span><br>c) Explique qué es un organismo transgénico y cite dos aplicaciones de la ingeniería genética. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">ADN recombinante: molécula de ADN formada uniendo in vitro fragmentos de ADN de distinto origen (por ejemplo, un gen humano y un plásmido bacteriano). Un plásmido bacteriano es una pequeña molécula de ADN circular, separada del cromosoma, que se replica de forma independiente. El ADN recombinante se introduce en un organismo huésped como E. coli para que se replique (obteniendo muchas copias del gen, es decir, clonándolo) y para que exprese el gen y produzca la proteína de interés.</span>",
+    "b) <span class=\"redactado\">Aislar el gen de interés y el vector (plásmido); cortar ambos con la misma enzima de restricción, para obtener extremos cohesivos complementarios; unirlos con la ADN ligasa; introducir el ADN recombinante en la célula huésped; y seleccionar las células transformadas (por ejemplo, con un gen de resistencia a un antibiótico del plásmido).</span>",
+    "c) <span class=\"redactado\">Un organismo transgénico es aquel al que se le ha introducido un gen de otra especie, que transmite a su descendencia. Aplicaciones: producción de insulina humana por bacterias; plantas resistentes a plagas, como el maíz Bt (también terapia génica o animales modelo de enfermedades).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 36",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-38",
+   "block": "Biotecnología",
+   "topic": "Aplicaciones de la biotecnología en la industria agropecuaria, farmacéutica y alimentaria",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación con la Biotecnología, indique:</b><br>a) Tres aplicaciones en la industria agropecuaria. <span class=\"redactado\">[0,7]</span><br>b) Tres aplicaciones en la industria farmacéutica. <span class=\"redactado\">[0,65]</span><br>c) Dos aplicaciones en la industria alimentaria. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Plantas transgénicas resistentes a plagas (maíz Bt), a herbicidas o a enfermedades; plantas con mejor valor nutritivo (arroz dorado); animales modificados genéticamente para mejorar la producción, o el uso de bacterias fijadoras de nitrógeno como biofertilizantes.</span>",
+    "b) <span class=\"redactado\">Producción de antibióticos (penicilina); de hormonas recombinantes (insulina, hormona del crecimiento); de vacunas recombinantes (hepatitis B).</span>",
+    "c) <span class=\"redactado\">Elaboración de pan, vino y cerveza con levaduras (fermentación alcohólica) y de yogur y queso con bacterias lácticas (fermentación láctica).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 38",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-39",
+   "block": "Biotecnología",
+   "topic": "Fermentaciones en la industria alimentaria",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En muchos procesos relacionados con la industria alimentaria se producen fermentaciones por microorganismos.</b><br>a) Pon dos ejemplos de dichos procesos y mencione el tipo de microorganismos implicados. <span class=\"redactado\">[1]</span><br>b) Comenta la función metabólica que desempeñan los microorganismos citados e indica los productos iniciales y finales del proceso. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La elaboración del pan, el vino o la cerveza, con levaduras (hongos unicelulares, eucariotas), y la del yogur o el queso, con bacterias lácticas (procariotas).</span>",
+    "b) <span class=\"redactado\">Los microorganismos obtienen energía por fermentación, sin oxígeno: degradan los azúcares por glucólisis (2 ATP por glucosa) y reducen el piruvato para regenerar el NAD⁺. En la fermentación alcohólica, el producto inicial es la glucosa (del almidón de la harina, de la uva o de la cebada) y los finales, etanol y CO₂. En la láctica, el producto inicial es la lactosa (glucosa) de la leche y el final, ácido láctico, que coagula las proteínas de la leche.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 39",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-40",
+   "block": "Biotecnología",
+   "topic": "La PCR y la ingeniería genética",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En 1993 se otorgó el premio nobel de química a Kary Mullís inventor del sistema PCR.</b><br>a) ¿En qué consiste esta técnica? <span class=\"redactado\">[0,7]</span><br>b) ¿Por qué crees que esta técnica revolucionó la biología molecular? <span class=\"redactado\">[0,65]</span><br>c) ¿Qué es la ingeniería genética? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La PCR (reacción en cadena de la polimerasa) permite obtener in vitro millones de copias de un fragmento concreto de ADN. Se mezclan el ADN molde, dos cebadores complementarios de los extremos del fragmento, desoxirribonucleótidos y una ADN polimerasa resistente al calor (Taq polimerasa), y se repiten ciclos de tres etapas: desnaturalización (unos 95 °C, se separan las cadenas), hibridación (unos 50-65 °C, se unen los cebadores) y extensión (unos 72 °C, la polimerasa sintetiza las nuevas cadenas). En cada ciclo se duplica el número de copias.</span>",
+    "b) <span class=\"redactado\">Porque permite amplificar ADN de forma muy rápida, barata, específica y sensible a partir de cantidades mínimas, lo que hizo posible analizar el ADN en muchos campos: diagnóstico de enfermedades e infecciones, medicina forense, pruebas de paternidad, secuenciación, clonación de genes o estudio de ADN antiguo.</span>",
+    "c) <span class=\"redactado\">Ingeniería genética: conjunto de técnicas que permiten modificar de forma directa el material genético de un organismo, aislando, cortando, uniendo y transfiriendo genes de un organismo a otro.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 40",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-e-41",
+   "block": "Biotecnología",
+   "topic": "Rechazo social a los OMG: características, causas y ventajas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En Europa existe un amplio rechazo social al uso de organismos genéticamente modificados (OGMs) en productos destinados a la alimentación humana.</b><br>a) ¿Qué características tienen este tipo de organismos? <span class=\"redactado\">[0,7]</span><br>b) ¿Por qué consideras que existe este rechazo? <span class=\"redactado\">[0,65]</span><br>c) ¿Qué ventajas, si las hay, aportan este tipo de organismos en la industria o en la agricultura? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Organismo modificado genéticamente (OMG): organismo cuyo material genético se ha alterado mediante ingeniería genética; si se le ha introducido un gen de otra especie, es un organismo transgénico (un tipo de OMG). Tienen características nuevas que no tenían por sí mismos, como la resistencia a plagas o a herbicidas, o la producción de una sustancia.</span>",
+    "b) <span class=\"redactado\">Por miedo a posibles efectos sobre la salud (alergias, transferencia de resistencias a antibióticos), a efectos sobre el medio ambiente (transferencia de genes a especies silvestres, pérdida de biodiversidad, efectos sobre otros insectos), por la dependencia económica de unas pocas empresas que tienen las patentes, por desconocimiento de la técnica y por razones éticas.</span>",
+    "c) <span class=\"redactado\">Sí: plantas resistentes a plagas, que necesitan menos insecticidas; resistentes a sequía o a heladas; con más valor nutritivo (arroz dorado); mayor producción; y en la industria, microorganismos que fabrican fármacos (insulina), enzimas o biocombustibles, y que degradan contaminantes.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 41",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-e-42",
+   "block": "Biotecnología",
+   "topic": "Ingeniería genética: definición y aplicaciones médicas e industriales",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "En relación con la biotecnología: A) Defina ingeniería genética. B) Explique dos aplicaciones médicas y dos aplicaciones industriales de la ingeniería genética. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">A) Ingeniería genética: conjunto de técnicas que permiten modificar de forma directa el material genético de un organismo, aislando, cortando, uniendo y transfiriendo genes de un organismo a otro.</span>",
+    "<span class=\"redactado\">B) Médicas: producción de insulina humana por bacterias modificadas, para tratar la diabetes; y la terapia génica, que introduce genes sanos para tratar enfermedades genéticas (también la producción de vacunas recombinantes o el diagnóstico con PCR). Industriales: producción de enzimas para detergentes o para la industria alimentaria por microorganismos modificados; y plantas transgénicas resistentes a plagas o herbicidas (o microorganismos para producir biocombustibles o degradar contaminantes).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 42",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-43",
+   "block": "Biotecnología",
+   "topic": "Organismo transgénico, clonación de un gen y productos de la ingeniería genética",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Defina el concepto de organismo transgénico, y explique el proceso de clonar un gen. Ponga dos ejemplos de productos biotecnológicos obtenidos mediante ingeniería genética. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Un organismo transgénico es aquel al que se le ha introducido un gen de otra especie mediante ingeniería genética, que puede expresar y transmitir a su descendencia. Clonar un gen es obtener muchas copias idénticas de él: se aísla el gen y se corta con una enzima de restricción, junto con un vector (plásmido o virus), cortado con la misma enzima; se unen con la ADN ligasa (ADN recombinante); el vector se introduce en una célula hospedadora (una bacteria), que al multiplicarse copia el gen; y se seleccionan las células que lo llevan. Productos: insulina humana y hormona del crecimiento producidas por bacterias; vacuna de la hepatitis B producida por levaduras; maíz Bt resistente a insectos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 43",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-47",
+   "block": "Biotecnología",
+   "topic": "Tomatera que produce L-DOPA: transgénesis, ADN recombinante y terapia génica",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Se ha obtenido una planta tomatera, Solanum lycopersicum, que produce levodopa, también denominado L-DOPA, que se utiliza como fármaco para tratar la enfermedad de Parkinson, un trastorno neurodegenerativo que produce pérdida del control de los movimientos.</b><br>a) ¿Qué hay que hacer para que una planta, como la tomatera que se nombra en el texto, pueda sintetizar una molécula que no está en su genoma? <span class=\"redactado\">[0,5]</span><br>b) ¿Cómo se llama la técnica que permite obtener una molécula de ADN artificial con secuencias de ADN de dos organismos distintos? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué es la terapia génica? <span class=\"redactado\">[0,5]</span><br>d) Indica dos aplicaciones de los organismos modificados genéticamente distintos a la descrita en el texto. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Hay que introducir en su genoma el gen o los genes que codifican las enzimas necesarias para sintetizar esa molécula, procedentes de otro organismo, mediante ingeniería genética (con un vector, como el plásmido Ti de Agrobacterium tumefaciens); la planta se convierte así en un organismo transgénico.</span>",
+    "b) <span class=\"redactado\">La tecnología del ADN recombinante (ingeniería genética).</span>",
+    "c) <span class=\"redactado\">Es una estrategia para tratar enfermedades, sobre todo genéticas, mediante la introducción, modificación o reemplazo de material genético en las células del paciente; por ejemplo, introducir con un vector (virus modificado) una copia sana de un gen defectuoso.</span>",
+    "d) <span class=\"redactado\">Por ejemplo, plantas resistentes a plagas (maíz Bt) o con más valor nutritivo (arroz dorado), y bacterias que producen insulina humana.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 47",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-e-49",
+   "block": "Biotecnología",
+   "topic": "Fermentación: concepto y dos tipos con sus aplicaciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Defina el concepto de fermentación. Explique brevemente dos tipos de productos derivados de la fermentación de la glucosa, citando sus aplicaciones (industriales). <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Una fermentación es un proceso catabólico anaerobio en el que la glucosa (u otra molécula orgánica) se oxida de forma incompleta y el aceptor final de electrones es una molécula orgánica; se obtiene poca energía (2 ATP por glucosa). Fermentación alcohólica: el piruvato se transforma en etanol y CO₂; la realizan las levaduras y se aplica en la elaboración del pan (el CO₂ hace subir la masa), del vino y la cerveza, y en la producción de bioetanol. Fermentación láctica: el piruvato se reduce a ácido láctico; la realizan bacterias lácticas y se aplica en la elaboración del yogur, el queso y otros derivados lácteos, y de encurtidos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 49",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-50",
+   "block": "Biotecnología",
+   "topic": "Microorganismos del yogur, pan y cerveza; biorremediación, terapia génica y PCR",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación con la biotecnología:</b><br>a) Indique los microorganismos que se utilizan en los procesos de fabricación del yogurt, el pan y la cerveza. ¿Qué procesos metabólicos tienen lugar en cada caso? <span class=\"redactado\">[0,7]</span><br>b) Indique otro uso de los microorganismos de utilidad para el hombre. <span class=\"redactado\">[0,65]</span><br>c) Indique en qué consiste los siguientes procesos: biorremediación, terapia génica, PCR. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Yogur: bacterias lácticas (Lactobacillus bulgaricus y Streptococcus thermophilus), que realizan la fermentación láctica. Pan y cerveza: levaduras (Saccharomyces cerevisiae), que realizan la fermentación alcohólica.</span>",
+    "b) <span class=\"redactado\">Por ejemplo, la producción de antibióticos por hongos como Penicillium, o la depuración de aguas residuales.</span>",
+    "c) <span class=\"redactado\">Biorremediación: uso de seres vivos, sobre todo microorganismos, para eliminar contaminantes del medio (por ejemplo, bacterias que degradan el petróleo de las mareas negras). Terapia génica: tratamiento de enfermedades mediante la introducción, modificación o reemplazo de genes en las células del paciente. PCR: técnica para obtener in vitro millones de copias de un fragmento de ADN, mediante ciclos de desnaturalización, unión de cebadores y extensión con una ADN polimerasa resistente al calor.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 50",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-52",
+   "block": "Biotecnología",
+   "topic": "Insulina humana por ingeniería genética; plásmido recombinante",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En un instituto de investigación de Nueva Zelanda que trabaja en proyectos de biotecnología para el beneficio del sector agrícola, han creado unos “superterneros” usando la herramienta de edición genética CRISPR-Cas9, con la que han logrado modificar un gen de pigmentación, PMEL, en embriones de ganado. Gracias a este cambio han conseguido que los terneros tengan un pelaje más oscuro con el que aguantan mejor el calor.</b><br>a) Describa brevemente mediante un esquema las etapas necesarias para obtener insulina humana mediante ingeniería genética. <span class=\"redactado\">[0,7]</span><br>b) ¿Qué es un plásmido recombinante? ¿Qué enzimas se necesitan para su obtención? <span class=\"redactado\">[0,65]</span><br>c) Indique dos compuestos que se obtienen actualmente mediante ingeniería genética. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Esquema: se aísla el ARNm de la insulina de células del páncreas y se obtiene su ADN complementario con la transcriptasa inversa (o se aísla el gen) → se corta el gen y un plásmido con la misma enzima de restricción → se unen con la ADN ligasa (plásmido recombinante) → se introduce el plásmido en la bacteria E. coli (transformación) → se seleccionan las bacterias transformadas y se cultivan en fermentadores → las bacterias expresan el gen y producen insulina humana → se extrae y se purifica la insulina.</span>",
+    "b) <span class=\"redactado\">Es un plásmido al que se ha unido un fragmento de ADN de otro origen (por ejemplo, un gen humano). Para obtenerlo se necesitan enzimas de restricción, que cortan el plásmido y el gen, y la ADN ligasa, que los une (y, si se parte de ARNm, la transcriptasa inversa).</span>",
+    "c) <span class=\"redactado\">Por ejemplo, la insulina humana y la hormona del crecimiento (también la vacuna de la hepatitis B, factores de coagulación o el interferón).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 52",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-e-54",
+   "block": "Biotecnología",
+   "topic": "Plásmidos con resistencia a antibióticos como vectores",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En ingeniería genética a menudo se utilizan como vectores para la incorporación de genes a ciertos organismos, plásmidos con resistencia a antibióticos.</b><br>a) ¿Qué ventajas ofrece este uso? <span class=\"redactado\">[1]</span><br>b) ¿Qué consecuencias no deseadas cree que puede tener? <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El gen de resistencia sirve como marcador de selección: tras introducir el plásmido en las bacterias, se cultivan en un medio con ese antibiótico, de modo que solo sobreviven las que lo han incorporado y se seleccionan fácilmente.</span>",
+    "b) <span class=\"redactado\">Que el gen de resistencia pase, por transferencia horizontal (conjugación, transformación), a bacterias del medio o patógenas, lo que contribuiría a la extensión de las resistencias a antibióticos y dificultaría el tratamiento de las infecciones.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 54",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-e-55",
+   "block": "Biotecnología",
+   "topic": "Cuatro aplicaciones de la biotecnología",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "La Biotecnología está desarrollándose a gran velocidad y cada vez tenemos más ejemplos en nuestro entorno de aplicaciones de la biotecnología, cite y describa muy brevemente cuatro de estas aplicaciones. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Medicina: producción de insulina humana y de vacunas por microorganismos modificados genéticamente, y terapia génica. Agricultura: plantas transgénicas resistentes a plagas o herbicidas, como el maíz Bt. Medio ambiente: biorremediación, por ejemplo con bacterias que degradan el petróleo de las mareas negras, y depuración de aguas residuales. Alimentación: elaboración de pan, vino, cerveza, yogur y queso mediante fermentaciones. También la PCR en el diagnóstico y la medicina forense, o la edición genética con CRISPR-Cas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 55",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-57",
+   "block": "Biotecnología",
+   "topic": "Fotosíntesis de microorganismos y aplicaciones industriales de levaduras y procariotas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Con relación a la diversidad metabólica de los microorganismos y sus aplicaciones industriales:<br>a) Identifique el proceso al que corresponde la siguiente reacción general: 6 CO₂ + 12 H₂O + luz → C₆H₁₂O₆ + 6 O₂ + 6 H₂O. <span class=\"redactado\">[0,5]</span><br>b) Cite un tipo de microorganismo que pueda llevar a cabo esa reacción. <span class=\"redactado\">[0,5]</span><br>c) Indique una aplicación industrial en la que intervenga una especie de levadura, mencionando el tipo de reacción que llevaría a cabo en dicha aplicación. <span class=\"redactado\">[0,5]</span><br>d) Indique una aplicación industrial en la que intervengan especies procariotas, mencionando el tipo de reacción que llevarían a cabo en dicha aplicación. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es la fotosíntesis oxigénica (con el agua como dador de electrones y desprendimiento de O₂).</span>",
+    "b) <span class=\"redactado\">Por ejemplo, las cianobacterias o las microalgas.</span>",
+    "c) <span class=\"redactado\">La elaboración del pan, el vino o la cerveza por la levadura Saccharomyces cerevisiae, que realiza la fermentación alcohólica: glucosa → 2 etanol + 2 CO₂.</span>",
+    "d) <span class=\"redactado\">La elaboración del yogur por bacterias lácticas, que realizan la fermentación láctica: glucosa (de la lactosa) → 2 ácido láctico.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 57",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-59",
+   "block": "Biotecnología",
+   "topic": "Fermentación láctica y elaboración del queso",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Referente al metabolismo celular:</b><br>a) Explique la relación que hay entre la fermentación y la elaboración de queso ¿Cuál es el sustrato y los productos finales? <span class=\"redactado\">[1]</span><br>b) ¿Qué microorganismos intervienen? <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Para hacer queso, la leche se fermenta: las bacterias lácticas transforman la lactosa en ácido láctico, lo que baja el pH y, junto con el cuajo (enzima), hace que la caseína coagule y forme la cuajada, que después se prensa y se madura. El sustrato es la lactosa y el producto final, el ácido láctico (fermentación láctica).</span>",
+    "b) <span class=\"redactado\">Bacterias lácticas de los géneros Lactobacillus, Lactococcus y Streptococcus; en algunos quesos, también hongos como Penicillium (roquefort, camembert).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 59",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-68",
+   "block": "Biotecnología",
+   "topic": "ADN recombinante, plásmido, pasos y una aplicación de la ingeniería genética",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "¿Qué es una molécula de ADN recombinante? ¿Qué es un plásmido bacteriano? Cite los pasos necesarios para construir in vitro una molécula de ADN recombinante. Explique una de las aplicaciones de la ingeniería genética que considere importante. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">ADN recombinante: molécula de ADN formada uniendo in vitro fragmentos de ADN de distinto origen (por ejemplo, un gen humano y un plásmido bacteriano). Un plásmido bacteriano es una pequeña molécula de ADN circular, separada del cromosoma bacteriano, que se replica de forma independiente y se usa como vector. Pasos para construir ADN recombinante in vitro: aislar el gen de interés y el plásmido; cortar ambos con la misma enzima de restricción, que deja extremos cohesivos complementarios; unirlos con la ADN ligasa; e introducir el plásmido recombinante en una bacteria, seleccionando las que lo incorporan. Aplicación: la producción de insulina humana por bacterias E. coli que llevan el gen humano, para tratar la diabetes de forma segura y abundante.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 68",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-70",
+   "block": "Biotecnología",
+   "topic": "Pan, vino y cerveza: fermentación alcohólica por levaduras",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) Indica qué tienen en común, a nivel de proceso bioquímico la obtención de pan y de vino. Razona tu respuesta. <span class=\"redactado\">[0,7]</span><br>b) ¿Qué biomolécula se utiliza en ambos procesos como material de partida y en qué producto se convierte? ¿Qué efecto tendría la presencia de aire en estos procesos? Razona tus respuestas. <span class=\"redactado\">[0,65]</span><br>c) Indica qué tipo de microorganismo es responsable de las transformaciones bioquímicas necesarias para la obtención de pan y de cerveza. ¿Es procariota o eucariota? Razona tu respuesta. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">En ambos se produce la fermentación alcohólica: las levaduras transforman los azúcares en etanol y CO₂. En el pan interesa el CO₂, que hace subir la masa (el etanol se evapora en la cocción); en el vino, el etanol.</span>",
+    "b) <span class=\"redactado\">La glucosa (u otros azúcares: los del almidón de la harina o los de la uva), que se convierte en etanol y CO₂. Con aire (oxígeno), las levaduras harían respiración aerobia, obtendrían más energía y transformarían los azúcares en CO₂ y agua, sin producir etanol: se multiplicarían, pero no habría vino.</span>",
+    "c) <span class=\"redactado\">Las levaduras (Saccharomyces cerevisiae), hongos unicelulares. Son eucariotas, porque tienen núcleo rodeado de envoltura y orgánulos membranosos, como las mitocondrias.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 70",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-72",
+   "block": "Biotecnología",
+   "topic": "Pan con levaduras: de azúcares a etanol",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) Indica brevemente qué tipo de microorganismos se utilizan para la elaboración industrial del pan. <span class=\"redactado\">[0,7]</span><br>b) Describe el proceso bioquímico por el que los azúcares se convierten en etanol. ¿A qué tipo de rutas metabólicas corresponde? <span class=\"redactado\">[0,65]</span><br>c) ¿Se trata de reacciones aeróbicas o anaeróbicas? Razona tus respuestas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Levaduras: hongos unicelulares eucariotas (Saccharomyces cerevisiae).</span>",
+    "b) <span class=\"redactado\">Los azúcares se degradan por glucólisis a piruvato (con 2 ATP y 2 NADH por glucosa); el piruvato se descarboxila a acetaldehído, liberando CO₂, y el acetaldehído se reduce a etanol con el NADH, que se reoxida a NAD⁺. Es una ruta catabólica: la fermentación alcohólica.</span>",
+    "c) <span class=\"redactado\">Anaeróbicas: no interviene el oxígeno, y el aceptor final de electrones es una molécula orgánica (el acetaldehído). Si hay oxígeno, las levaduras respiran en lugar de fermentar.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 72",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-e-77",
+   "block": "Biotecnología",
+   "topic": "Esquema de la fermentación alcohólica en la cerveza",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "En el proceso de fabricación de la cerveza, la cebada debe someterse a una maceración, durante la cual las amilasas de las levaduras degradan el almidón y lo transforman en monosacáridos y, posteriormente, otras enzimas degradan estos monosacáridos y los transforman en etanol. Complete el siguiente esquema con el nombre de la vía metabólica y de los compuestos que faltan en las casillas correspondientes. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La vía metabólica es la fermentación alcohólica. Del almidón se obtiene glucosa (casilla bajo el almidón). La glucosa se degrada por glucólisis a piruvato (casilla inferior), con formación de ATP a partir de ADP + Pi (casillas de la izquierda) y reducción del NAD⁺ a NADH (casillas centrales). El piruvato se descarboxila a acetaldehído, desprendiendo CO₂ (casilla de la derecha), y el acetaldehído se reduce a etanol con el NADH, que vuelve a NAD⁺ y regresa a la glucólisis.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 77",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-e-77.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-e-77.thumb.webp",
+   "imageDesc": "Esquema con casillas vacías: almidón → una casilla; dentro de un recuadro, flechas con casillas para los cofactores, una casilla inferior y el paso a etanol, con otra casilla a la derecha; un recuadro para el nombre de la vía.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-e-6+8",
+   "block": "Biotecnología",
+   "topic": "El plásmido: qué es y su función · Por qué el mosto deja de ser dulce",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> <b>Responda:</b><br>a) ¿Qué es un plásmido?<br>b) ¿Cuál es su función? <i>(1 punto)</i><br><br><b>II.</b> Durante la vendimia, se recoge uva y se tritura, dando lugar a un líquido muy dulce llamado mosto. Sin embargo, unos meses después, cuando se vuelve a probar, ya no es nada dulce. ¿A qué se debe? ¿Cuál es la causa? <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> a) <span class=\"redactado\">Es una molécula de ADN bicatenario, circular y pequeña, que se encuentra en el citoplasma de muchas bacterias (también en levaduras), separada del cromosoma bacteriano y capaz de replicarse de forma independiente.</span>",
+    "<b>I.</b> b) <span class=\"redactado\">Lleva genes no esenciales pero útiles para la bacteria, como los de resistencia a antibióticos, de producción de toxinas o de conjugación, y puede transferirse entre bacterias. En ingeniería genética se usan como vectores de clonación para introducir genes en otras células.</span>",
+    "<b>II.</b> <span class=\"redactado\">Porque las levaduras presentes en la uva (Saccharomyces) realizan la fermentación alcohólica: consumen los azúcares del mosto (glucosa y fructosa) y los transforman en etanol y CO₂. Al desaparecer los azúcares, el líquido deja de ser dulce y se convierte en vino.</span>"
+   ],
+   "isNew": true,
+   "competencial": true,
+   "unida": [
+    "pau2025-aragon-e-6",
+    "pau2025-aragon-e-8"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 6 + Bloque E · Biotecnología, pregunta 8",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-e-12+30",
+   "block": "Biotecnología",
+   "topic": "Definición de biotecnología · Un ejemplo de microorganismos en biomedicina",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Defina biotecnología. <i>(1 punto)</i><br><br><b>II.</b> Ponga un ejemplo de utilización de microorganismos en biomedicina. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos. Por ejemplo, la elaboración de pan, vino o yogur, la producción de antibióticos o de insulina humana por bacterias modificadas, o la biorremediación.</span>",
+    "<b>II.</b> <span class=\"redactado\">Por ejemplo, la producción de antibióticos, como la penicilina, obtenida del hongo Penicillium, o la estreptomicina de bacterias del género Streptomyces. También la producción de insulina humana o de vacunas recombinantes (como la de la hepatitis B) por bacterias o levaduras modificadas genéticamente.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-e-12",
+    "pau2025-aragon-e-30"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 12 + Bloque E · Biotecnología, pregunta 30",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-e-35+37",
+   "block": "Biotecnología",
+   "topic": "Ingeniería genética y biotecnología: relación y ejemplo · Biotecnología y dos aplicaciones en la industria farmacéutica",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> ¿En qué consiste la ingeniería genética? Comente la relación existente entre Biotecnología e Ingeniería genética. Cite un ejemplo de producto biotecnológico obtenido utilizando la ingeniería genética. <i>(1 punto)</i><br><br><b>II.</b> En relación con los microorganismos y la biotecnología: Defina biotecnología y exponga dos ejemplos de aplicación biotecnológica en la industria farmacéutica. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">La ingeniería genética es el conjunto de técnicas que permiten manipular directamente el ADN: aislar genes, cortarlos y unirlos (ADN recombinante) e introducirlos en otros organismos. La biotecnología es más amplia: es el uso de organismos vivos para obtener productos útiles; la ingeniería genética es una de sus herramientas (la base de la biotecnología moderna), que permite obtener organismos modificados que fabrican productos nuevos. Ejemplo: la insulina humana producida por bacterias E. coli a las que se ha introducido el gen humano (también la hormona del crecimiento, la vacuna de la hepatitis B o el maíz Bt).</span>",
+    "<b>II.</b> <span class=\"redactado\">Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos. Dos aplicaciones farmacéuticas: la producción de antibióticos (penicilina, por el hongo Penicillium) y la producción de proteínas humanas por microorganismos modificados genéticamente, como la insulina o la hormona del crecimiento (por E. coli), o vacunas recombinantes (como la de la hepatitis B, producida por levaduras).</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-e-35",
+    "pau2025-aragon-e-37"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 35 + Bloque E · Biotecnología, pregunta 37",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-e-51+56",
+   "block": "Biotecnología",
+   "topic": "Vector de clonación y enzima de restricción · Biotecnología, organismo transgénico, ingeniería genética y biorremediación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> En relación con la ingeniería genética, explique qué es y para qué se utiliza: A) Vector de clonación. B) Enzima de restricción. <i>(1 punto)</i><br><br><b>II.</b> En relación con la biotecnología, defina: A) Biotecnología. B) Organismo transgénico. C) Ingeniería genética. D) Biorremediación. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">A) Un vector de clonación es una molécula de ADN capaz de replicarse en una célula hospedadora (plásmidos, bacteriófagos u otros virus) a la que se une el gen que se quiere clonar. Se utiliza para introducir ese gen en la célula hospedadora, donde se replica (se obtienen muchas copias) y, en su caso, se expresa.</span>",
+    "<b>I.</b> <span class=\"redactado\">B) Enzima de restricción: enzima bacteriana que reconoce una secuencia corta y específica del ADN (diana, normalmente palindrómica) y corta el ADN por ella, a menudo dejando extremos cohesivos. Se utiliza para cortar el gen de interés y el vector en lugares concretos, con extremos compatibles, para poder unirlos y formar ADN recombinante.</span>",
+    "<b>II.</b> <span class=\"redactado\">A) Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos.</span>",
+    "<b>II.</b> <span class=\"redactado\">B) Organismo al que se le ha introducido un gen de otra especie mediante ingeniería genética, que expresa y puede transmitir a su descendencia (un tipo de OMG).</span>",
+    "<b>II.</b> <span class=\"redactado\">C) Ingeniería genética: conjunto de técnicas que permiten modificar de forma directa el material genético de un organismo, aislando, cortando, uniendo y transfiriendo genes de un organismo a otro.</span>",
+    "<b>II.</b> <span class=\"redactado\">D) Uso de seres vivos, sobre todo microorganismos, para eliminar o reducir contaminantes del medio ambiente (por ejemplo, degradación de hidrocarburos en mareas negras o depuración de aguas).</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-e-51",
+    "pau2025-aragon-e-56"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 51 + Bloque E · Biotecnología, pregunta 56",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-e-58+67",
+   "block": "Biotecnología",
+   "topic": "Bacterias quimioautótrofas en la biorremediación · Levaduras del pan frente a bacterias del yogur",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> En relación con las aplicaciones biotecnológicas e industriales de los microorganismos: a) En la biorremediación y descomposición de metales pesados es frecuente el uso de bacterias quimioautótrofas; cite dos tipos o ejemplos de tales bacterias y diga qué proceso quimioautótrofo realizan. <i>(1 punto)</i><br><br><b>II.</b> En las panaderías tradicionales la elaboración del pan esponjoso y tierno requiere la participación de microorganismos. Identifique qué tipo de microorganismos participa en la elaboración de ese pan, explicando sus características más importantes. ¿Es del mismo tipo que el utilizado en la fabricación del yogurt? Justifique la respuesta. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> a) <span class=\"redactado\">Por ejemplo, las bacterias del hierro (como Acidithiobacillus ferrooxidans), que oxidan Fe²⁺ a Fe³⁺, y las bacterias del azufre (como Acidithiobacillus thiooxidans), que oxidan compuestos de azufre a sulfato. Realizan la quimiosíntesis: obtienen el ATP y el poder reductor de la oxidación de compuestos inorgánicos y los usan para fijar el CO₂ en materia orgánica (ciclo de Calvin). Se usan en la biolixiviación para extraer metales y en la eliminación de metales de aguas y suelos contaminados.</span>",
+    "<b>II.</b> <span class=\"redactado\">En el pan intervienen levaduras (Saccharomyces cerevisiae): hongos unicelulares eucariotas, con núcleo, mitocondrias y pared de quitina y glucanos, que se reproducen por gemación. Son anaerobias facultativas: con oxígeno respiran y sin él realizan la fermentación alcohólica, que produce etanol y CO₂, que hace esponjar la masa. No son del mismo tipo que los del yogur: en este intervienen bacterias lácticas (Lactobacillus, Streptococcus), procariotas, que realizan la fermentación láctica (producen ácido láctico, no CO₂).</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-e-58",
+    "pau2025-aragon-e-67"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque E · Biotecnología",
+    "referencia": "Bloque E · Biotecnología, pregunta 58 + Bloque E · Biotecnología, pregunta 67",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
    "id": "pau2025-aragon-evau-2021-13",
    "block": "Célula",
    "topic": "Células del hipotálamo sensibles a la concentración de sales: ósmosis",
@@ -85194,28 +87382,30 @@ window.BIOCELIA_HISTORICO = {
    "isNew": true
   },
   {
-   "id": "pau2025-aragon-a-248+31a3",
+   "id": "pau2025-aragon-a-248+76",
    "block": "Genética",
-   "topic": "Tipos de ARN en la traducción y su función · Funciones de orgánulos y tipos de transporte",
+   "topic": "Tipos de ARN en la traducción y su función · Fermentación alcohólica en el pan: sustrato, ATP y productos",
    "anio": 2025,
    "etiqueta": "Banco Aragón",
    "hasImg": false,
-   "q": "<b>I.</b> Nombre los tipos de ARN que intervienen en la traducción y explique la función de cada uno de ellos. <i>(1 punto)</i><br><br><b>II.</b> <b>Conteste a las siguientes cuestiones sobre la organización celular:</b><br>a) Cite una función de cada uno de los siguientes orgánulos: lisosomas, retículo endoplasmático liso, aparato de Golgi y nucléolo. (0,8) <span class=\"redactado\">[0,75]</span><br>b) Señale dos diferencias entre el transporte pasivo y el transporte activo, y cite un ejemplo para cada uno de ellos. (0,7) <span class=\"redactado\">[0,75]</span> <i>(1,5 puntos)</i> <i>(1,5 puntos)</i>",
-   "puntos": 2.5,
+   "q": "<b>I.</b> Nombre los tipos de ARN que intervienen en la traducción y explique la función de cada uno de ellos. <i>(1 punto)</i><br><br><b>II.</b> <b>Durante la elaboración de la masa del pan, el almidón se hidroliza de forma natural. A partir del producto de esta hidrólisis, las levaduras Saccharomyces cerevisiae realizan la fermentación alcohólica, que produce las burbujas de gas que hinchan el pan. Responda a las siguientes preguntas sobre el proceso de fermentación del pan.</b><br>a) ¿Cuál es el sustrato de la fermentación?<br>b) Esta fermentación permite a las levaduras generar una molécula indispensable: ¿cuál?<br>c) ¿Cuál es el producto final de la fermentación alcohólica?<br>d) ¿Qué gas se produce durante la fermentación? <i>(1 punto)</i>",
+   "puntos": 2,
    "c": [
     "<b>I.</b> <span class=\"redactado\">ARN mensajero (ARNm): lleva la información copiada de un gen, en forma de codones, desde el núcleo hasta los ribosomas, donde se traduce. ARN de transferencia (ARNt): cada uno se une a un aminoácido concreto y, mediante su anticodón, lo coloca frente al codón complementario del ARNm. ARN ribosómico (ARNr): junto con proteínas forma las subunidades de los ribosomas, donde se une el ARNm y se forma el enlace peptídico (tiene actividad catalítica).</span>",
-    "<b>II.</b> <span class=\"redactado\">a) Lisosomas: digestión intracelular. REL: síntesis de lípidos y detoxificación. Aparato de Golgi: maduración, glucosilación y empaquetado de proteínas para su secreción. Nucléolo: síntesis del ARN ribosómico y formación de las subunidades de los ribosomas.</span>",
-    "<b>II.</b> <span class=\"redactado\">b) El transporte pasivo va a favor de gradiente y sin gasto de energía; el activo va en contra de gradiente y consume ATP. Ejemplos: difusión simple del O₂ o difusión facilitada de la glucosa (pasivo); bomba de Na⁺/K⁺ (activo).</span>"
+    "<b>II.</b> a) <span class=\"redactado\">La glucosa (procedente de la hidrólisis del almidón).</span>",
+    "<b>II.</b> b) <span class=\"redactado\">El ATP (2 por glucosa, en la glucólisis).</span>",
+    "<b>II.</b> c) <span class=\"redactado\">El etanol.</span>",
+    "<b>II.</b> d) <span class=\"redactado\">El dióxido de carbono (CO₂), que forma las burbujas que hinchan el pan.</span>"
    ],
    "isNew": false,
    "competencial": false,
    "unida": [
     "pau2025-aragon-a-248",
-    "pau2025-castilla-leon-31a3"
+    "pau2025-aragon-e-76"
    ],
    "origen": {
     "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
-    "referencia": "Bloque A · Las biomoléculas, pregunta 248 (recogida de la PAU de La Rioja) + Castilla y León, convocatoria ordinaria, opción 3.1.A, pregunta 3",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 248 (recogida de la PAU de La Rioja) + Bloque E · Biotecnología, pregunta 76",
     "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
     "criterios": null,
     "examen_anio": 2025,

@@ -41155,14 +41155,14 @@
     "bloque": "Metabolismo",
     "tema": "Destinos del ácido pirúvico: respiración y fermentación láctica",
     "tipo": "respuesta breve",
-    "pregunta": "La figura representa una parte del metabolismo celular. a. ¿Son procesos anabólicos o catabólicos? ¿Por qué? b. ¿Cuál es el nombre y la función de cada uno de los procesos señalados con los números 1-2-3? c. ¿Está presente en organismos fotosintéticos? ¿En qué partes de la célula ocurren los procesos 1-2-3? d. ¿Cuál es el nombre del proceso número 4? e. ¿En qué condiciones se produce el proceso número 4? f. Describa la estructura del orgánulo donde se realiza parte de este proceso. (2 puntos)",
+    "pregunta": "La figura representa una parte del metabolismo celular. a) ¿Son procesos anabólicos o catabólicos? ¿Por qué? [0,35] b) ¿Cuál es el nombre y la función de cada uno de los procesos señalados con los números 1-2-3? [0,35] c) ¿Está presente en organismos fotosintéticos? ¿En qué partes de la célula ocurren los procesos 1-2-3? [0,35] d) ¿Cuál es el nombre del proceso número 4? [0,35] e) ¿En qué condiciones se produce el proceso número 4? [0,3] f) Describa la estructura del orgánulo donde se realiza parte de este proceso. [0,3] (2 puntos)",
     "respuesta": [
-      "a. Son procesos catabólicos, porque degradan la glucosa (una molécula compleja) a moléculas más sencillas (CO₂, H₂O, lactato), con liberación de energía, parte de la cual se recoge como ATP.",
-      "b. 1: glucólisis, degrada la glucosa a dos moléculas de ácido pirúvico y produce ATP y NADH. 2: descarboxilación oxidativa del piruvato, que lo transforma en acetil-CoA, con liberación de CO₂ y formación de NADH. 3: ciclo de Krebs y cadena respiratoria con fosforilación oxidativa, que oxidan por completo el acetil-CoA a CO₂ y H₂O y producen la mayor parte del ATP.",
-      "c. Sí: los organismos fotosintéticos también respiran, porque tienen mitocondrias. 1 ocurre en el citosol; 2 y el ciclo de Krebs en la matriz mitocondrial; la cadena respiratoria y la fosforilación oxidativa, en la membrana interna (crestas) de las mitocondrias.",
-      "d. Fermentación láctica.",
-      "e. En ausencia o escasez de oxígeno (anaerobiosis), por ejemplo, en el músculo durante un ejercicio intenso, o en las bacterias lácticas.",
-      "f. La mitocondria tiene dos membranas: una externa lisa y una interna con pliegues (crestas), donde están la cadena de transporte de electrones y la ATP sintasa; entre ellas, el espacio intermembrana; dentro, la matriz, con ADN circular, ribosomas y las enzimas del ciclo de Krebs y de la β-oxidación."
+      "a) Son procesos catabólicos, porque degradan la glucosa (una molécula compleja) a moléculas más sencillas (CO₂, H₂O, lactato), con liberación de energía, parte de la cual se recoge como ATP.",
+      "b) 1: glucólisis, degrada la glucosa a dos moléculas de ácido pirúvico y produce ATP y NADH. 2: descarboxilación oxidativa del piruvato, que lo transforma en acetil-CoA, con liberación de CO₂ y formación de NADH. 3: ciclo de Krebs y cadena respiratoria con fosforilación oxidativa, que oxidan por completo el acetil-CoA a CO₂ y H₂O y producen la mayor parte del ATP.",
+      "c) Sí: los organismos fotosintéticos también respiran, porque tienen mitocondrias. 1 ocurre en el citosol; 2 y el ciclo de Krebs en la matriz mitocondrial; la cadena respiratoria y la fosforilación oxidativa, en la membrana interna (crestas) de las mitocondrias.",
+      "d) Fermentación láctica.",
+      "e) En ausencia o escasez de oxígeno (anaerobiosis), por ejemplo, en el músculo durante un ejercicio intenso, o en las bacterias lácticas.",
+      "f) La mitocondria tiene dos membranas: una externa lisa y una interna con pliegues (crestas), donde están la cadena de transporte de electrones y la ATP sintasa; entre ellas, el espacio intermembrana; dentro, la matriz, con ADN circular, ribosomas y las enzimas del ciclo de Krebs y de la β-oxidación."
     ],
     "palabras_clave": [],
     "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/4. Evau 2025_BLOQUE D_Metabolismo.pdf",
@@ -41483,6 +41483,761 @@
   },
   {
     "id": 1698,
+    "clave": "pau2025-aragon-e-4",
+    "bloque": "Biotecnología",
+    "tema": "La fabricación de la cerveza: hidrólisis del almidón y fermentación alcohólica",
+    "tipo": "respuesta breve",
+    "pregunta": "Lea atentamente este texto y conteste a las preguntas indicadas al final: La cerveza es un producto industrial procedente de la cebada. Las semillas de cebada se humedecen para que germinen, de forma que al iniciarse la germinación sus propias enzimas hidrolíticas rompen los polisacáridos de reserva, (almidón fundamentalmente), en monosacáridos. Tras detener este proceso por calor, se obtiene la malta. La malta obtenida se somete a la acción de levaduras, que inicialmente se multiplican utilizando los azúcares del medio como fuente de carbono y de energía. Cuando se consume el oxígeno presente, las levaduras inician el proceso que conduce a la producción de la cerveza. a) ¿Qué monosácarido se originará como resultado de la hidrólisis del almidón? ¿Qué tipos de enlaces deberán romper las enzimas hidrolíticas de las que se habla? [0,7] b) ¿Cuáles serán los productos finales de la utilización de los azúcares por las levaduras, una vez consumido el oxígeno? [0,65] c) Compare la eficacia desde el punto de vista energético, de la etapa en que las levaduras tienen oxígeno disponible y la etapa en la que ya se ha consumido. [0,65] (2 puntos)",
+    "respuesta": [
+      "a) Glucosa (la hidrólisis del almidón da maltosa y, finalmente, glucosa). Las enzimas (amilasas y maltasas) rompen enlaces O-glucosídicos α(1→4) y α(1→6).",
+      "b) Etanol y CO₂ (fermentación alcohólica), con una pequeña producción de ATP.",
+      "c) Con oxígeno, las levaduras hacen respiración aerobia y oxidan por completo la glucosa a CO₂ y H₂O, obteniendo unos 30-38 ATP por glucosa, lo que les permite multiplicarse. Sin oxígeno, hacen fermentación alcohólica: la oxidación es incompleta, el etanol aún contiene mucha energía y solo obtienen 2 ATP por glucosa (los de la glucólisis), por lo que es mucho menos eficaz."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1699,
+    "clave": "pau2025-aragon-e-5",
+    "bloque": "Biotecnología",
+    "tema": "Fermentaciones industriales, CO₂ en las bodegas y fermentación en el músculo",
+    "tipo": "respuesta breve",
+    "pregunta": "Responda: a) Indique dos fermentaciones industriales y qué tipo de fermentación se trata [0,7] b) ¿Por qué es peligroso entrar en una bodega donde se esté produciendo la fermentación del mosto de la uva? [0,65] c) En determinadas circunstancias en los músculos se pueden dar fermentaciones. ¿Por qué? [0,65] (2 puntos)",
+    "respuesta": [
+      "a) Por ejemplo, la elaboración del vino, la cerveza o el pan (fermentación alcohólica, por levaduras) y la del yogur o el queso (fermentación láctica, por bacterias lácticas).",
+      "b) Porque en la fermentación alcohólica del mosto se desprende mucho CO₂, un gas más denso que el aire que se acumula en la bodega y desplaza al oxígeno: puede causar asfixia.",
+      "c) Porque durante un ejercicio intenso no llega suficiente oxígeno a las células musculares: la respiración aerobia no basta y obtienen ATP de forma rápida por glucólisis, reduciendo el piruvato a ácido láctico (fermentación láctica) para regenerar el NAD⁺."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1700,
+    "clave": "pau2025-aragon-e-6",
+    "bloque": "Biotecnología",
+    "tema": "El plásmido: qué es y su función",
+    "tipo": "respuesta breve",
+    "pregunta": "Responda: a) ¿Qué es un plásmido? [0,5] b) ¿Cuál es su función? [0,5] (1 punto)",
+    "respuesta": [
+      "a) Es una molécula de ADN bicatenario, circular y pequeña, que se encuentra en el citoplasma de muchas bacterias (también en levaduras), separada del cromosoma bacteriano y capaz de replicarse de forma independiente.",
+      "b) Lleva genes no esenciales pero útiles para la bacteria, como los de resistencia a antibióticos, de producción de toxinas o de conjugación, y puede transferirse entre bacterias. En ingeniería genética se usan como vectores de clonación para introducir genes en otras células."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1701,
+    "clave": "pau2025-aragon-e-7",
+    "bloque": "Biotecnología",
+    "tema": "La fermentación alcohólica: proceso, rendimiento y aplicaciones",
+    "tipo": "respuesta breve",
+    "pregunta": "Observe la secuencia de las reacciones expresadas en el esquema y responda a las siguientes preguntas: a) ¿De qué proceso se trata? [0,35] b) ¿En qué circunstancias tiene lugar? [0,35] c) Describa el proceso y comente la secuencia de reacciones [0,35] d) ¿Puede establecer alguna comparación de la energía obtenida en este caso, con la que se obtendría en otras formas de catabolizar la glucosa? [0,35] e) Cite procesos industriales en que estas transformaciones ocurren. [0,3] f) En las transformaciones señaladas con número 1 y el 2 se originan ATP y NAD+. ¿Qué tipo de moléculas son? ¿cuál es su papel? ¿En que se diferencian la reacción 1 y la reacción 2 desde el punto de vista energético? [0,3] (2 puntos)",
+    "respuesta": [
+      "a) La fermentación alcohólica.",
+      "b) En ausencia de oxígeno (condiciones anaerobias), en levaduras y algunas bacterias.",
+      "c) En la reacción 1, la glucólisis, la glucosa se degrada a dos moléculas de ácido pirúvico, con formación neta de 2 ATP (y 2 NADH). Después, una descarboxilasa elimina CO₂ del piruvato y lo transforma en acetaldehído; en la reacción 2, la alcohol deshidrogenasa reduce el acetaldehído a etanol con el NADH, que se reoxida a NAD⁺ y puede volver a la glucólisis.",
+      "d) Solo se obtienen 2 ATP por glucosa, mientras que en la respiración aerobia se obtienen unos 30-38, porque la oxidación es incompleta: el etanol aún conserva mucha energía.",
+      "e) La elaboración del pan, el vino, la cerveza y otras bebidas alcohólicas, y la producción de bioetanol.",
+      "f) El ATP es un nucleótido (adenosín trifosfato) que almacena y transfiere energía; el NAD⁺ es una coenzima (dinucleótido) que acepta y transporta electrones e hidrógenos. La reacción 1 libera energía (exergónica), parte de la cual se almacena como ATP; la reacción 2 no produce ATP: es una reducción, cuya función es regenerar el NAD⁺."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media",
+    "imagen": "assets/figuras/historico/aragon/aragon-e-7.webp"
+  },
+  {
+    "id": 1702,
+    "clave": "pau2025-aragon-e-8",
+    "bloque": "Biotecnología",
+    "tema": "Por qué el mosto deja de ser dulce",
+    "tipo": "respuesta breve",
+    "pregunta": "Durante la vendimia, se recoge uva y se tritura, dando lugar a un líquido muy dulce llamado mosto. Sin embargo, unos meses después, cuando se vuelve a probar, ya no es nada dulce. ¿A qué se debe? ¿Cuál es la causa? (1 punto)",
+    "respuesta": [
+      "Porque las levaduras presentes en la uva (Saccharomyces) realizan la fermentación alcohólica: consumen los azúcares del mosto (glucosa y fructosa) y los transforman en etanol y CO₂. Al desaparecer los azúcares, el líquido deja de ser dulce y se convierte en vino."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1703,
+    "clave": "pau2025-aragon-e-12",
+    "bloque": "Biotecnología",
+    "tema": "Definición de biotecnología",
+    "tipo": "respuesta breve",
+    "pregunta": "Defina biotecnología. (1 punto)",
+    "respuesta": [
+      "Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos. Por ejemplo, la elaboración de pan, vino o yogur, la producción de antibióticos o de insulina humana por bacterias modificadas, o la biorremediación."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1704,
+    "clave": "pau2025-aragon-e-14",
+    "bloque": "Biotecnología",
+    "tema": "Una aplicación de la biotecnología alimentaria con microorganismos",
+    "tipo": "respuesta breve",
+    "pregunta": "Ponga un ejemplo de una aplicación de la biotecnología a la industria alimentaria en la que se empleen microorganismos para producir o transformar alimentos. Con respecto a ella: a) Indique en qué consiste la aplicación tecnológica y los productos de interés obtenidos. [0,7] b) Indique el microorganismo implicado. [0,65] c) Explique el proceso metabólico implicado. [0,65] (2 puntos)",
+    "respuesta": [
+      "Por ejemplo, la elaboración del yogur.",
+      "a) Consiste en añadir bacterias a la leche y mantenerla a unos 40 °C; las bacterias transforman la lactosa en ácido láctico, que baja el pH y coagula las proteínas de la leche (caseína). Se obtiene el yogur, más digerible y que se conserva mejor.",
+      "b) Bacterias lácticas: Lactobacillus bulgaricus y Streptococcus thermophilus.",
+      "c) Fermentación láctica: la lactosa se hidroliza en glucosa y galactosa; la glucosa se degrada por glucólisis a piruvato, con 2 ATP, y el piruvato se reduce a ácido láctico con el NADH, regenerando el NAD⁺. Es un proceso anaerobio."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1705,
+    "clave": "pau2025-aragon-e-15",
+    "bloque": "Biotecnología",
+    "tema": "La elaboración del pan: fermentación alcohólica y levaduras",
+    "tipo": "respuesta breve",
+    "pregunta": "La obtención de determinados productos alimentarios se basa en algunos procesos metabólicos celulares. a) Explique la transformación que sigue la glucosa durante el proceso de elaboración del pan ¿Cómo se denomina el proceso? ¿En qué etapa se produce la síntesis de ATP? [1] b) ¿Qué organismos están relacionados con la elaboración del pan? ¿A qué tipo de organización celular pertenecen estos organismos? Indique sus componentes estructurales. [1] (2 puntos)",
+    "respuesta": [
+      "a) Las amilasas degradan el almidón de la harina a azúcares; la glucosa se degrada por glucólisis a piruvato, que se descarboxila a acetaldehído (liberando CO₂) y se reduce a etanol. El CO₂ queda atrapado en la masa y la hace subir; el etanol se evapora en la cocción. Es la fermentación alcohólica. El ATP se sintetiza en la glucólisis (2 ATP por glucosa, por fosforilación a nivel de sustrato).",
+      "b) Las levaduras (Saccharomyces cerevisiae), que son hongos unicelulares, eucariotas. Tienen pared celular de quitina y glucanos, membrana plasmática, núcleo con envoltura, citoplasma con mitocondrias, retículo endoplasmático, aparato de Golgi, vacuolas y ribosomas 80S."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1706,
+    "clave": "pau2025-aragon-e-17",
+    "bloque": "Biotecnología",
+    "tema": "Biotecnología, ADN recombinante, transgénicos, CRISPR y biorremediación",
+    "tipo": "respuesta breve",
+    "pregunta": "Francisco Martínez Mojica es un investigador español precursor de la técnica de edición genética CRISPR. Según sus palabras, “está técnica es una herramienta que permite editar un genoma, actuando como unas tijeras que son capaces de cortar y pegar cualquier secuencia del genoma para reparar y curar, en un futuro, enfermedades como algún tipo de cáncer”. a) Defina Biotecnología y ADN recombinante. [0,7] b) ¿Qué diferencia hay entre un organismo transgénico y otro en el que se haya utilizado la técnica CRISPR? [0,65] c) ¿Qué relación existe entre la biorremediación y los organismos transgénicos? [0,65] (2 puntos)",
+    "respuesta": [
+      "a) Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos. ADN recombinante: molécula de ADN formada uniendo in vitro fragmentos de ADN de distinto origen (por ejemplo, un gen humano y un plásmido bacteriano).",
+      "b) Un organismo transgénico tiene introducido un gen de otra especie, unido a un vector (ADN recombinante). Con la técnica CRISPR-Cas se edita el propio genoma del organismo, cortando y modificando secuencias concretas (eliminando, cambiando o corrigiendo genes), sin necesidad de introducir genes de otra especie, aunque el resultado también es un organismo modificado genéticamente.",
+      "c) La biorremediación es el uso de seres vivos, sobre todo microorganismos, para eliminar contaminantes del medio. Se pueden obtener microorganismos transgénicos con genes que les permitan degradar contaminantes concretos (hidrocarburos, plásticos, metales pesados) de forma más eficaz."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1707,
+    "clave": "pau2025-aragon-e-18",
+    "bloque": "Biotecnología",
+    "tema": "ADN recombinante, clonación de un gen y enzimas de restricción",
+    "tipo": "respuesta breve",
+    "pregunta": "La Ingeniería Genética. a) Explica qué es un ADN recombinante. [0,7] b) Explica cómo se clona un gen y cómo se obtiene un ADN recombinante. [0,65] c) ¿Qué son y qué función tienen las enzimas de restricción en la ingeniería genética? [0,65] (2 puntos)",
+    "respuesta": [
+      "a) ADN recombinante: molécula de ADN formada uniendo in vitro fragmentos de ADN de distinto origen (por ejemplo, un gen humano y un plásmido bacteriano).",
+      "b) Se aísla el gen de interés (o se obtiene ADN complementario a partir de su ARNm con la transcriptasa inversa); se corta el gen y un vector (por ejemplo, un plásmido) con la misma enzima de restricción, de modo que tengan extremos cohesivos complementarios; se unen con la ADN ligasa, formando el ADN recombinante; se introduce en una célula hospedadora (por ejemplo, una bacteria, por transformación); y se seleccionan las células que lo han incorporado (por ejemplo, por resistencia a un antibiótico) y se cultivan. Al dividirse, el gen se copia muchas veces (clonación).",
+      "c) Enzima de restricción: enzima bacteriana que reconoce una secuencia corta y específica del ADN (diana, normalmente palindrómica) y corta el ADN por ella, a menudo dejando extremos cohesivos. Sirven para cortar el ADN en lugares concretos y obtener fragmentos que se pueden unir a vectores, y para analizar el ADN."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1708,
+    "clave": "pau2025-aragon-e-20",
+    "bloque": "Biotecnología",
+    "tema": "Biotecnología e ingeniería genética; la PCR",
+    "tipo": "respuesta breve",
+    "pregunta": "Diga, razonando la respuesta, si los términos biotecnología e ingeniería genética son equivalentes. En los últimos meses la prensa y los políticos hablan continuamente de prueba PCR. ¿Qué es la PCR y para qué se utiliza? (2 puntos)",
+    "respuesta": [
+      "No son equivalentes: la biotecnología es el uso de seres vivos para obtener productos o servicios útiles, y es muy antigua (pan, vino, queso); la ingeniería genética es un conjunto de técnicas para modificar directamente el ADN, más reciente, que es una herramienta de la biotecnología moderna, pero no la única. La PCR (reacción en cadena de la polimerasa) es una técnica que permite obtener in vitro millones de copias de un fragmento concreto de ADN a partir de muy poca cantidad, mediante ciclos de desnaturalización, unión de los cebadores y extensión con una ADN polimerasa resistente al calor (Taq polimerasa). Se utiliza para diagnosticar infecciones (como la prueba de la COVID-19, que detecta el material genético del virus), en medicina forense, en pruebas de paternidad y en investigación."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1709,
+    "clave": "pau2025-aragon-e-21",
+    "bloque": "Biotecnología",
+    "tema": "Obtención de ADN recombinante: pasos y enzimas",
+    "tipo": "respuesta breve",
+    "pregunta": "Margarita Salas Falgueras (1938-2019) fue una científica que trabajó en el campo de la bioquímica y de la biología molecular. Destaca su contribución al descubrimiento y la caracterización de la ADN polimerasa del fago Φ29, una enzima que interviene en la replicación del ADN. Esta enzima se utiliza mucho en biotecnología, ya que permite obtener un elevado número de copias de ADN en muy poco tiempo, cuando se replica ADN in vitro. a) Las ADN polimerasas y las enzimas de restricción se utilizan para obtener ADN recombinante. La siguiente figura muestra parte de este procedimiento: ¿qué representa? [1] b) Escribe la acción que corresponde a cada número de la imagen anterior y di, en su caso, el tipo de enzimas implicadas en el procedimiento. [1] (2 puntos)",
+    "respuesta": [
+      "a) La figura muestra la obtención de ADN recombinante: se combina un gen humano con un plásmido bacteriano.",
+      "b) 1: aislamiento del gen de interés del ADN de una célula humana. 2: extracción del plásmido de una célula bacteriana. 3: corte del gen y del plásmido con la misma enzima de restricción, que deja extremos cohesivos complementarios. 4: unión del gen y el plásmido con la ADN ligasa, formando el ADN recombinante. 5: replicación o clonación del ADN recombinante (en una bacteria hospedadora, o in vitro con ADN polimerasas), obteniéndose muchas copias."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media",
+    "imagen": "assets/figuras/historico/aragon/aragon-e-21.webp"
+  },
+  {
+    "id": 1710,
+    "clave": "pau2025-aragon-e-22",
+    "bloque": "Biotecnología",
+    "tema": "Microorganismos del yogur, el pan y la cerveza: metabolismo y energía",
+    "tipo": "respuesta breve",
+    "pregunta": "Aplicaciones de los microorganismos en biotecnología a escala industrial: a) ¿Qué microorganismos se utilizan para producir yogur, pan y cerveza? [0,5] b) ¿Qué tipo de organismos son en cada caso, procarióticos o eucarióticos? [0,5] c) ¿Qué tipo de metabolismo (aeróbico o anaeróbico) realizan estos organismos para obtener estos productos? Razona la respuesta [0,5] d) ¿Indica qué beneficio energético sacan los organismos que realizan estas transformaciones, indicando qué sustrato utilizan y qué producto químico aparece al final? [0,5] (2 puntos)",
+    "respuesta": [
+      "a) Yogur: bacterias lácticas (Lactobacillus bulgaricus y Streptococcus thermophilus). Pan y cerveza: levaduras (Saccharomyces cerevisiae).",
+      "b) Las bacterias lácticas son procariotas; las levaduras son eucariotas (hongos unicelulares).",
+      "c) Anaeróbico: realizan fermentaciones, en las que el aceptor final de electrones es una molécula orgánica y no el oxígeno (las bacterias lácticas son anaerobias aerotolerantes; las levaduras son anaerobias facultativas y fermentan cuando falta oxígeno).",
+      "d) Obtienen 2 ATP por cada glucosa, en la glucólisis. En el yogur, el sustrato es la lactosa (glucosa y galactosa) y el producto final el ácido láctico; en el pan y la cerveza, el sustrato es la glucosa (procedente del almidón) y los productos el etanol y el CO₂."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1711,
+    "clave": "pau2025-aragon-e-24",
+    "bloque": "Biotecnología",
+    "tema": "El yogur: microorganismos, fermentación láctica e intolerancia a la lactosa",
+    "tipo": "respuesta breve",
+    "pregunta": "El yogur es un alimento lácteo ampliamente consumido por la sociedad. a) ¿Qué microorganismos intervienen en su producción? [0,7] b) ¿Qué proceso metabólico es el responsable? [0,65] c) Si una persona es intolerante a la lactosa, ¿podría consumir yogur hecho con leche con lactosa? Razona la respuesta. [0,65] (2 puntos)",
+    "respuesta": [
+      "a) Bacterias lácticas: Lactobacillus bulgaricus y Streptococcus thermophilus.",
+      "b) La fermentación láctica: la lactosa de la leche se transforma en ácido láctico.",
+      "c) Por lo general sí, en cantidades moderadas: las bacterias del yogur han transformado buena parte de la lactosa en ácido láctico, y además aportan su propia lactasa, que sigue hidrolizando lactosa en el intestino. Aun así, el yogur conserva algo de lactosa, por lo que una persona muy intolerante podría notar síntomas."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1712,
+    "clave": "pau2025-aragon-e-26",
+    "bloque": "Biotecnología",
+    "tema": "Árboles modificados genéticamente: definiciones y ejemplos de OMG",
+    "tipo": "respuesta breve",
+    "pregunta": "En agosto de 2019, un grupo de 15 científicos líderes en investigación de biotecnología forestal publicó una carta en la revista Science, donde pedían a los programas internacionales de certificación forestal que revisaran sus protocolos, ya que excluyen el uso de los árboles modificados genéticamente. Según los autores de la carta, hay evidencias científicas para permitir el uso de estos árboles, además que creen que podrían traer beneficios a la sociedad, pero en especial a pequeños y medianos agricultores. a) Defina biotecnología, organismo modificado genéticamente y enzima de restricción. [0,5] b) Cite dos ejemplos de la aplicación de plantas modificadas genéticamente. [0,5] c) Cite un ejemplo de la aplicación de un animal modificado genéticamente. [0,5] d) Cite un ejemplo de la aplicación de un microorganismo modificado genéticamente. [0,5] (2 puntos)",
+    "respuesta": [
+      "a) Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos. Organismo modificado genéticamente (OMG): organismo cuyo material genético se ha alterado mediante ingeniería genética; si se le ha introducido un gen de otra especie, es un organismo transgénico (un tipo de OMG). Enzima de restricción: enzima bacteriana que reconoce una secuencia corta y específica del ADN (diana, normalmente palindrómica) y corta el ADN por ella, a menudo dejando extremos cohesivos.",
+      "b) Por ejemplo, el maíz Bt, resistente a insectos por llevar el gen de una toxina de Bacillus thuringiensis; la soja resistente a herbicidas; o el arroz dorado, enriquecido en β-caroteno (provitamina A).",
+      "c) Por ejemplo, ratones transgénicos usados como modelos de enfermedades humanas, o animales que producen proteínas humanas (fármacos) en su leche.",
+      "d) Por ejemplo, la bacteria Escherichia coli modificada para producir insulina humana u hormona del crecimiento, o bacterias modificadas para degradar contaminantes."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1713,
+    "clave": "pau2025-aragon-e-27",
+    "bloque": "Biotecnología",
+    "tema": "Hormona del crecimiento recombinante: biotecnología y microorganismos",
+    "tipo": "respuesta breve",
+    "pregunta": "En los últimos treinta años, más de un centenar de jóvenes han muerto en Francia por la enfermedad de Creutzfeldt-Jakob, debido a que en los años 80 fueron tratados con hormona del crecimiento contaminada obtenida de cadáveres, una práctica habitual hasta que dicha hormona pudo ser sintetizada de manera artificial en el laboratorio: a) Defina biotecnología. [0,7] b) Cite tres ejemplos concretos (distintos al ejemplo del enunciado) en los que se utilicen microorganismos en diferentes ámbitos de la biotecnología. [0,65] c) Defina los siguientes conceptos: ingeniería genética, ADN recombinante y enzima de restricción. [0,65] (2 puntos)",
+    "respuesta": [
+      "a) Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos.",
+      "b) Alimentación: levaduras en la elaboración del pan, el vino y la cerveza, o bacterias lácticas en el yogur. Medicina e industria farmacéutica: hongos del género Penicillium para obtener penicilina, o bacterias modificadas para producir insulina. Medio ambiente: bacterias que degradan hidrocarburos en las mareas negras (biorremediación) o que depuran aguas residuales.",
+      "c) Ingeniería genética: conjunto de técnicas que permiten modificar de forma directa el material genético de un organismo, aislando, cortando, uniendo y transfiriendo genes de un organismo a otro. ADN recombinante: molécula de ADN formada uniendo in vitro fragmentos de ADN de distinto origen (por ejemplo, un gen humano y un plásmido bacteriano). Enzima de restricción: enzima bacteriana que reconoce una secuencia corta y específica del ADN (diana, normalmente palindrómica) y corta el ADN por ella, a menudo dejando extremos cohesivos."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1714,
+    "clave": "pau2025-aragon-e-28",
+    "bloque": "Biotecnología",
+    "tema": "Ingeniería genética y biotecnología: un ejemplo",
+    "tipo": "respuesta breve",
+    "pregunta": "Defina brevemente en qué consiste la ingeniería genética. ¿Por qué decimos que la ingeniería genética supone un apoyo importante en el desarrollo de la Biotecnología? Ponga un ejemplo de proceso biotecnológico explicando en qué parte del mismo se ha utilizado la ingeniería genética en la preparación del producto descrito. (2 puntos)",
+    "respuesta": [
+      "La ingeniería genética es el conjunto de técnicas que permiten modificar directamente el material genético de los organismos (aislar, cortar, unir y transferir genes). Supone un apoyo importante porque permite obtener organismos con características nuevas, diseñadas, que producen sustancias que antes no podían obtenerse o eran muy caras y escasas. Ejemplo: la insulina humana. Se aísla el gen humano de la insulina (o su ADN complementario), se une a un plásmido con enzimas de restricción y ADN ligasa (ADN recombinante) y se introduce en la bacteria E. coli; esta parte del proceso es ingeniería genética. Después, las bacterias se cultivan en grandes fermentadores y producen insulina, que se purifica (esto es la parte biotecnológica industrial)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1715,
+    "clave": "pau2025-aragon-e-30",
+    "bloque": "Biotecnología",
+    "tema": "Un ejemplo de microorganismos en biomedicina",
+    "tipo": "respuesta breve",
+    "pregunta": "Ponga un ejemplo de utilización de microorganismos en biomedicina. (1 punto)",
+    "respuesta": [
+      "Por ejemplo, la producción de antibióticos, como la penicilina, obtenida del hongo Penicillium, o la estreptomicina de bacterias del género Streptomyces. También la producción de insulina humana o de vacunas recombinantes (como la de la hepatitis B) por bacterias o levaduras modificadas genéticamente."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1716,
+    "clave": "pau2025-aragon-e-33",
+    "bloque": "Biotecnología",
+    "tema": "Tres procesos industriales con microorganismos",
+    "tipo": "respuesta breve",
+    "pregunta": "Cita tres procesos industriales relacionados con los microorganismos, indica los microorganismos implicados en cada uno de ellos y los sustratos y productos que se generan. (2 puntos)",
+    "respuesta": [
+      "Elaboración del pan, el vino y la cerveza: levaduras (Saccharomyces cerevisiae); sustrato, glucosa y otros azúcares (de la harina, la uva o la cebada); productos, etanol y CO₂ (fermentación alcohólica). Elaboración del yogur y el queso: bacterias lácticas (Lactobacillus, Streptococcus); sustrato, lactosa de la leche; producto, ácido láctico (fermentación láctica). Producción de antibióticos: hongos como Penicillium; sustratos, azúcares y otros nutrientes del medio de cultivo; producto, la penicilina. También: producción de insulina por E. coli modificada, o de ácido cítrico por el hongo Aspergillus niger."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1717,
+    "clave": "pau2025-aragon-e-34",
+    "bloque": "Biotecnología",
+    "tema": "Biotecnología y microorganismos en medicina y alimentación",
+    "tipo": "respuesta breve",
+    "pregunta": "Defina el concepto de Biotecnología ¿Qué utilidad tienen los microorganismos en Biotecnología? Cite ejemplos de productos biotecnológicos de utilidad en medicina y alimentación respectivamente que utilicen microorganismos en su elaboración, indicando en cada caso el tipo y papel de dichos microorganismos en la misma. (2 puntos)",
+    "respuesta": [
+      "Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos. Los microorganismos son muy útiles porque crecen deprisa, son fáciles de cultivar a gran escala, tienen un metabolismo muy variado y se pueden modificar genéticamente. Medicina: la penicilina, producida por el hongo Penicillium, que la sintetiza como metabolito secundario; o la insulina humana, producida por la bacteria E. coli modificada genéticamente, que expresa el gen humano. Alimentación: el pan, el vino y la cerveza, en los que la levadura Saccharomyces cerevisiae (hongo eucariota) realiza la fermentación alcohólica; o el yogur, en el que bacterias lácticas (procariotas) fermentan la lactosa a ácido láctico."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1718,
+    "clave": "pau2025-aragon-e-35",
+    "bloque": "Biotecnología",
+    "tema": "Ingeniería genética y biotecnología: relación y ejemplo",
+    "tipo": "respuesta breve",
+    "pregunta": "¿En qué consiste la ingeniería genética? Comente la relación existente entre Biotecnología e Ingeniería genética. Cite un ejemplo de producto biotecnológico obtenido utilizando la ingeniería genética. (1 punto)",
+    "respuesta": [
+      "La ingeniería genética es el conjunto de técnicas que permiten manipular directamente el ADN: aislar genes, cortarlos y unirlos (ADN recombinante) e introducirlos en otros organismos. La biotecnología es más amplia: es el uso de organismos vivos para obtener productos útiles; la ingeniería genética es una de sus herramientas (la base de la biotecnología moderna), que permite obtener organismos modificados que fabrican productos nuevos. Ejemplo: la insulina humana producida por bacterias E. coli a las que se ha introducido el gen humano (también la hormona del crecimiento, la vacuna de la hepatitis B o el maíz Bt)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1719,
+    "clave": "pau2025-aragon-e-36",
+    "bloque": "Biotecnología",
+    "tema": "ADN recombinante, plásmidos, pasos para construirlo y transgénicos",
+    "tipo": "respuesta breve",
+    "pregunta": "En relación con la Ingeniería Genética: a) ¿Qué es una molécula de ADN recombinante?, ¿qué es un plásmido bacteriano? Explique con qué finalidad se introduce una molécula de ADN recombinante fabricada \"in vitro\" dentro de un organismo huésped (por ejemplo E. coli). [0,7] b) Indique los pasos necesarios para construir \"in vitro\" una molécula de ADN recombinante. [0,65] c) Explique qué es un organismo transgénico y cite dos aplicaciones de la ingeniería genética. [0,65] (2 puntos)",
+    "respuesta": [
+      "a) ADN recombinante: molécula de ADN formada uniendo in vitro fragmentos de ADN de distinto origen (por ejemplo, un gen humano y un plásmido bacteriano). Un plásmido bacteriano es una pequeña molécula de ADN circular, separada del cromosoma, que se replica de forma independiente. El ADN recombinante se introduce en un organismo huésped como E. coli para que se replique (obteniendo muchas copias del gen, es decir, clonándolo) y para que exprese el gen y produzca la proteína de interés.",
+      "b) Aislar el gen de interés y el vector (plásmido); cortar ambos con la misma enzima de restricción, para obtener extremos cohesivos complementarios; unirlos con la ADN ligasa; introducir el ADN recombinante en la célula huésped; y seleccionar las células transformadas (por ejemplo, con un gen de resistencia a un antibiótico del plásmido).",
+      "c) Un organismo transgénico es aquel al que se le ha introducido un gen de otra especie, que transmite a su descendencia. Aplicaciones: producción de insulina humana por bacterias; plantas resistentes a plagas, como el maíz Bt (también terapia génica o animales modelo de enfermedades)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1720,
+    "clave": "pau2025-aragon-e-37",
+    "bloque": "Biotecnología",
+    "tema": "Biotecnología y dos aplicaciones en la industria farmacéutica",
+    "tipo": "respuesta breve",
+    "pregunta": "En relación con los microorganismos y la biotecnología: Defina biotecnología y exponga dos ejemplos de aplicación biotecnológica en la industria farmacéutica. (1 punto)",
+    "respuesta": [
+      "Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos. Dos aplicaciones farmacéuticas: la producción de antibióticos (penicilina, por el hongo Penicillium) y la producción de proteínas humanas por microorganismos modificados genéticamente, como la insulina o la hormona del crecimiento (por E. coli), o vacunas recombinantes (como la de la hepatitis B, producida por levaduras)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1721,
+    "clave": "pau2025-aragon-e-38",
+    "bloque": "Biotecnología",
+    "tema": "Aplicaciones de la biotecnología en la industria agropecuaria, farmacéutica y alimentaria",
+    "tipo": "respuesta breve",
+    "pregunta": "En relación con la Biotecnología, indique: a) Tres aplicaciones en la industria agropecuaria. [0,7] b) Tres aplicaciones en la industria farmacéutica. [0,65] c) Dos aplicaciones en la industria alimentaria. [0,65] (2 puntos)",
+    "respuesta": [
+      "a) Plantas transgénicas resistentes a plagas (maíz Bt), a herbicidas o a enfermedades; plantas con mejor valor nutritivo (arroz dorado); animales modificados genéticamente para mejorar la producción, o el uso de bacterias fijadoras de nitrógeno como biofertilizantes.",
+      "b) Producción de antibióticos (penicilina); de hormonas recombinantes (insulina, hormona del crecimiento); de vacunas recombinantes (hepatitis B).",
+      "c) Elaboración de pan, vino y cerveza con levaduras (fermentación alcohólica) y de yogur y queso con bacterias lácticas (fermentación láctica)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1722,
+    "clave": "pau2025-aragon-e-39",
+    "bloque": "Biotecnología",
+    "tema": "Fermentaciones en la industria alimentaria",
+    "tipo": "respuesta breve",
+    "pregunta": "En muchos procesos relacionados con la industria alimentaria se producen fermentaciones por microorganismos. a) Pon dos ejemplos de dichos procesos y mencione el tipo de microorganismos implicados. [1] b) Comenta la función metabólica que desempeñan los microorganismos citados e indica los productos iniciales y finales del proceso. [1] (2 puntos)",
+    "respuesta": [
+      "a) La elaboración del pan, el vino o la cerveza, con levaduras (hongos unicelulares, eucariotas), y la del yogur o el queso, con bacterias lácticas (procariotas).",
+      "b) Los microorganismos obtienen energía por fermentación, sin oxígeno: degradan los azúcares por glucólisis (2 ATP por glucosa) y reducen el piruvato para regenerar el NAD⁺. En la fermentación alcohólica, el producto inicial es la glucosa (del almidón de la harina, de la uva o de la cebada) y los finales, etanol y CO₂. En la láctica, el producto inicial es la lactosa (glucosa) de la leche y el final, ácido láctico, que coagula las proteínas de la leche."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1723,
+    "clave": "pau2025-aragon-e-40",
+    "bloque": "Biotecnología",
+    "tema": "La PCR y la ingeniería genética",
+    "tipo": "respuesta breve",
+    "pregunta": "En 1993 se otorgó el premio nobel de química a Kary Mullís inventor del sistema PCR. a) ¿En qué consiste esta técnica? [0,7] b) ¿Por qué crees que esta técnica revolucionó la biología molecular? [0,65] c) ¿Qué es la ingeniería genética? [0,65] (2 puntos)",
+    "respuesta": [
+      "a) La PCR (reacción en cadena de la polimerasa) permite obtener in vitro millones de copias de un fragmento concreto de ADN. Se mezclan el ADN molde, dos cebadores complementarios de los extremos del fragmento, desoxirribonucleótidos y una ADN polimerasa resistente al calor (Taq polimerasa), y se repiten ciclos de tres etapas: desnaturalización (unos 95 °C, se separan las cadenas), hibridación (unos 50-65 °C, se unen los cebadores) y extensión (unos 72 °C, la polimerasa sintetiza las nuevas cadenas). En cada ciclo se duplica el número de copias.",
+      "b) Porque permite amplificar ADN de forma muy rápida, barata, específica y sensible a partir de cantidades mínimas, lo que hizo posible analizar el ADN en muchos campos: diagnóstico de enfermedades e infecciones, medicina forense, pruebas de paternidad, secuenciación, clonación de genes o estudio de ADN antiguo.",
+      "c) Ingeniería genética: conjunto de técnicas que permiten modificar de forma directa el material genético de un organismo, aislando, cortando, uniendo y transfiriendo genes de un organismo a otro."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1724,
+    "clave": "pau2025-aragon-e-41",
+    "bloque": "Biotecnología",
+    "tema": "Rechazo social a los OMG: características, causas y ventajas",
+    "tipo": "respuesta breve",
+    "pregunta": "En Europa existe un amplio rechazo social al uso de organismos genéticamente modificados (OGMs) en productos destinados a la alimentación humana. a) ¿Qué características tienen este tipo de organismos? [0,7] b) ¿Por qué consideras que existe este rechazo? [0,65] c) ¿Qué ventajas, si las hay, aportan este tipo de organismos en la industria o en la agricultura? [0,65] (2 puntos)",
+    "respuesta": [
+      "a) Organismo modificado genéticamente (OMG): organismo cuyo material genético se ha alterado mediante ingeniería genética; si se le ha introducido un gen de otra especie, es un organismo transgénico (un tipo de OMG). Tienen características nuevas que no tenían por sí mismos, como la resistencia a plagas o a herbicidas, o la producción de una sustancia.",
+      "b) Por miedo a posibles efectos sobre la salud (alergias, transferencia de resistencias a antibióticos), a efectos sobre el medio ambiente (transferencia de genes a especies silvestres, pérdida de biodiversidad, efectos sobre otros insectos), por la dependencia económica de unas pocas empresas que tienen las patentes, por desconocimiento de la técnica y por razones éticas.",
+      "c) Sí: plantas resistentes a plagas, que necesitan menos insecticidas; resistentes a sequía o a heladas; con más valor nutritivo (arroz dorado); mayor producción; y en la industria, microorganismos que fabrican fármacos (insulina), enzimas o biocombustibles, y que degradan contaminantes."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1725,
+    "clave": "pau2025-aragon-e-42",
+    "bloque": "Biotecnología",
+    "tema": "Ingeniería genética: definición y aplicaciones médicas e industriales",
+    "tipo": "respuesta breve",
+    "pregunta": "En relación con la biotecnología: A) Defina ingeniería genética. B) Explique dos aplicaciones médicas y dos aplicaciones industriales de la ingeniería genética. (2 puntos)",
+    "respuesta": [
+      "A) Ingeniería genética: conjunto de técnicas que permiten modificar de forma directa el material genético de un organismo, aislando, cortando, uniendo y transfiriendo genes de un organismo a otro.",
+      "B) Médicas: producción de insulina humana por bacterias modificadas, para tratar la diabetes; y la terapia génica, que introduce genes sanos para tratar enfermedades genéticas (también la producción de vacunas recombinantes o el diagnóstico con PCR). Industriales: producción de enzimas para detergentes o para la industria alimentaria por microorganismos modificados; y plantas transgénicas resistentes a plagas o herbicidas (o microorganismos para producir biocombustibles o degradar contaminantes)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1726,
+    "clave": "pau2025-aragon-e-43",
+    "bloque": "Biotecnología",
+    "tema": "Organismo transgénico, clonación de un gen y productos de la ingeniería genética",
+    "tipo": "respuesta breve",
+    "pregunta": "Defina el concepto de organismo transgénico, y explique el proceso de clonar un gen. Ponga dos ejemplos de productos biotecnológicos obtenidos mediante ingeniería genética. (2 puntos)",
+    "respuesta": [
+      "Un organismo transgénico es aquel al que se le ha introducido un gen de otra especie mediante ingeniería genética, que puede expresar y transmitir a su descendencia. Clonar un gen es obtener muchas copias idénticas de él: se aísla el gen y se corta con una enzima de restricción, junto con un vector (plásmido o virus), cortado con la misma enzima; se unen con la ADN ligasa (ADN recombinante); el vector se introduce en una célula hospedadora (una bacteria), que al multiplicarse copia el gen; y se seleccionan las células que lo llevan. Productos: insulina humana y hormona del crecimiento producidas por bacterias; vacuna de la hepatitis B producida por levaduras; maíz Bt resistente a insectos."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1727,
+    "clave": "pau2025-aragon-e-47",
+    "bloque": "Biotecnología",
+    "tema": "Tomatera que produce L-DOPA: transgénesis, ADN recombinante y terapia génica",
+    "tipo": "respuesta breve",
+    "pregunta": "Se ha obtenido una planta tomatera, Solanum lycopersicum, que produce levodopa, también denominado L-DOPA, que se utiliza como fármaco para tratar la enfermedad de Parkinson, un trastorno neurodegenerativo que produce pérdida del control de los movimientos. a) ¿Qué hay que hacer para que una planta, como la tomatera que se nombra en el texto, pueda sintetizar una molécula que no está en su genoma? [0,5] b) ¿Cómo se llama la técnica que permite obtener una molécula de ADN artificial con secuencias de ADN de dos organismos distintos? [0,5] c) ¿Qué es la terapia génica? [0,5] d) Indica dos aplicaciones de los organismos modificados genéticamente distintos a la descrita en el texto. [0,5] (2 puntos)",
+    "respuesta": [
+      "a) Hay que introducir en su genoma el gen o los genes que codifican las enzimas necesarias para sintetizar esa molécula, procedentes de otro organismo, mediante ingeniería genética (con un vector, como el plásmido Ti de Agrobacterium tumefaciens); la planta se convierte así en un organismo transgénico.",
+      "b) La tecnología del ADN recombinante (ingeniería genética).",
+      "c) Es una estrategia para tratar enfermedades, sobre todo genéticas, mediante la introducción, modificación o reemplazo de material genético en las células del paciente; por ejemplo, introducir con un vector (virus modificado) una copia sana de un gen defectuoso.",
+      "d) Por ejemplo, plantas resistentes a plagas (maíz Bt) o con más valor nutritivo (arroz dorado), y bacterias que producen insulina humana."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1728,
+    "clave": "pau2025-aragon-e-49",
+    "bloque": "Biotecnología",
+    "tema": "Fermentación: concepto y dos tipos con sus aplicaciones",
+    "tipo": "respuesta breve",
+    "pregunta": "Defina el concepto de fermentación. Explique brevemente dos tipos de productos derivados de la fermentación de la glucosa, citando sus aplicaciones (industriales). (2 puntos)",
+    "respuesta": [
+      "Una fermentación es un proceso catabólico anaerobio en el que la glucosa (u otra molécula orgánica) se oxida de forma incompleta y el aceptor final de electrones es una molécula orgánica; se obtiene poca energía (2 ATP por glucosa). Fermentación alcohólica: el piruvato se transforma en etanol y CO₂; la realizan las levaduras y se aplica en la elaboración del pan (el CO₂ hace subir la masa), del vino y la cerveza, y en la producción de bioetanol. Fermentación láctica: el piruvato se reduce a ácido láctico; la realizan bacterias lácticas y se aplica en la elaboración del yogur, el queso y otros derivados lácteos, y de encurtidos."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1729,
+    "clave": "pau2025-aragon-e-50",
+    "bloque": "Biotecnología",
+    "tema": "Microorganismos del yogur, pan y cerveza; biorremediación, terapia génica y PCR",
+    "tipo": "respuesta breve",
+    "pregunta": "En relación con la biotecnología: a) Indique los microorganismos que se utilizan en los procesos de fabricación del yogurt, el pan y la cerveza. ¿Qué procesos metabólicos tienen lugar en cada caso? [0,7] b) Indique otro uso de los microorganismos de utilidad para el hombre. [0,65] c) Indique en qué consiste los siguientes procesos: biorremediación, terapia génica, PCR. [0,65] (2 puntos)",
+    "respuesta": [
+      "a) Yogur: bacterias lácticas (Lactobacillus bulgaricus y Streptococcus thermophilus), que realizan la fermentación láctica. Pan y cerveza: levaduras (Saccharomyces cerevisiae), que realizan la fermentación alcohólica.",
+      "b) Por ejemplo, la producción de antibióticos por hongos como Penicillium, o la depuración de aguas residuales.",
+      "c) Biorremediación: uso de seres vivos, sobre todo microorganismos, para eliminar contaminantes del medio (por ejemplo, bacterias que degradan el petróleo de las mareas negras). Terapia génica: tratamiento de enfermedades mediante la introducción, modificación o reemplazo de genes en las células del paciente. PCR: técnica para obtener in vitro millones de copias de un fragmento de ADN, mediante ciclos de desnaturalización, unión de cebadores y extensión con una ADN polimerasa resistente al calor."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1730,
+    "clave": "pau2025-aragon-e-51",
+    "bloque": "Biotecnología",
+    "tema": "Vector de clonación y enzima de restricción",
+    "tipo": "respuesta breve",
+    "pregunta": "En relación con la ingeniería genética, explique qué es y para qué se utiliza: A) Vector de clonación. B) Enzima de restricción. (1 punto)",
+    "respuesta": [
+      "A) Un vector de clonación es una molécula de ADN capaz de replicarse en una célula hospedadora (plásmidos, bacteriófagos u otros virus) a la que se une el gen que se quiere clonar. Se utiliza para introducir ese gen en la célula hospedadora, donde se replica (se obtienen muchas copias) y, en su caso, se expresa.",
+      "B) Enzima de restricción: enzima bacteriana que reconoce una secuencia corta y específica del ADN (diana, normalmente palindrómica) y corta el ADN por ella, a menudo dejando extremos cohesivos. Se utiliza para cortar el gen de interés y el vector en lugares concretos, con extremos compatibles, para poder unirlos y formar ADN recombinante."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1731,
+    "clave": "pau2025-aragon-e-52",
+    "bloque": "Biotecnología",
+    "tema": "Insulina humana por ingeniería genética; plásmido recombinante",
+    "tipo": "respuesta breve",
+    "pregunta": "En un instituto de investigación de Nueva Zelanda que trabaja en proyectos de biotecnología para el beneficio del sector agrícola, han creado unos “superterneros” usando la herramienta de edición genética CRISPR-Cas9, con la que han logrado modificar un gen de pigmentación, PMEL, en embriones de ganado. Gracias a este cambio han conseguido que los terneros tengan un pelaje más oscuro con el que aguantan mejor el calor. a) Describa brevemente mediante un esquema las etapas necesarias para obtener insulina humana mediante ingeniería genética. [0,7] b) ¿Qué es un plásmido recombinante? ¿Qué enzimas se necesitan para su obtención? [0,65] c) Indique dos compuestos que se obtienen actualmente mediante ingeniería genética. [0,65] (2 puntos)",
+    "respuesta": [
+      "a) Esquema: se aísla el ARNm de la insulina de células del páncreas y se obtiene su ADN complementario con la transcriptasa inversa (o se aísla el gen) → se corta el gen y un plásmido con la misma enzima de restricción → se unen con la ADN ligasa (plásmido recombinante) → se introduce el plásmido en la bacteria E. coli (transformación) → se seleccionan las bacterias transformadas y se cultivan en fermentadores → las bacterias expresan el gen y producen insulina humana → se extrae y se purifica la insulina.",
+      "b) Es un plásmido al que se ha unido un fragmento de ADN de otro origen (por ejemplo, un gen humano). Para obtenerlo se necesitan enzimas de restricción, que cortan el plásmido y el gen, y la ADN ligasa, que los une (y, si se parte de ARNm, la transcriptasa inversa).",
+      "c) Por ejemplo, la insulina humana y la hormona del crecimiento (también la vacuna de la hepatitis B, factores de coagulación o el interferón)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1732,
+    "clave": "pau2025-aragon-e-54",
+    "bloque": "Biotecnología",
+    "tema": "Plásmidos con resistencia a antibióticos como vectores",
+    "tipo": "respuesta breve",
+    "pregunta": "En ingeniería genética a menudo se utilizan como vectores para la incorporación de genes a ciertos organismos, plásmidos con resistencia a antibióticos. a) ¿Qué ventajas ofrece este uso? [1] b) ¿Qué consecuencias no deseadas cree que puede tener? [1] (2 puntos)",
+    "respuesta": [
+      "a) El gen de resistencia sirve como marcador de selección: tras introducir el plásmido en las bacterias, se cultivan en un medio con ese antibiótico, de modo que solo sobreviven las que lo han incorporado y se seleccionan fácilmente.",
+      "b) Que el gen de resistencia pase, por transferencia horizontal (conjugación, transformación), a bacterias del medio o patógenas, lo que contribuiría a la extensión de las resistencias a antibióticos y dificultaría el tratamiento de las infecciones."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1733,
+    "clave": "pau2025-aragon-e-55",
+    "bloque": "Biotecnología",
+    "tema": "Cuatro aplicaciones de la biotecnología",
+    "tipo": "respuesta breve",
+    "pregunta": "La Biotecnología está desarrollándose a gran velocidad y cada vez tenemos más ejemplos en nuestro entorno de aplicaciones de la biotecnología, cite y describa muy brevemente cuatro de estas aplicaciones. (2 puntos)",
+    "respuesta": [
+      "Medicina: producción de insulina humana y de vacunas por microorganismos modificados genéticamente, y terapia génica. Agricultura: plantas transgénicas resistentes a plagas o herbicidas, como el maíz Bt. Medio ambiente: biorremediación, por ejemplo con bacterias que degradan el petróleo de las mareas negras, y depuración de aguas residuales. Alimentación: elaboración de pan, vino, cerveza, yogur y queso mediante fermentaciones. También la PCR en el diagnóstico y la medicina forense, o la edición genética con CRISPR-Cas."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1734,
+    "clave": "pau2025-aragon-e-56",
+    "bloque": "Biotecnología",
+    "tema": "Biotecnología, organismo transgénico, ingeniería genética y biorremediación",
+    "tipo": "respuesta breve",
+    "pregunta": "En relación con la biotecnología, defina: A) Biotecnología. B) Organismo transgénico. C) Ingeniería genética. D) Biorremediación. (1 punto)",
+    "respuesta": [
+      "A) Biotecnología: conjunto de técnicas que utilizan organismos vivos, sus partes o sus derivados (sobre todo microorganismos) para obtener productos de interés para el ser humano o mejorar procesos.",
+      "B) Organismo al que se le ha introducido un gen de otra especie mediante ingeniería genética, que expresa y puede transmitir a su descendencia (un tipo de OMG).",
+      "C) Ingeniería genética: conjunto de técnicas que permiten modificar de forma directa el material genético de un organismo, aislando, cortando, uniendo y transfiriendo genes de un organismo a otro.",
+      "D) Uso de seres vivos, sobre todo microorganismos, para eliminar o reducir contaminantes del medio ambiente (por ejemplo, degradación de hidrocarburos en mareas negras o depuración de aguas)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1735,
+    "clave": "pau2025-aragon-e-57",
+    "bloque": "Biotecnología",
+    "tema": "Fotosíntesis de microorganismos y aplicaciones industriales de levaduras y procariotas",
+    "tipo": "respuesta breve",
+    "pregunta": "Con relación a la diversidad metabólica de los microorganismos y sus aplicaciones industriales: a) Identifique el proceso al que corresponde la siguiente reacción general: 6 CO₂ + 12 H₂O + luz → C₆H₁₂O₆ + 6 O₂ + 6 H₂O. [0,5] b) Cite un tipo de microorganismo que pueda llevar a cabo esa reacción. [0,5] c) Indique una aplicación industrial en la que intervenga una especie de levadura, mencionando el tipo de reacción que llevaría a cabo en dicha aplicación. [0,5] d) Indique una aplicación industrial en la que intervengan especies procariotas, mencionando el tipo de reacción que llevarían a cabo en dicha aplicación. [0,5] (2 puntos)",
+    "respuesta": [
+      "a) Es la fotosíntesis oxigénica (con el agua como dador de electrones y desprendimiento de O₂).",
+      "b) Por ejemplo, las cianobacterias o las microalgas.",
+      "c) La elaboración del pan, el vino o la cerveza por la levadura Saccharomyces cerevisiae, que realiza la fermentación alcohólica: glucosa → 2 etanol + 2 CO₂.",
+      "d) La elaboración del yogur por bacterias lácticas, que realizan la fermentación láctica: glucosa (de la lactosa) → 2 ácido láctico."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1736,
+    "clave": "pau2025-aragon-e-58",
+    "bloque": "Biotecnología",
+    "tema": "Bacterias quimioautótrofas en la biorremediación",
+    "tipo": "respuesta breve",
+    "pregunta": "En relación con las aplicaciones biotecnológicas e industriales de los microorganismos: a) En la biorremediación y descomposición de metales pesados es frecuente el uso de bacterias quimioautótrofas; cite dos tipos o ejemplos de tales bacterias y diga qué proceso quimioautótrofo realizan. (1 punto)",
+    "respuesta": [
+      "a) Por ejemplo, las bacterias del hierro (como Acidithiobacillus ferrooxidans), que oxidan Fe²⁺ a Fe³⁺, y las bacterias del azufre (como Acidithiobacillus thiooxidans), que oxidan compuestos de azufre a sulfato. Realizan la quimiosíntesis: obtienen el ATP y el poder reductor de la oxidación de compuestos inorgánicos y los usan para fijar el CO₂ en materia orgánica (ciclo de Calvin). Se usan en la biolixiviación para extraer metales y en la eliminación de metales de aguas y suelos contaminados."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1737,
+    "clave": "pau2025-aragon-e-59",
+    "bloque": "Biotecnología",
+    "tema": "Fermentación láctica y elaboración del queso",
+    "tipo": "respuesta breve",
+    "pregunta": "Referente al metabolismo celular: a) Explique la relación que hay entre la fermentación y la elaboración de queso ¿Cuál es el sustrato y los productos finales? [1] b) ¿Qué microorganismos intervienen? [1] (2 puntos)",
+    "respuesta": [
+      "a) Para hacer queso, la leche se fermenta: las bacterias lácticas transforman la lactosa en ácido láctico, lo que baja el pH y, junto con el cuajo (enzima), hace que la caseína coagule y forme la cuajada, que después se prensa y se madura. El sustrato es la lactosa y el producto final, el ácido láctico (fermentación láctica).",
+      "b) Bacterias lácticas de los géneros Lactobacillus, Lactococcus y Streptococcus; en algunos quesos, también hongos como Penicillium (roquefort, camembert)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1738,
+    "clave": "pau2025-aragon-e-67",
+    "bloque": "Biotecnología",
+    "tema": "Levaduras del pan frente a bacterias del yogur",
+    "tipo": "respuesta breve",
+    "pregunta": "En las panaderías tradicionales la elaboración del pan esponjoso y tierno requiere la participación de microorganismos. Identifique qué tipo de microorganismos participa en la elaboración de ese pan, explicando sus características más importantes. ¿Es del mismo tipo que el utilizado en la fabricación del yogurt? Justifique la respuesta. (1 punto)",
+    "respuesta": [
+      "En el pan intervienen levaduras (Saccharomyces cerevisiae): hongos unicelulares eucariotas, con núcleo, mitocondrias y pared de quitina y glucanos, que se reproducen por gemación. Son anaerobias facultativas: con oxígeno respiran y sin él realizan la fermentación alcohólica, que produce etanol y CO₂, que hace esponjar la masa. No son del mismo tipo que los del yogur: en este intervienen bacterias lácticas (Lactobacillus, Streptococcus), procariotas, que realizan la fermentación láctica (producen ácido láctico, no CO₂)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1739,
+    "clave": "pau2025-aragon-e-68",
+    "bloque": "Biotecnología",
+    "tema": "ADN recombinante, plásmido, pasos y una aplicación de la ingeniería genética",
+    "tipo": "respuesta breve",
+    "pregunta": "¿Qué es una molécula de ADN recombinante? ¿Qué es un plásmido bacteriano? Cite los pasos necesarios para construir in vitro una molécula de ADN recombinante. Explique una de las aplicaciones de la ingeniería genética que considere importante. (2 puntos)",
+    "respuesta": [
+      "ADN recombinante: molécula de ADN formada uniendo in vitro fragmentos de ADN de distinto origen (por ejemplo, un gen humano y un plásmido bacteriano). Un plásmido bacteriano es una pequeña molécula de ADN circular, separada del cromosoma bacteriano, que se replica de forma independiente y se usa como vector. Pasos para construir ADN recombinante in vitro: aislar el gen de interés y el plásmido; cortar ambos con la misma enzima de restricción, que deja extremos cohesivos complementarios; unirlos con la ADN ligasa; e introducir el plásmido recombinante en una bacteria, seleccionando las que lo incorporan. Aplicación: la producción de insulina humana por bacterias E. coli que llevan el gen humano, para tratar la diabetes de forma segura y abundante."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1740,
+    "clave": "pau2025-aragon-e-70",
+    "bloque": "Biotecnología",
+    "tema": "Pan, vino y cerveza: fermentación alcohólica por levaduras",
+    "tipo": "respuesta breve",
+    "pregunta": "Responda las siguientes preguntas: a) Indica qué tienen en común, a nivel de proceso bioquímico la obtención de pan y de vino. Razona tu respuesta. [0,7] b) ¿Qué biomolécula se utiliza en ambos procesos como material de partida y en qué producto se convierte? ¿Qué efecto tendría la presencia de aire en estos procesos? Razona tus respuestas. [0,65] c) Indica qué tipo de microorganismo es responsable de las transformaciones bioquímicas necesarias para la obtención de pan y de cerveza. ¿Es procariota o eucariota? Razona tu respuesta. [0,65] (2 puntos)",
+    "respuesta": [
+      "a) En ambos se produce la fermentación alcohólica: las levaduras transforman los azúcares en etanol y CO₂. En el pan interesa el CO₂, que hace subir la masa (el etanol se evapora en la cocción); en el vino, el etanol.",
+      "b) La glucosa (u otros azúcares: los del almidón de la harina o los de la uva), que se convierte en etanol y CO₂. Con aire (oxígeno), las levaduras harían respiración aerobia, obtendrían más energía y transformarían los azúcares en CO₂ y agua, sin producir etanol: se multiplicarían, pero no habría vino.",
+      "c) Las levaduras (Saccharomyces cerevisiae), hongos unicelulares. Son eucariotas, porque tienen núcleo rodeado de envoltura y orgánulos membranosos, como las mitocondrias."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1741,
+    "clave": "pau2025-aragon-e-72",
+    "bloque": "Biotecnología",
+    "tema": "Pan con levaduras: de azúcares a etanol",
+    "tipo": "respuesta breve",
+    "pregunta": "Responda las siguientes preguntas: a) Indica brevemente qué tipo de microorganismos se utilizan para la elaboración industrial del pan. [0,7] b) Describe el proceso bioquímico por el que los azúcares se convierten en etanol. ¿A qué tipo de rutas metabólicas corresponde? [0,65] c) ¿Se trata de reacciones aeróbicas o anaeróbicas? Razona tus respuestas. [0,65] (2 puntos)",
+    "respuesta": [
+      "a) Levaduras: hongos unicelulares eucariotas (Saccharomyces cerevisiae).",
+      "b) Los azúcares se degradan por glucólisis a piruvato (con 2 ATP y 2 NADH por glucosa); el piruvato se descarboxila a acetaldehído, liberando CO₂, y el acetaldehído se reduce a etanol con el NADH, que se reoxida a NAD⁺. Es una ruta catabólica: la fermentación alcohólica.",
+      "c) Anaeróbicas: no interviene el oxígeno, y el aceptor final de electrones es una molécula orgánica (el acetaldehído). Si hay oxígeno, las levaduras respiran en lugar de fermentar."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1742,
+    "clave": "pau2025-aragon-e-76",
+    "bloque": "Biotecnología",
+    "tema": "Fermentación alcohólica en el pan: sustrato, ATP y productos",
+    "tipo": "respuesta breve",
+    "pregunta": "Durante la elaboración de la masa del pan, el almidón se hidroliza de forma natural. A partir del producto de esta hidrólisis, las levaduras Saccharomyces cerevisiae realizan la fermentación alcohólica, que produce las burbujas de gas que hinchan el pan. Responda a las siguientes preguntas sobre el proceso de fermentación del pan. a) ¿Cuál es el sustrato de la fermentación? [0,25] b) Esta fermentación permite a las levaduras generar una molécula indispensable: ¿cuál? [0,25] c) ¿Cuál es el producto final de la fermentación alcohólica? [0,25] d) ¿Qué gas se produce durante la fermentación? [0,25] (1 punto)",
+    "respuesta": [
+      "a) La glucosa (procedente de la hidrólisis del almidón).",
+      "b) El ATP (2 por glucosa, en la glucólisis).",
+      "c) El etanol.",
+      "d) El dióxido de carbono (CO₂), que forma las burbujas que hinchan el pan."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1743,
+    "clave": "pau2025-aragon-e-77",
+    "bloque": "Biotecnología",
+    "tema": "Esquema de la fermentación alcohólica en la cerveza",
+    "tipo": "respuesta breve",
+    "pregunta": "En el proceso de fabricación de la cerveza, la cebada debe someterse a una maceración, durante la cual las amilasas de las levaduras degradan el almidón y lo transforman en monosacáridos y, posteriormente, otras enzimas degradan estos monosacáridos y los transforman en etanol. Complete el siguiente esquema con el nombre de la vía metabólica y de los compuestos que faltan en las casillas correspondientes. (2 puntos)",
+    "respuesta": [
+      "La vía metabólica es la fermentación alcohólica. Del almidón se obtiene glucosa (casilla bajo el almidón). La glucosa se degrada por glucólisis a piruvato (casilla inferior), con formación de ATP a partir de ADP + Pi (casillas de la izquierda) y reducción del NAD⁺ a NADH (casillas centrales). El piruvato se descarboxila a acetaldehído, desprendiendo CO₂ (casilla de la derecha), y el acetaldehído se reduce a etanol con el NADH, que vuelve a NAD⁺ y regresa a la glucólisis."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/5. Evau 2025_BLOQUE Biotecnología.pdf",
+    "criterios": null,
+    "dificultad": "media",
+    "imagen": "assets/figuras/historico/aragon/aragon-e-77.webp"
+  },
+  {
+    "id": 1744,
     "clave": "pau2025-aragon-evau-2021-13",
     "bloque": "Célula",
     "tema": "Células del hipotálamo sensibles a la concentración de sales: ósmosis",
@@ -41514,7 +42269,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1699,
+    "id": 1745,
     "clave": "pau2025-aragon-evau-2021-14",
     "bloque": "Célula",
     "tema": "Célula vegetal y animal: estructuras, lisosomas y ADN",
@@ -41549,7 +42304,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-evau-14.webp"
   },
   {
-    "id": 1700,
+    "id": 1746,
     "clave": "pau2025-aragon-evau-2021-15",
     "bloque": "Célula",
     "tema": "Dónde ocurren diez procesos en una célula eucariota",
@@ -41574,7 +42329,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1701,
+    "id": 1747,
     "clave": "pau2025-aragon-evau-2022-8",
     "bloque": "Célula",
     "tema": "Difusión y ósmosis en un tubo en U",
@@ -41600,7 +42355,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-evau-8.webp"
   },
   {
-    "id": 1702,
+    "id": 1748,
     "clave": "pau2025-aragon-evau-2022-9",
     "bloque": "Célula",
     "tema": "Sistema de endomembranas, lisosomas, exocitosis y endocitosis",
@@ -41640,7 +42395,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-evau-9.webp"
   },
   {
-    "id": 1703,
+    "id": 1749,
     "clave": "pau2025-aragon-evau-2022-10",
     "bloque": "Célula",
     "tema": "Eritrocitos en tres disoluciones: ósmosis, crenación y hemólisis",
@@ -41675,7 +42430,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-evau-10.webp"
   },
   {
-    "id": 1704,
+    "id": 1750,
     "clave": "pau2025-aragon-evau-2022-11",
     "bloque": "Célula",
     "tema": "Mitocondria y retículo endoplasmático rugoso al microscopio electrónico",
@@ -41714,7 +42469,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-evau-11.webp"
   },
   {
-    "id": 1705,
+    "id": 1751,
     "clave": "pau2025-aragon-evau-2022-12",
     "bloque": "Célula",
     "tema": "Gametos de una célula AaBb, dotación cromosómica y recombinación",
@@ -41741,7 +42496,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-evau-12.webp"
   },
   {
-    "id": 1706,
+    "id": 1752,
     "clave": "pau2025-aragon-evau-2023-5",
     "bloque": "Célula",
     "tema": "Bicapa lipídica al microscopio electrónico: fosfolípidos",
@@ -41771,7 +42526,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1707,
+    "id": 1753,
     "clave": "pau2025-aragon-evau-2023-6",
     "bloque": "Célula",
     "tema": "Entrecruzamiento; metafase y anafase de la mitosis y de la meiosis I",
@@ -41807,7 +42562,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1708,
+    "id": 1754,
     "clave": "pau2025-aragon-evau-2023-7",
     "bloque": "Célula",
     "tema": "Difusión, ósmosis y transporte activo de una sustancia A",
@@ -41838,7 +42593,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1709,
+    "id": 1755,
     "clave": "pau2025-aragon-evau-2024-1",
     "bloque": "Célula",
     "tema": "Fragmento de una célula: identificar orgánulos y su función",
@@ -41880,7 +42635,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-evau-1.webp"
   },
   {
-    "id": 1710,
+    "id": 1756,
     "clave": "pau2025-aragon-evau-2024-2",
     "bloque": "Célula",
     "tema": "Mitosis y meiosis: diferencias, reproducción sexual y variabilidad",
@@ -41922,7 +42677,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1711,
+    "id": 1757,
     "clave": "pau2025-aragon-evau-2024-3",
     "bloque": "Célula",
     "tema": "Lisosomas: función, origen, síntesis de sus enzimas y tipos",
@@ -41952,7 +42707,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1712,
+    "id": 1758,
     "clave": "pau2025-aragon-evau-2024-4",
     "bloque": "Célula",
     "tema": "Componentes de la membrana plasmática, cara externa e interna",
@@ -41987,7 +42742,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-evau-4.webp"
   },
   {
-    "id": 1713,
+    "id": 1759,
     "clave": "pau2025-andalucia-modelo-1",
     "bloque": "Biomoléculas",
     "tema": "Identificar glucosa, maltosa, sacarosa y almidón por sus propiedades",
@@ -42015,7 +42770,7 @@
     "imagen": "assets/figuras/historico/2025-otras/andalucia-modelo-1.webp"
   },
   {
-    "id": 1714,
+    "id": 1760,
     "clave": "pau2025-andalucia-modelo-12",
     "bloque": "Célula",
     "tema": "Un fármaco aumenta los dobles enlaces de los ácidos grasos de la membrana",
@@ -42053,7 +42808,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1715,
+    "id": 1761,
     "clave": "pau2025-andalucia-modelo-22",
     "bloque": "Célula",
     "tema": "Toxinas que atacan el nucléolo y significado de la mitosis",
@@ -42086,7 +42841,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1716,
+    "id": 1762,
     "clave": "pau2025-andalucia-modelo-13",
     "bloque": "Metabolismo",
     "tema": "β-oxidación en mitocondrias y peroxisomas",
@@ -42118,7 +42873,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1717,
+    "id": 1763,
     "clave": "pau2025-andalucia-modelo-23",
     "bloque": "Metabolismo",
     "tema": "Destinos del piruvato y estructura de la mitocondria",
@@ -42153,7 +42908,7 @@
     "imagen": "assets/figuras/historico/2025-otras/andalucia-modelo-3-2.webp"
   },
   {
-    "id": 1718,
+    "id": 1764,
     "clave": "pau2025-andalucia-modelo-14",
     "bloque": "Genética",
     "tema": "Completar codones, anticodones y ADN molde; código genético",
@@ -42176,7 +42931,7 @@
     "imagen": "assets/figuras/historico/2025-otras/andalucia-modelo-4-1.webp"
   },
   {
-    "id": 1719,
+    "id": 1765,
     "clave": "pau2025-andalucia-modelo-24",
     "bloque": "Biotecnología",
     "tema": "Aznalcóllar: biorremediación y OMG",
@@ -42208,7 +42963,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1720,
+    "id": 1766,
     "clave": "pau2025-andalucia-modelo-15",
     "bloque": "Inmunología",
     "tema": "Vacunas de la COVID-19: enzimas de restricción y anticuerpos anti-N y anti-S",
@@ -42234,7 +42989,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1721,
+    "id": 1767,
     "clave": "pau2025-andalucia-modelo-25",
     "bloque": "Inmunología",
     "tema": "Alergia y rechazo de un trasplante",
@@ -42266,7 +43021,7 @@
     "imagen": "assets/figuras/historico/2025-otras/andalucia-modelo-5-2.webp"
   },
   {
-    "id": 1722,
+    "id": 1768,
     "clave": "pau2025-madrid-modelo-1",
     "bloque": "Metabolismo",
     "tema": "Metabolismo aeróbico y anaeróbico en el ejercicio; diabetes e insulina",
@@ -42309,7 +43064,7 @@
     "imagen": "assets/figuras/historico/2025-otras/madrid-modelo-1.webp"
   },
   {
-    "id": 1723,
+    "id": 1769,
     "clave": "pau2025-madrid-modelo-a2",
     "bloque": "Biomoléculas",
     "tema": "Biomoléculas características de alimentos; glúcidos no energéticos",
@@ -42344,7 +43099,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1724,
+    "id": 1770,
     "clave": "pau2025-madrid-modelo-b2",
     "bloque": "Biomoléculas",
     "tema": "Nucleótidos del ADN, Chargaff y temperatura de desnaturalización",
@@ -42372,7 +43127,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1725,
+    "id": 1771,
     "clave": "pau2025-madrid-modelo-a3",
     "bloque": "Genética",
     "tema": "Transcripción, anticodones y terminación de la traducción",
@@ -42398,7 +43153,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1726,
+    "id": 1772,
     "clave": "pau2025-madrid-modelo-b3",
     "bloque": "Genética",
     "tema": "Relacionar conceptos de replicación, transcripción, traducción y mutación",
@@ -42421,7 +43176,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1727,
+    "id": 1773,
     "clave": "pau2025-madrid-modelo-a4",
     "bloque": "Célula",
     "tema": "Huso acromático, cromoplastos, peroxisomas y envoltura nuclear",
@@ -42450,7 +43205,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1728,
+    "id": 1774,
     "clave": "pau2025-madrid-modelo-b4",
     "bloque": "Célula",
     "tema": "Identificar orgánulos por su composición; variabilidad en la meiosis",
@@ -42475,7 +43230,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1729,
+    "id": 1775,
     "clave": "pau2025-madrid-modelo-a5",
     "bloque": "Inmunología",
     "tema": "Curso de la COVID-19: incubación, contagio sin síntomas, IgM e IgG",
@@ -42504,7 +43259,7 @@
     "imagen": "assets/figuras/historico/2025-otras/madrid-modelo-5a.webp"
   },
   {
-    "id": 1730,
+    "id": 1776,
     "clave": "pau2025-madrid-modelo-b5",
     "bloque": "Inmunología",
     "tema": "Vacunas atenuadas e inactivadas; dosis de recuerdo; inmunidad pasiva",
@@ -42534,7 +43289,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1731,
+    "id": 1777,
     "clave": "pau2025-aragon-modelo-1",
     "bloque": "Célula",
     "tema": "Tipos de células según su metabolismo; fermentación; fotólisis del agua; sistema de endomembranas",
@@ -42555,7 +43310,7 @@
     "imagen": "assets/figuras/historico/2025-otras/aragon-modelo-1.webp"
   },
   {
-    "id": 1732,
+    "id": 1778,
     "clave": "pau2025-aragon-modelo-a2",
     "bloque": "Genética",
     "tema": "Código genético; mutaciones génicas y sus consecuencias; evolución",
@@ -42574,7 +43329,7 @@
     "imagen": "assets/figuras/historico/2025-otras/aragon-modelo-2a.webp"
   },
   {
-    "id": 1733,
+    "id": 1779,
     "clave": "pau2025-aragon-modelo-b2",
     "bloque": "Genética",
     "tema": "Transcripción, maduración del ARNm y traducción en eucariotas",
@@ -42594,7 +43349,7 @@
     "imagen": "assets/figuras/historico/2025-otras/aragon-modelo-2b.webp"
   },
   {
-    "id": 1734,
+    "id": 1780,
     "clave": "pau2025-aragon-modelo-a3",
     "bloque": "Biomoléculas",
     "tema": "Bases nitrogenadas; complementariedad; tipos de ARN",
@@ -42611,7 +43366,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1735,
+    "id": 1781,
     "clave": "pau2025-aragon-modelo-b3",
     "bloque": "Biomoléculas",
     "tema": "Enzimas: temperatura óptima, desnaturalización e inhibición",
@@ -42629,7 +43384,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1736,
+    "id": 1782,
     "clave": "pau2025-aragon-modelo-a4",
     "bloque": "Biotecnología",
     "tema": "PCR: fases, Taq polimerasa y marcador de peso molecular",
@@ -42647,7 +43402,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1737,
+    "id": 1783,
     "clave": "pau2025-aragon-modelo-b4",
     "bloque": "Microbiología",
     "tema": "Fermentación láctica y alcohólica: yogur y pan; esterilización",
@@ -42663,7 +43418,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1738,
+    "id": 1784,
     "clave": "pau2025-aragon-modelo-a5",
     "bloque": "Inmunología",
     "tema": "Gripe: vacunación, respuesta primaria y secundaria, tipos de inmunidad",
@@ -42681,7 +43436,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1739,
+    "id": 1785,
     "clave": "pau2025-aragon-modelo-b5",
     "bloque": "Inmunología",
     "tema": "Anticuerpos monoclonales: estructura, puentes disulfuro, clases de inmunoglobulinas, fagocitosis",
@@ -42700,7 +43455,7 @@
     "imagen": "assets/figuras/historico/2025-otras/aragon-modelo-5b.webp"
   },
   {
-    "id": 1740,
+    "id": 1786,
     "clave": "pau2025-canarias-1",
     "bloque": "Biomoléculas",
     "tema": "Funciones del agua; sustancias hidrófobas e hidrófilas; disoluciones tampón",
@@ -42718,7 +43473,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1741,
+    "id": 1787,
     "clave": "pau2025-canarias-2",
     "bloque": "Biomoléculas",
     "tema": "Lactosa y lactasa: monómeros, enlaces, aminoácidos y heterósidos",
@@ -42736,7 +43491,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1742,
+    "id": 1788,
     "clave": "pau2025-canarias-3",
     "bloque": "Biomoléculas",
     "tema": "Identificación de lípidos y glúcidos; almidón y glucógeno; heteropolisacáridos; pentosas de los ácidos nucleicos",
@@ -42755,7 +43510,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-3.webp"
   },
   {
-    "id": 1743,
+    "id": 1789,
     "clave": "pau2025-canarias-4",
     "bloque": "Biomoléculas",
     "tema": "Lípidos saponificables; anfipáticos; ácidos grasos insaturados; funciones de los lípidos",
@@ -42773,7 +43528,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1744,
+    "id": 1790,
     "clave": "pau2025-canarias-5",
     "bloque": "Biomoléculas",
     "tema": "Niveles de estructura de las proteínas; holoproteínas, heteroproteínas y grupo prostético",
@@ -42791,7 +43546,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1745,
+    "id": 1791,
     "clave": "pau2025-canarias-6",
     "bloque": "Biomoléculas",
     "tema": "Colesterol y esteroides; vitaminas; desnaturalización de proteínas",
@@ -42809,7 +43564,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1746,
+    "id": 1792,
     "clave": "pau2025-canarias-7",
     "bloque": "Biomoléculas",
     "tema": "ATP, NADP y FAD; enlaces ricos en energía; ARN de transferencia",
@@ -42828,7 +43583,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-7.webp"
   },
   {
-    "id": 1747,
+    "id": 1793,
     "clave": "pau2025-canarias-8",
     "bloque": "Genética",
     "tema": "Replicación, transcripción y traducción; localización en células animales y vegetales",
@@ -42845,7 +43600,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1748,
+    "id": 1794,
     "clave": "pau2025-canarias-9",
     "bloque": "Genética",
     "tema": "Genoma; cariotipo humano; mutaciones génicas y genómicas",
@@ -42863,7 +43618,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1749,
+    "id": 1795,
     "clave": "pau2025-canarias-10",
     "bloque": "Genética",
     "tema": "Traducción con la tabla del código genético; características del código",
@@ -42881,7 +43636,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-10.webp"
   },
   {
-    "id": 1750,
+    "id": 1796,
     "clave": "pau2025-canarias-11",
     "bloque": "Célula",
     "tema": "Membrana plasmática: componentes, funciones, mosaico fluido; pared celular",
@@ -42900,7 +43655,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-11.webp"
   },
   {
-    "id": 1751,
+    "id": 1797,
     "clave": "pau2025-canarias-12",
     "bloque": "Célula",
     "tema": "Mitosis y meiosis: fases, dotación cromosómica y tipos de células",
@@ -42919,7 +43674,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-12.webp"
   },
   {
-    "id": 1752,
+    "id": 1798,
     "clave": "pau2025-canarias-13",
     "bloque": "Célula",
     "tema": "Sistema de endomembranas: aparato de Golgi y lisosomas",
@@ -42938,7 +43693,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-13.webp"
   },
   {
-    "id": 1753,
+    "id": 1799,
     "clave": "pau2025-canarias-14",
     "bloque": "Metabolismo",
     "tema": "Mitocondrias; fermentación láctica en células humanas",
@@ -42956,7 +43711,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1754,
+    "id": 1800,
     "clave": "pau2025-canarias-15",
     "bloque": "Metabolismo",
     "tema": "Fase luminosa de la fotosíntesis: cloroplasto, transporte electrónico y NADPH",
@@ -42975,7 +43730,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-15.webp"
   },
   {
-    "id": 1755,
+    "id": 1801,
     "clave": "pau2025-canarias-16",
     "bloque": "Metabolismo",
     "tema": "Ciclo de Krebs, cadena respiratoria y fosforilación oxidativa",
@@ -42994,7 +43749,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-16.webp"
   },
   {
-    "id": 1756,
+    "id": 1802,
     "clave": "pau2025-canarias-17",
     "bloque": "Biotecnología",
     "tema": "PCR: pasos, aplicaciones y Taq polimerasa",
@@ -43011,7 +43766,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1757,
+    "id": 1803,
     "clave": "pau2025-canarias-18",
     "bloque": "Biotecnología",
     "tema": "Secuenciación; electroforesis; biotecnología ambiental",
@@ -43028,7 +43783,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1758,
+    "id": 1804,
     "clave": "pau2025-canarias-19",
     "bloque": "Inmunología",
     "tema": "Alergia e hipersensibilidad; choque anafiláctico",
@@ -43046,7 +43801,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1759,
+    "id": 1805,
     "clave": "pau2025-canarias-20",
     "bloque": "Inmunología",
     "tema": "Suero o vacuna: inmunidad pasiva y activa artificial",
@@ -43062,7 +43817,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1760,
+    "id": 1806,
     "clave": "pau2025-cantabria-modelo-1",
     "bloque": "Biomoléculas",
     "tema": "Enlaces O-glucosídico, éster y peptídico",
@@ -43080,7 +43835,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1761,
+    "id": 1807,
     "clave": "pau2025-cantabria-modelo-2",
     "bloque": "Biomoléculas",
     "tema": "Texto con conceptos: enzima, centro activo, velocidad máxima, desnaturalización",
@@ -43095,7 +43850,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1762,
+    "id": 1808,
     "clave": "pau2025-cantabria-modelo-3",
     "bloque": "Genética",
     "tema": "Traducción con la tabla del código genético; mutación de sustitución",
@@ -43113,7 +43868,7 @@
     "imagen": "assets/figuras/historico/2025-otras/cantabria-modelo-3.webp"
   },
   {
-    "id": 1763,
+    "id": 1809,
     "clave": "pau2025-cantabria-modelo-4",
     "bloque": "Genética",
     "tema": "Mutaciones: verdadero o falso",
@@ -43132,7 +43887,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1764,
+    "id": 1810,
     "clave": "pau2025-cantabria-modelo-5",
     "bloque": "Célula",
     "tema": "Meiosis de una célula 2n = 4; diferencias entre espermatogénesis y ovogénesis",
@@ -43148,7 +43903,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1765,
+    "id": 1811,
     "clave": "pau2025-cantabria-modelo-6",
     "bloque": "Célula",
     "tema": "El núcleo en microfotografía: estructuras y funciones",
@@ -43167,7 +43922,7 @@
     "imagen": "assets/figuras/historico/2025-otras/cantabria-modelo-6.webp"
   },
   {
-    "id": 1766,
+    "id": 1812,
     "clave": "pau2025-cantabria-modelo-7",
     "bloque": "Célula",
     "tema": "Modelo del mosaico fluido; funciones de la membrana",
@@ -43184,7 +43939,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1767,
+    "id": 1813,
     "clave": "pau2025-cantabria-modelo-8",
     "bloque": "Metabolismo",
     "tema": "β-oxidación de los ácidos grasos: fases y localización",
@@ -43200,7 +43955,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1768,
+    "id": 1814,
     "clave": "pau2025-cantabria-modelo-9",
     "bloque": "Metabolismo",
     "tema": "Glucólisis; respiración y fermentación",
@@ -43217,7 +43972,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1769,
+    "id": 1815,
     "clave": "pau2025-cantabria-modelo-10",
     "bloque": "Metabolismo",
     "tema": "Fase luminosa: espacios del cloroplasto, transporte electrónico y fotofosforilación",
@@ -43235,7 +43990,7 @@
     "imagen": "assets/figuras/historico/2025-otras/cantabria-modelo-10.webp"
   },
   {
-    "id": 1770,
+    "id": 1816,
     "clave": "pau2025-cantabria-modelo-11",
     "bloque": "Microbiología",
     "tema": "Fermentación alcohólica y láctica en la industria alimentaria",
@@ -43253,7 +44008,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1771,
+    "id": 1817,
     "clave": "pau2025-cantabria-modelo-12",
     "bloque": "Biotecnología",
     "tema": "Ingeniería genética y biotecnología",
@@ -43269,7 +44024,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1772,
+    "id": 1818,
     "clave": "pau2025-cantabria-modelo-13",
     "bloque": "Inmunología",
     "tema": "Respuesta primaria y secundaria: escenarios en gemelos univitelinos",
@@ -43286,7 +44041,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1773,
+    "id": 1819,
     "clave": "pau2025-murcia-modelo-a1",
     "bloque": "Metabolismo",
     "tema": "Intercambio de gases en una planta: fotosíntesis y respiración",
@@ -43304,7 +44059,7 @@
     "imagen": "assets/figuras/historico/2025-otras/murcia-modelo-1-1.webp"
   },
   {
-    "id": 1774,
+    "id": 1820,
     "clave": "pau2025-murcia-modelo-b1",
     "bloque": "Biomoléculas",
     "tema": "Grasas saturadas e insaturadas; fibra alimentaria",
@@ -43321,7 +44076,7 @@
     "imagen": "assets/figuras/historico/2025-otras/murcia-modelo-1-2.webp"
   },
   {
-    "id": 1775,
+    "id": 1821,
     "clave": "pau2025-murcia-modelo-a2",
     "bloque": "Genética",
     "tema": "Herencia ligada al cromosoma X: portadora y afectado",
@@ -43337,7 +44092,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1776,
+    "id": 1822,
     "clave": "pau2025-murcia-modelo-b2",
     "bloque": "Genética",
     "tema": "Herencia autosómica con dominancia: rabo corto y largo en perros",
@@ -43353,7 +44108,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1777,
+    "id": 1823,
     "clave": "pau2025-murcia-modelo-3",
     "bloque": "Biomoléculas",
     "tema": "ARN: nucleótidos, enlaces y diferencias con el ADN",
@@ -43369,7 +44124,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1778,
+    "id": 1824,
     "clave": "pau2025-murcia-modelo-4",
     "bloque": "Célula",
     "tema": "Meiosis: metafase I, huso acromático, sobrecruzamiento y resultado",
@@ -43388,7 +44143,7 @@
     "imagen": "assets/figuras/historico/2025-otras/murcia-modelo-4.webp"
   },
   {
-    "id": 1779,
+    "id": 1825,
     "clave": "pau2025-murcia-modelo-5",
     "bloque": "Metabolismo",
     "tema": "Destinos del piruvato: respiración aerobia y fermentación",
@@ -43405,7 +44160,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1780,
+    "id": 1826,
     "clave": "pau2025-murcia-modelo-6",
     "bloque": "Genética",
     "tema": "Gen, intrón, exón y factor epigenético",
@@ -43423,7 +44178,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1781,
+    "id": 1827,
     "clave": "pau2025-murcia-modelo-7",
     "bloque": "Biotecnología",
     "tema": "Técnicas de ingeniería genética y aplicaciones",
@@ -43439,7 +44194,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1782,
+    "id": 1828,
     "clave": "pau2025-murcia-modelo-8",
     "bloque": "Inmunología",
     "tema": "Respuesta inmunitaria primaria y secundaria",
@@ -43456,7 +44211,7 @@
     "imagen": "assets/figuras/historico/2025-otras/murcia-modelo-8.webp"
   },
   {
-    "id": 1783,
+    "id": 1829,
     "clave": "pau2025-galicia-modelo-1",
     "bloque": "Biotecnología",
     "tema": "Diabetes: avances biotecnológicos, insulina recombinante, sacarosa y sacarasa",
@@ -43476,7 +44231,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-1.webp"
   },
   {
-    "id": 1784,
+    "id": 1830,
     "clave": "pau2025-galicia-modelo-a2",
     "bloque": "Genética",
     "tema": "Complementariedad de bases; transcripción y α-amanitina",
@@ -43492,7 +44247,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1785,
+    "id": 1831,
     "clave": "pau2025-galicia-modelo-b2",
     "bloque": "Genética",
     "tema": "Complementariedad de bases; la traducción en el ribosoma",
@@ -43509,7 +44264,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-2b.webp"
   },
   {
-    "id": 1786,
+    "id": 1832,
     "clave": "pau2025-galicia-modelo-a3",
     "bloque": "Célula",
     "tema": "Célula vegetal; fermentación alcohólica en el pan",
@@ -43526,7 +44281,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-3.webp"
   },
   {
-    "id": 1787,
+    "id": 1833,
     "clave": "pau2025-galicia-modelo-b3",
     "bloque": "Célula",
     "tema": "Célula vegetal; mecanismo de acción enzimática",
@@ -43543,7 +44298,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-3-3b.webp"
   },
   {
-    "id": 1788,
+    "id": 1834,
     "clave": "pau2025-galicia-modelo-a4",
     "bloque": "Inmunología",
     "tema": "Respuesta inmunitaria frente a un virus; células del sistema inmunitario",
@@ -43560,7 +44315,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-4.webp"
   },
   {
-    "id": 1789,
+    "id": 1835,
     "clave": "pau2025-galicia-modelo-b4",
     "bloque": "Inmunología",
     "tema": "Respuesta inmunitaria frente a un virus; respuesta primaria y secundaria y vacunas",
@@ -43577,7 +44332,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-4-4b.webp"
   },
   {
-    "id": 1790,
+    "id": 1836,
     "clave": "pau2026-modelo-1",
     "bloque": "Genética",
     "tema": "Replicación en una célula procariota",
@@ -43613,7 +44368,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1791,
+    "id": 1837,
     "clave": "pau2026-modelo-2",
     "bloque": "Célula",
     "tema": "Tipos celulares, nutrición y teoría celular",
@@ -43646,7 +44401,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1792,
+    "id": 1838,
     "clave": "pau2026-modelo-13",
     "bloque": "Metabolismo",
     "tema": "Cadena respiratoria y fosforilación oxidativa",
@@ -43684,7 +44439,7 @@
     "imagen": "assets/figuras/historico/2026/ej3-op1.webp"
   },
   {
-    "id": 1793,
+    "id": 1839,
     "clave": "pau2026-modelo-23",
     "bloque": "Metabolismo",
     "tema": "Fase fotoquímica y lípidos de membrana",
@@ -43725,7 +44480,7 @@
     "imagen": "assets/figuras/historico/2026/ej3-op2.webp"
   },
   {
-    "id": 1794,
+    "id": 1840,
     "clave": "pau2026-modelo-14",
     "bloque": "Biotecnología",
     "tema": "La PCR paso a paso",
@@ -43758,7 +44513,7 @@
     "imagen": "assets/figuras/historico/2026/ej4-op1.webp"
   },
   {
-    "id": 1795,
+    "id": 1841,
     "clave": "pau2026-modelo-24",
     "bloque": "Microbiología",
     "tema": "El yogur y otros usos de los microorganismos",
@@ -43790,7 +44545,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1796,
+    "id": 1842,
     "clave": "pau2026-modelo-15",
     "bloque": "Inmunología",
     "tema": "Inmunoglobulinas y grupos sanguíneos",
@@ -43828,7 +44583,7 @@
     "imagen": "assets/figuras/historico/2026/ej5-op1.webp"
   },
   {
-    "id": 1797,
+    "id": 1843,
     "clave": "pau2026-modelo-25",
     "bloque": "Inmunología",
     "tema": "Curso de una infección: IgM e IgG",
@@ -43865,7 +44620,7 @@
     "imagen": "assets/figuras/historico/2026/ej5-op2.webp"
   },
   {
-    "id": 1798,
+    "id": 1844,
     "clave": "pau2026-ord-s1-1",
     "bloque": "Célula",
     "tema": "Citoesqueleto, citocinesis y biorremediación",
@@ -43900,7 +44655,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1799,
+    "id": 1845,
     "clave": "pau2026-ord-s1-2",
     "bloque": "Metabolismo",
     "tema": "Fotosíntesis y respiración en una misma célula",
@@ -43936,7 +44691,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej2.webp"
   },
   {
-    "id": 1800,
+    "id": 1846,
     "clave": "pau2026-ord-s1-13",
     "bloque": "Microbiología",
     "tema": "El vino: fermentación alcohólica y rechazo de trasplantes",
@@ -43968,7 +44723,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej3-op1.webp"
   },
   {
-    "id": 1801,
+    "id": 1847,
     "clave": "pau2026-ord-s1-23",
     "bloque": "Biotecnología",
     "tema": "La PCR y la replicación semiconservativa",
@@ -44003,7 +44758,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej3-op2.webp"
   },
   {
-    "id": 1802,
+    "id": 1848,
     "clave": "pau2026-ord-s1-14",
     "bloque": "Inmunología",
     "tema": "Vacuna de la gripe y tipos de inmunidad",
@@ -44036,7 +44791,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1803,
+    "id": 1849,
     "clave": "pau2026-ord-s1-24",
     "bloque": "Inmunología",
     "tema": "Clases de anticuerpos y su secreción",
@@ -44074,7 +44829,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej4-op2.webp"
   },
   {
-    "id": 1804,
+    "id": 1850,
     "clave": "pau2026-ord-s1-15",
     "bloque": "Biomoléculas",
     "tema": "Coenzimas, vitaminas y enfermedades carenciales",
@@ -44106,7 +44861,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej5-op1.webp"
   },
   {
-    "id": 1805,
+    "id": 1851,
     "clave": "pau2026-ord-s1-25",
     "bloque": "Biomoléculas",
     "tema": "Aspartamo: aminoácidos y enlace peptídico",
@@ -44140,7 +44895,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej5-op2.webp"
   },
   {
-    "id": 1806,
+    "id": 1852,
     "clave": "pau2026-ord-s2-1",
     "bloque": "Biomoléculas",
     "tema": "Fiebre y actividad de una enzima digestiva",
@@ -44172,7 +44927,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s2-ej1.webp"
   },
   {
-    "id": 1807,
+    "id": 1853,
     "clave": "pau2026-ord-s2-2",
     "bloque": "Genética",
     "tema": "Código genético, cadena molde y mutaciones",
@@ -44203,7 +44958,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1808,
+    "id": 1854,
     "clave": "pau2026-ord-s2-13",
     "bloque": "Biomoléculas",
     "tema": "Ósmosis en glóbulos rojos y hemoglobina",
@@ -44242,7 +44997,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s2-ej3-op1.webp"
   },
   {
-    "id": 1809,
+    "id": 1855,
     "clave": "pau2026-ord-s2-23",
     "bloque": "Célula",
     "tema": "Tipos celulares y operón lac",
@@ -44290,7 +45045,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s2-ej3-op2.webp"
   },
   {
-    "id": 1810,
+    "id": 1856,
     "clave": "pau2026-ord-s2-14",
     "bloque": "Metabolismo",
     "tema": "β-oxidación y ácidos grasos",
@@ -44319,7 +45074,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1811,
+    "id": 1857,
     "clave": "pau2026-ord-s2-24",
     "bloque": "Metabolismo",
     "tema": "Glucólisis y fermentación en una bacteria",
@@ -44349,7 +45104,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1812,
+    "id": 1858,
     "clave": "pau2026-ord-s2-15",
     "bloque": "Biotecnología",
     "tema": "Vacunas recombinantes: enzimas, PCR y vectores",
@@ -44384,7 +45139,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1813,
+    "id": 1859,
     "clave": "pau2026-ord-s2-25",
     "bloque": "Biotecnología",
     "tema": "Ámbitos de la biotecnología y anticuerpos",
@@ -44421,7 +45176,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s2-ej5-op2.webp"
   },
   {
-    "id": 1814,
+    "id": 1860,
     "clave": "pau2026-ext-t-1",
     "bloque": "Microbiología",
     "tema": "Pan, masa madre, cerveza y bacterias transformadas",
@@ -44453,7 +45208,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1815,
+    "id": 1861,
     "clave": "pau2026-ext-t-2",
     "bloque": "Inmunología",
     "tema": "Inflamación y fagocitosis a partir de un análisis",
@@ -44485,7 +45240,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej2.webp"
   },
   {
-    "id": 1816,
+    "id": 1862,
     "clave": "pau2026-ext-t-13",
     "bloque": "Biomoléculas",
     "tema": "Sacarosa, lactosa, amilosa y amilopectina",
@@ -44514,7 +45269,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej3-op1.webp"
   },
   {
-    "id": 1817,
+    "id": 1863,
     "clave": "pau2026-ext-t-23",
     "bloque": "Biomoléculas",
     "tema": "El ATP: estructura, funciones y síntesis",
@@ -44548,7 +45303,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej3-op2.webp"
   },
   {
-    "id": 1818,
+    "id": 1864,
     "clave": "pau2026-ext-t-14",
     "bloque": "Genética",
     "tema": "Transcripción y su ARN polimerasa",
@@ -44588,7 +45343,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej4-op1.webp"
   },
   {
-    "id": 1819,
+    "id": 1865,
     "clave": "pau2026-ext-t-24",
     "bloque": "Genética",
     "tema": "Traducción y universalidad del código",
@@ -44625,7 +45380,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej4-op2.webp"
   },
   {
-    "id": 1820,
+    "id": 1866,
     "clave": "pau2026-ext-t-15",
     "bloque": "Célula",
     "tema": "Orgánulos al microscopio electrónico",
@@ -44661,7 +45416,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej5-op1.webp"
   },
   {
-    "id": 1821,
+    "id": 1867,
     "clave": "pau2026-ext-t-25",
     "bloque": "Célula",
     "tema": "Ciclo celular y no disyunción en anafase",
@@ -44694,7 +45449,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej5-op2.webp"
   },
   {
-    "id": 1822,
+    "id": 1868,
     "clave": "pau2026-ext-s1-1",
     "bloque": "Genética",
     "tema": "Desnaturalización del ADN y tipos de ARN",
@@ -44730,7 +45485,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s1-ej1.webp"
   },
   {
-    "id": 1823,
+    "id": 1869,
     "clave": "pau2026-ext-s1-2",
     "bloque": "Inmunología",
     "tema": "IgM e IgG: respuesta primaria y secundaria; PCR",
@@ -44762,7 +45517,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1824,
+    "id": 1870,
     "clave": "pau2026-ext-s1-13",
     "bloque": "Genética",
     "tema": "Mutaciones y variabilidad en las lagartijas de Doñana",
@@ -44800,7 +45555,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1825,
+    "id": 1871,
     "clave": "pau2026-ext-s1-23",
     "bloque": "Genética",
     "tema": "Gen, alelo, meiosis y expresión génica",
@@ -44836,7 +45591,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1826,
+    "id": 1872,
     "clave": "pau2026-ext-s1-14",
     "bloque": "Metabolismo",
     "tema": "Glucólisis, destino del piruvato y fosforilación oxidativa",
@@ -44869,7 +45624,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1827,
+    "id": 1873,
     "clave": "pau2026-ext-s1-24",
     "bloque": "Metabolismo",
     "tema": "Respiración celular y fermentaciones",
@@ -44899,7 +45654,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1828,
+    "id": 1874,
     "clave": "pau2026-ext-s1-15",
     "bloque": "Microbiología",
     "tema": "Estructura bacteriana y horquilla de replicación",
@@ -44941,7 +45696,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s1-ej5-op1.webp"
   },
   {
-    "id": 1829,
+    "id": 1875,
     "clave": "pau2026-ext-s1-25",
     "bloque": "Célula",
     "tema": "Membrana plasmática: componentes y fluidez",
@@ -44982,7 +45737,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s1-ej5-op2.webp"
   },
   {
-    "id": 1830,
+    "id": 1876,
     "clave": "pau2026-ext-s2-1",
     "bloque": "Biotecnología",
     "tema": "Pasos para obtener una vacuna recombinante",
@@ -45002,7 +45757,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej1.webp"
   },
   {
-    "id": 1831,
+    "id": 1877,
     "clave": "pau2026-ext-s2-2",
     "bloque": "Metabolismo",
     "tema": "Catabolismo de los ácidos grasos y transporte de glucosa",
@@ -45021,7 +45776,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej2.webp"
   },
   {
-    "id": 1832,
+    "id": 1878,
     "clave": "pau2026-ext-s2-13",
     "bloque": "Inmunología",
     "tema": "Bacterias, virus, COVID-19 y antibióticos",
@@ -45039,7 +45794,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1833,
+    "id": 1879,
     "clave": "pau2026-ext-s2-23",
     "bloque": "Inmunología",
     "tema": "Barreras externas, histamina y microbiota",
@@ -45057,7 +45812,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1834,
+    "id": 1880,
     "clave": "pau2026-ext-s2-14",
     "bloque": "Célula",
     "tema": "Membrana plasmática, colesterol y fosfolípidos",
@@ -45075,7 +45830,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej4-op1.webp"
   },
   {
-    "id": 1835,
+    "id": 1881,
     "clave": "pau2026-ext-s2-24",
     "bloque": "Biomoléculas",
     "tema": "Funciones de las proteínas y su síntesis",
@@ -45093,7 +45848,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej4-op2.webp"
   },
   {
-    "id": 1836,
+    "id": 1882,
     "clave": "pau2026-ext-s2-15",
     "bloque": "Genética",
     "tema": "Tipos de mutaciones y agentes mutagénicos",
@@ -45112,7 +45867,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej5-op1.webp"
   },
   {
-    "id": 1837,
+    "id": 1883,
     "clave": "pau2026-ext-s2-25",
     "bloque": "Genética",
     "tema": "Del gen del maíz a la proteína: código genético",
