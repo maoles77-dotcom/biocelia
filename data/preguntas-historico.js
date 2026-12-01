@@ -1,7 +1,7 @@
 /* ══════════════════════════════════════════════════════════════
    Generado por tools/generar_banco_historico.py el 2026-12-01.
    NO editar a mano: se regenera desde data/historico/pau-*.json.
-   1851 preguntas para Entrenamiento y 1456 para Simulacro,
+   1894 preguntas para Entrenamiento y 1493 para Simulacro,
    de exámenes PAU oficiales con sus criterios de corrección.
    ══════════════════════════════════════════════════════════════ */
 window.BIOCELIA_HISTORICO = {
@@ -46302,6 +46302,1089 @@ window.BIOCELIA_HISTORICO = {
    "f": "Pregunta de la EvAU de Aragón con sus criterios oficiales de corrección, recogida en el banco de la comisión (EvAU de Aragón, convocatoria ordinaria 2024 (pregunta 4 de las recogidas en el bloque C del banco), 2 puntos). Resaltadas, las palabras clave de los criterios oficiales de corrección: son las que puntúan."
   },
   {
+   "id": "pau2025-aragon-f-1",
+   "block": "Inmunología",
+   "topic": "Inmunidad de la lactancia materna y vacunas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>La lactancia materna proporciona al bebé inmunidad.</b><br>a) Explique en qué consiste esta inmunidad y de qué tipo es. <span class=\"redactado\">[1]</span><br>b) ¿Qué son las vacunas? Explique cómo nos inmunizan <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La leche materna (sobre todo el calostro) contiene anticuerpos de la madre (principalmente IgA), que protegen al bebé frente a los patógenos frente a los que la madre es inmune. Es una inmunidad natural pasiva: el bebé recibe los anticuerpos ya formados, sin producirlos, de modo que la protección es inmediata pero temporal y no genera memoria. También recibe IgG a través de la placenta antes de nacer.</span>",
+    "b) <span class=\"redactado\">Las vacunas son preparados que contienen antígenos de un patógeno (microorganismos muertos o atenuados, toxinas inactivadas, fragmentos o proteínas recombinantes, o ARNm que codifica un antígeno), que no causan la enfermedad. Al administrarlas, provocan una respuesta inmunitaria primaria, con producción de anticuerpos y, sobre todo, de linfocitos B y T de memoria. Si después entra el patógeno real, la respuesta secundaria es más rápida e intensa y lo elimina antes de que cause la enfermedad (inmunidad artificial activa).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 1",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 1, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-2",
+   "block": "Inmunología",
+   "topic": "Alergia: qué es, qué produce y naturaleza de antígenos y anticuerpos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En el origen de las alergias, la genética y los factores ambientales juegan un papel importante.</b><br>a) ¿A qué llamamos alergia? <span class=\"redactado\">[0,7]</span><br>b) La respuesta alérgica ¿qué produce? <span class=\"redactado\">[0,65]</span><br>c) ¿Cuál es la naturaleza de los antígenos y de los anticuerpos? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es una respuesta inmunitaria exagerada (hipersensibilidad) frente a una sustancia normalmente inofensiva del ambiente, el alérgeno (polen, ácaros, algunos alimentos o fármacos).</span>",
+    "b) <span class=\"redactado\">En el primer contacto se producen anticuerpos IgE, que se fijan a los mastocitos y basófilos (sensibilización). En contactos posteriores, el alérgeno se une a esas IgE y los mastocitos liberan histamina y otros mediadores, que provocan vasodilatación, inflamación, aumento de secreciones (estornudos, moco), picor, contracción de los bronquios (asma) y, en casos graves, shock anafiláctico.</span>",
+    "c) <span class=\"redactado\">Los antígenos son de naturaleza muy diversa: sobre todo proteínas y polisacáridos (también glucoproteínas, lípidos complejos o ácidos nucleicos). Los anticuerpos son siempre glucoproteínas (inmunoglobulinas).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 2",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 2, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-4",
+   "block": "Inmunología",
+   "topic": "Respuesta primaria y secundaria frente a dos antígenos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En el siguiente esquema se representa la cantidad de anticuerpo en la sangre tras la inyección de dos antígenos diferentes A y B:</b><br>a) Explique por qué hay mayor respuesta del antígeno A tras la segunda inyección ¿Por qué no se observa la misma respuesta en el caso del antígeno B? <span class=\"redactado\">[0,7]</span><br>b) ¿Qué células son las responsables de la producción de anticuerpos? <span class=\"redactado\">[0,65]</span><br>c) ¿Qué tratamiento médico se basa en la capacidad de respuesta que se observa en la gráfica? Explíquelo con un ejemplo <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Porque la primera inyección del antígeno A produjo una respuesta primaria, lenta y débil, que dejó linfocitos B y T de memoria. Al inyectar de nuevo A, estas células de memoria lo reconocen enseguida y se produce una respuesta secundaria: más rápida, más intensa (más anticuerpos, sobre todo IgG) y más duradera. El antígeno B se inyecta por primera vez, así que no hay células de memoria frente a él y la respuesta es primaria, como la primera frente a A: la memoria inmunológica es específica de cada antígeno.</span>",
+    "b) <span class=\"redactado\">Las células plasmáticas, que proceden de la diferenciación de los linfocitos B activados.</span>",
+    "c) <span class=\"redactado\">La vacunación: la vacuna actúa como la primera inyección del antígeno, generando memoria inmunológica sin causar la enfermedad; si después entra el patógeno, se produce una respuesta secundaria rápida que lo elimina. Por ejemplo, la vacuna del sarampión (también las dosis de recuerdo, como la del tétanos, refuerzan la memoria).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 4",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-f-4.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-f-4.thumb.webp",
+   "imageDesc": "Concentración de anticuerpos frente al tiempo (0-70 días): tras administrar el antígeno A en el día 0, un pico pequeño hacia el día 20; tras administrar A y B en el día 42, un pico alto para A (hacia 100) y uno pequeño para B.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 4, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-9",
+   "block": "Inmunología",
+   "topic": "Enfermedad autoinmune y alergia",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "¿Qué es una enfermedad autoinmune? ¿Es lo mismo que alergia? Razone la respuesta. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Una enfermedad autoinmune es aquella en la que el sistema inmunitario pierde la tolerancia frente a lo propio y ataca a moléculas, células o tejidos del propio organismo, que reconoce como extraños; por ejemplo, la diabetes tipo I (contra las células β del páncreas), el lupus o la esclerosis múltiple. No es lo mismo que una alergia: en la alergia la respuesta exagerada (hipersensibilidad) se dirige contra sustancias externas inofensivas (alérgenos), mientras que en la autoinmunidad se dirige contra componentes propios.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 9",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 9, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-10",
+   "block": "Inmunología",
+   "topic": "Trasplantes entre gemelos univitelinos y diferente velocidad de respuesta",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Preguntas:</b><br>a) ¿Por qué en un trasplante entre gemelos univitelinos no se produce rechazo? <span class=\"redactado\">[1]</span><br>b) Al inocular el mismo antígeno simultáneamente a dos gemelos univitelinos, A y B, se observa que A produce en 5 días una cantidad de anticuerpos que B tarda unos 20 días en producir. Proponga una explicación razonada lo más completa posible para este desigual comportamiento de los gemelos. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Porque los gemelos univitelinos proceden del mismo cigoto y son genéticamente idénticos, de modo que tienen las mismas moléculas del complejo mayor de histocompatibilidad (CMH) en sus células. El sistema inmunitario del receptor reconoce el órgano como propio y no lo ataca (es un isotrasplante).</span>",
+    "b) <span class=\"redactado\">Aunque son genéticamente idénticos, su historia inmunitaria es distinta: el gemelo A probablemente ya había estado en contacto antes con ese antígeno (por una infección o una vacuna) y tiene células de memoria, por lo que da una respuesta secundaria, rápida e intensa. El gemelo B se encuentra con el antígeno por primera vez y da una respuesta primaria, más lenta, porque debe activar y multiplicar los linfocitos específicos y diferenciarlos en células plasmáticas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 10",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 10, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-11",
+   "block": "Inmunología",
+   "topic": "Memoria inmune y fundamento de las vacunas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Defina lo que es la memoria inmune. Basándose en este concepto, explique qué fundamento tiene la utilización de las vacunas. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La memoria inmune es la capacidad del sistema inmunitario de recordar un antígeno con el que ya ha estado en contacto, gracias a los linfocitos B y T de memoria que quedan tras la respuesta primaria, de modo que un segundo contacto provoca una respuesta secundaria más rápida, intensa y duradera. Las vacunas se basan en ella: contienen antígenos del patógeno inofensivos (atenuados, inactivados, fragmentos o ARNm) que provocan una respuesta primaria y generan células de memoria sin causar la enfermedad; si después entra el patógeno, la respuesta secundaria lo elimina antes de que enfermemos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 11",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 11, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-13",
+   "block": "Inmunología",
+   "topic": "Cuatro tipos de inmunidad según su adquisición",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Explicar los cuatro tipos de inmunidad que existen citando un ejemplo:<br>a) Inmunidad natural activa. <span class=\"redactado\">[0,5]</span><br>b) Inmunidad natural pasiva. <span class=\"redactado\">[0,5]</span><br>c) Inmunidad artificial o adquirida activa. <span class=\"redactado\">[0,5]</span><br>d) Inmunidad artificial o adquirida pasiva. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Natural activa: el organismo produce sus propios anticuerpos y células de memoria tras pasar una infección; por ejemplo, tras pasar el sarampión. Es duradera.</span>",
+    "b) <span class=\"redactado\">Natural pasiva: se reciben anticuerpos ya formados de la madre, a través de la placenta (IgG) o de la leche materna (IgA). Es inmediata y temporal.</span>",
+    "c) <span class=\"redactado\">Artificial activa: se adquiere con una vacuna, que estimula la producción propia de anticuerpos y de células de memoria; por ejemplo, la vacuna de la poliomielitis. Es duradera.</span>",
+    "d) <span class=\"redactado\">Artificial pasiva: se administran anticuerpos ya formados mediante un suero; por ejemplo, el suero antitetánico o el antiofídico. Es inmediata pero temporal, y no deja memoria.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 13",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 13, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-14",
+   "block": "Inmunología",
+   "topic": "Vacunas: definición, utilidad y tipos de antígenos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Definir una vacuna y explicar el por qué de su utilización. Tipos de antígenos utilizados en la preparación de la vacuna. (2 puntos)",
+   "c": [
+    "<span class=\"redactado\">Una vacuna es un preparado biológico que contiene antígenos de un patógeno, incapaces de causar la enfermedad, que se administra para provocar una respuesta inmunitaria y generar memoria (inmunidad artificial activa). Se utiliza para prevenir enfermedades infecciosas: si después entra el patógeno, la respuesta secundaria es tan rápida que impide la enfermedad; además, al vacunar a gran parte de la población se reduce la transmisión (inmunidad de grupo) y se pueden erradicar enfermedades, como la viruela. Tipos de antígenos: microorganismos atenuados (vivos pero sin capacidad patógena, como en la triple vírica); microorganismos inactivados o muertos (gripe, polio inyectable); toxinas inactivadas o toxoides (tétanos, difteria); fragmentos o proteínas del patógeno, como las vacunas recombinantes (hepatitis B); y vacunas de ARNm, que hacen que nuestras células fabriquen el antígeno (COVID-19).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 14",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 14, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-15",
+   "block": "Inmunología",
+   "topic": "Producción de anticuerpos en ratones: antígeno, células plasmáticas y respuesta secundaria",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Los anticuerpos pueden ser generados en el laboratorio inyectando a un animal un antígeno. Repetidas inyecciones del mismo antígeno, con intervalo de varias semanas, estimulan a células específicas para que estas segreguen grandes cantidades de anticuerpos. Responda:</b><br>a) ¿Cómo definiría \"antígeno\"? <span class=\"redactado\">[0,7]</span><br>b) ¿Qué ocurre en el ratón cuando se le inyecta el antígeno? ¿Qué tipo celular es el que segrega los anticuerpos? ¿Puede explicar la gráfica de la respuesta a una segunda inyección del antígeno A? <span class=\"redactado\">[0,65]</span><br>c) ¿Qué naturaleza química tienen los anticuerpos? ¿Qué función tienen los anticuerpos en el torrente sanguíneo del ratón? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una molécula, generalmente una proteína o un polisacárido extraño, que el sistema inmunitario reconoce como ajena y que provoca la producción de anticuerpos específicos contra ella.</span>",
+    "b) <span class=\"redactado\">El antígeno es captado por macrófagos, que lo presentan a los linfocitos T cooperadores; los linfocitos B que lo reconocen se activan, se multiplican y se diferencian en células plasmáticas, que segregan anticuerpos, y en células de memoria. Las células que segregan los anticuerpos son las células plasmáticas. En la gráfica, tras la primera administración la concentración de anticuerpos sube poco y lentamente (respuesta primaria); tras la segunda, sube mucho más, más deprisa y se mantiene alta (respuesta secundaria), gracias a las células de memoria.</span>",
+    "c) <span class=\"redactado\">Son glucoproteínas (inmunoglobulinas). Su función es unirse específicamente al antígeno y neutralizarlo (bloquear toxinas o virus), aglutinarlo o precipitarlo, y marcarlo para que sea fagocitado (opsonización) o destruido por el complemento.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 15",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-f-15.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-f-15.thumb.webp",
+   "imageDesc": "Un ratón al que se inyecta el antígeno A y al que se toma sangre; gráfica de anticuerpos anti-A frente al tiempo: tras la primera administración sube poco; tras la segunda, sube mucho.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 15, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-16",
+   "block": "Inmunología",
+   "topic": "La viruela y la vacuna de Jenner",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En el siglo XVIII en Europa, un gran porcentaje de personas morían de viruela, y el 95% de los que sobrevivían a la infancia, la habían padecido. Nadie desconocía el hecho de que la persona que había sufrido un ataque, quedaba protegida de un segundo. Desde hacia mucho tiempo en oriente se infectaba intencionadamente a niños con material conservado de ataques leves, para evitarles contraer viruela. Jenner, médico rural inglés, observó que la viruela no atacaba a personas que trabajaban con vacas, y habían padecido una forma leve de la enfermedad. Jenner desarrollo la \"vacunación\" y desde entonces el virus que provoca la viruela comenzó a perder terreno, hasta que, en 1977, la Organización Mundial de la Salud declaró la enfermedad erradicada.</b><br>a) ¿Cómo explica el hecho de que la persona que había sufrido un ataque, quedaba protegida de un segundo? <span class=\"redactado\">[0,4]</span><br>b) ¿Qué contendría presumiblemente la vacuna utilizada por Jenner? <span class=\"redactado\">[0,4]</span><br>c) ¿Qué papel cumplirán los linfocitos B tras la vacunación? <span class=\"redactado\">[0,4]</span><br>d) Ponga 3 ejemplos de antígenos. <span class=\"redactado\">[0,4]</span><br>e) Esquematice la estructura de un anticuerpo. <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Tras la primera infección quedan linfocitos B y T de memoria específicos frente al virus de la viruela. En un segundo contacto, estas células lo reconocen y desencadenan una respuesta secundaria tan rápida e intensa que eliminan el virus antes de que cause la enfermedad (inmunidad natural activa).</span>",
+    "b) <span class=\"redactado\">Material de las lesiones de la viruela de las vacas (virus vacuno o cowpox), un virus parecido al de la viruela humana pero que solo causa una forma leve. Sus antígenos son tan semejantes que la memoria que genera protege también frente a la viruela humana.</span>",
+    "c) <span class=\"redactado\">Los linfocitos B que reconocen los antígenos de la vacuna se activan y se multiplican; unos se diferencian en células plasmáticas, que producen anticuerpos contra el virus, y otros en linfocitos B de memoria, que permanecen mucho tiempo y responden rápidamente ante un nuevo contacto.</span>",
+    "d) <span class=\"redactado\">Por ejemplo, proteínas de la cápsida de un virus, polisacáridos de la cápsula bacteriana o toxinas bacterianas (como la tetánica); también el polen o los antígenos de los grupos sanguíneos.</span>",
+    "e) <span class=\"redactado\">Esquema: molécula en forma de Y con dos cadenas pesadas (largas) y dos ligeras (cortas), unidas por puentes disulfuro; en los extremos de los brazos, las regiones variables, que forman los dos sitios de unión al antígeno (parátopos); el resto, regiones constantes; en la zona de la bisagra, unión flexible entre los brazos y el tallo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 16",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 16, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-17",
+   "block": "Inmunología",
+   "topic": "Exposición al sarampión: unos enferman y otros no",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Un determinado día ocho individuos son expuestos al virus deI sarampión. Pasados diez días, solo cinco de ellos presentan síntomas de la enfermedad. Proponga, en términos científicos, una explicación para los siguientes hechos:</b><br>a) que unos sujetos enfermen y otros no; <span class=\"redactado\">[1]</span><br>b) que transcurran diez días hasta la aparición de los síntomas. Explique qué pasaría si todos vuelven a ser expuestos de nuevo al virus. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Los que no enferman ya eran inmunes: habían pasado el sarampión antes (inmunidad natural activa) o estaban vacunados (inmunidad artificial activa), de modo que tenían células de memoria que dieron una respuesta secundaria rápida y eliminaron el virus. Los que enferman no tenían memoria frente a él.</span>",
+    "b) <span class=\"redactado\">Es el periodo de incubación: el tiempo que tarda el virus en multiplicarse en el organismo hasta alcanzar una cantidad suficiente para causar síntomas, mientras la respuesta inmunitaria primaria, lenta, aún no lo ha controlado.</span>",
+    "<span class=\"redactado\">Si vuelven a exponerse, ninguno enfermaría: los cinco que pasaron la enfermedad han quedado inmunizados (tienen ahora células de memoria) y los otros tres ya lo estaban; en todos se produciría una respuesta secundaria rápida.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 17",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 17, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-20",
+   "block": "Inmunología",
+   "topic": "Linfocitos B y T: respuesta humoral y celular",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>El significado original de \"antígeno\" es generador de anticuerpos. Los antígenos son moléculas que cuando penetran en el organismo son reconocidos por algunos tipos celulares:</b><br>a) Nombre los dos tipos principales de células sanguíneas que reconocen antígenos. <span class=\"redactado\">[0,5]</span><br>b) Mencione cuál de estos dos tipos celulares está implicado en la respuesta humoral. <span class=\"redactado\">[0,5]</span><br>c) Mencione cuál de estos tipos está implicado en la respuesta inmune celular. <span class=\"redactado\">[0,5]</span><br>d) Mencione cuál de estos dos tipos celulares, una vez reconocido el antígeno, induce la secreción de anticuerpos contra ese antígeno. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Los linfocitos B y los linfocitos T.</span>",
+    "b) <span class=\"redactado\">Los linfocitos B (inmunidad humoral).</span>",
+    "c) <span class=\"redactado\">Los linfocitos T (inmunidad celular), sobre todo los citotóxicos.</span>",
+    "d) <span class=\"redactado\">Los linfocitos B: una vez activados (con ayuda de los linfocitos T cooperadores) se diferencian en células plasmáticas, que secretan los anticuerpos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 20",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 20, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-23",
+   "block": "Inmunología",
+   "topic": "Estar inmunizado contra la poliomielitis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "<b>Responde a las siguientes cuestiones:</b><br>a) ¿Qué significa que un individuo está inmunizado contra la poliomielitis? <span class=\"redactado\">[0,5]</span><br>b) ¿Cómo ha podido adquirir dicha inmunidad? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Que su organismo tiene anticuerpos y, sobre todo, linfocitos B y T de memoria específicos frente al virus de la polio, de modo que si entra en contacto con él lo eliminará mediante una respuesta secundaria rápida, antes de que cause la enfermedad.</span>",
+    "b) <span class=\"redactado\">De forma activa natural, si pasó la enfermedad (o una infección sin síntomas); o de forma activa artificial, mediante la vacunación (lo habitual). De forma pasiva (anticuerpos de la madre o un suero) solo tendría protección temporal.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 23",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 23, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-26",
+   "block": "Inmunología",
+   "topic": "El rechazo de un trasplante",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": true,
+   "q": "Los trasplantes son procedimientos quirúrgicos útiles en casos de insuficiencias irreversibles de órganos y sistemas. a) Indique cuál es el mayor problema que se puede presentar con posterioridad a la ejecución de un trasplante, qué moléculas son las desencadenantes del mismo y cuáles son las células que primero actúan. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El mayor problema es el rechazo del órgano trasplantado: el sistema inmunitario del receptor lo reconoce como extraño y lo ataca. Lo desencadenan las moléculas del complejo mayor de histocompatibilidad (CMH, en humanos HLA) de las células del donante, distintas de las del receptor. Las células que primero actúan son los linfocitos T (cooperadores y citotóxicos), que reconocen esas moléculas y destruyen las células del injerto, junto con los macrófagos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 26",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 26, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-28",
+   "block": "Inmunología",
+   "topic": "Consecuencias de la infección por el VIH y de la memoria inmunológica",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explica brevemente las consecuencias de las siguientes frases:</b><br>a) El virus del sida infecta los linfocitos T, provocando su destrucción; <span class=\"redactado\">[1]</span><br>b) La memoria inmunológica es un aspecto importante de la inmunidad. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El VIH infecta y destruye los linfocitos T cooperadores (CD4), que coordinan la respuesta inmunitaria activando a los linfocitos B y a los T citotóxicos. Al disminuir su número, se debilitan tanto la respuesta humoral como la celular: es una inmunodeficiencia adquirida (sida), en la que aparecen infecciones oportunistas y ciertos tumores que una persona sana controlaría.</span>",
+    "b) <span class=\"redactado\">Gracias a la memoria inmunológica (linfocitos B y T de memoria), un segundo contacto con el mismo antígeno produce una respuesta secundaria rápida, intensa y duradera, que impide que la enfermedad vuelva a aparecer. Es la base de la inmunidad tras pasar una enfermedad y de la vacunación.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 28",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 28, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-29",
+   "block": "Inmunología",
+   "topic": "Defensas tras una enfermedad: inmunidad natural activa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Tras sufrir una determinada enfermedad el organismo logra unas defensas frente a la misma. ¿En qué consiste y cómo se consigue esta defensa? ¿Es efectiva y permanente esta defensa en todos los casos? Razone las respuestas. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Consiste en la inmunidad adquirida natural activa: durante la enfermedad el organismo desarrolla una respuesta inmunitaria específica frente al patógeno (anticuerpos y linfocitos T) y, al superarla, quedan linfocitos B y T de memoria. Si el patógeno vuelve a entrar, se produce una respuesta secundaria rápida que lo elimina. No siempre es efectiva ni permanente: en algunas enfermedades la memoria dura toda la vida (sarampión), pero en otras se pierde con el tiempo; y algunos patógenos cambian sus antígenos por mutación (virus de la gripe, que cada año presenta variantes nuevas), de modo que la memoria previa no los reconoce y podemos volver a enfermar. Además, en personas inmunodeprimidas la respuesta es menos eficaz.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 29",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 29, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-30",
+   "block": "Inmunología",
+   "topic": "Importancia de los linfocitos B de memoria",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "¿Qué importancia tienen los linfocitos B de memoria? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Los linfocitos B de memoria se forman en la respuesta primaria y permanecen en el organismo durante mucho tiempo. Ante un nuevo contacto con el mismo antígeno lo reconocen enseguida, se multiplican y se diferencian rápidamente en células plasmáticas, produciendo una respuesta secundaria más rápida, intensa y duradera (con anticuerpos de mayor afinidad, sobre todo IgG), que elimina el patógeno antes de que cause la enfermedad. En ellos se basan la inmunidad tras una infección y la eficacia de las vacunas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 30",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 30, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-31",
+   "block": "Inmunología",
+   "topic": "Linfocitos T: origen, maduración y tipo de inmunidad",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "<b>Los linfocitos T son células indispensables para un buen funcionamiento del sistema inmune:</b><br>a) Indique dónde se produce su célula precursora y en qué lugar del organismo se diferencian para poder cumplir su misión. <span class=\"redactado\">[0,5]</span><br>b) Cite el tipo de inmunidad en el que actúan. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Su célula precursora (célula madre hematopoyética) se produce en la médula ósea roja; los linfocitos T inmaduros migran al timo, donde maduran y se diferencian (aprenden a distinguir lo propio de lo ajeno).</span>",
+    "b) <span class=\"redactado\">Actúan en la inmunidad específica celular (los citotóxicos destruyen células infectadas o tumorales), y los T cooperadores regulan también la humoral, activando a los linfocitos B.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 31",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 31, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-32",
+   "block": "Inmunología",
+   "topic": "Papel de los linfocitos T y los macrófagos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Explique el papel que desempeñan los linfocitos T y los macrófagos en la respuesta inmunitaria. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Los macrófagos fagocitan los microorganismos y partículas extrañas (inmunidad innata) y actúan como células presentadoras de antígenos: degradan el antígeno y exponen sus fragmentos en su membrana, unidos a moléculas del CMH, para que los reconozcan los linfocitos T; además, liberan citocinas que estimulan la respuesta. Los linfocitos T cooperadores (CD4) reconocen el antígeno presentado y liberan citocinas que activan a los linfocitos B (respuesta humoral), a los T citotóxicos y a los macrófagos. Los linfocitos T citotóxicos (CD8) reconocen y destruyen las células infectadas por virus, las tumorales y las de injertos (respuesta celular). Algunos linfocitos T quedan como células de memoria.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 32",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 32, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-36",
+   "block": "Inmunología",
+   "topic": "Gráfica de anticuerpos frente a dos antígenos: IgM, IgG y vacunación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La gráfica representa la producción de anticuerpos a lo largo de casi dos meses después de haber inyectado dos antígenos a un animal. El antígeno 1 se inyecta en los días 1 y 28. El antígeno 2 sólo en el día 28. Responda razonadamente las siguientes cuestiones:</b><br>a) Interprete las curvas A y B. ¿Qué tipos de inmunoglobulinas estarán presentes, de manera mayoritaria, a los 7 y 42 días tras la inyección del antígeno 1 (curva A)?. <span class=\"redactado\">[1]</span><br>b) Dibuje cómo habría sido la curva B si el animal hubiese estado vacunado frente a un virus portador del antígeno 2 y explique a qué se debería ese resultado. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La curva A, frente al antígeno 1: tras la primera inyección (día 1) hay una respuesta primaria, lenta y baja, con un máximo hacia el día 10; tras la segunda (día 28) hay una respuesta secundaria, mucho más rápida, intensa (unas cien veces más anticuerpos) y duradera, gracias a la memoria. La curva B, frente al antígeno 2, que se inyecta por primera vez el día 28, es una respuesta primaria. A los 7 días predominan las IgM (respuesta primaria); a los 42 días, las IgG (respuesta secundaria).</span>",
+    "b) <span class=\"redactado\">Si el animal hubiera estado vacunado frente a un virus con el antígeno 2, la curva B sería como la segunda parte de la A: subiría rápidamente tras el día 28 hasta valores muy altos, porque la vacuna habría generado células de memoria y la inyección del día 28 provocaría una respuesta secundaria.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 36",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-f-36.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-f-36.thumb.webp",
+   "imageDesc": "Concentración de anticuerpos (escala logarítmica) frente al tiempo (0-56 días): curva A, pico pequeño hacia el día 10 tras inyectar el antígeno 1 y pico muy alto hacia el día 40 tras la segunda inyección; curva B, pico pequeño hacia el día 38 tras inyectar el antígeno 2 el día 28.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 36, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-37",
+   "block": "Inmunología",
+   "topic": "Aumento de ARN en linfocitos B expuestos a un extracto bacteriano",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": true,
+   "q": "Suponga que al introducir un extracto de la pared de una bacteria en un cultivo de linfocitos B de ratón se observa un aumento significativo de la cantidad de ARN celular. Exponga una explicación razonada a este hecho. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La pared bacteriana contiene antígenos. Los linfocitos B con receptores específicos para ellos los reconocen y se activan: se multiplican y se diferencian en células plasmáticas, que sintetizan grandes cantidades de anticuerpos (proteínas). Para ello transcriben intensamente los genes de las inmunoglobulinas y fabrican muchos ribosomas, de modo que aumenta mucho la cantidad de ARN (ARNm, ARNr y ARNt) en las células.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 37",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 37, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-38",
+   "block": "Inmunología",
+   "topic": "Anticuerpos: naturaleza, composición, célula productora y clases",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Las principales moléculas que actúan en la inmunidad son los anticuerpos.</b><br>a) Indique qué tipo de moléculas son los anticuerpos y explique su composición. <span class=\"redactado\">[1]</span><br>b) Cite la célula que los produce, de dónde proviene ésta y las clases de anticuerpos. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son glucoproteínas (inmunoglobulinas). Cada unidad está formada por cuatro cadenas polipeptídicas, dos pesadas y dos ligeras, unidas por puentes disulfuro, en forma de Y, con una parte glucídica unida a las cadenas pesadas. Tienen regiones constantes y regiones variables; los extremos variables de las cadenas pesada y ligera forman los dos sitios de unión al antígeno.</span>",
+    "b) <span class=\"redactado\">Los producen las células plasmáticas, que proceden de la diferenciación de los linfocitos B activados; los linfocitos B se forman en la médula ósea. Clases: IgG (la más abundante en la sangre, respuesta secundaria, atraviesa la placenta), IgM (pentámero, respuesta primaria), IgA (dímero, en secreciones como la leche y la saliva), IgE (alergias y parásitos) e IgD (en la membrana de los linfocitos B).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 38",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 38, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-40",
+   "block": "Inmunología",
+   "topic": "Memoria inmune, antígeno, inmunodeficiencia, hipersensibilidad y autoinmunidad",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Responda brevemente: ¿Qué es memoria inmune? Ponga un ejemplo. ¿Qué es un antígeno? (ejemplo). ¿Qué es la inmunodeficiencia? ¿La hipersensibilidad? ¿Y la autoinmunidad? <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Memoria inmune: capacidad de recordar un antígeno ya conocido y responder ante él de forma más rápida e intensa (respuesta secundaria), gracias a los linfocitos de memoria; por ejemplo, no volver a pasar el sarampión. Antígeno: molécula que el sistema inmunitario reconoce como extraña y que provoca una respuesta específica; por ejemplo, una proteína de la cápsida de un virus o la toxina tetánica. Inmunodeficiencia: disminución o falta de eficacia del sistema inmunitario, congénita (inmunodeficiencia combinada grave) o adquirida (sida). Hipersensibilidad: respuesta inmunitaria exagerada frente a antígenos normalmente inofensivos, como en las alergias. Autoinmunidad: respuesta del sistema inmunitario contra componentes propios (diabetes tipo I, lupus, esclerosis múltiple).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 40",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 40, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-41",
+   "block": "Inmunología",
+   "topic": "Células de la respuesta humoral y celular; respuestas primaria y secundaria",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Como respuesta humoral y como respuesta celular ¿Qué células del sistema inmunitario intervienen en cada una de ellas? ¿En qué consisten las respuestas primaria y secundaria? <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">En la respuesta humoral intervienen los macrófagos (presentan el antígeno), los linfocitos T cooperadores (activan a los B) y los linfocitos B, que se diferencian en células plasmáticas (producen anticuerpos) y en células de memoria. En la respuesta celular intervienen los macrófagos, los linfocitos T cooperadores y los linfocitos T citotóxicos, que destruyen las células infectadas o anómalas (y T de memoria). La respuesta primaria se produce en el primer contacto con un antígeno: es lenta (tarda días), poco intensa, con predominio de IgM, y deja células de memoria. La respuesta secundaria se produce en contactos posteriores: gracias a la memoria, es más rápida, intensa y duradera, con predominio de IgG.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 41",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 41, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-42",
+   "block": "Inmunología",
+   "topic": "Inmunidad artificial: tipos y en qué consisten",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>El sistema inmunitario de un individuo es capaz de generar inmunidad contra antígenos determinados.</b><br>a) Defina inmunidad artificial e indique sus tipos. <span class=\"redactado\">[1]</span><br>b) Explique en qué consiste cada uno de los tipos indicados en la respuesta anterior. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es la inmunidad que se adquiere por la intervención médica, no por un contacto natural con el antígeno. Tipos: activa (vacunación) y pasiva (sueroterapia).</span>",
+    "b) <span class=\"redactado\">Artificial activa: se administra una vacuna con antígenos inofensivos del patógeno; el organismo responde produciendo sus propios anticuerpos y células de memoria, de modo que la protección tarda unos días en establecerse pero es duradera; es preventiva. Artificial pasiva: se administra un suero con anticuerpos ya formados (obtenidos de otro animal o persona inmunizados, o anticuerpos monoclonales); la protección es inmediata pero dura poco, porque los anticuerpos se degradan y no se generan células de memoria; es curativa o de urgencia (por ejemplo, el suero antitetánico o el antiofídico).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 42",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 42, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-43",
+   "block": "Inmunología",
+   "topic": "Estructura del anticuerpo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El dibujo adjunto representa el esquema básico de una molécula relacionada con la inmunidad:</b><br>a) indique de qué molécula se trata y la célula responsable de su producción. <span class=\"redactado\">[1]</span><br>b) explique brevemente la estructura y función de las partes señaladas. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un anticuerpo (inmunoglobulina, aquí con forma de IgG). Lo producen las células plasmáticas, derivadas de los linfocitos B.</span>",
+    "b) <span class=\"redactado\">Cadenas pesadas: las dos cadenas largas, que forman el tallo y parte de los brazos; su región constante determina la clase de anticuerpo y permite unirse a células (macrófagos) y activar el complemento. Cadenas ligeras: las dos cadenas cortas de los brazos. Región variable: los extremos de los brazos, de secuencia distinta en cada anticuerpo, que forman el punto de unión al antígeno (parátopo) y le dan su especificidad. Región constante: el resto de las cadenas, de secuencia igual en los anticuerpos de una misma clase; realiza funciones efectoras. Puentes disulfuro: enlaces covalentes entre cisteínas que mantienen unidas las cadenas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 43",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-f-43.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-f-43.thumb.webp",
+   "imageDesc": "Anticuerpo en forma de Y: dos cadenas pesadas (azul) y dos ligeras (verde) unidas por puentes disulfuro; región variable con los puntos de unión al antígeno (rojo) en los extremos de los brazos y región constante en el resto.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 43, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-46",
+   "block": "Inmunología",
+   "topic": "Relacionar términos de la respuesta inmune; inmunodeficiencias",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "En relación a la respuesta inmune:<br>a) Relacione los procesos de la columna de la izquierda con los términos de la columna derecha, asociando los números con las letras: 1. Inmunidad celular · 2. Inmunidad artificial pasiva · 3. Vacunación · 4. Inmunidad humoral · 5. Fagocitosis — A. Sueros · B. Linfocitos B · C. Células de memoria · D. Macrófagos · E. Linfocitos T <span class=\"redactado\">[1]</span><br>b) Explique brevemente qué son las inmunodeficiencias e indique de qué clases pueden ser según su origen. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">1-E (inmunidad celular: linfocitos T); 2-A (inmunidad artificial pasiva: sueros); 3-C (vacunación: células de memoria); 4-B (inmunidad humoral: linfocitos B); 5-D (fagocitosis: macrófagos).</span>",
+    "b) <span class=\"redactado\">Son alteraciones que disminuyen o anulan la eficacia del sistema inmunitario, por lo que el organismo es más propenso a infecciones y tumores. Según su origen pueden ser congénitas o primarias, de origen genético (como la inmunodeficiencia combinada grave, de los «niños burbuja»), o adquiridas o secundarias, causadas por factores externos (como el sida, producido por el VIH, o las causadas por tratamientos inmunosupresores, quimioterapia o desnutrición).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 46 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 46 (recogida de la PAU de Madrid), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-47",
+   "block": "Inmunología",
+   "topic": "Tipos de inmunidad, inmunodeficiencia y enfermedad autoinmune",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Respecto a la respuesta inmune: Nombre los cuatro tipos de inmunidad por la forma de adquirirla y ponga un ejemplo de cada uno de ellos. Defina inmunodeficiencia y enfermedad autoinmune. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Natural activa: tras pasar una enfermedad, como la varicela. Natural pasiva: anticuerpos de la madre al feto (placenta) o al bebé (leche). Artificial activa: vacunación, como la vacuna de la hepatitis B. Artificial pasiva: administración de sueros con anticuerpos, como el suero antitetánico. Inmunodeficiencia: disminución de la eficacia del sistema inmunitario, congénita (inmunodeficiencia combinada grave) o adquirida (sida). Enfermedad autoinmune: aquella en la que el sistema inmunitario ataca a componentes propios del organismo, como la diabetes tipo I, el lupus o la esclerosis múltiple.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 47 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 47 (recogida de la PAU de Madrid), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-48",
+   "block": "Inmunología",
+   "topic": "Antígenos: definición, naturaleza y zonas de unión",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "En relación con los antígenos: Defínalos e indique su naturaleza química. Cite el nombre de las zonas de unión del antígeno y el anticuerpo respectivamente. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Un antígeno es una molécula que el sistema inmunitario reconoce como extraña y que desencadena una respuesta inmunitaria específica, uniéndose a anticuerpos o a receptores de los linfocitos. Su naturaleza química es muy diversa: sobre todo proteínas y polisacáridos, y también glucoproteínas, lipopolisacáridos o ácidos nucleicos. La zona del antígeno que se une al anticuerpo es el determinante antigénico o epítopo; la zona del anticuerpo que se une al antígeno es el parátopo (sitio de unión, en las regiones variables).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 48 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 48 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-49",
+   "block": "Inmunología",
+   "topic": "Inmunodeficiencia, autoinmunidad y alergia",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Respecto a las alteraciones del sistema inmune: Defina inmunodeficiencia e indique sus dos tipos fundamentales. Explique qué es la autoinmunidad y ponga un ejemplo de enfermedad autoinmune. Defina alergia y alérgeno. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Inmunodeficiencia: disminución o pérdida de la capacidad del sistema inmunitario para defender al organismo. Tipos: congénitas o primarias, de origen genético (inmunodeficiencia combinada grave), y adquiridas o secundarias (sida, causado por el VIH). Autoinmunidad: respuesta del sistema inmunitario contra moléculas o células propias, por pérdida de la tolerancia; por ejemplo, la diabetes tipo I, el lupus o la esclerosis múltiple. Alergia: respuesta inmunitaria exagerada (hipersensibilidad) frente a sustancias normalmente inofensivas, con participación de la IgE y los mastocitos, que liberan histamina. Alérgeno: el antígeno que provoca la alergia, como el polen, los ácaros o ciertos alimentos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 49 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 49 (recogida de la PAU de Madrid), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-50",
+   "block": "Inmunología",
+   "topic": "Células de la respuesta inmune; sueros y vacunas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Respecto a la respuesta inmune: cite cinco tipos celulares que participen en la respuesta inmune. Indique tres diferencias existentes entre sueros y vacunas. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Cinco tipos celulares: macrófagos, neutrófilos, linfocitos B (y células plasmáticas), linfocitos T (cooperadores y citotóxicos), mastocitos o basófilos (también células NK). Diferencias entre sueros y vacunas: el suero contiene anticuerpos ya formados y la vacuna, antígenos; el suero da inmunidad pasiva y la vacuna, activa; el suero actúa de inmediato pero su efecto dura poco y no deja memoria, mientras que la vacuna tarda unos días pero da protección duradera, con memoria; el suero se usa para curar o en urgencias y la vacuna, para prevenir.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 50 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 50 (recogida de la PAU de Madrid), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-74",
+   "block": "Inmunología",
+   "topic": "Rechazo de los trasplantes y cómo disminuirlo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "España encadena 26 años como líder mundial en donaciones de órganos para trasplantes, con una tasa de 46,9 donantes por millón de habitantes. Sin embargo, la asignatura pendiente es evitar el rechazo. Explica a qué es debido ese rechazo, cómo se puede disminuir ese rechazo y qué tipo de medicamentos se utilizan con ese fin. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">El rechazo se debe a que las células del órgano trasplantado tienen en su membrana moléculas del complejo mayor de histocompatibilidad (CMH o HLA) distintas de las del receptor; el sistema inmunitario del receptor las reconoce como extrañas y los linfocitos T (y los anticuerpos) atacan y destruyen el injerto. Se puede disminuir buscando donantes lo más compatibles posible (con un HLA parecido, por ejemplo familiares) mediante pruebas de histocompatibilidad, y administrando al receptor medicamentos inmunosupresores (como la ciclosporina o los corticoides), que reducen la actividad del sistema inmunitario, sobre todo de los linfocitos T.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 74 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 74 (recogida de la PAU de La Rioja), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-75",
+   "block": "Inmunología",
+   "topic": "Fármacos inmunosupresores en los trasplantes",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": true,
+   "q": "El gran avance experimentado en los últimos años por la técnica de trasplantes se ha debido en gran parte al desarrollo de fármacos inmunosupresores, ¿por qué a los individuos receptores de órganos se les suministran fármacos que suprimen la respuesta inmune?, ¿qué desventajas tiene este tipo de tratamiento? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Se suministran para evitar el rechazo: el sistema inmunitario del receptor reconoce como extrañas las moléculas del CMH (HLA) del órgano del donante y lo atacaría; los inmunosupresores reducen la actividad de los linfocitos T y de la respuesta inmunitaria. Desventajas: al debilitar todo el sistema inmunitario, el paciente es más vulnerable a infecciones (incluidas las oportunistas) y tiene más riesgo de algunos tipos de cáncer; además, el tratamiento suele ser de por vida y tiene otros efectos secundarios (por ejemplo, sobre los riñones).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 75 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 75 (recogida de la PAU de La Rioja), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-76",
+   "block": "Inmunología",
+   "topic": "Antígeno y anticuerpo; células productoras; autoinmunidad",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Defina los conceptos de antígeno y anticuerpo. ¿Cuáles son las células encargadas de producir los anticuerpos? ¿Pueden los anticuerpos actuar sobre el mismo organismo que los produce? Razone las respuestas. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Antígeno: cualquier molécula (generalmente proteína o polisacárido, de un microorganismo, de una célula ajena o una toxina) que el sistema inmunitario reconoce como extraña y que desencadena una respuesta inmunitaria específica, uniéndose a anticuerpos o a receptores de los linfocitos. Anticuerpo (inmunoglobulina): glucoproteína en forma de Y, formada por dos cadenas pesadas y dos ligeras unidas por puentes disulfuro, producida por las células plasmáticas (derivadas de los linfocitos B), que se une específicamente al antígeno que provocó su formación. Los anticuerpos los producen las células plasmáticas, que proceden de los linfocitos B. Normalmente no actúan sobre el propio organismo, porque durante su maduración se eliminan o inactivan los linfocitos que reconocen moléculas propias (tolerancia inmunológica). Pero cuando esa tolerancia falla, sí pueden hacerlo: es lo que ocurre en las enfermedades autoinmunes (como la diabetes tipo I o la artritis reumatoide).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 76 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 76 (recogida de la PAU de La Rioja), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-77",
+   "block": "Inmunología",
+   "topic": "Inmunidad tras superar una epidemia; definiciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "En épocas históricas de grandes epidemias (por ejemplo, pestes en la Edad Media), y con mortandades muy importantes, las personas que se contagiaban y conseguían superar la enfermedad no volvían a ponerse enfermas. Por ello, eran estas personas quienes se encargaban de cuidar a sus familiares y vecinos enfermos, o de hacer de enterradores de quienes fallecían.<br>a) Describa, utilizando los términos adecuados, el proceso por el que estas personas no enfermaban por segunda vez (puede ayudarse de un esquema). <span class=\"redactado\">[1]</span><br>b) Defina los siguientes términos: a. Antígeno. b. Anticuerpo. c. Macrófago. d. Alergia. e. Rechazo inmunológico. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Al pasar la enfermedad se produjo una respuesta inmunitaria primaria: los macrófagos presentaron los antígenos del patógeno a los linfocitos T cooperadores; estos activaron a los linfocitos B, que se diferenciaron en células plasmáticas productoras de anticuerpos, y a los T citotóxicos; tras eliminar la infección, quedaron linfocitos B y T de memoria. Al volver a contactar con el patógeno, estas células lo reconocen y desencadenan una respuesta secundaria, rápida e intensa, que lo elimina antes de que cause la enfermedad: es inmunidad natural activa.</span>",
+    "b) <span class=\"redactado\">a. Antígeno: molécula reconocida como extraña que provoca una respuesta inmunitaria específica. b. Anticuerpo: glucoproteína (inmunoglobulina) producida por las células plasmáticas que se une específicamente a un antígeno. c. Macrófago: célula fagocítica derivada de los monocitos, que destruye microorganismos y presenta antígenos a los linfocitos T. d. Alergia: respuesta inmunitaria exagerada frente a una sustancia normalmente inofensiva (alérgeno), mediada por la IgE y los mastocitos. e. Rechazo inmunológico: reacción del sistema inmunitario del receptor contra un órgano o tejido trasplantado, por reconocer como extrañas sus moléculas del CMH.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 77 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 77 (recogida de la PAU de Asturias), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-78",
+   "block": "Inmunología",
+   "topic": "Profilaxis antitetánica: suero y vacuna",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El tétanos es una grave enfermedad provocada por las neurotoxinas producidas por la bacteria Clostridium tetani. La mayoría de los casos de tétanos ocurren con posterioridad a un corte con un objeto contaminado o una lesión punzante profunda, como una herida provocada por pisar un clavo. Para evitar la aparición de la enfermedad es necesario acudir a un centro sanitario donde generalmente se recibe una inyección de profilaxis antitetánica.</b><br>a) Identifique qué contiene la inyección suministrada y qué tipo de inmunidad aporta. <span class=\"redactado\">[1]</span><br>b) Describa qué otro tipo de inmunización puede dar protección frente al tétanos y qué diferencias hay frente a la anterior. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Contiene anticuerpos ya formados contra la toxina tetánica (suero antitetánico o inmunoglobulina antitetánica), a menudo junto con una dosis de vacuna. Los anticuerpos aportan inmunidad artificial pasiva: neutralizan la toxina de inmediato, pero su efecto dura poco y no deja memoria.</span>",
+    "b) <span class=\"redactado\">La vacunación con el toxoide tetánico (toxina inactivada), que proporciona inmunidad artificial activa. A diferencia del suero, estimula al propio organismo a producir anticuerpos y células de memoria, de modo que tarda días o semanas en proteger pero la protección es duradera (con dosis de recuerdo cada varios años) y es preventiva; el suero es inmediato, temporal y curativo o de urgencia.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 78 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 78 (recogida de la PAU de Asturias), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-80",
+   "block": "Inmunología",
+   "topic": "Vacuna de la gripe y sueros",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Cada año Osakidetza realiza una campaña de vacunación antigripal dirigida a personas a partir 65 años y a población que pertenece a grupos de riesgo. La vacuna frente a la gripe previene la enfermedad y, aunque no evita la infección en todos los casos, sí reduce la intensidad de la enfermedad y las complicaciones de la misma.</b><br>a) ¿Qué es una vacuna?¿Cómo actúan las vacunas en el sistema inmunitario? ¿Qué tipo de inmunidad se adquiere cuando se administran? Explícalo brevemente. <span class=\"redactado\">[0,7]</span><br>b) ¿Qué son los sueros? ¿Cómo se consiguen? ¿Cómo se utilizan? <span class=\"redactado\">[0,65]</span><br>c) ¿Qué diferencias hay entre la vacunación y la administración de sueros? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una vacuna es un preparado con antígenos de un patógeno incapaces de causar la enfermedad (en la gripe, virus inactivados o fragmentos de ellos). Al administrarla se produce una respuesta inmunitaria primaria: los linfocitos B y T se activan, se producen anticuerpos y, sobre todo, células de memoria; si después entra el virus, la respuesta secundaria es rápida y evita la enfermedad o la hace más leve. Se adquiere inmunidad artificial activa.</span>",
+    "b) <span class=\"redactado\">Los sueros son preparados que contienen anticuerpos ya formados contra un antígeno concreto. Se obtienen del plasma de animales (por ejemplo, caballos) o de personas inmunizados frente a ese antígeno, o se fabrican en el laboratorio (anticuerpos monoclonales). Se inyectan cuando se necesita una protección inmediata: para tratar una infección o una intoxicación ya producida (picaduras, mordeduras de serpiente, tétanos, rabia).</span>",
+    "c) <span class=\"redactado\">La vacuna contiene antígenos y el suero anticuerpos; la vacuna da inmunidad activa y el suero, pasiva; la vacuna genera memoria y protección duradera, aunque tarda días en actuar, y el suero actúa de inmediato pero su efecto es temporal y sin memoria; la vacuna es preventiva y el suero, curativo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 80 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 80 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-81",
+   "block": "Inmunología",
+   "topic": "Antígeno y anticuerpo: definición y naturaleza química",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Responda las siguientes cuestiones: a) Defina los conceptos de antígeno y de anticuerpo, y señala las diferencias en cuanto a sus naturalezas químicas. Razone su respuesta. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Antígeno: cualquier molécula (generalmente proteína o polisacárido, de un microorganismo, de una célula ajena o una toxina) que el sistema inmunitario reconoce como extraña y que desencadena una respuesta inmunitaria específica, uniéndose a anticuerpos o a receptores de los linfocitos. Anticuerpo (inmunoglobulina): glucoproteína en forma de Y, formada por dos cadenas pesadas y dos ligeras unidas por puentes disulfuro, producida por las células plasmáticas (derivadas de los linfocitos B), que se une específicamente al antígeno que provocó su formación. Diferencias en su naturaleza química: los antígenos son de naturaleza muy diversa (proteínas, polisacáridos, glucoproteínas, lipopolisacáridos, ácidos nucleicos), mientras que todos los anticuerpos son glucoproteínas con una estructura general común.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 81 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 81 (recogida de la PAU de País Vasco), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-82",
+   "block": "Inmunología",
+   "topic": "Sueros, formas de adquirir inmunidad, vacunas e inmunodeficiencia",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El Doctor Elkin Patarroyo, descubridor de la vacuna contra la malaria, avanzó que una nueva vacuna, descubierta por su propio equipo de investigación, podría tener entre un 90 y un 95% de efectividad protectora en seres humanos frente a cerca del 40% que tenía la anterior. Su precio sería de 20 céntimos de euro.</b><br>a) ¿Qué son los sueros? ¿Cómo se pueden obtener? ¿Cómo se utilizan? <span class=\"redactado\">[0,7]</span><br>b) ¿Cómo se puede adquirir la inmunidad aparte de con sueros y vacunas? ¿Cómo actúan las vacunas en el sistema inmunitario? ¿Qué tipo de inmunidad se adquiere cuando se administran? Explícalo brevemente. <span class=\"redactado\">[0,65]</span><br>c) ¿Qué es la inmunodeficiencia? Cita algún caso que conozcas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Los sueros son preparados con anticuerpos ya formados contra un antígeno concreto. Se obtienen del plasma de animales o personas inmunizados frente a ese antígeno (o como anticuerpos monoclonales en el laboratorio). Se inyectan para conseguir una protección inmediata frente a una infección o una toxina ya presente (tétanos, rabia, veneno de serpiente): inmunidad artificial pasiva y temporal.</span>",
+    "b) <span class=\"redactado\">De forma natural: activa, al pasar una enfermedad, y pasiva, por los anticuerpos que la madre transfiere al feto por la placenta o al bebé por la leche. Las vacunas contienen antígenos inofensivos del patógeno que provocan una respuesta primaria con producción de anticuerpos y células de memoria; ante el patógeno real, la respuesta secundaria lo elimina. Se adquiere inmunidad artificial activa.</span>",
+    "c) <span class=\"redactado\">Es la disminución o pérdida de la eficacia del sistema inmunitario. Por ejemplo, el sida (adquirida, por el VIH, que destruye los linfocitos T cooperadores) o la inmunodeficiencia combinada grave (congénita).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 82 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 82 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-83",
+   "block": "Inmunología",
+   "topic": "Virus de la gripe que mutan cada año",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Las mutaciones de algunos virus causan problemas todos los años, normalmente en invierno. Cita algún caso e indica la forma de hacer frente a este problema. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "c) <span class=\"redactado\">El caso más conocido es el del virus de la gripe: sus genes, de ARN, mutan con mucha frecuencia y cambian sus antígenos de superficie (hemaglutinina y neuraminidasa), de modo que cada temporada aparecen variantes que nuestras células de memoria no reconocen bien y podemos volver a enfermar. Se hace frente con una vacuna nueva cada año, preparada con las cepas que se prevé que circularán, que se administra sobre todo a la población de riesgo (mayores, enfermos crónicos, personal sanitario); también con medidas de higiene y, en su caso, antivirales.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 83 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 83 (recogida de la PAU de País Vasco), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-84",
+   "block": "Inmunología",
+   "topic": "Rechazo de un trasplante de pulmón: hermanos y gemelos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Durante este invierno en una clínica de Madrid han logrado mantener in vivo un pulmón de un paciente muerto por parada cardíaca para su posterior trasplante.</b><br>a) ¿Cuál es la explicación inmunológica del rechazo que puede darse en el trasplante de un órgano? Razona tus respuestas. <span class=\"redactado\">[1]</span><br>b) ¿Puede darse rechazo de órganos trasplantados entre hermanos? ¿Y entre gemelos univitelinos? Razona tus respuestas. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Las células del órgano trasplantado tienen en su membrana moléculas del complejo mayor de histocompatibilidad (CMH o HLA) que, salvo en gemelos idénticos, son diferentes de las del receptor. El sistema inmunitario del receptor las reconoce como extrañas (actúan como antígenos) y los linfocitos T citotóxicos, con ayuda de los T cooperadores, de los macrófagos y de anticuerpos, atacan y destruyen las células del órgano.</span>",
+    "b) <span class=\"redactado\">Entre hermanos sí puede haber rechazo, porque, aunque se parecen genéticamente, cada uno hereda una combinación distinta de genes HLA de sus padres; solo hay una probabilidad (aproximadamente 1 de cada 4) de que sean totalmente compatibles. Entre gemelos univitelinos no hay rechazo, porque son genéticamente idénticos y tienen las mismas moléculas HLA (isotrasplante).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 84 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 84 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-85",
+   "block": "Inmunología",
+   "topic": "Celiaquía: anticuerpos y células que los producen",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": true,
+   "q": "La celiaquía es una enfermedad autoinmunitaria causada por la reacción a una de las proteínas del pan, conocida por el nombre genérico de gluten. Las personas celíacas producen anticuerpos que dañan las células de sus vellosidades intestinales. Explique brevemente qué son los anticuerpos y qué células los producen. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Los anticuerpos son glucoproteínas (inmunoglobulinas) en forma de Y, formadas por dos cadenas pesadas y dos ligeras, que se unen de forma específica a un antígeno concreto (aquí, a componentes del gluten y a una enzima propia del intestino) y desencadenan su neutralización o eliminación. Los producen las células plasmáticas, que se forman a partir de los linfocitos B activados.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 85 (recogida de la PAU de Cataluña)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 85 (recogida de la PAU de Cataluña), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-f-86",
+   "block": "Inmunología",
+   "topic": "Vacuna de la hepatitis B y análisis de anticuerpos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El VHB está formado por una envoltura membranosa y una cápside icosaédrica que contiene el ADN. Algunas proteínas del VHB son antígenos: se trata de las proteínas HBsAg de la envoltura y HBcAg de la cápside.</b><br>a) La vacuna de la hepatitis B se elabora con la proteína HBsAg. Explique la respuesta inmunitaria que genera la administración de esta vacuna en una persona que nunca ha sido infectada por el VHB. <span class=\"redactado\">[1]</span><br>b) En una revisión médica efectuada a los trabajadores de una empresa, se les pregunta si están vacunados contra la hepatitis B. Hay dos personas que no lo recuerdan. Para determinar si están vacunadas o no, se les practica un análisis de sangre que da los siguientes resultados: Los resultados de los análisis confirman que las dos personas son inmunes al VHB: una por vacunación y la otra porque tuvo una infección por el VHB. Razónelo. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La proteína HBsAg actúa como antígeno: los macrófagos la captan y la presentan a los linfocitos T cooperadores, que activan a los linfocitos B específicos; estos se multiplican y se diferencian en células plasmáticas, que producen anticuerpos anti-HBsAg, y en linfocitos B de memoria. Es una respuesta primaria, y la persona adquiere inmunidad artificial activa: si después se infecta, la respuesta secundaria eliminará el virus.</span>",
+    "b) <span class=\"redactado\">Ninguna tiene el virus (no hay antígenos HBsAg ni HBcAg en la sangre), y las dos tienen anticuerpos anti-HBsAg, así que son inmunes. La persona 1 tiene además anticuerpos anti-HBcAg, contra la cápsida: solo puede haberlos producido por una infección con el virus completo, por lo que es la que pasó la infección. La persona 2 solo tiene anti-HBsAg, porque la vacuna contiene únicamente la proteína HBsAg: es la vacunada.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 86 (recogida de la PAU de Cataluña)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-f-86.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-f-86.thumb.webp",
+   "imageDesc": "Esquema del virus de la hepatitis B (cápsida, envoltura, antígeno de superficie HBsAg, antígeno del núcleo HBcAg y ADN) y tabla de análisis: persona 1, sin antígenos, con anti-HBsAg y anti-HBcAg; persona 2, sin antígenos, con anti-HBsAg y sin anti-HBcAg.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque F · Inmunología, pregunta 86 (recogida de la PAU de Cataluña), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
    "id": "pau2025-andalucia-modelo-1",
    "block": "Biomoléculas",
    "topic": "Identificar glucosa, maltosa, sacarosa y almidón por sus propiedades",
@@ -87382,6 +88465,915 @@ window.BIOCELIA_HISTORICO = {
    "isNew": true
   },
   {
+   "id": "pau2025-aragon-f-1",
+   "block": "Inmunología",
+   "topic": "Inmunidad de la lactancia materna y vacunas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>La lactancia materna proporciona al bebé inmunidad.</b><br>a) Explique en qué consiste esta inmunidad y de qué tipo es. <span class=\"redactado\">[1]</span><br>b) ¿Qué son las vacunas? Explique cómo nos inmunizan <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La leche materna (sobre todo el calostro) contiene anticuerpos de la madre (principalmente IgA), que protegen al bebé frente a los patógenos frente a los que la madre es inmune. Es una inmunidad natural pasiva: el bebé recibe los anticuerpos ya formados, sin producirlos, de modo que la protección es inmediata pero temporal y no genera memoria. También recibe IgG a través de la placenta antes de nacer.</span>",
+    "b) <span class=\"redactado\">Las vacunas son preparados que contienen antígenos de un patógeno (microorganismos muertos o atenuados, toxinas inactivadas, fragmentos o proteínas recombinantes, o ARNm que codifica un antígeno), que no causan la enfermedad. Al administrarlas, provocan una respuesta inmunitaria primaria, con producción de anticuerpos y, sobre todo, de linfocitos B y T de memoria. Si después entra el patógeno real, la respuesta secundaria es más rápida e intensa y lo elimina antes de que cause la enfermedad (inmunidad artificial activa).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 1",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-f-2",
+   "block": "Inmunología",
+   "topic": "Alergia: qué es, qué produce y naturaleza de antígenos y anticuerpos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En el origen de las alergias, la genética y los factores ambientales juegan un papel importante.</b><br>a) ¿A qué llamamos alergia? <span class=\"redactado\">[0,7]</span><br>b) La respuesta alérgica ¿qué produce? <span class=\"redactado\">[0,65]</span><br>c) ¿Cuál es la naturaleza de los antígenos y de los anticuerpos? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es una respuesta inmunitaria exagerada (hipersensibilidad) frente a una sustancia normalmente inofensiva del ambiente, el alérgeno (polen, ácaros, algunos alimentos o fármacos).</span>",
+    "b) <span class=\"redactado\">En el primer contacto se producen anticuerpos IgE, que se fijan a los mastocitos y basófilos (sensibilización). En contactos posteriores, el alérgeno se une a esas IgE y los mastocitos liberan histamina y otros mediadores, que provocan vasodilatación, inflamación, aumento de secreciones (estornudos, moco), picor, contracción de los bronquios (asma) y, en casos graves, shock anafiláctico.</span>",
+    "c) <span class=\"redactado\">Los antígenos son de naturaleza muy diversa: sobre todo proteínas y polisacáridos (también glucoproteínas, lípidos complejos o ácidos nucleicos). Los anticuerpos son siempre glucoproteínas (inmunoglobulinas).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 2",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-f-4",
+   "block": "Inmunología",
+   "topic": "Respuesta primaria y secundaria frente a dos antígenos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En el siguiente esquema se representa la cantidad de anticuerpo en la sangre tras la inyección de dos antígenos diferentes A y B:</b><br>a) Explique por qué hay mayor respuesta del antígeno A tras la segunda inyección ¿Por qué no se observa la misma respuesta en el caso del antígeno B? <span class=\"redactado\">[0,7]</span><br>b) ¿Qué células son las responsables de la producción de anticuerpos? <span class=\"redactado\">[0,65]</span><br>c) ¿Qué tratamiento médico se basa en la capacidad de respuesta que se observa en la gráfica? Explíquelo con un ejemplo <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Porque la primera inyección del antígeno A produjo una respuesta primaria, lenta y débil, que dejó linfocitos B y T de memoria. Al inyectar de nuevo A, estas células de memoria lo reconocen enseguida y se produce una respuesta secundaria: más rápida, más intensa (más anticuerpos, sobre todo IgG) y más duradera. El antígeno B se inyecta por primera vez, así que no hay células de memoria frente a él y la respuesta es primaria, como la primera frente a A: la memoria inmunológica es específica de cada antígeno.</span>",
+    "b) <span class=\"redactado\">Las células plasmáticas, que proceden de la diferenciación de los linfocitos B activados.</span>",
+    "c) <span class=\"redactado\">La vacunación: la vacuna actúa como la primera inyección del antígeno, generando memoria inmunológica sin causar la enfermedad; si después entra el patógeno, se produce una respuesta secundaria rápida que lo elimina. Por ejemplo, la vacuna del sarampión (también las dosis de recuerdo, como la del tétanos, refuerzan la memoria).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 4",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-f-4.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-f-4.thumb.webp",
+   "imageDesc": "Concentración de anticuerpos frente al tiempo (0-70 días): tras administrar el antígeno A en el día 0, un pico pequeño hacia el día 20; tras administrar A y B en el día 42, un pico alto para A (hacia 100) y uno pequeño para B.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-f-10",
+   "block": "Inmunología",
+   "topic": "Trasplantes entre gemelos univitelinos y diferente velocidad de respuesta",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Preguntas:</b><br>a) ¿Por qué en un trasplante entre gemelos univitelinos no se produce rechazo? <span class=\"redactado\">[1]</span><br>b) Al inocular el mismo antígeno simultáneamente a dos gemelos univitelinos, A y B, se observa que A produce en 5 días una cantidad de anticuerpos que B tarda unos 20 días en producir. Proponga una explicación razonada lo más completa posible para este desigual comportamiento de los gemelos. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Porque los gemelos univitelinos proceden del mismo cigoto y son genéticamente idénticos, de modo que tienen las mismas moléculas del complejo mayor de histocompatibilidad (CMH) en sus células. El sistema inmunitario del receptor reconoce el órgano como propio y no lo ataca (es un isotrasplante).</span>",
+    "b) <span class=\"redactado\">Aunque son genéticamente idénticos, su historia inmunitaria es distinta: el gemelo A probablemente ya había estado en contacto antes con ese antígeno (por una infección o una vacuna) y tiene células de memoria, por lo que da una respuesta secundaria, rápida e intensa. El gemelo B se encuentra con el antígeno por primera vez y da una respuesta primaria, más lenta, porque debe activar y multiplicar los linfocitos específicos y diferenciarlos en células plasmáticas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 10",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-f-13",
+   "block": "Inmunología",
+   "topic": "Cuatro tipos de inmunidad según su adquisición",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Explicar los cuatro tipos de inmunidad que existen citando un ejemplo:<br>a) Inmunidad natural activa. <span class=\"redactado\">[0,5]</span><br>b) Inmunidad natural pasiva. <span class=\"redactado\">[0,5]</span><br>c) Inmunidad artificial o adquirida activa. <span class=\"redactado\">[0,5]</span><br>d) Inmunidad artificial o adquirida pasiva. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Natural activa: el organismo produce sus propios anticuerpos y células de memoria tras pasar una infección; por ejemplo, tras pasar el sarampión. Es duradera.</span>",
+    "b) <span class=\"redactado\">Natural pasiva: se reciben anticuerpos ya formados de la madre, a través de la placenta (IgG) o de la leche materna (IgA). Es inmediata y temporal.</span>",
+    "c) <span class=\"redactado\">Artificial activa: se adquiere con una vacuna, que estimula la producción propia de anticuerpos y de células de memoria; por ejemplo, la vacuna de la poliomielitis. Es duradera.</span>",
+    "d) <span class=\"redactado\">Artificial pasiva: se administran anticuerpos ya formados mediante un suero; por ejemplo, el suero antitetánico o el antiofídico. Es inmediata pero temporal, y no deja memoria.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 13",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-f-14",
+   "block": "Inmunología",
+   "topic": "Vacunas: definición, utilidad y tipos de antígenos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Definir una vacuna y explicar el por qué de su utilización. Tipos de antígenos utilizados en la preparación de la vacuna. (2 puntos)",
+   "c": [
+    "<span class=\"redactado\">Una vacuna es un preparado biológico que contiene antígenos de un patógeno, incapaces de causar la enfermedad, que se administra para provocar una respuesta inmunitaria y generar memoria (inmunidad artificial activa). Se utiliza para prevenir enfermedades infecciosas: si después entra el patógeno, la respuesta secundaria es tan rápida que impide la enfermedad; además, al vacunar a gran parte de la población se reduce la transmisión (inmunidad de grupo) y se pueden erradicar enfermedades, como la viruela. Tipos de antígenos: microorganismos atenuados (vivos pero sin capacidad patógena, como en la triple vírica); microorganismos inactivados o muertos (gripe, polio inyectable); toxinas inactivadas o toxoides (tétanos, difteria); fragmentos o proteínas del patógeno, como las vacunas recombinantes (hepatitis B); y vacunas de ARNm, que hacen que nuestras células fabriquen el antígeno (COVID-19).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 14",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-f-15",
+   "block": "Inmunología",
+   "topic": "Producción de anticuerpos en ratones: antígeno, células plasmáticas y respuesta secundaria",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Los anticuerpos pueden ser generados en el laboratorio inyectando a un animal un antígeno. Repetidas inyecciones del mismo antígeno, con intervalo de varias semanas, estimulan a células específicas para que estas segreguen grandes cantidades de anticuerpos. Responda:</b><br>a) ¿Cómo definiría \"antígeno\"? <span class=\"redactado\">[0,7]</span><br>b) ¿Qué ocurre en el ratón cuando se le inyecta el antígeno? ¿Qué tipo celular es el que segrega los anticuerpos? ¿Puede explicar la gráfica de la respuesta a una segunda inyección del antígeno A? <span class=\"redactado\">[0,65]</span><br>c) ¿Qué naturaleza química tienen los anticuerpos? ¿Qué función tienen los anticuerpos en el torrente sanguíneo del ratón? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una molécula, generalmente una proteína o un polisacárido extraño, que el sistema inmunitario reconoce como ajena y que provoca la producción de anticuerpos específicos contra ella.</span>",
+    "b) <span class=\"redactado\">El antígeno es captado por macrófagos, que lo presentan a los linfocitos T cooperadores; los linfocitos B que lo reconocen se activan, se multiplican y se diferencian en células plasmáticas, que segregan anticuerpos, y en células de memoria. Las células que segregan los anticuerpos son las células plasmáticas. En la gráfica, tras la primera administración la concentración de anticuerpos sube poco y lentamente (respuesta primaria); tras la segunda, sube mucho más, más deprisa y se mantiene alta (respuesta secundaria), gracias a las células de memoria.</span>",
+    "c) <span class=\"redactado\">Son glucoproteínas (inmunoglobulinas). Su función es unirse específicamente al antígeno y neutralizarlo (bloquear toxinas o virus), aglutinarlo o precipitarlo, y marcarlo para que sea fagocitado (opsonización) o destruido por el complemento.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 15",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-f-15.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-f-15.thumb.webp",
+   "imageDesc": "Un ratón al que se inyecta el antígeno A y al que se toma sangre; gráfica de anticuerpos anti-A frente al tiempo: tras la primera administración sube poco; tras la segunda, sube mucho.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-f-16",
+   "block": "Inmunología",
+   "topic": "La viruela y la vacuna de Jenner",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En el siglo XVIII en Europa, un gran porcentaje de personas morían de viruela, y el 95% de los que sobrevivían a la infancia, la habían padecido. Nadie desconocía el hecho de que la persona que había sufrido un ataque, quedaba protegida de un segundo. Desde hacia mucho tiempo en oriente se infectaba intencionadamente a niños con material conservado de ataques leves, para evitarles contraer viruela. Jenner, médico rural inglés, observó que la viruela no atacaba a personas que trabajaban con vacas, y habían padecido una forma leve de la enfermedad. Jenner desarrollo la \"vacunación\" y desde entonces el virus que provoca la viruela comenzó a perder terreno, hasta que, en 1977, la Organización Mundial de la Salud declaró la enfermedad erradicada.</b><br>a) ¿Cómo explica el hecho de que la persona que había sufrido un ataque, quedaba protegida de un segundo? <span class=\"redactado\">[0,4]</span><br>b) ¿Qué contendría presumiblemente la vacuna utilizada por Jenner? <span class=\"redactado\">[0,4]</span><br>c) ¿Qué papel cumplirán los linfocitos B tras la vacunación? <span class=\"redactado\">[0,4]</span><br>d) Ponga 3 ejemplos de antígenos. <span class=\"redactado\">[0,4]</span><br>e) Esquematice la estructura de un anticuerpo. <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Tras la primera infección quedan linfocitos B y T de memoria específicos frente al virus de la viruela. En un segundo contacto, estas células lo reconocen y desencadenan una respuesta secundaria tan rápida e intensa que eliminan el virus antes de que cause la enfermedad (inmunidad natural activa).</span>",
+    "b) <span class=\"redactado\">Material de las lesiones de la viruela de las vacas (virus vacuno o cowpox), un virus parecido al de la viruela humana pero que solo causa una forma leve. Sus antígenos son tan semejantes que la memoria que genera protege también frente a la viruela humana.</span>",
+    "c) <span class=\"redactado\">Los linfocitos B que reconocen los antígenos de la vacuna se activan y se multiplican; unos se diferencian en células plasmáticas, que producen anticuerpos contra el virus, y otros en linfocitos B de memoria, que permanecen mucho tiempo y responden rápidamente ante un nuevo contacto.</span>",
+    "d) <span class=\"redactado\">Por ejemplo, proteínas de la cápsida de un virus, polisacáridos de la cápsula bacteriana o toxinas bacterianas (como la tetánica); también el polen o los antígenos de los grupos sanguíneos.</span>",
+    "e) <span class=\"redactado\">Esquema: molécula en forma de Y con dos cadenas pesadas (largas) y dos ligeras (cortas), unidas por puentes disulfuro; en los extremos de los brazos, las regiones variables, que forman los dos sitios de unión al antígeno (parátopos); el resto, regiones constantes; en la zona de la bisagra, unión flexible entre los brazos y el tallo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 16",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-f-17",
+   "block": "Inmunología",
+   "topic": "Exposición al sarampión: unos enferman y otros no",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Un determinado día ocho individuos son expuestos al virus deI sarampión. Pasados diez días, solo cinco de ellos presentan síntomas de la enfermedad. Proponga, en términos científicos, una explicación para los siguientes hechos:</b><br>a) que unos sujetos enfermen y otros no; <span class=\"redactado\">[1]</span><br>b) que transcurran diez días hasta la aparición de los síntomas. Explique qué pasaría si todos vuelven a ser expuestos de nuevo al virus. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Los que no enferman ya eran inmunes: habían pasado el sarampión antes (inmunidad natural activa) o estaban vacunados (inmunidad artificial activa), de modo que tenían células de memoria que dieron una respuesta secundaria rápida y eliminaron el virus. Los que enferman no tenían memoria frente a él.</span>",
+    "b) <span class=\"redactado\">Es el periodo de incubación: el tiempo que tarda el virus en multiplicarse en el organismo hasta alcanzar una cantidad suficiente para causar síntomas, mientras la respuesta inmunitaria primaria, lenta, aún no lo ha controlado.</span>",
+    "<span class=\"redactado\">Si vuelven a exponerse, ninguno enfermaría: los cinco que pasaron la enfermedad han quedado inmunizados (tienen ahora células de memoria) y los otros tres ya lo estaban; en todos se produciría una respuesta secundaria rápida.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 17",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-f-20",
+   "block": "Inmunología",
+   "topic": "Linfocitos B y T: respuesta humoral y celular",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>El significado original de \"antígeno\" es generador de anticuerpos. Los antígenos son moléculas que cuando penetran en el organismo son reconocidos por algunos tipos celulares:</b><br>a) Nombre los dos tipos principales de células sanguíneas que reconocen antígenos. <span class=\"redactado\">[0,5]</span><br>b) Mencione cuál de estos dos tipos celulares está implicado en la respuesta humoral. <span class=\"redactado\">[0,5]</span><br>c) Mencione cuál de estos tipos está implicado en la respuesta inmune celular. <span class=\"redactado\">[0,5]</span><br>d) Mencione cuál de estos dos tipos celulares, una vez reconocido el antígeno, induce la secreción de anticuerpos contra ese antígeno. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Los linfocitos B y los linfocitos T.</span>",
+    "b) <span class=\"redactado\">Los linfocitos B (inmunidad humoral).</span>",
+    "c) <span class=\"redactado\">Los linfocitos T (inmunidad celular), sobre todo los citotóxicos.</span>",
+    "d) <span class=\"redactado\">Los linfocitos B: una vez activados (con ayuda de los linfocitos T cooperadores) se diferencian en células plasmáticas, que secretan los anticuerpos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 20",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-f-28",
+   "block": "Inmunología",
+   "topic": "Consecuencias de la infección por el VIH y de la memoria inmunológica",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explica brevemente las consecuencias de las siguientes frases:</b><br>a) El virus del sida infecta los linfocitos T, provocando su destrucción; <span class=\"redactado\">[1]</span><br>b) La memoria inmunológica es un aspecto importante de la inmunidad. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El VIH infecta y destruye los linfocitos T cooperadores (CD4), que coordinan la respuesta inmunitaria activando a los linfocitos B y a los T citotóxicos. Al disminuir su número, se debilitan tanto la respuesta humoral como la celular: es una inmunodeficiencia adquirida (sida), en la que aparecen infecciones oportunistas y ciertos tumores que una persona sana controlaría.</span>",
+    "b) <span class=\"redactado\">Gracias a la memoria inmunológica (linfocitos B y T de memoria), un segundo contacto con el mismo antígeno produce una respuesta secundaria rápida, intensa y duradera, que impide que la enfermedad vuelva a aparecer. Es la base de la inmunidad tras pasar una enfermedad y de la vacunación.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 28",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-f-29",
+   "block": "Inmunología",
+   "topic": "Defensas tras una enfermedad: inmunidad natural activa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Tras sufrir una determinada enfermedad el organismo logra unas defensas frente a la misma. ¿En qué consiste y cómo se consigue esta defensa? ¿Es efectiva y permanente esta defensa en todos los casos? Razone las respuestas. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Consiste en la inmunidad adquirida natural activa: durante la enfermedad el organismo desarrolla una respuesta inmunitaria específica frente al patógeno (anticuerpos y linfocitos T) y, al superarla, quedan linfocitos B y T de memoria. Si el patógeno vuelve a entrar, se produce una respuesta secundaria rápida que lo elimina. No siempre es efectiva ni permanente: en algunas enfermedades la memoria dura toda la vida (sarampión), pero en otras se pierde con el tiempo; y algunos patógenos cambian sus antígenos por mutación (virus de la gripe, que cada año presenta variantes nuevas), de modo que la memoria previa no los reconoce y podemos volver a enfermar. Además, en personas inmunodeprimidas la respuesta es menos eficaz.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 29",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-f-36",
+   "block": "Inmunología",
+   "topic": "Gráfica de anticuerpos frente a dos antígenos: IgM, IgG y vacunación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La gráfica representa la producción de anticuerpos a lo largo de casi dos meses después de haber inyectado dos antígenos a un animal. El antígeno 1 se inyecta en los días 1 y 28. El antígeno 2 sólo en el día 28. Responda razonadamente las siguientes cuestiones:</b><br>a) Interprete las curvas A y B. ¿Qué tipos de inmunoglobulinas estarán presentes, de manera mayoritaria, a los 7 y 42 días tras la inyección del antígeno 1 (curva A)?. <span class=\"redactado\">[1]</span><br>b) Dibuje cómo habría sido la curva B si el animal hubiese estado vacunado frente a un virus portador del antígeno 2 y explique a qué se debería ese resultado. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La curva A, frente al antígeno 1: tras la primera inyección (día 1) hay una respuesta primaria, lenta y baja, con un máximo hacia el día 10; tras la segunda (día 28) hay una respuesta secundaria, mucho más rápida, intensa (unas cien veces más anticuerpos) y duradera, gracias a la memoria. La curva B, frente al antígeno 2, que se inyecta por primera vez el día 28, es una respuesta primaria. A los 7 días predominan las IgM (respuesta primaria); a los 42 días, las IgG (respuesta secundaria).</span>",
+    "b) <span class=\"redactado\">Si el animal hubiera estado vacunado frente a un virus con el antígeno 2, la curva B sería como la segunda parte de la A: subiría rápidamente tras el día 28 hasta valores muy altos, porque la vacuna habría generado células de memoria y la inyección del día 28 provocaría una respuesta secundaria.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 36",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-f-36.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-f-36.thumb.webp",
+   "imageDesc": "Concentración de anticuerpos (escala logarítmica) frente al tiempo (0-56 días): curva A, pico pequeño hacia el día 10 tras inyectar el antígeno 1 y pico muy alto hacia el día 40 tras la segunda inyección; curva B, pico pequeño hacia el día 38 tras inyectar el antígeno 2 el día 28.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-f-38",
+   "block": "Inmunología",
+   "topic": "Anticuerpos: naturaleza, composición, célula productora y clases",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Las principales moléculas que actúan en la inmunidad son los anticuerpos.</b><br>a) Indique qué tipo de moléculas son los anticuerpos y explique su composición. <span class=\"redactado\">[1]</span><br>b) Cite la célula que los produce, de dónde proviene ésta y las clases de anticuerpos. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son glucoproteínas (inmunoglobulinas). Cada unidad está formada por cuatro cadenas polipeptídicas, dos pesadas y dos ligeras, unidas por puentes disulfuro, en forma de Y, con una parte glucídica unida a las cadenas pesadas. Tienen regiones constantes y regiones variables; los extremos variables de las cadenas pesada y ligera forman los dos sitios de unión al antígeno.</span>",
+    "b) <span class=\"redactado\">Los producen las células plasmáticas, que proceden de la diferenciación de los linfocitos B activados; los linfocitos B se forman en la médula ósea. Clases: IgG (la más abundante en la sangre, respuesta secundaria, atraviesa la placenta), IgM (pentámero, respuesta primaria), IgA (dímero, en secreciones como la leche y la saliva), IgE (alergias y parásitos) e IgD (en la membrana de los linfocitos B).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 38",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-f-40",
+   "block": "Inmunología",
+   "topic": "Memoria inmune, antígeno, inmunodeficiencia, hipersensibilidad y autoinmunidad",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Responda brevemente: ¿Qué es memoria inmune? Ponga un ejemplo. ¿Qué es un antígeno? (ejemplo). ¿Qué es la inmunodeficiencia? ¿La hipersensibilidad? ¿Y la autoinmunidad? <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Memoria inmune: capacidad de recordar un antígeno ya conocido y responder ante él de forma más rápida e intensa (respuesta secundaria), gracias a los linfocitos de memoria; por ejemplo, no volver a pasar el sarampión. Antígeno: molécula que el sistema inmunitario reconoce como extraña y que provoca una respuesta específica; por ejemplo, una proteína de la cápsida de un virus o la toxina tetánica. Inmunodeficiencia: disminución o falta de eficacia del sistema inmunitario, congénita (inmunodeficiencia combinada grave) o adquirida (sida). Hipersensibilidad: respuesta inmunitaria exagerada frente a antígenos normalmente inofensivos, como en las alergias. Autoinmunidad: respuesta del sistema inmunitario contra componentes propios (diabetes tipo I, lupus, esclerosis múltiple).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 40",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-f-41",
+   "block": "Inmunología",
+   "topic": "Células de la respuesta humoral y celular; respuestas primaria y secundaria",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Como respuesta humoral y como respuesta celular ¿Qué células del sistema inmunitario intervienen en cada una de ellas? ¿En qué consisten las respuestas primaria y secundaria? <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">En la respuesta humoral intervienen los macrófagos (presentan el antígeno), los linfocitos T cooperadores (activan a los B) y los linfocitos B, que se diferencian en células plasmáticas (producen anticuerpos) y en células de memoria. En la respuesta celular intervienen los macrófagos, los linfocitos T cooperadores y los linfocitos T citotóxicos, que destruyen las células infectadas o anómalas (y T de memoria). La respuesta primaria se produce en el primer contacto con un antígeno: es lenta (tarda días), poco intensa, con predominio de IgM, y deja células de memoria. La respuesta secundaria se produce en contactos posteriores: gracias a la memoria, es más rápida, intensa y duradera, con predominio de IgG.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 41",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-f-42",
+   "block": "Inmunología",
+   "topic": "Inmunidad artificial: tipos y en qué consisten",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>El sistema inmunitario de un individuo es capaz de generar inmunidad contra antígenos determinados.</b><br>a) Defina inmunidad artificial e indique sus tipos. <span class=\"redactado\">[1]</span><br>b) Explique en qué consiste cada uno de los tipos indicados en la respuesta anterior. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es la inmunidad que se adquiere por la intervención médica, no por un contacto natural con el antígeno. Tipos: activa (vacunación) y pasiva (sueroterapia).</span>",
+    "b) <span class=\"redactado\">Artificial activa: se administra una vacuna con antígenos inofensivos del patógeno; el organismo responde produciendo sus propios anticuerpos y células de memoria, de modo que la protección tarda unos días en establecerse pero es duradera; es preventiva. Artificial pasiva: se administra un suero con anticuerpos ya formados (obtenidos de otro animal o persona inmunizados, o anticuerpos monoclonales); la protección es inmediata pero dura poco, porque los anticuerpos se degradan y no se generan células de memoria; es curativa o de urgencia (por ejemplo, el suero antitetánico o el antiofídico).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 42",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-f-43",
+   "block": "Inmunología",
+   "topic": "Estructura del anticuerpo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El dibujo adjunto representa el esquema básico de una molécula relacionada con la inmunidad:</b><br>a) indique de qué molécula se trata y la célula responsable de su producción. <span class=\"redactado\">[1]</span><br>b) explique brevemente la estructura y función de las partes señaladas. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un anticuerpo (inmunoglobulina, aquí con forma de IgG). Lo producen las células plasmáticas, derivadas de los linfocitos B.</span>",
+    "b) <span class=\"redactado\">Cadenas pesadas: las dos cadenas largas, que forman el tallo y parte de los brazos; su región constante determina la clase de anticuerpo y permite unirse a células (macrófagos) y activar el complemento. Cadenas ligeras: las dos cadenas cortas de los brazos. Región variable: los extremos de los brazos, de secuencia distinta en cada anticuerpo, que forman el punto de unión al antígeno (parátopo) y le dan su especificidad. Región constante: el resto de las cadenas, de secuencia igual en los anticuerpos de una misma clase; realiza funciones efectoras. Puentes disulfuro: enlaces covalentes entre cisteínas que mantienen unidas las cadenas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 43",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-f-43.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-f-43.thumb.webp",
+   "imageDesc": "Anticuerpo en forma de Y: dos cadenas pesadas (azul) y dos ligeras (verde) unidas por puentes disulfuro; región variable con los puntos de unión al antígeno (rojo) en los extremos de los brazos y región constante en el resto.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-f-46",
+   "block": "Inmunología",
+   "topic": "Relacionar términos de la respuesta inmune; inmunodeficiencias",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "En relación a la respuesta inmune:<br>a) Relacione los procesos de la columna de la izquierda con los términos de la columna derecha, asociando los números con las letras: 1. Inmunidad celular · 2. Inmunidad artificial pasiva · 3. Vacunación · 4. Inmunidad humoral · 5. Fagocitosis — A. Sueros · B. Linfocitos B · C. Células de memoria · D. Macrófagos · E. Linfocitos T <span class=\"redactado\">[1]</span><br>b) Explique brevemente qué son las inmunodeficiencias e indique de qué clases pueden ser según su origen. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">1-E (inmunidad celular: linfocitos T); 2-A (inmunidad artificial pasiva: sueros); 3-C (vacunación: células de memoria); 4-B (inmunidad humoral: linfocitos B); 5-D (fagocitosis: macrófagos).</span>",
+    "b) <span class=\"redactado\">Son alteraciones que disminuyen o anulan la eficacia del sistema inmunitario, por lo que el organismo es más propenso a infecciones y tumores. Según su origen pueden ser congénitas o primarias, de origen genético (como la inmunodeficiencia combinada grave, de los «niños burbuja»), o adquiridas o secundarias, causadas por factores externos (como el sida, producido por el VIH, o las causadas por tratamientos inmunosupresores, quimioterapia o desnutrición).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 46 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-f-47",
+   "block": "Inmunología",
+   "topic": "Tipos de inmunidad, inmunodeficiencia y enfermedad autoinmune",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Respecto a la respuesta inmune: Nombre los cuatro tipos de inmunidad por la forma de adquirirla y ponga un ejemplo de cada uno de ellos. Defina inmunodeficiencia y enfermedad autoinmune. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Natural activa: tras pasar una enfermedad, como la varicela. Natural pasiva: anticuerpos de la madre al feto (placenta) o al bebé (leche). Artificial activa: vacunación, como la vacuna de la hepatitis B. Artificial pasiva: administración de sueros con anticuerpos, como el suero antitetánico. Inmunodeficiencia: disminución de la eficacia del sistema inmunitario, congénita (inmunodeficiencia combinada grave) o adquirida (sida). Enfermedad autoinmune: aquella en la que el sistema inmunitario ataca a componentes propios del organismo, como la diabetes tipo I, el lupus o la esclerosis múltiple.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 47 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-f-49",
+   "block": "Inmunología",
+   "topic": "Inmunodeficiencia, autoinmunidad y alergia",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Respecto a las alteraciones del sistema inmune: Defina inmunodeficiencia e indique sus dos tipos fundamentales. Explique qué es la autoinmunidad y ponga un ejemplo de enfermedad autoinmune. Defina alergia y alérgeno. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Inmunodeficiencia: disminución o pérdida de la capacidad del sistema inmunitario para defender al organismo. Tipos: congénitas o primarias, de origen genético (inmunodeficiencia combinada grave), y adquiridas o secundarias (sida, causado por el VIH). Autoinmunidad: respuesta del sistema inmunitario contra moléculas o células propias, por pérdida de la tolerancia; por ejemplo, la diabetes tipo I, el lupus o la esclerosis múltiple. Alergia: respuesta inmunitaria exagerada (hipersensibilidad) frente a sustancias normalmente inofensivas, con participación de la IgE y los mastocitos, que liberan histamina. Alérgeno: el antígeno que provoca la alergia, como el polen, los ácaros o ciertos alimentos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 49 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-f-50",
+   "block": "Inmunología",
+   "topic": "Células de la respuesta inmune; sueros y vacunas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Respecto a la respuesta inmune: cite cinco tipos celulares que participen en la respuesta inmune. Indique tres diferencias existentes entre sueros y vacunas. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Cinco tipos celulares: macrófagos, neutrófilos, linfocitos B (y células plasmáticas), linfocitos T (cooperadores y citotóxicos), mastocitos o basófilos (también células NK). Diferencias entre sueros y vacunas: el suero contiene anticuerpos ya formados y la vacuna, antígenos; el suero da inmunidad pasiva y la vacuna, activa; el suero actúa de inmediato pero su efecto dura poco y no deja memoria, mientras que la vacuna tarda unos días pero da protección duradera, con memoria; el suero se usa para curar o en urgencias y la vacuna, para prevenir.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 50 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-f-74",
+   "block": "Inmunología",
+   "topic": "Rechazo de los trasplantes y cómo disminuirlo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "España encadena 26 años como líder mundial en donaciones de órganos para trasplantes, con una tasa de 46,9 donantes por millón de habitantes. Sin embargo, la asignatura pendiente es evitar el rechazo. Explica a qué es debido ese rechazo, cómo se puede disminuir ese rechazo y qué tipo de medicamentos se utilizan con ese fin. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">El rechazo se debe a que las células del órgano trasplantado tienen en su membrana moléculas del complejo mayor de histocompatibilidad (CMH o HLA) distintas de las del receptor; el sistema inmunitario del receptor las reconoce como extrañas y los linfocitos T (y los anticuerpos) atacan y destruyen el injerto. Se puede disminuir buscando donantes lo más compatibles posible (con un HLA parecido, por ejemplo familiares) mediante pruebas de histocompatibilidad, y administrando al receptor medicamentos inmunosupresores (como la ciclosporina o los corticoides), que reducen la actividad del sistema inmunitario, sobre todo de los linfocitos T.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 74 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-f-76",
+   "block": "Inmunología",
+   "topic": "Antígeno y anticuerpo; células productoras; autoinmunidad",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Defina los conceptos de antígeno y anticuerpo. ¿Cuáles son las células encargadas de producir los anticuerpos? ¿Pueden los anticuerpos actuar sobre el mismo organismo que los produce? Razone las respuestas. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Antígeno: cualquier molécula (generalmente proteína o polisacárido, de un microorganismo, de una célula ajena o una toxina) que el sistema inmunitario reconoce como extraña y que desencadena una respuesta inmunitaria específica, uniéndose a anticuerpos o a receptores de los linfocitos. Anticuerpo (inmunoglobulina): glucoproteína en forma de Y, formada por dos cadenas pesadas y dos ligeras unidas por puentes disulfuro, producida por las células plasmáticas (derivadas de los linfocitos B), que se une específicamente al antígeno que provocó su formación. Los anticuerpos los producen las células plasmáticas, que proceden de los linfocitos B. Normalmente no actúan sobre el propio organismo, porque durante su maduración se eliminan o inactivan los linfocitos que reconocen moléculas propias (tolerancia inmunológica). Pero cuando esa tolerancia falla, sí pueden hacerlo: es lo que ocurre en las enfermedades autoinmunes (como la diabetes tipo I o la artritis reumatoide).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 76 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-f-77",
+   "block": "Inmunología",
+   "topic": "Inmunidad tras superar una epidemia; definiciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "En épocas históricas de grandes epidemias (por ejemplo, pestes en la Edad Media), y con mortandades muy importantes, las personas que se contagiaban y conseguían superar la enfermedad no volvían a ponerse enfermas. Por ello, eran estas personas quienes se encargaban de cuidar a sus familiares y vecinos enfermos, o de hacer de enterradores de quienes fallecían.<br>a) Describa, utilizando los términos adecuados, el proceso por el que estas personas no enfermaban por segunda vez (puede ayudarse de un esquema). <span class=\"redactado\">[1]</span><br>b) Defina los siguientes términos: a. Antígeno. b. Anticuerpo. c. Macrófago. d. Alergia. e. Rechazo inmunológico. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Al pasar la enfermedad se produjo una respuesta inmunitaria primaria: los macrófagos presentaron los antígenos del patógeno a los linfocitos T cooperadores; estos activaron a los linfocitos B, que se diferenciaron en células plasmáticas productoras de anticuerpos, y a los T citotóxicos; tras eliminar la infección, quedaron linfocitos B y T de memoria. Al volver a contactar con el patógeno, estas células lo reconocen y desencadenan una respuesta secundaria, rápida e intensa, que lo elimina antes de que cause la enfermedad: es inmunidad natural activa.</span>",
+    "b) <span class=\"redactado\">a. Antígeno: molécula reconocida como extraña que provoca una respuesta inmunitaria específica. b. Anticuerpo: glucoproteína (inmunoglobulina) producida por las células plasmáticas que se une específicamente a un antígeno. c. Macrófago: célula fagocítica derivada de los monocitos, que destruye microorganismos y presenta antígenos a los linfocitos T. d. Alergia: respuesta inmunitaria exagerada frente a una sustancia normalmente inofensiva (alérgeno), mediada por la IgE y los mastocitos. e. Rechazo inmunológico: reacción del sistema inmunitario del receptor contra un órgano o tejido trasplantado, por reconocer como extrañas sus moléculas del CMH.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 77 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-f-78",
+   "block": "Inmunología",
+   "topic": "Profilaxis antitetánica: suero y vacuna",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El tétanos es una grave enfermedad provocada por las neurotoxinas producidas por la bacteria Clostridium tetani. La mayoría de los casos de tétanos ocurren con posterioridad a un corte con un objeto contaminado o una lesión punzante profunda, como una herida provocada por pisar un clavo. Para evitar la aparición de la enfermedad es necesario acudir a un centro sanitario donde generalmente se recibe una inyección de profilaxis antitetánica.</b><br>a) Identifique qué contiene la inyección suministrada y qué tipo de inmunidad aporta. <span class=\"redactado\">[1]</span><br>b) Describa qué otro tipo de inmunización puede dar protección frente al tétanos y qué diferencias hay frente a la anterior. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Contiene anticuerpos ya formados contra la toxina tetánica (suero antitetánico o inmunoglobulina antitetánica), a menudo junto con una dosis de vacuna. Los anticuerpos aportan inmunidad artificial pasiva: neutralizan la toxina de inmediato, pero su efecto dura poco y no deja memoria.</span>",
+    "b) <span class=\"redactado\">La vacunación con el toxoide tetánico (toxina inactivada), que proporciona inmunidad artificial activa. A diferencia del suero, estimula al propio organismo a producir anticuerpos y células de memoria, de modo que tarda días o semanas en proteger pero la protección es duradera (con dosis de recuerdo cada varios años) y es preventiva; el suero es inmediato, temporal y curativo o de urgencia.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 78 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-f-80",
+   "block": "Inmunología",
+   "topic": "Vacuna de la gripe y sueros",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Cada año Osakidetza realiza una campaña de vacunación antigripal dirigida a personas a partir 65 años y a población que pertenece a grupos de riesgo. La vacuna frente a la gripe previene la enfermedad y, aunque no evita la infección en todos los casos, sí reduce la intensidad de la enfermedad y las complicaciones de la misma.</b><br>a) ¿Qué es una vacuna?¿Cómo actúan las vacunas en el sistema inmunitario? ¿Qué tipo de inmunidad se adquiere cuando se administran? Explícalo brevemente. <span class=\"redactado\">[0,7]</span><br>b) ¿Qué son los sueros? ¿Cómo se consiguen? ¿Cómo se utilizan? <span class=\"redactado\">[0,65]</span><br>c) ¿Qué diferencias hay entre la vacunación y la administración de sueros? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una vacuna es un preparado con antígenos de un patógeno incapaces de causar la enfermedad (en la gripe, virus inactivados o fragmentos de ellos). Al administrarla se produce una respuesta inmunitaria primaria: los linfocitos B y T se activan, se producen anticuerpos y, sobre todo, células de memoria; si después entra el virus, la respuesta secundaria es rápida y evita la enfermedad o la hace más leve. Se adquiere inmunidad artificial activa.</span>",
+    "b) <span class=\"redactado\">Los sueros son preparados que contienen anticuerpos ya formados contra un antígeno concreto. Se obtienen del plasma de animales (por ejemplo, caballos) o de personas inmunizados frente a ese antígeno, o se fabrican en el laboratorio (anticuerpos monoclonales). Se inyectan cuando se necesita una protección inmediata: para tratar una infección o una intoxicación ya producida (picaduras, mordeduras de serpiente, tétanos, rabia).</span>",
+    "c) <span class=\"redactado\">La vacuna contiene antígenos y el suero anticuerpos; la vacuna da inmunidad activa y el suero, pasiva; la vacuna genera memoria y protección duradera, aunque tarda días en actuar, y el suero actúa de inmediato pero su efecto es temporal y sin memoria; la vacuna es preventiva y el suero, curativo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 80 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-f-82",
+   "block": "Inmunología",
+   "topic": "Sueros, formas de adquirir inmunidad, vacunas e inmunodeficiencia",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El Doctor Elkin Patarroyo, descubridor de la vacuna contra la malaria, avanzó que una nueva vacuna, descubierta por su propio equipo de investigación, podría tener entre un 90 y un 95% de efectividad protectora en seres humanos frente a cerca del 40% que tenía la anterior. Su precio sería de 20 céntimos de euro.</b><br>a) ¿Qué son los sueros? ¿Cómo se pueden obtener? ¿Cómo se utilizan? <span class=\"redactado\">[0,7]</span><br>b) ¿Cómo se puede adquirir la inmunidad aparte de con sueros y vacunas? ¿Cómo actúan las vacunas en el sistema inmunitario? ¿Qué tipo de inmunidad se adquiere cuando se administran? Explícalo brevemente. <span class=\"redactado\">[0,65]</span><br>c) ¿Qué es la inmunodeficiencia? Cita algún caso que conozcas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Los sueros son preparados con anticuerpos ya formados contra un antígeno concreto. Se obtienen del plasma de animales o personas inmunizados frente a ese antígeno (o como anticuerpos monoclonales en el laboratorio). Se inyectan para conseguir una protección inmediata frente a una infección o una toxina ya presente (tétanos, rabia, veneno de serpiente): inmunidad artificial pasiva y temporal.</span>",
+    "b) <span class=\"redactado\">De forma natural: activa, al pasar una enfermedad, y pasiva, por los anticuerpos que la madre transfiere al feto por la placenta o al bebé por la leche. Las vacunas contienen antígenos inofensivos del patógeno que provocan una respuesta primaria con producción de anticuerpos y células de memoria; ante el patógeno real, la respuesta secundaria lo elimina. Se adquiere inmunidad artificial activa.</span>",
+    "c) <span class=\"redactado\">Es la disminución o pérdida de la eficacia del sistema inmunitario. Por ejemplo, el sida (adquirida, por el VIH, que destruye los linfocitos T cooperadores) o la inmunodeficiencia combinada grave (congénita).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 82 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-f-84",
+   "block": "Inmunología",
+   "topic": "Rechazo de un trasplante de pulmón: hermanos y gemelos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Durante este invierno en una clínica de Madrid han logrado mantener in vivo un pulmón de un paciente muerto por parada cardíaca para su posterior trasplante.</b><br>a) ¿Cuál es la explicación inmunológica del rechazo que puede darse en el trasplante de un órgano? Razona tus respuestas. <span class=\"redactado\">[1]</span><br>b) ¿Puede darse rechazo de órganos trasplantados entre hermanos? ¿Y entre gemelos univitelinos? Razona tus respuestas. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Las células del órgano trasplantado tienen en su membrana moléculas del complejo mayor de histocompatibilidad (CMH o HLA) que, salvo en gemelos idénticos, son diferentes de las del receptor. El sistema inmunitario del receptor las reconoce como extrañas (actúan como antígenos) y los linfocitos T citotóxicos, con ayuda de los T cooperadores, de los macrófagos y de anticuerpos, atacan y destruyen las células del órgano.</span>",
+    "b) <span class=\"redactado\">Entre hermanos sí puede haber rechazo, porque, aunque se parecen genéticamente, cada uno hereda una combinación distinta de genes HLA de sus padres; solo hay una probabilidad (aproximadamente 1 de cada 4) de que sean totalmente compatibles. Entre gemelos univitelinos no hay rechazo, porque son genéticamente idénticos y tienen las mismas moléculas HLA (isotrasplante).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 84 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-f-86",
+   "block": "Inmunología",
+   "topic": "Vacuna de la hepatitis B y análisis de anticuerpos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El VHB está formado por una envoltura membranosa y una cápside icosaédrica que contiene el ADN. Algunas proteínas del VHB son antígenos: se trata de las proteínas HBsAg de la envoltura y HBcAg de la cápside.</b><br>a) La vacuna de la hepatitis B se elabora con la proteína HBsAg. Explique la respuesta inmunitaria que genera la administración de esta vacuna en una persona que nunca ha sido infectada por el VHB. <span class=\"redactado\">[1]</span><br>b) En una revisión médica efectuada a los trabajadores de una empresa, se les pregunta si están vacunados contra la hepatitis B. Hay dos personas que no lo recuerdan. Para determinar si están vacunadas o no, se les practica un análisis de sangre que da los siguientes resultados: Los resultados de los análisis confirman que las dos personas son inmunes al VHB: una por vacunación y la otra porque tuvo una infección por el VHB. Razónelo. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La proteína HBsAg actúa como antígeno: los macrófagos la captan y la presentan a los linfocitos T cooperadores, que activan a los linfocitos B específicos; estos se multiplican y se diferencian en células plasmáticas, que producen anticuerpos anti-HBsAg, y en linfocitos B de memoria. Es una respuesta primaria, y la persona adquiere inmunidad artificial activa: si después se infecta, la respuesta secundaria eliminará el virus.</span>",
+    "b) <span class=\"redactado\">Ninguna tiene el virus (no hay antígenos HBsAg ni HBcAg en la sangre), y las dos tienen anticuerpos anti-HBsAg, así que son inmunes. La persona 1 tiene además anticuerpos anti-HBcAg, contra la cápsida: solo puede haberlos producido por una infección con el virus completo, por lo que es la que pasó la infección. La persona 2 solo tiene anti-HBsAg, porque la vacuna contiene únicamente la proteína HBsAg: es la vacunada.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 86 (recogida de la PAU de Cataluña)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-f-86.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-f-86.thumb.webp",
+   "imageDesc": "Esquema del virus de la hepatitis B (cápsida, envoltura, antígeno de superficie HBsAg, antígeno del núcleo HBcAg y ADN) y tabla de análisis: persona 1, sin antígenos, con anti-HBsAg y anti-HBcAg; persona 2, sin antígenos, con anti-HBsAg y sin anti-HBcAg.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-f-9+11",
+   "block": "Inmunología",
+   "topic": "Enfermedad autoinmune y alergia · Memoria inmune y fundamento de las vacunas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> ¿Qué es una enfermedad autoinmune? ¿Es lo mismo que alergia? Razone la respuesta. <i>(1 punto)</i><br><br><b>II.</b> Defina lo que es la memoria inmune. Basándose en este concepto, explique qué fundamento tiene la utilización de las vacunas. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Una enfermedad autoinmune es aquella en la que el sistema inmunitario pierde la tolerancia frente a lo propio y ataca a moléculas, células o tejidos del propio organismo, que reconoce como extraños; por ejemplo, la diabetes tipo I (contra las células β del páncreas), el lupus o la esclerosis múltiple. No es lo mismo que una alergia: en la alergia la respuesta exagerada (hipersensibilidad) se dirige contra sustancias externas inofensivas (alérgenos), mientras que en la autoinmunidad se dirige contra componentes propios.</span>",
+    "<b>II.</b> <span class=\"redactado\">La memoria inmune es la capacidad del sistema inmunitario de recordar un antígeno con el que ya ha estado en contacto, gracias a los linfocitos B y T de memoria que quedan tras la respuesta primaria, de modo que un segundo contacto provoca una respuesta secundaria más rápida, intensa y duradera. Las vacunas se basan en ella: contienen antígenos del patógeno inofensivos (atenuados, inactivados, fragmentos o ARNm) que provocan una respuesta primaria y generan células de memoria sin causar la enfermedad; si después entra el patógeno, la respuesta secundaria lo elimina antes de que enfermemos.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-f-9",
+    "pau2025-aragon-f-11"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 9 + Bloque F · Inmunología, pregunta 11",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-f-23+26",
+   "block": "Inmunología",
+   "topic": "Estar inmunizado contra la poliomielitis · El rechazo de un trasplante",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> <b>Responde a las siguientes cuestiones:</b><br>a) ¿Qué significa que un individuo está inmunizado contra la poliomielitis?<br>b) ¿Cómo ha podido adquirir dicha inmunidad? <i>(1 punto)</i><br><br><b>II.</b> Los trasplantes son procedimientos quirúrgicos útiles en casos de insuficiencias irreversibles de órganos y sistemas. a) Indique cuál es el mayor problema que se puede presentar con posterioridad a la ejecución de un trasplante, qué moléculas son las desencadenantes del mismo y cuáles son las células que primero actúan. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> a) <span class=\"redactado\">Que su organismo tiene anticuerpos y, sobre todo, linfocitos B y T de memoria específicos frente al virus de la polio, de modo que si entra en contacto con él lo eliminará mediante una respuesta secundaria rápida, antes de que cause la enfermedad.</span>",
+    "<b>I.</b> b) <span class=\"redactado\">De forma activa natural, si pasó la enfermedad (o una infección sin síntomas); o de forma activa artificial, mediante la vacunación (lo habitual). De forma pasiva (anticuerpos de la madre o un suero) solo tendría protección temporal.</span>",
+    "<b>II.</b> a) <span class=\"redactado\">El mayor problema es el rechazo del órgano trasplantado: el sistema inmunitario del receptor lo reconoce como extraño y lo ataca. Lo desencadenan las moléculas del complejo mayor de histocompatibilidad (CMH, en humanos HLA) de las células del donante, distintas de las del receptor. Las células que primero actúan son los linfocitos T (cooperadores y citotóxicos), que reconocen esas moléculas y destruyen las células del injerto, junto con los macrófagos.</span>"
+   ],
+   "isNew": true,
+   "competencial": true,
+   "unida": [
+    "pau2025-aragon-f-23",
+    "pau2025-aragon-f-26"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 23 + Bloque F · Inmunología, pregunta 26",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-f-30+31",
+   "block": "Inmunología",
+   "topic": "Importancia de los linfocitos B de memoria · Linfocitos T: origen, maduración y tipo de inmunidad",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> ¿Qué importancia tienen los linfocitos B de memoria? <i>(1 punto)</i><br><br><b>II.</b> <b>Los linfocitos T son células indispensables para un buen funcionamiento del sistema inmune:</b><br>a) Indique dónde se produce su célula precursora y en qué lugar del organismo se diferencian para poder cumplir su misión.<br>b) Cite el tipo de inmunidad en el que actúan. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Los linfocitos B de memoria se forman en la respuesta primaria y permanecen en el organismo durante mucho tiempo. Ante un nuevo contacto con el mismo antígeno lo reconocen enseguida, se multiplican y se diferencian rápidamente en células plasmáticas, produciendo una respuesta secundaria más rápida, intensa y duradera (con anticuerpos de mayor afinidad, sobre todo IgG), que elimina el patógeno antes de que cause la enfermedad. En ellos se basan la inmunidad tras una infección y la eficacia de las vacunas.</span>",
+    "<b>II.</b> a) <span class=\"redactado\">Su célula precursora (célula madre hematopoyética) se produce en la médula ósea roja; los linfocitos T inmaduros migran al timo, donde maduran y se diferencian (aprenden a distinguir lo propio de lo ajeno).</span>",
+    "<b>II.</b> b) <span class=\"redactado\">Actúan en la inmunidad específica celular (los citotóxicos destruyen células infectadas o tumorales), y los T cooperadores regulan también la humoral, activando a los linfocitos B.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-f-30",
+    "pau2025-aragon-f-31"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 30 + Bloque F · Inmunología, pregunta 31",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-f-32+37",
+   "block": "Inmunología",
+   "topic": "Papel de los linfocitos T y los macrófagos · Aumento de ARN en linfocitos B expuestos a un extracto bacteriano",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Explique el papel que desempeñan los linfocitos T y los macrófagos en la respuesta inmunitaria. <i>(1 punto)</i><br><br><b>II.</b> Suponga que al introducir un extracto de la pared de una bacteria en un cultivo de linfocitos B de ratón se observa un aumento significativo de la cantidad de ARN celular. Exponga una explicación razonada a este hecho. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Los macrófagos fagocitan los microorganismos y partículas extrañas (inmunidad innata) y actúan como células presentadoras de antígenos: degradan el antígeno y exponen sus fragmentos en su membrana, unidos a moléculas del CMH, para que los reconozcan los linfocitos T; además, liberan citocinas que estimulan la respuesta. Los linfocitos T cooperadores (CD4) reconocen el antígeno presentado y liberan citocinas que activan a los linfocitos B (respuesta humoral), a los T citotóxicos y a los macrófagos. Los linfocitos T citotóxicos (CD8) reconocen y destruyen las células infectadas por virus, las tumorales y las de injertos (respuesta celular). Algunos linfocitos T quedan como células de memoria.</span>",
+    "<b>II.</b> <span class=\"redactado\">La pared bacteriana contiene antígenos. Los linfocitos B con receptores específicos para ellos los reconocen y se activan: se multiplican y se diferencian en células plasmáticas, que sintetizan grandes cantidades de anticuerpos (proteínas). Para ello transcriben intensamente los genes de las inmunoglobulinas y fabrican muchos ribosomas, de modo que aumenta mucho la cantidad de ARN (ARNm, ARNr y ARNt) en las células.</span>"
+   ],
+   "isNew": true,
+   "competencial": true,
+   "unida": [
+    "pau2025-aragon-f-32",
+    "pau2025-aragon-f-37"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 32 + Bloque F · Inmunología, pregunta 37",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-f-48+75",
+   "block": "Inmunología",
+   "topic": "Antígenos: definición, naturaleza y zonas de unión · Fármacos inmunosupresores en los trasplantes",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> En relación con los antígenos: Defínalos e indique su naturaleza química. Cite el nombre de las zonas de unión del antígeno y el anticuerpo respectivamente. <i>(1 punto)</i><br><br><b>II.</b> El gran avance experimentado en los últimos años por la técnica de trasplantes se ha debido en gran parte al desarrollo de fármacos inmunosupresores, ¿por qué a los individuos receptores de órganos se les suministran fármacos que suprimen la respuesta inmune?, ¿qué desventajas tiene este tipo de tratamiento? <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Un antígeno es una molécula que el sistema inmunitario reconoce como extraña y que desencadena una respuesta inmunitaria específica, uniéndose a anticuerpos o a receptores de los linfocitos. Su naturaleza química es muy diversa: sobre todo proteínas y polisacáridos, y también glucoproteínas, lipopolisacáridos o ácidos nucleicos. La zona del antígeno que se une al anticuerpo es el determinante antigénico o epítopo; la zona del anticuerpo que se une al antígeno es el parátopo (sitio de unión, en las regiones variables).</span>",
+    "<b>II.</b> <span class=\"redactado\">Se suministran para evitar el rechazo: el sistema inmunitario del receptor reconoce como extrañas las moléculas del CMH (HLA) del órgano del donante y lo atacaría; los inmunosupresores reducen la actividad de los linfocitos T y de la respuesta inmunitaria. Desventajas: al debilitar todo el sistema inmunitario, el paciente es más vulnerable a infecciones (incluidas las oportunistas) y tiene más riesgo de algunos tipos de cáncer; además, el tratamiento suele ser de por vida y tiene otros efectos secundarios (por ejemplo, sobre los riñones).</span>"
+   ],
+   "isNew": true,
+   "competencial": true,
+   "unida": [
+    "pau2025-aragon-f-48",
+    "pau2025-aragon-f-75"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 48 (recogida de la PAU de Madrid) + Bloque F · Inmunología, pregunta 75 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-f-81+83",
+   "block": "Inmunología",
+   "topic": "Antígeno y anticuerpo: definición y naturaleza química · Virus de la gripe que mutan cada año",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Responda las siguientes cuestiones: a) Defina los conceptos de antígeno y de anticuerpo, y señala las diferencias en cuanto a sus naturalezas químicas. Razone su respuesta. <i>(1 punto)</i><br><br><b>II.</b> Las mutaciones de algunos virus causan problemas todos los años, normalmente en invierno. Cita algún caso e indica la forma de hacer frente a este problema. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> a) <span class=\"redactado\">Antígeno: cualquier molécula (generalmente proteína o polisacárido, de un microorganismo, de una célula ajena o una toxina) que el sistema inmunitario reconoce como extraña y que desencadena una respuesta inmunitaria específica, uniéndose a anticuerpos o a receptores de los linfocitos. Anticuerpo (inmunoglobulina): glucoproteína en forma de Y, formada por dos cadenas pesadas y dos ligeras unidas por puentes disulfuro, producida por las células plasmáticas (derivadas de los linfocitos B), que se une específicamente al antígeno que provocó su formación. Diferencias en su naturaleza química: los antígenos son de naturaleza muy diversa (proteínas, polisacáridos, glucoproteínas, lipopolisacáridos, ácidos nucleicos), mientras que todos los anticuerpos son glucoproteínas con una estructura general común.</span>",
+    "<b>II.</b> c) <span class=\"redactado\">El caso más conocido es el del virus de la gripe: sus genes, de ARN, mutan con mucha frecuencia y cambian sus antígenos de superficie (hemaglutinina y neuraminidasa), de modo que cada temporada aparecen variantes que nuestras células de memoria no reconocen bien y podemos volver a enfermar. Se hace frente con una vacuna nueva cada año, preparada con las cepas que se prevé que circularán, que se administra sobre todo a la población de riesgo (mayores, enfermos crónicos, personal sanitario); también con medidas de higiene y, en su caso, antivirales.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-f-81",
+    "pau2025-aragon-f-83"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 81 (recogida de la PAU de País Vasco) + Bloque F · Inmunología, pregunta 83 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
    "id": "pau2025-aragon-a-248+76",
    "block": "Genética",
    "topic": "Tipos de ARN en la traducción y su función · Fermentación alcohólica en el pan: sustrato, ATP y productos",
@@ -87407,6 +89399,35 @@ window.BIOCELIA_HISTORICO = {
     "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
     "referencia": "Bloque A · Las biomoléculas, pregunta 248 (recogida de la PAU de La Rioja) + Bloque E · Biotecnología, pregunta 76",
     "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-f-85+31a3",
+   "block": "Inmunología",
+   "topic": "Celiaquía: anticuerpos y células que los producen · Funciones de orgánulos y tipos de transporte",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> La celiaquía es una enfermedad autoinmunitaria causada por la reacción a una de las proteínas del pan, conocida por el nombre genérico de gluten. Las personas celíacas producen anticuerpos que dañan las células de sus vellosidades intestinales. Explique brevemente qué son los anticuerpos y qué células los producen. <i>(1 punto)</i><br><br><b>II.</b> <b>Conteste a las siguientes cuestiones sobre la organización celular:</b><br>a) Cite una función de cada uno de los siguientes orgánulos: lisosomas, retículo endoplasmático liso, aparato de Golgi y nucléolo. (0,8) <span class=\"redactado\">[0,75]</span><br>b) Señale dos diferencias entre el transporte pasivo y el transporte activo, y cite un ejemplo para cada uno de ellos. (0,7) <span class=\"redactado\">[0,75]</span> <i>(1,5 puntos)</i> <i>(1,5 puntos)</i>",
+   "puntos": 2.5,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Los anticuerpos son glucoproteínas (inmunoglobulinas) en forma de Y, formadas por dos cadenas pesadas y dos ligeras, que se unen de forma específica a un antígeno concreto (aquí, a componentes del gluten y a una enzima propia del intestino) y desencadenan su neutralización o eliminación. Los producen las células plasmáticas, que se forman a partir de los linfocitos B activados.</span>",
+    "<b>II.</b> <span class=\"redactado\">a) Lisosomas: digestión intracelular. REL: síntesis de lípidos y detoxificación. Aparato de Golgi: maduración, glucosilación y empaquetado de proteínas para su secreción. Nucléolo: síntesis del ARN ribosómico y formación de las subunidades de los ribosomas.</span>",
+    "<b>II.</b> <span class=\"redactado\">b) El transporte pasivo va a favor de gradiente y sin gasto de energía; el activo va en contra de gradiente y consume ATP. Ejemplos: difusión simple del O₂ o difusión facilitada de la glucosa (pasivo); bomba de Na⁺/K⁺ (activo).</span>"
+   ],
+   "isNew": true,
+   "competencial": true,
+   "unida": [
+    "pau2025-aragon-f-85",
+    "pau2025-castilla-leon-31a3"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque F · Inmunología",
+    "referencia": "Bloque F · Inmunología, pregunta 85 (recogida de la PAU de Cataluña) + Castilla y León, convocatoria ordinaria, opción 3.1.A, pregunta 3",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
     "criterios": null,
     "examen_anio": 2025,
     "verificado": true

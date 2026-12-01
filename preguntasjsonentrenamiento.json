@@ -42743,6 +42743,692 @@
   },
   {
     "id": 1759,
+    "clave": "pau2025-aragon-f-1",
+    "bloque": "Inmunología",
+    "tema": "Inmunidad de la lactancia materna y vacunas",
+    "tipo": "respuesta breve",
+    "pregunta": "La lactancia materna proporciona al bebé inmunidad. a) Explique en qué consiste esta inmunidad y de qué tipo es. [1] b) ¿Qué son las vacunas? Explique cómo nos inmunizan [1] (2 puntos)",
+    "respuesta": [
+      "a) La leche materna (sobre todo el calostro) contiene anticuerpos de la madre (principalmente IgA), que protegen al bebé frente a los patógenos frente a los que la madre es inmune. Es una inmunidad natural pasiva: el bebé recibe los anticuerpos ya formados, sin producirlos, de modo que la protección es inmediata pero temporal y no genera memoria. También recibe IgG a través de la placenta antes de nacer.",
+      "b) Las vacunas son preparados que contienen antígenos de un patógeno (microorganismos muertos o atenuados, toxinas inactivadas, fragmentos o proteínas recombinantes, o ARNm que codifica un antígeno), que no causan la enfermedad. Al administrarlas, provocan una respuesta inmunitaria primaria, con producción de anticuerpos y, sobre todo, de linfocitos B y T de memoria. Si después entra el patógeno real, la respuesta secundaria es más rápida e intensa y lo elimina antes de que cause la enfermedad (inmunidad artificial activa)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1760,
+    "clave": "pau2025-aragon-f-2",
+    "bloque": "Inmunología",
+    "tema": "Alergia: qué es, qué produce y naturaleza de antígenos y anticuerpos",
+    "tipo": "respuesta breve",
+    "pregunta": "En el origen de las alergias, la genética y los factores ambientales juegan un papel importante. a) ¿A qué llamamos alergia? [0,7] b) La respuesta alérgica ¿qué produce? [0,65] c) ¿Cuál es la naturaleza de los antígenos y de los anticuerpos? [0,65] (2 puntos)",
+    "respuesta": [
+      "a) Es una respuesta inmunitaria exagerada (hipersensibilidad) frente a una sustancia normalmente inofensiva del ambiente, el alérgeno (polen, ácaros, algunos alimentos o fármacos).",
+      "b) En el primer contacto se producen anticuerpos IgE, que se fijan a los mastocitos y basófilos (sensibilización). En contactos posteriores, el alérgeno se une a esas IgE y los mastocitos liberan histamina y otros mediadores, que provocan vasodilatación, inflamación, aumento de secreciones (estornudos, moco), picor, contracción de los bronquios (asma) y, en casos graves, shock anafiláctico.",
+      "c) Los antígenos son de naturaleza muy diversa: sobre todo proteínas y polisacáridos (también glucoproteínas, lípidos complejos o ácidos nucleicos). Los anticuerpos son siempre glucoproteínas (inmunoglobulinas)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1761,
+    "clave": "pau2025-aragon-f-4",
+    "bloque": "Inmunología",
+    "tema": "Respuesta primaria y secundaria frente a dos antígenos",
+    "tipo": "respuesta breve",
+    "pregunta": "En el siguiente esquema se representa la cantidad de anticuerpo en la sangre tras la inyección de dos antígenos diferentes A y B: a) Explique por qué hay mayor respuesta del antígeno A tras la segunda inyección ¿Por qué no se observa la misma respuesta en el caso del antígeno B? [0,7] b) ¿Qué células son las responsables de la producción de anticuerpos? [0,65] c) ¿Qué tratamiento médico se basa en la capacidad de respuesta que se observa en la gráfica? Explíquelo con un ejemplo [0,65] (2 puntos)",
+    "respuesta": [
+      "a) Porque la primera inyección del antígeno A produjo una respuesta primaria, lenta y débil, que dejó linfocitos B y T de memoria. Al inyectar de nuevo A, estas células de memoria lo reconocen enseguida y se produce una respuesta secundaria: más rápida, más intensa (más anticuerpos, sobre todo IgG) y más duradera. El antígeno B se inyecta por primera vez, así que no hay células de memoria frente a él y la respuesta es primaria, como la primera frente a A: la memoria inmunológica es específica de cada antígeno.",
+      "b) Las células plasmáticas, que proceden de la diferenciación de los linfocitos B activados.",
+      "c) La vacunación: la vacuna actúa como la primera inyección del antígeno, generando memoria inmunológica sin causar la enfermedad; si después entra el patógeno, se produce una respuesta secundaria rápida que lo elimina. Por ejemplo, la vacuna del sarampión (también las dosis de recuerdo, como la del tétanos, refuerzan la memoria)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media",
+    "imagen": "assets/figuras/historico/aragon/aragon-f-4.webp"
+  },
+  {
+    "id": 1762,
+    "clave": "pau2025-aragon-f-9",
+    "bloque": "Inmunología",
+    "tema": "Enfermedad autoinmune y alergia",
+    "tipo": "respuesta breve",
+    "pregunta": "¿Qué es una enfermedad autoinmune? ¿Es lo mismo que alergia? Razone la respuesta. (1 punto)",
+    "respuesta": [
+      "Una enfermedad autoinmune es aquella en la que el sistema inmunitario pierde la tolerancia frente a lo propio y ataca a moléculas, células o tejidos del propio organismo, que reconoce como extraños; por ejemplo, la diabetes tipo I (contra las células β del páncreas), el lupus o la esclerosis múltiple. No es lo mismo que una alergia: en la alergia la respuesta exagerada (hipersensibilidad) se dirige contra sustancias externas inofensivas (alérgenos), mientras que en la autoinmunidad se dirige contra componentes propios."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1763,
+    "clave": "pau2025-aragon-f-10",
+    "bloque": "Inmunología",
+    "tema": "Trasplantes entre gemelos univitelinos y diferente velocidad de respuesta",
+    "tipo": "respuesta breve",
+    "pregunta": "Preguntas: a) ¿Por qué en un trasplante entre gemelos univitelinos no se produce rechazo? [1] b) Al inocular el mismo antígeno simultáneamente a dos gemelos univitelinos, A y B, se observa que A produce en 5 días una cantidad de anticuerpos que B tarda unos 20 días en producir. Proponga una explicación razonada lo más completa posible para este desigual comportamiento de los gemelos. [1] (2 puntos)",
+    "respuesta": [
+      "a) Porque los gemelos univitelinos proceden del mismo cigoto y son genéticamente idénticos, de modo que tienen las mismas moléculas del complejo mayor de histocompatibilidad (CMH) en sus células. El sistema inmunitario del receptor reconoce el órgano como propio y no lo ataca (es un isotrasplante).",
+      "b) Aunque son genéticamente idénticos, su historia inmunitaria es distinta: el gemelo A probablemente ya había estado en contacto antes con ese antígeno (por una infección o una vacuna) y tiene células de memoria, por lo que da una respuesta secundaria, rápida e intensa. El gemelo B se encuentra con el antígeno por primera vez y da una respuesta primaria, más lenta, porque debe activar y multiplicar los linfocitos específicos y diferenciarlos en células plasmáticas."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1764,
+    "clave": "pau2025-aragon-f-11",
+    "bloque": "Inmunología",
+    "tema": "Memoria inmune y fundamento de las vacunas",
+    "tipo": "respuesta breve",
+    "pregunta": "Defina lo que es la memoria inmune. Basándose en este concepto, explique qué fundamento tiene la utilización de las vacunas. (1 punto)",
+    "respuesta": [
+      "La memoria inmune es la capacidad del sistema inmunitario de recordar un antígeno con el que ya ha estado en contacto, gracias a los linfocitos B y T de memoria que quedan tras la respuesta primaria, de modo que un segundo contacto provoca una respuesta secundaria más rápida, intensa y duradera. Las vacunas se basan en ella: contienen antígenos del patógeno inofensivos (atenuados, inactivados, fragmentos o ARNm) que provocan una respuesta primaria y generan células de memoria sin causar la enfermedad; si después entra el patógeno, la respuesta secundaria lo elimina antes de que enfermemos."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1765,
+    "clave": "pau2025-aragon-f-13",
+    "bloque": "Inmunología",
+    "tema": "Cuatro tipos de inmunidad según su adquisición",
+    "tipo": "respuesta breve",
+    "pregunta": "Explicar los cuatro tipos de inmunidad que existen citando un ejemplo: a) Inmunidad natural activa. [0,5] b) Inmunidad natural pasiva. [0,5] c) Inmunidad artificial o adquirida activa. [0,5] d) Inmunidad artificial o adquirida pasiva. [0,5] (2 puntos)",
+    "respuesta": [
+      "a) Natural activa: el organismo produce sus propios anticuerpos y células de memoria tras pasar una infección; por ejemplo, tras pasar el sarampión. Es duradera.",
+      "b) Natural pasiva: se reciben anticuerpos ya formados de la madre, a través de la placenta (IgG) o de la leche materna (IgA). Es inmediata y temporal.",
+      "c) Artificial activa: se adquiere con una vacuna, que estimula la producción propia de anticuerpos y de células de memoria; por ejemplo, la vacuna de la poliomielitis. Es duradera.",
+      "d) Artificial pasiva: se administran anticuerpos ya formados mediante un suero; por ejemplo, el suero antitetánico o el antiofídico. Es inmediata pero temporal, y no deja memoria."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1766,
+    "clave": "pau2025-aragon-f-14",
+    "bloque": "Inmunología",
+    "tema": "Vacunas: definición, utilidad y tipos de antígenos",
+    "tipo": "respuesta breve",
+    "pregunta": "Definir una vacuna y explicar el por qué de su utilización. Tipos de antígenos utilizados en la preparación de la vacuna. (2 puntos)",
+    "respuesta": [
+      "Una vacuna es un preparado biológico que contiene antígenos de un patógeno, incapaces de causar la enfermedad, que se administra para provocar una respuesta inmunitaria y generar memoria (inmunidad artificial activa). Se utiliza para prevenir enfermedades infecciosas: si después entra el patógeno, la respuesta secundaria es tan rápida que impide la enfermedad; además, al vacunar a gran parte de la población se reduce la transmisión (inmunidad de grupo) y se pueden erradicar enfermedades, como la viruela. Tipos de antígenos: microorganismos atenuados (vivos pero sin capacidad patógena, como en la triple vírica); microorganismos inactivados o muertos (gripe, polio inyectable); toxinas inactivadas o toxoides (tétanos, difteria); fragmentos o proteínas del patógeno, como las vacunas recombinantes (hepatitis B); y vacunas de ARNm, que hacen que nuestras células fabriquen el antígeno (COVID-19)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1767,
+    "clave": "pau2025-aragon-f-15",
+    "bloque": "Inmunología",
+    "tema": "Producción de anticuerpos en ratones: antígeno, células plasmáticas y respuesta secundaria",
+    "tipo": "respuesta breve",
+    "pregunta": "Los anticuerpos pueden ser generados en el laboratorio inyectando a un animal un antígeno. Repetidas inyecciones del mismo antígeno, con intervalo de varias semanas, estimulan a células específicas para que estas segreguen grandes cantidades de anticuerpos. Responda: a) ¿Cómo definiría \"antígeno\"? [0,7] b) ¿Qué ocurre en el ratón cuando se le inyecta el antígeno? ¿Qué tipo celular es el que segrega los anticuerpos? ¿Puede explicar la gráfica de la respuesta a una segunda inyección del antígeno A? [0,65] c) ¿Qué naturaleza química tienen los anticuerpos? ¿Qué función tienen los anticuerpos en el torrente sanguíneo del ratón? [0,65] (2 puntos)",
+    "respuesta": [
+      "a) Una molécula, generalmente una proteína o un polisacárido extraño, que el sistema inmunitario reconoce como ajena y que provoca la producción de anticuerpos específicos contra ella.",
+      "b) El antígeno es captado por macrófagos, que lo presentan a los linfocitos T cooperadores; los linfocitos B que lo reconocen se activan, se multiplican y se diferencian en células plasmáticas, que segregan anticuerpos, y en células de memoria. Las células que segregan los anticuerpos son las células plasmáticas. En la gráfica, tras la primera administración la concentración de anticuerpos sube poco y lentamente (respuesta primaria); tras la segunda, sube mucho más, más deprisa y se mantiene alta (respuesta secundaria), gracias a las células de memoria.",
+      "c) Son glucoproteínas (inmunoglobulinas). Su función es unirse específicamente al antígeno y neutralizarlo (bloquear toxinas o virus), aglutinarlo o precipitarlo, y marcarlo para que sea fagocitado (opsonización) o destruido por el complemento."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media",
+    "imagen": "assets/figuras/historico/aragon/aragon-f-15.webp"
+  },
+  {
+    "id": 1768,
+    "clave": "pau2025-aragon-f-16",
+    "bloque": "Inmunología",
+    "tema": "La viruela y la vacuna de Jenner",
+    "tipo": "respuesta breve",
+    "pregunta": "En el siglo XVIII en Europa, un gran porcentaje de personas morían de viruela, y el 95% de los que sobrevivían a la infancia, la habían padecido. Nadie desconocía el hecho de que la persona que había sufrido un ataque, quedaba protegida de un segundo. Desde hacia mucho tiempo en oriente se infectaba intencionadamente a niños con material conservado de ataques leves, para evitarles contraer viruela. Jenner, médico rural inglés, observó que la viruela no atacaba a personas que trabajaban con vacas, y habían padecido una forma leve de la enfermedad. Jenner desarrollo la \"vacunación\" y desde entonces el virus que provoca la viruela comenzó a perder terreno, hasta que, en 1977, la Organización Mundial de la Salud declaró la enfermedad erradicada. a) ¿Cómo explica el hecho de que la persona que había sufrido un ataque, quedaba protegida de un segundo? [0,4] b) ¿Qué contendría presumiblemente la vacuna utilizada por Jenner? [0,4] c) ¿Qué papel cumplirán los linfocitos B tras la vacunación? [0,4] d) Ponga 3 ejemplos de antígenos. [0,4] e) Esquematice la estructura de un anticuerpo. [0,4] (2 puntos)",
+    "respuesta": [
+      "a) Tras la primera infección quedan linfocitos B y T de memoria específicos frente al virus de la viruela. En un segundo contacto, estas células lo reconocen y desencadenan una respuesta secundaria tan rápida e intensa que eliminan el virus antes de que cause la enfermedad (inmunidad natural activa).",
+      "b) Material de las lesiones de la viruela de las vacas (virus vacuno o cowpox), un virus parecido al de la viruela humana pero que solo causa una forma leve. Sus antígenos son tan semejantes que la memoria que genera protege también frente a la viruela humana.",
+      "c) Los linfocitos B que reconocen los antígenos de la vacuna se activan y se multiplican; unos se diferencian en células plasmáticas, que producen anticuerpos contra el virus, y otros en linfocitos B de memoria, que permanecen mucho tiempo y responden rápidamente ante un nuevo contacto.",
+      "d) Por ejemplo, proteínas de la cápsida de un virus, polisacáridos de la cápsula bacteriana o toxinas bacterianas (como la tetánica); también el polen o los antígenos de los grupos sanguíneos.",
+      "e) Esquema: molécula en forma de Y con dos cadenas pesadas (largas) y dos ligeras (cortas), unidas por puentes disulfuro; en los extremos de los brazos, las regiones variables, que forman los dos sitios de unión al antígeno (parátopos); el resto, regiones constantes; en la zona de la bisagra, unión flexible entre los brazos y el tallo."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1769,
+    "clave": "pau2025-aragon-f-17",
+    "bloque": "Inmunología",
+    "tema": "Exposición al sarampión: unos enferman y otros no",
+    "tipo": "respuesta breve",
+    "pregunta": "Un determinado día ocho individuos son expuestos al virus deI sarampión. Pasados diez días, solo cinco de ellos presentan síntomas de la enfermedad. Proponga, en términos científicos, una explicación para los siguientes hechos: a) que unos sujetos enfermen y otros no; [1] b) que transcurran diez días hasta la aparición de los síntomas. Explique qué pasaría si todos vuelven a ser expuestos de nuevo al virus. [1] (2 puntos)",
+    "respuesta": [
+      "a) Los que no enferman ya eran inmunes: habían pasado el sarampión antes (inmunidad natural activa) o estaban vacunados (inmunidad artificial activa), de modo que tenían células de memoria que dieron una respuesta secundaria rápida y eliminaron el virus. Los que enferman no tenían memoria frente a él.",
+      "b) Es el periodo de incubación: el tiempo que tarda el virus en multiplicarse en el organismo hasta alcanzar una cantidad suficiente para causar síntomas, mientras la respuesta inmunitaria primaria, lenta, aún no lo ha controlado.",
+      "Si vuelven a exponerse, ninguno enfermaría: los cinco que pasaron la enfermedad han quedado inmunizados (tienen ahora células de memoria) y los otros tres ya lo estaban; en todos se produciría una respuesta secundaria rápida."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1770,
+    "clave": "pau2025-aragon-f-20",
+    "bloque": "Inmunología",
+    "tema": "Linfocitos B y T: respuesta humoral y celular",
+    "tipo": "respuesta breve",
+    "pregunta": "El significado original de \"antígeno\" es generador de anticuerpos. Los antígenos son moléculas que cuando penetran en el organismo son reconocidos por algunos tipos celulares: a) Nombre los dos tipos principales de células sanguíneas que reconocen antígenos. [0,5] b) Mencione cuál de estos dos tipos celulares está implicado en la respuesta humoral. [0,5] c) Mencione cuál de estos tipos está implicado en la respuesta inmune celular. [0,5] d) Mencione cuál de estos dos tipos celulares, una vez reconocido el antígeno, induce la secreción de anticuerpos contra ese antígeno. [0,5] (2 puntos)",
+    "respuesta": [
+      "a) Los linfocitos B y los linfocitos T.",
+      "b) Los linfocitos B (inmunidad humoral).",
+      "c) Los linfocitos T (inmunidad celular), sobre todo los citotóxicos.",
+      "d) Los linfocitos B: una vez activados (con ayuda de los linfocitos T cooperadores) se diferencian en células plasmáticas, que secretan los anticuerpos."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1771,
+    "clave": "pau2025-aragon-f-23",
+    "bloque": "Inmunología",
+    "tema": "Estar inmunizado contra la poliomielitis",
+    "tipo": "respuesta breve",
+    "pregunta": "Responde a las siguientes cuestiones: a) ¿Qué significa que un individuo está inmunizado contra la poliomielitis? [0,5] b) ¿Cómo ha podido adquirir dicha inmunidad? [0,5] (1 punto)",
+    "respuesta": [
+      "a) Que su organismo tiene anticuerpos y, sobre todo, linfocitos B y T de memoria específicos frente al virus de la polio, de modo que si entra en contacto con él lo eliminará mediante una respuesta secundaria rápida, antes de que cause la enfermedad.",
+      "b) De forma activa natural, si pasó la enfermedad (o una infección sin síntomas); o de forma activa artificial, mediante la vacunación (lo habitual). De forma pasiva (anticuerpos de la madre o un suero) solo tendría protección temporal."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1772,
+    "clave": "pau2025-aragon-f-26",
+    "bloque": "Inmunología",
+    "tema": "El rechazo de un trasplante",
+    "tipo": "respuesta breve",
+    "pregunta": "Los trasplantes son procedimientos quirúrgicos útiles en casos de insuficiencias irreversibles de órganos y sistemas. a) Indique cuál es el mayor problema que se puede presentar con posterioridad a la ejecución de un trasplante, qué moléculas son las desencadenantes del mismo y cuáles son las células que primero actúan. (1 punto)",
+    "respuesta": [
+      "a) El mayor problema es el rechazo del órgano trasplantado: el sistema inmunitario del receptor lo reconoce como extraño y lo ataca. Lo desencadenan las moléculas del complejo mayor de histocompatibilidad (CMH, en humanos HLA) de las células del donante, distintas de las del receptor. Las células que primero actúan son los linfocitos T (cooperadores y citotóxicos), que reconocen esas moléculas y destruyen las células del injerto, junto con los macrófagos."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1773,
+    "clave": "pau2025-aragon-f-28",
+    "bloque": "Inmunología",
+    "tema": "Consecuencias de la infección por el VIH y de la memoria inmunológica",
+    "tipo": "respuesta breve",
+    "pregunta": "Explica brevemente las consecuencias de las siguientes frases: a) El virus del sida infecta los linfocitos T, provocando su destrucción; [1] b) La memoria inmunológica es un aspecto importante de la inmunidad. [1] (2 puntos)",
+    "respuesta": [
+      "a) El VIH infecta y destruye los linfocitos T cooperadores (CD4), que coordinan la respuesta inmunitaria activando a los linfocitos B y a los T citotóxicos. Al disminuir su número, se debilitan tanto la respuesta humoral como la celular: es una inmunodeficiencia adquirida (sida), en la que aparecen infecciones oportunistas y ciertos tumores que una persona sana controlaría.",
+      "b) Gracias a la memoria inmunológica (linfocitos B y T de memoria), un segundo contacto con el mismo antígeno produce una respuesta secundaria rápida, intensa y duradera, que impide que la enfermedad vuelva a aparecer. Es la base de la inmunidad tras pasar una enfermedad y de la vacunación."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1774,
+    "clave": "pau2025-aragon-f-29",
+    "bloque": "Inmunología",
+    "tema": "Defensas tras una enfermedad: inmunidad natural activa",
+    "tipo": "respuesta breve",
+    "pregunta": "Tras sufrir una determinada enfermedad el organismo logra unas defensas frente a la misma. ¿En qué consiste y cómo se consigue esta defensa? ¿Es efectiva y permanente esta defensa en todos los casos? Razone las respuestas. (2 puntos)",
+    "respuesta": [
+      "Consiste en la inmunidad adquirida natural activa: durante la enfermedad el organismo desarrolla una respuesta inmunitaria específica frente al patógeno (anticuerpos y linfocitos T) y, al superarla, quedan linfocitos B y T de memoria. Si el patógeno vuelve a entrar, se produce una respuesta secundaria rápida que lo elimina. No siempre es efectiva ni permanente: en algunas enfermedades la memoria dura toda la vida (sarampión), pero en otras se pierde con el tiempo; y algunos patógenos cambian sus antígenos por mutación (virus de la gripe, que cada año presenta variantes nuevas), de modo que la memoria previa no los reconoce y podemos volver a enfermar. Además, en personas inmunodeprimidas la respuesta es menos eficaz."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1775,
+    "clave": "pau2025-aragon-f-30",
+    "bloque": "Inmunología",
+    "tema": "Importancia de los linfocitos B de memoria",
+    "tipo": "respuesta breve",
+    "pregunta": "¿Qué importancia tienen los linfocitos B de memoria? (1 punto)",
+    "respuesta": [
+      "Los linfocitos B de memoria se forman en la respuesta primaria y permanecen en el organismo durante mucho tiempo. Ante un nuevo contacto con el mismo antígeno lo reconocen enseguida, se multiplican y se diferencian rápidamente en células plasmáticas, produciendo una respuesta secundaria más rápida, intensa y duradera (con anticuerpos de mayor afinidad, sobre todo IgG), que elimina el patógeno antes de que cause la enfermedad. En ellos se basan la inmunidad tras una infección y la eficacia de las vacunas."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1776,
+    "clave": "pau2025-aragon-f-31",
+    "bloque": "Inmunología",
+    "tema": "Linfocitos T: origen, maduración y tipo de inmunidad",
+    "tipo": "respuesta breve",
+    "pregunta": "Los linfocitos T son células indispensables para un buen funcionamiento del sistema inmune: a) Indique dónde se produce su célula precursora y en qué lugar del organismo se diferencian para poder cumplir su misión. [0,5] b) Cite el tipo de inmunidad en el que actúan. [0,5] (1 punto)",
+    "respuesta": [
+      "a) Su célula precursora (célula madre hematopoyética) se produce en la médula ósea roja; los linfocitos T inmaduros migran al timo, donde maduran y se diferencian (aprenden a distinguir lo propio de lo ajeno).",
+      "b) Actúan en la inmunidad específica celular (los citotóxicos destruyen células infectadas o tumorales), y los T cooperadores regulan también la humoral, activando a los linfocitos B."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1777,
+    "clave": "pau2025-aragon-f-32",
+    "bloque": "Inmunología",
+    "tema": "Papel de los linfocitos T y los macrófagos",
+    "tipo": "respuesta breve",
+    "pregunta": "Explique el papel que desempeñan los linfocitos T y los macrófagos en la respuesta inmunitaria. (1 punto)",
+    "respuesta": [
+      "Los macrófagos fagocitan los microorganismos y partículas extrañas (inmunidad innata) y actúan como células presentadoras de antígenos: degradan el antígeno y exponen sus fragmentos en su membrana, unidos a moléculas del CMH, para que los reconozcan los linfocitos T; además, liberan citocinas que estimulan la respuesta. Los linfocitos T cooperadores (CD4) reconocen el antígeno presentado y liberan citocinas que activan a los linfocitos B (respuesta humoral), a los T citotóxicos y a los macrófagos. Los linfocitos T citotóxicos (CD8) reconocen y destruyen las células infectadas por virus, las tumorales y las de injertos (respuesta celular). Algunos linfocitos T quedan como células de memoria."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1778,
+    "clave": "pau2025-aragon-f-36",
+    "bloque": "Inmunología",
+    "tema": "Gráfica de anticuerpos frente a dos antígenos: IgM, IgG y vacunación",
+    "tipo": "respuesta breve",
+    "pregunta": "La gráfica representa la producción de anticuerpos a lo largo de casi dos meses después de haber inyectado dos antígenos a un animal. El antígeno 1 se inyecta en los días 1 y 28. El antígeno 2 sólo en el día 28. Responda razonadamente las siguientes cuestiones: a) Interprete las curvas A y B. ¿Qué tipos de inmunoglobulinas estarán presentes, de manera mayoritaria, a los 7 y 42 días tras la inyección del antígeno 1 (curva A)?. [1] b) Dibuje cómo habría sido la curva B si el animal hubiese estado vacunado frente a un virus portador del antígeno 2 y explique a qué se debería ese resultado. [1] (2 puntos)",
+    "respuesta": [
+      "a) La curva A, frente al antígeno 1: tras la primera inyección (día 1) hay una respuesta primaria, lenta y baja, con un máximo hacia el día 10; tras la segunda (día 28) hay una respuesta secundaria, mucho más rápida, intensa (unas cien veces más anticuerpos) y duradera, gracias a la memoria. La curva B, frente al antígeno 2, que se inyecta por primera vez el día 28, es una respuesta primaria. A los 7 días predominan las IgM (respuesta primaria); a los 42 días, las IgG (respuesta secundaria).",
+      "b) Si el animal hubiera estado vacunado frente a un virus con el antígeno 2, la curva B sería como la segunda parte de la A: subiría rápidamente tras el día 28 hasta valores muy altos, porque la vacuna habría generado células de memoria y la inyección del día 28 provocaría una respuesta secundaria."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media",
+    "imagen": "assets/figuras/historico/aragon/aragon-f-36.webp"
+  },
+  {
+    "id": 1779,
+    "clave": "pau2025-aragon-f-37",
+    "bloque": "Inmunología",
+    "tema": "Aumento de ARN en linfocitos B expuestos a un extracto bacteriano",
+    "tipo": "respuesta breve",
+    "pregunta": "Suponga que al introducir un extracto de la pared de una bacteria en un cultivo de linfocitos B de ratón se observa un aumento significativo de la cantidad de ARN celular. Exponga una explicación razonada a este hecho. (1 punto)",
+    "respuesta": [
+      "La pared bacteriana contiene antígenos. Los linfocitos B con receptores específicos para ellos los reconocen y se activan: se multiplican y se diferencian en células plasmáticas, que sintetizan grandes cantidades de anticuerpos (proteínas). Para ello transcriben intensamente los genes de las inmunoglobulinas y fabrican muchos ribosomas, de modo que aumenta mucho la cantidad de ARN (ARNm, ARNr y ARNt) en las células."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1780,
+    "clave": "pau2025-aragon-f-38",
+    "bloque": "Inmunología",
+    "tema": "Anticuerpos: naturaleza, composición, célula productora y clases",
+    "tipo": "respuesta breve",
+    "pregunta": "Las principales moléculas que actúan en la inmunidad son los anticuerpos. a) Indique qué tipo de moléculas son los anticuerpos y explique su composición. [1] b) Cite la célula que los produce, de dónde proviene ésta y las clases de anticuerpos. [1] (2 puntos)",
+    "respuesta": [
+      "a) Son glucoproteínas (inmunoglobulinas). Cada unidad está formada por cuatro cadenas polipeptídicas, dos pesadas y dos ligeras, unidas por puentes disulfuro, en forma de Y, con una parte glucídica unida a las cadenas pesadas. Tienen regiones constantes y regiones variables; los extremos variables de las cadenas pesada y ligera forman los dos sitios de unión al antígeno.",
+      "b) Los producen las células plasmáticas, que proceden de la diferenciación de los linfocitos B activados; los linfocitos B se forman en la médula ósea. Clases: IgG (la más abundante en la sangre, respuesta secundaria, atraviesa la placenta), IgM (pentámero, respuesta primaria), IgA (dímero, en secreciones como la leche y la saliva), IgE (alergias y parásitos) e IgD (en la membrana de los linfocitos B)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1781,
+    "clave": "pau2025-aragon-f-40",
+    "bloque": "Inmunología",
+    "tema": "Memoria inmune, antígeno, inmunodeficiencia, hipersensibilidad y autoinmunidad",
+    "tipo": "respuesta breve",
+    "pregunta": "Responda brevemente: ¿Qué es memoria inmune? Ponga un ejemplo. ¿Qué es un antígeno? (ejemplo). ¿Qué es la inmunodeficiencia? ¿La hipersensibilidad? ¿Y la autoinmunidad? (2 puntos)",
+    "respuesta": [
+      "Memoria inmune: capacidad de recordar un antígeno ya conocido y responder ante él de forma más rápida e intensa (respuesta secundaria), gracias a los linfocitos de memoria; por ejemplo, no volver a pasar el sarampión. Antígeno: molécula que el sistema inmunitario reconoce como extraña y que provoca una respuesta específica; por ejemplo, una proteína de la cápsida de un virus o la toxina tetánica. Inmunodeficiencia: disminución o falta de eficacia del sistema inmunitario, congénita (inmunodeficiencia combinada grave) o adquirida (sida). Hipersensibilidad: respuesta inmunitaria exagerada frente a antígenos normalmente inofensivos, como en las alergias. Autoinmunidad: respuesta del sistema inmunitario contra componentes propios (diabetes tipo I, lupus, esclerosis múltiple)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1782,
+    "clave": "pau2025-aragon-f-41",
+    "bloque": "Inmunología",
+    "tema": "Células de la respuesta humoral y celular; respuestas primaria y secundaria",
+    "tipo": "respuesta breve",
+    "pregunta": "Como respuesta humoral y como respuesta celular ¿Qué células del sistema inmunitario intervienen en cada una de ellas? ¿En qué consisten las respuestas primaria y secundaria? (2 puntos)",
+    "respuesta": [
+      "En la respuesta humoral intervienen los macrófagos (presentan el antígeno), los linfocitos T cooperadores (activan a los B) y los linfocitos B, que se diferencian en células plasmáticas (producen anticuerpos) y en células de memoria. En la respuesta celular intervienen los macrófagos, los linfocitos T cooperadores y los linfocitos T citotóxicos, que destruyen las células infectadas o anómalas (y T de memoria). La respuesta primaria se produce en el primer contacto con un antígeno: es lenta (tarda días), poco intensa, con predominio de IgM, y deja células de memoria. La respuesta secundaria se produce en contactos posteriores: gracias a la memoria, es más rápida, intensa y duradera, con predominio de IgG."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1783,
+    "clave": "pau2025-aragon-f-42",
+    "bloque": "Inmunología",
+    "tema": "Inmunidad artificial: tipos y en qué consisten",
+    "tipo": "respuesta breve",
+    "pregunta": "El sistema inmunitario de un individuo es capaz de generar inmunidad contra antígenos determinados. a) Defina inmunidad artificial e indique sus tipos. [1] b) Explique en qué consiste cada uno de los tipos indicados en la respuesta anterior. [1] (2 puntos)",
+    "respuesta": [
+      "a) Es la inmunidad que se adquiere por la intervención médica, no por un contacto natural con el antígeno. Tipos: activa (vacunación) y pasiva (sueroterapia).",
+      "b) Artificial activa: se administra una vacuna con antígenos inofensivos del patógeno; el organismo responde produciendo sus propios anticuerpos y células de memoria, de modo que la protección tarda unos días en establecerse pero es duradera; es preventiva. Artificial pasiva: se administra un suero con anticuerpos ya formados (obtenidos de otro animal o persona inmunizados, o anticuerpos monoclonales); la protección es inmediata pero dura poco, porque los anticuerpos se degradan y no se generan células de memoria; es curativa o de urgencia (por ejemplo, el suero antitetánico o el antiofídico)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1784,
+    "clave": "pau2025-aragon-f-43",
+    "bloque": "Inmunología",
+    "tema": "Estructura del anticuerpo",
+    "tipo": "respuesta breve",
+    "pregunta": "El dibujo adjunto representa el esquema básico de una molécula relacionada con la inmunidad: a) indique de qué molécula se trata y la célula responsable de su producción. [1] b) explique brevemente la estructura y función de las partes señaladas. [1] (2 puntos)",
+    "respuesta": [
+      "a) Es un anticuerpo (inmunoglobulina, aquí con forma de IgG). Lo producen las células plasmáticas, derivadas de los linfocitos B.",
+      "b) Cadenas pesadas: las dos cadenas largas, que forman el tallo y parte de los brazos; su región constante determina la clase de anticuerpo y permite unirse a células (macrófagos) y activar el complemento. Cadenas ligeras: las dos cadenas cortas de los brazos. Región variable: los extremos de los brazos, de secuencia distinta en cada anticuerpo, que forman el punto de unión al antígeno (parátopo) y le dan su especificidad. Región constante: el resto de las cadenas, de secuencia igual en los anticuerpos de una misma clase; realiza funciones efectoras. Puentes disulfuro: enlaces covalentes entre cisteínas que mantienen unidas las cadenas."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media",
+    "imagen": "assets/figuras/historico/aragon/aragon-f-43.webp"
+  },
+  {
+    "id": 1785,
+    "clave": "pau2025-aragon-f-46",
+    "bloque": "Inmunología",
+    "tema": "Relacionar términos de la respuesta inmune; inmunodeficiencias",
+    "tipo": "respuesta breve",
+    "pregunta": "En relación a la respuesta inmune: a) Relacione los procesos de la columna de la izquierda con los términos de la columna derecha, asociando los números con las letras: 1. Inmunidad celular · 2. Inmunidad artificial pasiva · 3. Vacunación · 4. Inmunidad humoral · 5. Fagocitosis — A. Sueros · B. Linfocitos B · C. Células de memoria · D. Macrófagos · E. Linfocitos T [1] b) Explique brevemente qué son las inmunodeficiencias e indique de qué clases pueden ser según su origen. [1] (2 puntos)",
+    "respuesta": [
+      "a) 1-E (inmunidad celular: linfocitos T); 2-A (inmunidad artificial pasiva: sueros); 3-C (vacunación: células de memoria); 4-B (inmunidad humoral: linfocitos B); 5-D (fagocitosis: macrófagos).",
+      "b) Son alteraciones que disminuyen o anulan la eficacia del sistema inmunitario, por lo que el organismo es más propenso a infecciones y tumores. Según su origen pueden ser congénitas o primarias, de origen genético (como la inmunodeficiencia combinada grave, de los «niños burbuja»), o adquiridas o secundarias, causadas por factores externos (como el sida, producido por el VIH, o las causadas por tratamientos inmunosupresores, quimioterapia o desnutrición)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1786,
+    "clave": "pau2025-aragon-f-47",
+    "bloque": "Inmunología",
+    "tema": "Tipos de inmunidad, inmunodeficiencia y enfermedad autoinmune",
+    "tipo": "respuesta breve",
+    "pregunta": "Respecto a la respuesta inmune: Nombre los cuatro tipos de inmunidad por la forma de adquirirla y ponga un ejemplo de cada uno de ellos. Defina inmunodeficiencia y enfermedad autoinmune. (2 puntos)",
+    "respuesta": [
+      "Natural activa: tras pasar una enfermedad, como la varicela. Natural pasiva: anticuerpos de la madre al feto (placenta) o al bebé (leche). Artificial activa: vacunación, como la vacuna de la hepatitis B. Artificial pasiva: administración de sueros con anticuerpos, como el suero antitetánico. Inmunodeficiencia: disminución de la eficacia del sistema inmunitario, congénita (inmunodeficiencia combinada grave) o adquirida (sida). Enfermedad autoinmune: aquella en la que el sistema inmunitario ataca a componentes propios del organismo, como la diabetes tipo I, el lupus o la esclerosis múltiple."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1787,
+    "clave": "pau2025-aragon-f-48",
+    "bloque": "Inmunología",
+    "tema": "Antígenos: definición, naturaleza y zonas de unión",
+    "tipo": "respuesta breve",
+    "pregunta": "En relación con los antígenos: Defínalos e indique su naturaleza química. Cite el nombre de las zonas de unión del antígeno y el anticuerpo respectivamente. (1 punto)",
+    "respuesta": [
+      "Un antígeno es una molécula que el sistema inmunitario reconoce como extraña y que desencadena una respuesta inmunitaria específica, uniéndose a anticuerpos o a receptores de los linfocitos. Su naturaleza química es muy diversa: sobre todo proteínas y polisacáridos, y también glucoproteínas, lipopolisacáridos o ácidos nucleicos. La zona del antígeno que se une al anticuerpo es el determinante antigénico o epítopo; la zona del anticuerpo que se une al antígeno es el parátopo (sitio de unión, en las regiones variables)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1788,
+    "clave": "pau2025-aragon-f-49",
+    "bloque": "Inmunología",
+    "tema": "Inmunodeficiencia, autoinmunidad y alergia",
+    "tipo": "respuesta breve",
+    "pregunta": "Respecto a las alteraciones del sistema inmune: Defina inmunodeficiencia e indique sus dos tipos fundamentales. Explique qué es la autoinmunidad y ponga un ejemplo de enfermedad autoinmune. Defina alergia y alérgeno. (2 puntos)",
+    "respuesta": [
+      "Inmunodeficiencia: disminución o pérdida de la capacidad del sistema inmunitario para defender al organismo. Tipos: congénitas o primarias, de origen genético (inmunodeficiencia combinada grave), y adquiridas o secundarias (sida, causado por el VIH). Autoinmunidad: respuesta del sistema inmunitario contra moléculas o células propias, por pérdida de la tolerancia; por ejemplo, la diabetes tipo I, el lupus o la esclerosis múltiple. Alergia: respuesta inmunitaria exagerada (hipersensibilidad) frente a sustancias normalmente inofensivas, con participación de la IgE y los mastocitos, que liberan histamina. Alérgeno: el antígeno que provoca la alergia, como el polen, los ácaros o ciertos alimentos."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1789,
+    "clave": "pau2025-aragon-f-50",
+    "bloque": "Inmunología",
+    "tema": "Células de la respuesta inmune; sueros y vacunas",
+    "tipo": "respuesta breve",
+    "pregunta": "Respecto a la respuesta inmune: cite cinco tipos celulares que participen en la respuesta inmune. Indique tres diferencias existentes entre sueros y vacunas. (2 puntos)",
+    "respuesta": [
+      "Cinco tipos celulares: macrófagos, neutrófilos, linfocitos B (y células plasmáticas), linfocitos T (cooperadores y citotóxicos), mastocitos o basófilos (también células NK). Diferencias entre sueros y vacunas: el suero contiene anticuerpos ya formados y la vacuna, antígenos; el suero da inmunidad pasiva y la vacuna, activa; el suero actúa de inmediato pero su efecto dura poco y no deja memoria, mientras que la vacuna tarda unos días pero da protección duradera, con memoria; el suero se usa para curar o en urgencias y la vacuna, para prevenir."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1790,
+    "clave": "pau2025-aragon-f-74",
+    "bloque": "Inmunología",
+    "tema": "Rechazo de los trasplantes y cómo disminuirlo",
+    "tipo": "respuesta breve",
+    "pregunta": "España encadena 26 años como líder mundial en donaciones de órganos para trasplantes, con una tasa de 46,9 donantes por millón de habitantes. Sin embargo, la asignatura pendiente es evitar el rechazo. Explica a qué es debido ese rechazo, cómo se puede disminuir ese rechazo y qué tipo de medicamentos se utilizan con ese fin. (2 puntos)",
+    "respuesta": [
+      "El rechazo se debe a que las células del órgano trasplantado tienen en su membrana moléculas del complejo mayor de histocompatibilidad (CMH o HLA) distintas de las del receptor; el sistema inmunitario del receptor las reconoce como extrañas y los linfocitos T (y los anticuerpos) atacan y destruyen el injerto. Se puede disminuir buscando donantes lo más compatibles posible (con un HLA parecido, por ejemplo familiares) mediante pruebas de histocompatibilidad, y administrando al receptor medicamentos inmunosupresores (como la ciclosporina o los corticoides), que reducen la actividad del sistema inmunitario, sobre todo de los linfocitos T."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1791,
+    "clave": "pau2025-aragon-f-75",
+    "bloque": "Inmunología",
+    "tema": "Fármacos inmunosupresores en los trasplantes",
+    "tipo": "respuesta breve",
+    "pregunta": "El gran avance experimentado en los últimos años por la técnica de trasplantes se ha debido en gran parte al desarrollo de fármacos inmunosupresores, ¿por qué a los individuos receptores de órganos se les suministran fármacos que suprimen la respuesta inmune?, ¿qué desventajas tiene este tipo de tratamiento? (1 punto)",
+    "respuesta": [
+      "Se suministran para evitar el rechazo: el sistema inmunitario del receptor reconoce como extrañas las moléculas del CMH (HLA) del órgano del donante y lo atacaría; los inmunosupresores reducen la actividad de los linfocitos T y de la respuesta inmunitaria. Desventajas: al debilitar todo el sistema inmunitario, el paciente es más vulnerable a infecciones (incluidas las oportunistas) y tiene más riesgo de algunos tipos de cáncer; además, el tratamiento suele ser de por vida y tiene otros efectos secundarios (por ejemplo, sobre los riñones)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1792,
+    "clave": "pau2025-aragon-f-76",
+    "bloque": "Inmunología",
+    "tema": "Antígeno y anticuerpo; células productoras; autoinmunidad",
+    "tipo": "respuesta breve",
+    "pregunta": "Defina los conceptos de antígeno y anticuerpo. ¿Cuáles son las células encargadas de producir los anticuerpos? ¿Pueden los anticuerpos actuar sobre el mismo organismo que los produce? Razone las respuestas. (2 puntos)",
+    "respuesta": [
+      "Antígeno: cualquier molécula (generalmente proteína o polisacárido, de un microorganismo, de una célula ajena o una toxina) que el sistema inmunitario reconoce como extraña y que desencadena una respuesta inmunitaria específica, uniéndose a anticuerpos o a receptores de los linfocitos. Anticuerpo (inmunoglobulina): glucoproteína en forma de Y, formada por dos cadenas pesadas y dos ligeras unidas por puentes disulfuro, producida por las células plasmáticas (derivadas de los linfocitos B), que se une específicamente al antígeno que provocó su formación. Los anticuerpos los producen las células plasmáticas, que proceden de los linfocitos B. Normalmente no actúan sobre el propio organismo, porque durante su maduración se eliminan o inactivan los linfocitos que reconocen moléculas propias (tolerancia inmunológica). Pero cuando esa tolerancia falla, sí pueden hacerlo: es lo que ocurre en las enfermedades autoinmunes (como la diabetes tipo I o la artritis reumatoide)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1793,
+    "clave": "pau2025-aragon-f-77",
+    "bloque": "Inmunología",
+    "tema": "Inmunidad tras superar una epidemia; definiciones",
+    "tipo": "respuesta breve",
+    "pregunta": "En épocas históricas de grandes epidemias (por ejemplo, pestes en la Edad Media), y con mortandades muy importantes, las personas que se contagiaban y conseguían superar la enfermedad no volvían a ponerse enfermas. Por ello, eran estas personas quienes se encargaban de cuidar a sus familiares y vecinos enfermos, o de hacer de enterradores de quienes fallecían. a) Describa, utilizando los términos adecuados, el proceso por el que estas personas no enfermaban por segunda vez (puede ayudarse de un esquema). [1] b) Defina los siguientes términos: a. Antígeno. b. Anticuerpo. c. Macrófago. d. Alergia. e. Rechazo inmunológico. [1] (2 puntos)",
+    "respuesta": [
+      "a) Al pasar la enfermedad se produjo una respuesta inmunitaria primaria: los macrófagos presentaron los antígenos del patógeno a los linfocitos T cooperadores; estos activaron a los linfocitos B, que se diferenciaron en células plasmáticas productoras de anticuerpos, y a los T citotóxicos; tras eliminar la infección, quedaron linfocitos B y T de memoria. Al volver a contactar con el patógeno, estas células lo reconocen y desencadenan una respuesta secundaria, rápida e intensa, que lo elimina antes de que cause la enfermedad: es inmunidad natural activa.",
+      "b) a. Antígeno: molécula reconocida como extraña que provoca una respuesta inmunitaria específica. b. Anticuerpo: glucoproteína (inmunoglobulina) producida por las células plasmáticas que se une específicamente a un antígeno. c. Macrófago: célula fagocítica derivada de los monocitos, que destruye microorganismos y presenta antígenos a los linfocitos T. d. Alergia: respuesta inmunitaria exagerada frente a una sustancia normalmente inofensiva (alérgeno), mediada por la IgE y los mastocitos. e. Rechazo inmunológico: reacción del sistema inmunitario del receptor contra un órgano o tejido trasplantado, por reconocer como extrañas sus moléculas del CMH."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1794,
+    "clave": "pau2025-aragon-f-78",
+    "bloque": "Inmunología",
+    "tema": "Profilaxis antitetánica: suero y vacuna",
+    "tipo": "respuesta breve",
+    "pregunta": "El tétanos es una grave enfermedad provocada por las neurotoxinas producidas por la bacteria Clostridium tetani. La mayoría de los casos de tétanos ocurren con posterioridad a un corte con un objeto contaminado o una lesión punzante profunda, como una herida provocada por pisar un clavo. Para evitar la aparición de la enfermedad es necesario acudir a un centro sanitario donde generalmente se recibe una inyección de profilaxis antitetánica. a) Identifique qué contiene la inyección suministrada y qué tipo de inmunidad aporta. [1] b) Describa qué otro tipo de inmunización puede dar protección frente al tétanos y qué diferencias hay frente a la anterior. [1] (2 puntos)",
+    "respuesta": [
+      "a) Contiene anticuerpos ya formados contra la toxina tetánica (suero antitetánico o inmunoglobulina antitetánica), a menudo junto con una dosis de vacuna. Los anticuerpos aportan inmunidad artificial pasiva: neutralizan la toxina de inmediato, pero su efecto dura poco y no deja memoria.",
+      "b) La vacunación con el toxoide tetánico (toxina inactivada), que proporciona inmunidad artificial activa. A diferencia del suero, estimula al propio organismo a producir anticuerpos y células de memoria, de modo que tarda días o semanas en proteger pero la protección es duradera (con dosis de recuerdo cada varios años) y es preventiva; el suero es inmediato, temporal y curativo o de urgencia."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1795,
+    "clave": "pau2025-aragon-f-80",
+    "bloque": "Inmunología",
+    "tema": "Vacuna de la gripe y sueros",
+    "tipo": "respuesta breve",
+    "pregunta": "Cada año Osakidetza realiza una campaña de vacunación antigripal dirigida a personas a partir 65 años y a población que pertenece a grupos de riesgo. La vacuna frente a la gripe previene la enfermedad y, aunque no evita la infección en todos los casos, sí reduce la intensidad de la enfermedad y las complicaciones de la misma. a) ¿Qué es una vacuna?¿Cómo actúan las vacunas en el sistema inmunitario? ¿Qué tipo de inmunidad se adquiere cuando se administran? Explícalo brevemente. [0,7] b) ¿Qué son los sueros? ¿Cómo se consiguen? ¿Cómo se utilizan? [0,65] c) ¿Qué diferencias hay entre la vacunación y la administración de sueros? [0,65] (2 puntos)",
+    "respuesta": [
+      "a) Una vacuna es un preparado con antígenos de un patógeno incapaces de causar la enfermedad (en la gripe, virus inactivados o fragmentos de ellos). Al administrarla se produce una respuesta inmunitaria primaria: los linfocitos B y T se activan, se producen anticuerpos y, sobre todo, células de memoria; si después entra el virus, la respuesta secundaria es rápida y evita la enfermedad o la hace más leve. Se adquiere inmunidad artificial activa.",
+      "b) Los sueros son preparados que contienen anticuerpos ya formados contra un antígeno concreto. Se obtienen del plasma de animales (por ejemplo, caballos) o de personas inmunizados frente a ese antígeno, o se fabrican en el laboratorio (anticuerpos monoclonales). Se inyectan cuando se necesita una protección inmediata: para tratar una infección o una intoxicación ya producida (picaduras, mordeduras de serpiente, tétanos, rabia).",
+      "c) La vacuna contiene antígenos y el suero anticuerpos; la vacuna da inmunidad activa y el suero, pasiva; la vacuna genera memoria y protección duradera, aunque tarda días en actuar, y el suero actúa de inmediato pero su efecto es temporal y sin memoria; la vacuna es preventiva y el suero, curativo."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1796,
+    "clave": "pau2025-aragon-f-81",
+    "bloque": "Inmunología",
+    "tema": "Antígeno y anticuerpo: definición y naturaleza química",
+    "tipo": "respuesta breve",
+    "pregunta": "Responda las siguientes cuestiones: a) Defina los conceptos de antígeno y de anticuerpo, y señala las diferencias en cuanto a sus naturalezas químicas. Razone su respuesta. (1 punto)",
+    "respuesta": [
+      "a) Antígeno: cualquier molécula (generalmente proteína o polisacárido, de un microorganismo, de una célula ajena o una toxina) que el sistema inmunitario reconoce como extraña y que desencadena una respuesta inmunitaria específica, uniéndose a anticuerpos o a receptores de los linfocitos. Anticuerpo (inmunoglobulina): glucoproteína en forma de Y, formada por dos cadenas pesadas y dos ligeras unidas por puentes disulfuro, producida por las células plasmáticas (derivadas de los linfocitos B), que se une específicamente al antígeno que provocó su formación. Diferencias en su naturaleza química: los antígenos son de naturaleza muy diversa (proteínas, polisacáridos, glucoproteínas, lipopolisacáridos, ácidos nucleicos), mientras que todos los anticuerpos son glucoproteínas con una estructura general común."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1797,
+    "clave": "pau2025-aragon-f-82",
+    "bloque": "Inmunología",
+    "tema": "Sueros, formas de adquirir inmunidad, vacunas e inmunodeficiencia",
+    "tipo": "respuesta breve",
+    "pregunta": "El Doctor Elkin Patarroyo, descubridor de la vacuna contra la malaria, avanzó que una nueva vacuna, descubierta por su propio equipo de investigación, podría tener entre un 90 y un 95% de efectividad protectora en seres humanos frente a cerca del 40% que tenía la anterior. Su precio sería de 20 céntimos de euro. a) ¿Qué son los sueros? ¿Cómo se pueden obtener? ¿Cómo se utilizan? [0,7] b) ¿Cómo se puede adquirir la inmunidad aparte de con sueros y vacunas? ¿Cómo actúan las vacunas en el sistema inmunitario? ¿Qué tipo de inmunidad se adquiere cuando se administran? Explícalo brevemente. [0,65] c) ¿Qué es la inmunodeficiencia? Cita algún caso que conozcas. [0,65] (2 puntos)",
+    "respuesta": [
+      "a) Los sueros son preparados con anticuerpos ya formados contra un antígeno concreto. Se obtienen del plasma de animales o personas inmunizados frente a ese antígeno (o como anticuerpos monoclonales en el laboratorio). Se inyectan para conseguir una protección inmediata frente a una infección o una toxina ya presente (tétanos, rabia, veneno de serpiente): inmunidad artificial pasiva y temporal.",
+      "b) De forma natural: activa, al pasar una enfermedad, y pasiva, por los anticuerpos que la madre transfiere al feto por la placenta o al bebé por la leche. Las vacunas contienen antígenos inofensivos del patógeno que provocan una respuesta primaria con producción de anticuerpos y células de memoria; ante el patógeno real, la respuesta secundaria lo elimina. Se adquiere inmunidad artificial activa.",
+      "c) Es la disminución o pérdida de la eficacia del sistema inmunitario. Por ejemplo, el sida (adquirida, por el VIH, que destruye los linfocitos T cooperadores) o la inmunodeficiencia combinada grave (congénita)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1798,
+    "clave": "pau2025-aragon-f-83",
+    "bloque": "Inmunología",
+    "tema": "Virus de la gripe que mutan cada año",
+    "tipo": "respuesta breve",
+    "pregunta": "Las mutaciones de algunos virus causan problemas todos los años, normalmente en invierno. Cita algún caso e indica la forma de hacer frente a este problema. (1 punto)",
+    "respuesta": [
+      "c) El caso más conocido es el del virus de la gripe: sus genes, de ARN, mutan con mucha frecuencia y cambian sus antígenos de superficie (hemaglutinina y neuraminidasa), de modo que cada temporada aparecen variantes que nuestras células de memoria no reconocen bien y podemos volver a enfermar. Se hace frente con una vacuna nueva cada año, preparada con las cepas que se prevé que circularán, que se administra sobre todo a la población de riesgo (mayores, enfermos crónicos, personal sanitario); también con medidas de higiene y, en su caso, antivirales."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1799,
+    "clave": "pau2025-aragon-f-84",
+    "bloque": "Inmunología",
+    "tema": "Rechazo de un trasplante de pulmón: hermanos y gemelos",
+    "tipo": "respuesta breve",
+    "pregunta": "Durante este invierno en una clínica de Madrid han logrado mantener in vivo un pulmón de un paciente muerto por parada cardíaca para su posterior trasplante. a) ¿Cuál es la explicación inmunológica del rechazo que puede darse en el trasplante de un órgano? Razona tus respuestas. [1] b) ¿Puede darse rechazo de órganos trasplantados entre hermanos? ¿Y entre gemelos univitelinos? Razona tus respuestas. [1] (2 puntos)",
+    "respuesta": [
+      "a) Las células del órgano trasplantado tienen en su membrana moléculas del complejo mayor de histocompatibilidad (CMH o HLA) que, salvo en gemelos idénticos, son diferentes de las del receptor. El sistema inmunitario del receptor las reconoce como extrañas (actúan como antígenos) y los linfocitos T citotóxicos, con ayuda de los T cooperadores, de los macrófagos y de anticuerpos, atacan y destruyen las células del órgano.",
+      "b) Entre hermanos sí puede haber rechazo, porque, aunque se parecen genéticamente, cada uno hereda una combinación distinta de genes HLA de sus padres; solo hay una probabilidad (aproximadamente 1 de cada 4) de que sean totalmente compatibles. Entre gemelos univitelinos no hay rechazo, porque son genéticamente idénticos y tienen las mismas moléculas HLA (isotrasplante)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1800,
+    "clave": "pau2025-aragon-f-85",
+    "bloque": "Inmunología",
+    "tema": "Celiaquía: anticuerpos y células que los producen",
+    "tipo": "respuesta breve",
+    "pregunta": "La celiaquía es una enfermedad autoinmunitaria causada por la reacción a una de las proteínas del pan, conocida por el nombre genérico de gluten. Las personas celíacas producen anticuerpos que dañan las células de sus vellosidades intestinales. Explique brevemente qué son los anticuerpos y qué células los producen. (1 punto)",
+    "respuesta": [
+      "Los anticuerpos son glucoproteínas (inmunoglobulinas) en forma de Y, formadas por dos cadenas pesadas y dos ligeras, que se unen de forma específica a un antígeno concreto (aquí, a componentes del gluten y a una enzima propia del intestino) y desencadenan su neutralización o eliminación. Los producen las células plasmáticas, que se forman a partir de los linfocitos B activados."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1801,
+    "clave": "pau2025-aragon-f-86",
+    "bloque": "Inmunología",
+    "tema": "Vacuna de la hepatitis B y análisis de anticuerpos",
+    "tipo": "respuesta breve",
+    "pregunta": "El VHB está formado por una envoltura membranosa y una cápside icosaédrica que contiene el ADN. Algunas proteínas del VHB son antígenos: se trata de las proteínas HBsAg de la envoltura y HBcAg de la cápside. a) La vacuna de la hepatitis B se elabora con la proteína HBsAg. Explique la respuesta inmunitaria que genera la administración de esta vacuna en una persona que nunca ha sido infectada por el VHB. [1] b) En una revisión médica efectuada a los trabajadores de una empresa, se les pregunta si están vacunados contra la hepatitis B. Hay dos personas que no lo recuerdan. Para determinar si están vacunadas o no, se les practica un análisis de sangre que da los siguientes resultados: Los resultados de los análisis confirman que las dos personas son inmunes al VHB: una por vacunación y la otra porque tuvo una infección por el VHB. Razónelo. [1] (2 puntos)",
+    "respuesta": [
+      "a) La proteína HBsAg actúa como antígeno: los macrófagos la captan y la presentan a los linfocitos T cooperadores, que activan a los linfocitos B específicos; estos se multiplican y se diferencian en células plasmáticas, que producen anticuerpos anti-HBsAg, y en linfocitos B de memoria. Es una respuesta primaria, y la persona adquiere inmunidad artificial activa: si después se infecta, la respuesta secundaria eliminará el virus.",
+      "b) Ninguna tiene el virus (no hay antígenos HBsAg ni HBcAg en la sangre), y las dos tienen anticuerpos anti-HBsAg, así que son inmunes. La persona 1 tiene además anticuerpos anti-HBcAg, contra la cápsida: solo puede haberlos producido por una infección con el virus completo, por lo que es la que pasó la infección. La persona 2 solo tiene anti-HBsAg, porque la vacuna contiene únicamente la proteína HBsAg: es la vacunada."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/6. Evau 2025_BLOQUE F_Inmunologia.pdf",
+    "criterios": null,
+    "dificultad": "media",
+    "imagen": "assets/figuras/historico/aragon/aragon-f-86.webp"
+  },
+  {
+    "id": 1802,
     "clave": "pau2025-andalucia-modelo-1",
     "bloque": "Biomoléculas",
     "tema": "Identificar glucosa, maltosa, sacarosa y almidón por sus propiedades",
@@ -42770,7 +43456,7 @@
     "imagen": "assets/figuras/historico/2025-otras/andalucia-modelo-1.webp"
   },
   {
-    "id": 1760,
+    "id": 1803,
     "clave": "pau2025-andalucia-modelo-12",
     "bloque": "Célula",
     "tema": "Un fármaco aumenta los dobles enlaces de los ácidos grasos de la membrana",
@@ -42808,7 +43494,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1761,
+    "id": 1804,
     "clave": "pau2025-andalucia-modelo-22",
     "bloque": "Célula",
     "tema": "Toxinas que atacan el nucléolo y significado de la mitosis",
@@ -42841,7 +43527,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1762,
+    "id": 1805,
     "clave": "pau2025-andalucia-modelo-13",
     "bloque": "Metabolismo",
     "tema": "β-oxidación en mitocondrias y peroxisomas",
@@ -42873,7 +43559,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1763,
+    "id": 1806,
     "clave": "pau2025-andalucia-modelo-23",
     "bloque": "Metabolismo",
     "tema": "Destinos del piruvato y estructura de la mitocondria",
@@ -42908,7 +43594,7 @@
     "imagen": "assets/figuras/historico/2025-otras/andalucia-modelo-3-2.webp"
   },
   {
-    "id": 1764,
+    "id": 1807,
     "clave": "pau2025-andalucia-modelo-14",
     "bloque": "Genética",
     "tema": "Completar codones, anticodones y ADN molde; código genético",
@@ -42931,7 +43617,7 @@
     "imagen": "assets/figuras/historico/2025-otras/andalucia-modelo-4-1.webp"
   },
   {
-    "id": 1765,
+    "id": 1808,
     "clave": "pau2025-andalucia-modelo-24",
     "bloque": "Biotecnología",
     "tema": "Aznalcóllar: biorremediación y OMG",
@@ -42963,7 +43649,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1766,
+    "id": 1809,
     "clave": "pau2025-andalucia-modelo-15",
     "bloque": "Inmunología",
     "tema": "Vacunas de la COVID-19: enzimas de restricción y anticuerpos anti-N y anti-S",
@@ -42989,7 +43675,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1767,
+    "id": 1810,
     "clave": "pau2025-andalucia-modelo-25",
     "bloque": "Inmunología",
     "tema": "Alergia y rechazo de un trasplante",
@@ -43021,7 +43707,7 @@
     "imagen": "assets/figuras/historico/2025-otras/andalucia-modelo-5-2.webp"
   },
   {
-    "id": 1768,
+    "id": 1811,
     "clave": "pau2025-madrid-modelo-1",
     "bloque": "Metabolismo",
     "tema": "Metabolismo aeróbico y anaeróbico en el ejercicio; diabetes e insulina",
@@ -43064,7 +43750,7 @@
     "imagen": "assets/figuras/historico/2025-otras/madrid-modelo-1.webp"
   },
   {
-    "id": 1769,
+    "id": 1812,
     "clave": "pau2025-madrid-modelo-a2",
     "bloque": "Biomoléculas",
     "tema": "Biomoléculas características de alimentos; glúcidos no energéticos",
@@ -43099,7 +43785,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1770,
+    "id": 1813,
     "clave": "pau2025-madrid-modelo-b2",
     "bloque": "Biomoléculas",
     "tema": "Nucleótidos del ADN, Chargaff y temperatura de desnaturalización",
@@ -43127,7 +43813,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1771,
+    "id": 1814,
     "clave": "pau2025-madrid-modelo-a3",
     "bloque": "Genética",
     "tema": "Transcripción, anticodones y terminación de la traducción",
@@ -43153,7 +43839,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1772,
+    "id": 1815,
     "clave": "pau2025-madrid-modelo-b3",
     "bloque": "Genética",
     "tema": "Relacionar conceptos de replicación, transcripción, traducción y mutación",
@@ -43176,7 +43862,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1773,
+    "id": 1816,
     "clave": "pau2025-madrid-modelo-a4",
     "bloque": "Célula",
     "tema": "Huso acromático, cromoplastos, peroxisomas y envoltura nuclear",
@@ -43205,7 +43891,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1774,
+    "id": 1817,
     "clave": "pau2025-madrid-modelo-b4",
     "bloque": "Célula",
     "tema": "Identificar orgánulos por su composición; variabilidad en la meiosis",
@@ -43230,7 +43916,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1775,
+    "id": 1818,
     "clave": "pau2025-madrid-modelo-a5",
     "bloque": "Inmunología",
     "tema": "Curso de la COVID-19: incubación, contagio sin síntomas, IgM e IgG",
@@ -43259,7 +43945,7 @@
     "imagen": "assets/figuras/historico/2025-otras/madrid-modelo-5a.webp"
   },
   {
-    "id": 1776,
+    "id": 1819,
     "clave": "pau2025-madrid-modelo-b5",
     "bloque": "Inmunología",
     "tema": "Vacunas atenuadas e inactivadas; dosis de recuerdo; inmunidad pasiva",
@@ -43289,7 +43975,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1777,
+    "id": 1820,
     "clave": "pau2025-aragon-modelo-1",
     "bloque": "Célula",
     "tema": "Tipos de células según su metabolismo; fermentación; fotólisis del agua; sistema de endomembranas",
@@ -43310,7 +43996,7 @@
     "imagen": "assets/figuras/historico/2025-otras/aragon-modelo-1.webp"
   },
   {
-    "id": 1778,
+    "id": 1821,
     "clave": "pau2025-aragon-modelo-a2",
     "bloque": "Genética",
     "tema": "Código genético; mutaciones génicas y sus consecuencias; evolución",
@@ -43329,7 +44015,7 @@
     "imagen": "assets/figuras/historico/2025-otras/aragon-modelo-2a.webp"
   },
   {
-    "id": 1779,
+    "id": 1822,
     "clave": "pau2025-aragon-modelo-b2",
     "bloque": "Genética",
     "tema": "Transcripción, maduración del ARNm y traducción en eucariotas",
@@ -43349,7 +44035,7 @@
     "imagen": "assets/figuras/historico/2025-otras/aragon-modelo-2b.webp"
   },
   {
-    "id": 1780,
+    "id": 1823,
     "clave": "pau2025-aragon-modelo-a3",
     "bloque": "Biomoléculas",
     "tema": "Bases nitrogenadas; complementariedad; tipos de ARN",
@@ -43366,7 +44052,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1781,
+    "id": 1824,
     "clave": "pau2025-aragon-modelo-b3",
     "bloque": "Biomoléculas",
     "tema": "Enzimas: temperatura óptima, desnaturalización e inhibición",
@@ -43384,7 +44070,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1782,
+    "id": 1825,
     "clave": "pau2025-aragon-modelo-a4",
     "bloque": "Biotecnología",
     "tema": "PCR: fases, Taq polimerasa y marcador de peso molecular",
@@ -43402,7 +44088,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1783,
+    "id": 1826,
     "clave": "pau2025-aragon-modelo-b4",
     "bloque": "Microbiología",
     "tema": "Fermentación láctica y alcohólica: yogur y pan; esterilización",
@@ -43418,7 +44104,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1784,
+    "id": 1827,
     "clave": "pau2025-aragon-modelo-a5",
     "bloque": "Inmunología",
     "tema": "Gripe: vacunación, respuesta primaria y secundaria, tipos de inmunidad",
@@ -43436,7 +44122,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1785,
+    "id": 1828,
     "clave": "pau2025-aragon-modelo-b5",
     "bloque": "Inmunología",
     "tema": "Anticuerpos monoclonales: estructura, puentes disulfuro, clases de inmunoglobulinas, fagocitosis",
@@ -43455,7 +44141,7 @@
     "imagen": "assets/figuras/historico/2025-otras/aragon-modelo-5b.webp"
   },
   {
-    "id": 1786,
+    "id": 1829,
     "clave": "pau2025-canarias-1",
     "bloque": "Biomoléculas",
     "tema": "Funciones del agua; sustancias hidrófobas e hidrófilas; disoluciones tampón",
@@ -43473,7 +44159,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1787,
+    "id": 1830,
     "clave": "pau2025-canarias-2",
     "bloque": "Biomoléculas",
     "tema": "Lactosa y lactasa: monómeros, enlaces, aminoácidos y heterósidos",
@@ -43491,7 +44177,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1788,
+    "id": 1831,
     "clave": "pau2025-canarias-3",
     "bloque": "Biomoléculas",
     "tema": "Identificación de lípidos y glúcidos; almidón y glucógeno; heteropolisacáridos; pentosas de los ácidos nucleicos",
@@ -43510,7 +44196,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-3.webp"
   },
   {
-    "id": 1789,
+    "id": 1832,
     "clave": "pau2025-canarias-4",
     "bloque": "Biomoléculas",
     "tema": "Lípidos saponificables; anfipáticos; ácidos grasos insaturados; funciones de los lípidos",
@@ -43528,7 +44214,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1790,
+    "id": 1833,
     "clave": "pau2025-canarias-5",
     "bloque": "Biomoléculas",
     "tema": "Niveles de estructura de las proteínas; holoproteínas, heteroproteínas y grupo prostético",
@@ -43546,7 +44232,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1791,
+    "id": 1834,
     "clave": "pau2025-canarias-6",
     "bloque": "Biomoléculas",
     "tema": "Colesterol y esteroides; vitaminas; desnaturalización de proteínas",
@@ -43564,7 +44250,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1792,
+    "id": 1835,
     "clave": "pau2025-canarias-7",
     "bloque": "Biomoléculas",
     "tema": "ATP, NADP y FAD; enlaces ricos en energía; ARN de transferencia",
@@ -43583,7 +44269,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-7.webp"
   },
   {
-    "id": 1793,
+    "id": 1836,
     "clave": "pau2025-canarias-8",
     "bloque": "Genética",
     "tema": "Replicación, transcripción y traducción; localización en células animales y vegetales",
@@ -43600,7 +44286,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1794,
+    "id": 1837,
     "clave": "pau2025-canarias-9",
     "bloque": "Genética",
     "tema": "Genoma; cariotipo humano; mutaciones génicas y genómicas",
@@ -43618,7 +44304,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1795,
+    "id": 1838,
     "clave": "pau2025-canarias-10",
     "bloque": "Genética",
     "tema": "Traducción con la tabla del código genético; características del código",
@@ -43636,7 +44322,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-10.webp"
   },
   {
-    "id": 1796,
+    "id": 1839,
     "clave": "pau2025-canarias-11",
     "bloque": "Célula",
     "tema": "Membrana plasmática: componentes, funciones, mosaico fluido; pared celular",
@@ -43655,7 +44341,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-11.webp"
   },
   {
-    "id": 1797,
+    "id": 1840,
     "clave": "pau2025-canarias-12",
     "bloque": "Célula",
     "tema": "Mitosis y meiosis: fases, dotación cromosómica y tipos de células",
@@ -43674,7 +44360,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-12.webp"
   },
   {
-    "id": 1798,
+    "id": 1841,
     "clave": "pau2025-canarias-13",
     "bloque": "Célula",
     "tema": "Sistema de endomembranas: aparato de Golgi y lisosomas",
@@ -43693,7 +44379,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-13.webp"
   },
   {
-    "id": 1799,
+    "id": 1842,
     "clave": "pau2025-canarias-14",
     "bloque": "Metabolismo",
     "tema": "Mitocondrias; fermentación láctica en células humanas",
@@ -43711,7 +44397,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1800,
+    "id": 1843,
     "clave": "pau2025-canarias-15",
     "bloque": "Metabolismo",
     "tema": "Fase luminosa de la fotosíntesis: cloroplasto, transporte electrónico y NADPH",
@@ -43730,7 +44416,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-15.webp"
   },
   {
-    "id": 1801,
+    "id": 1844,
     "clave": "pau2025-canarias-16",
     "bloque": "Metabolismo",
     "tema": "Ciclo de Krebs, cadena respiratoria y fosforilación oxidativa",
@@ -43749,7 +44435,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-16.webp"
   },
   {
-    "id": 1802,
+    "id": 1845,
     "clave": "pau2025-canarias-17",
     "bloque": "Biotecnología",
     "tema": "PCR: pasos, aplicaciones y Taq polimerasa",
@@ -43766,7 +44452,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1803,
+    "id": 1846,
     "clave": "pau2025-canarias-18",
     "bloque": "Biotecnología",
     "tema": "Secuenciación; electroforesis; biotecnología ambiental",
@@ -43783,7 +44469,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1804,
+    "id": 1847,
     "clave": "pau2025-canarias-19",
     "bloque": "Inmunología",
     "tema": "Alergia e hipersensibilidad; choque anafiláctico",
@@ -43801,7 +44487,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1805,
+    "id": 1848,
     "clave": "pau2025-canarias-20",
     "bloque": "Inmunología",
     "tema": "Suero o vacuna: inmunidad pasiva y activa artificial",
@@ -43817,7 +44503,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1806,
+    "id": 1849,
     "clave": "pau2025-cantabria-modelo-1",
     "bloque": "Biomoléculas",
     "tema": "Enlaces O-glucosídico, éster y peptídico",
@@ -43835,7 +44521,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1807,
+    "id": 1850,
     "clave": "pau2025-cantabria-modelo-2",
     "bloque": "Biomoléculas",
     "tema": "Texto con conceptos: enzima, centro activo, velocidad máxima, desnaturalización",
@@ -43850,7 +44536,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1808,
+    "id": 1851,
     "clave": "pau2025-cantabria-modelo-3",
     "bloque": "Genética",
     "tema": "Traducción con la tabla del código genético; mutación de sustitución",
@@ -43868,7 +44554,7 @@
     "imagen": "assets/figuras/historico/2025-otras/cantabria-modelo-3.webp"
   },
   {
-    "id": 1809,
+    "id": 1852,
     "clave": "pau2025-cantabria-modelo-4",
     "bloque": "Genética",
     "tema": "Mutaciones: verdadero o falso",
@@ -43887,7 +44573,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1810,
+    "id": 1853,
     "clave": "pau2025-cantabria-modelo-5",
     "bloque": "Célula",
     "tema": "Meiosis de una célula 2n = 4; diferencias entre espermatogénesis y ovogénesis",
@@ -43903,7 +44589,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1811,
+    "id": 1854,
     "clave": "pau2025-cantabria-modelo-6",
     "bloque": "Célula",
     "tema": "El núcleo en microfotografía: estructuras y funciones",
@@ -43922,7 +44608,7 @@
     "imagen": "assets/figuras/historico/2025-otras/cantabria-modelo-6.webp"
   },
   {
-    "id": 1812,
+    "id": 1855,
     "clave": "pau2025-cantabria-modelo-7",
     "bloque": "Célula",
     "tema": "Modelo del mosaico fluido; funciones de la membrana",
@@ -43939,7 +44625,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1813,
+    "id": 1856,
     "clave": "pau2025-cantabria-modelo-8",
     "bloque": "Metabolismo",
     "tema": "β-oxidación de los ácidos grasos: fases y localización",
@@ -43955,7 +44641,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1814,
+    "id": 1857,
     "clave": "pau2025-cantabria-modelo-9",
     "bloque": "Metabolismo",
     "tema": "Glucólisis; respiración y fermentación",
@@ -43972,7 +44658,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1815,
+    "id": 1858,
     "clave": "pau2025-cantabria-modelo-10",
     "bloque": "Metabolismo",
     "tema": "Fase luminosa: espacios del cloroplasto, transporte electrónico y fotofosforilación",
@@ -43990,7 +44676,7 @@
     "imagen": "assets/figuras/historico/2025-otras/cantabria-modelo-10.webp"
   },
   {
-    "id": 1816,
+    "id": 1859,
     "clave": "pau2025-cantabria-modelo-11",
     "bloque": "Microbiología",
     "tema": "Fermentación alcohólica y láctica en la industria alimentaria",
@@ -44008,7 +44694,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1817,
+    "id": 1860,
     "clave": "pau2025-cantabria-modelo-12",
     "bloque": "Biotecnología",
     "tema": "Ingeniería genética y biotecnología",
@@ -44024,7 +44710,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1818,
+    "id": 1861,
     "clave": "pau2025-cantabria-modelo-13",
     "bloque": "Inmunología",
     "tema": "Respuesta primaria y secundaria: escenarios en gemelos univitelinos",
@@ -44041,7 +44727,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1819,
+    "id": 1862,
     "clave": "pau2025-murcia-modelo-a1",
     "bloque": "Metabolismo",
     "tema": "Intercambio de gases en una planta: fotosíntesis y respiración",
@@ -44059,7 +44745,7 @@
     "imagen": "assets/figuras/historico/2025-otras/murcia-modelo-1-1.webp"
   },
   {
-    "id": 1820,
+    "id": 1863,
     "clave": "pau2025-murcia-modelo-b1",
     "bloque": "Biomoléculas",
     "tema": "Grasas saturadas e insaturadas; fibra alimentaria",
@@ -44076,7 +44762,7 @@
     "imagen": "assets/figuras/historico/2025-otras/murcia-modelo-1-2.webp"
   },
   {
-    "id": 1821,
+    "id": 1864,
     "clave": "pau2025-murcia-modelo-a2",
     "bloque": "Genética",
     "tema": "Herencia ligada al cromosoma X: portadora y afectado",
@@ -44092,7 +44778,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1822,
+    "id": 1865,
     "clave": "pau2025-murcia-modelo-b2",
     "bloque": "Genética",
     "tema": "Herencia autosómica con dominancia: rabo corto y largo en perros",
@@ -44108,7 +44794,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1823,
+    "id": 1866,
     "clave": "pau2025-murcia-modelo-3",
     "bloque": "Biomoléculas",
     "tema": "ARN: nucleótidos, enlaces y diferencias con el ADN",
@@ -44124,7 +44810,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1824,
+    "id": 1867,
     "clave": "pau2025-murcia-modelo-4",
     "bloque": "Célula",
     "tema": "Meiosis: metafase I, huso acromático, sobrecruzamiento y resultado",
@@ -44143,7 +44829,7 @@
     "imagen": "assets/figuras/historico/2025-otras/murcia-modelo-4.webp"
   },
   {
-    "id": 1825,
+    "id": 1868,
     "clave": "pau2025-murcia-modelo-5",
     "bloque": "Metabolismo",
     "tema": "Destinos del piruvato: respiración aerobia y fermentación",
@@ -44160,7 +44846,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1826,
+    "id": 1869,
     "clave": "pau2025-murcia-modelo-6",
     "bloque": "Genética",
     "tema": "Gen, intrón, exón y factor epigenético",
@@ -44178,7 +44864,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1827,
+    "id": 1870,
     "clave": "pau2025-murcia-modelo-7",
     "bloque": "Biotecnología",
     "tema": "Técnicas de ingeniería genética y aplicaciones",
@@ -44194,7 +44880,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1828,
+    "id": 1871,
     "clave": "pau2025-murcia-modelo-8",
     "bloque": "Inmunología",
     "tema": "Respuesta inmunitaria primaria y secundaria",
@@ -44211,7 +44897,7 @@
     "imagen": "assets/figuras/historico/2025-otras/murcia-modelo-8.webp"
   },
   {
-    "id": 1829,
+    "id": 1872,
     "clave": "pau2025-galicia-modelo-1",
     "bloque": "Biotecnología",
     "tema": "Diabetes: avances biotecnológicos, insulina recombinante, sacarosa y sacarasa",
@@ -44231,7 +44917,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-1.webp"
   },
   {
-    "id": 1830,
+    "id": 1873,
     "clave": "pau2025-galicia-modelo-a2",
     "bloque": "Genética",
     "tema": "Complementariedad de bases; transcripción y α-amanitina",
@@ -44247,7 +44933,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1831,
+    "id": 1874,
     "clave": "pau2025-galicia-modelo-b2",
     "bloque": "Genética",
     "tema": "Complementariedad de bases; la traducción en el ribosoma",
@@ -44264,7 +44950,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-2b.webp"
   },
   {
-    "id": 1832,
+    "id": 1875,
     "clave": "pau2025-galicia-modelo-a3",
     "bloque": "Célula",
     "tema": "Célula vegetal; fermentación alcohólica en el pan",
@@ -44281,7 +44967,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-3.webp"
   },
   {
-    "id": 1833,
+    "id": 1876,
     "clave": "pau2025-galicia-modelo-b3",
     "bloque": "Célula",
     "tema": "Célula vegetal; mecanismo de acción enzimática",
@@ -44298,7 +44984,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-3-3b.webp"
   },
   {
-    "id": 1834,
+    "id": 1877,
     "clave": "pau2025-galicia-modelo-a4",
     "bloque": "Inmunología",
     "tema": "Respuesta inmunitaria frente a un virus; células del sistema inmunitario",
@@ -44315,7 +45001,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-4.webp"
   },
   {
-    "id": 1835,
+    "id": 1878,
     "clave": "pau2025-galicia-modelo-b4",
     "bloque": "Inmunología",
     "tema": "Respuesta inmunitaria frente a un virus; respuesta primaria y secundaria y vacunas",
@@ -44332,7 +45018,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-4-4b.webp"
   },
   {
-    "id": 1836,
+    "id": 1879,
     "clave": "pau2026-modelo-1",
     "bloque": "Genética",
     "tema": "Replicación en una célula procariota",
@@ -44368,7 +45054,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1837,
+    "id": 1880,
     "clave": "pau2026-modelo-2",
     "bloque": "Célula",
     "tema": "Tipos celulares, nutrición y teoría celular",
@@ -44401,7 +45087,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1838,
+    "id": 1881,
     "clave": "pau2026-modelo-13",
     "bloque": "Metabolismo",
     "tema": "Cadena respiratoria y fosforilación oxidativa",
@@ -44439,7 +45125,7 @@
     "imagen": "assets/figuras/historico/2026/ej3-op1.webp"
   },
   {
-    "id": 1839,
+    "id": 1882,
     "clave": "pau2026-modelo-23",
     "bloque": "Metabolismo",
     "tema": "Fase fotoquímica y lípidos de membrana",
@@ -44480,7 +45166,7 @@
     "imagen": "assets/figuras/historico/2026/ej3-op2.webp"
   },
   {
-    "id": 1840,
+    "id": 1883,
     "clave": "pau2026-modelo-14",
     "bloque": "Biotecnología",
     "tema": "La PCR paso a paso",
@@ -44513,7 +45199,7 @@
     "imagen": "assets/figuras/historico/2026/ej4-op1.webp"
   },
   {
-    "id": 1841,
+    "id": 1884,
     "clave": "pau2026-modelo-24",
     "bloque": "Microbiología",
     "tema": "El yogur y otros usos de los microorganismos",
@@ -44545,7 +45231,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1842,
+    "id": 1885,
     "clave": "pau2026-modelo-15",
     "bloque": "Inmunología",
     "tema": "Inmunoglobulinas y grupos sanguíneos",
@@ -44583,7 +45269,7 @@
     "imagen": "assets/figuras/historico/2026/ej5-op1.webp"
   },
   {
-    "id": 1843,
+    "id": 1886,
     "clave": "pau2026-modelo-25",
     "bloque": "Inmunología",
     "tema": "Curso de una infección: IgM e IgG",
@@ -44620,7 +45306,7 @@
     "imagen": "assets/figuras/historico/2026/ej5-op2.webp"
   },
   {
-    "id": 1844,
+    "id": 1887,
     "clave": "pau2026-ord-s1-1",
     "bloque": "Célula",
     "tema": "Citoesqueleto, citocinesis y biorremediación",
@@ -44655,7 +45341,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1845,
+    "id": 1888,
     "clave": "pau2026-ord-s1-2",
     "bloque": "Metabolismo",
     "tema": "Fotosíntesis y respiración en una misma célula",
@@ -44691,7 +45377,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej2.webp"
   },
   {
-    "id": 1846,
+    "id": 1889,
     "clave": "pau2026-ord-s1-13",
     "bloque": "Microbiología",
     "tema": "El vino: fermentación alcohólica y rechazo de trasplantes",
@@ -44723,7 +45409,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej3-op1.webp"
   },
   {
-    "id": 1847,
+    "id": 1890,
     "clave": "pau2026-ord-s1-23",
     "bloque": "Biotecnología",
     "tema": "La PCR y la replicación semiconservativa",
@@ -44758,7 +45444,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej3-op2.webp"
   },
   {
-    "id": 1848,
+    "id": 1891,
     "clave": "pau2026-ord-s1-14",
     "bloque": "Inmunología",
     "tema": "Vacuna de la gripe y tipos de inmunidad",
@@ -44791,7 +45477,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1849,
+    "id": 1892,
     "clave": "pau2026-ord-s1-24",
     "bloque": "Inmunología",
     "tema": "Clases de anticuerpos y su secreción",
@@ -44829,7 +45515,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej4-op2.webp"
   },
   {
-    "id": 1850,
+    "id": 1893,
     "clave": "pau2026-ord-s1-15",
     "bloque": "Biomoléculas",
     "tema": "Coenzimas, vitaminas y enfermedades carenciales",
@@ -44861,7 +45547,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej5-op1.webp"
   },
   {
-    "id": 1851,
+    "id": 1894,
     "clave": "pau2026-ord-s1-25",
     "bloque": "Biomoléculas",
     "tema": "Aspartamo: aminoácidos y enlace peptídico",
@@ -44895,7 +45581,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej5-op2.webp"
   },
   {
-    "id": 1852,
+    "id": 1895,
     "clave": "pau2026-ord-s2-1",
     "bloque": "Biomoléculas",
     "tema": "Fiebre y actividad de una enzima digestiva",
@@ -44927,7 +45613,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s2-ej1.webp"
   },
   {
-    "id": 1853,
+    "id": 1896,
     "clave": "pau2026-ord-s2-2",
     "bloque": "Genética",
     "tema": "Código genético, cadena molde y mutaciones",
@@ -44958,7 +45644,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1854,
+    "id": 1897,
     "clave": "pau2026-ord-s2-13",
     "bloque": "Biomoléculas",
     "tema": "Ósmosis en glóbulos rojos y hemoglobina",
@@ -44997,7 +45683,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s2-ej3-op1.webp"
   },
   {
-    "id": 1855,
+    "id": 1898,
     "clave": "pau2026-ord-s2-23",
     "bloque": "Célula",
     "tema": "Tipos celulares y operón lac",
@@ -45045,7 +45731,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s2-ej3-op2.webp"
   },
   {
-    "id": 1856,
+    "id": 1899,
     "clave": "pau2026-ord-s2-14",
     "bloque": "Metabolismo",
     "tema": "β-oxidación y ácidos grasos",
@@ -45074,7 +45760,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1857,
+    "id": 1900,
     "clave": "pau2026-ord-s2-24",
     "bloque": "Metabolismo",
     "tema": "Glucólisis y fermentación en una bacteria",
@@ -45104,7 +45790,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1858,
+    "id": 1901,
     "clave": "pau2026-ord-s2-15",
     "bloque": "Biotecnología",
     "tema": "Vacunas recombinantes: enzimas, PCR y vectores",
@@ -45139,7 +45825,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1859,
+    "id": 1902,
     "clave": "pau2026-ord-s2-25",
     "bloque": "Biotecnología",
     "tema": "Ámbitos de la biotecnología y anticuerpos",
@@ -45176,7 +45862,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s2-ej5-op2.webp"
   },
   {
-    "id": 1860,
+    "id": 1903,
     "clave": "pau2026-ext-t-1",
     "bloque": "Microbiología",
     "tema": "Pan, masa madre, cerveza y bacterias transformadas",
@@ -45208,7 +45894,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1861,
+    "id": 1904,
     "clave": "pau2026-ext-t-2",
     "bloque": "Inmunología",
     "tema": "Inflamación y fagocitosis a partir de un análisis",
@@ -45240,7 +45926,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej2.webp"
   },
   {
-    "id": 1862,
+    "id": 1905,
     "clave": "pau2026-ext-t-13",
     "bloque": "Biomoléculas",
     "tema": "Sacarosa, lactosa, amilosa y amilopectina",
@@ -45269,7 +45955,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej3-op1.webp"
   },
   {
-    "id": 1863,
+    "id": 1906,
     "clave": "pau2026-ext-t-23",
     "bloque": "Biomoléculas",
     "tema": "El ATP: estructura, funciones y síntesis",
@@ -45303,7 +45989,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej3-op2.webp"
   },
   {
-    "id": 1864,
+    "id": 1907,
     "clave": "pau2026-ext-t-14",
     "bloque": "Genética",
     "tema": "Transcripción y su ARN polimerasa",
@@ -45343,7 +46029,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej4-op1.webp"
   },
   {
-    "id": 1865,
+    "id": 1908,
     "clave": "pau2026-ext-t-24",
     "bloque": "Genética",
     "tema": "Traducción y universalidad del código",
@@ -45380,7 +46066,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej4-op2.webp"
   },
   {
-    "id": 1866,
+    "id": 1909,
     "clave": "pau2026-ext-t-15",
     "bloque": "Célula",
     "tema": "Orgánulos al microscopio electrónico",
@@ -45416,7 +46102,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej5-op1.webp"
   },
   {
-    "id": 1867,
+    "id": 1910,
     "clave": "pau2026-ext-t-25",
     "bloque": "Célula",
     "tema": "Ciclo celular y no disyunción en anafase",
@@ -45449,7 +46135,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej5-op2.webp"
   },
   {
-    "id": 1868,
+    "id": 1911,
     "clave": "pau2026-ext-s1-1",
     "bloque": "Genética",
     "tema": "Desnaturalización del ADN y tipos de ARN",
@@ -45485,7 +46171,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s1-ej1.webp"
   },
   {
-    "id": 1869,
+    "id": 1912,
     "clave": "pau2026-ext-s1-2",
     "bloque": "Inmunología",
     "tema": "IgM e IgG: respuesta primaria y secundaria; PCR",
@@ -45517,7 +46203,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1870,
+    "id": 1913,
     "clave": "pau2026-ext-s1-13",
     "bloque": "Genética",
     "tema": "Mutaciones y variabilidad en las lagartijas de Doñana",
@@ -45555,7 +46241,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1871,
+    "id": 1914,
     "clave": "pau2026-ext-s1-23",
     "bloque": "Genética",
     "tema": "Gen, alelo, meiosis y expresión génica",
@@ -45591,7 +46277,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1872,
+    "id": 1915,
     "clave": "pau2026-ext-s1-14",
     "bloque": "Metabolismo",
     "tema": "Glucólisis, destino del piruvato y fosforilación oxidativa",
@@ -45624,7 +46310,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1873,
+    "id": 1916,
     "clave": "pau2026-ext-s1-24",
     "bloque": "Metabolismo",
     "tema": "Respiración celular y fermentaciones",
@@ -45654,7 +46340,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1874,
+    "id": 1917,
     "clave": "pau2026-ext-s1-15",
     "bloque": "Microbiología",
     "tema": "Estructura bacteriana y horquilla de replicación",
@@ -45696,7 +46382,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s1-ej5-op1.webp"
   },
   {
-    "id": 1875,
+    "id": 1918,
     "clave": "pau2026-ext-s1-25",
     "bloque": "Célula",
     "tema": "Membrana plasmática: componentes y fluidez",
@@ -45737,7 +46423,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s1-ej5-op2.webp"
   },
   {
-    "id": 1876,
+    "id": 1919,
     "clave": "pau2026-ext-s2-1",
     "bloque": "Biotecnología",
     "tema": "Pasos para obtener una vacuna recombinante",
@@ -45757,7 +46443,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej1.webp"
   },
   {
-    "id": 1877,
+    "id": 1920,
     "clave": "pau2026-ext-s2-2",
     "bloque": "Metabolismo",
     "tema": "Catabolismo de los ácidos grasos y transporte de glucosa",
@@ -45776,7 +46462,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej2.webp"
   },
   {
-    "id": 1878,
+    "id": 1921,
     "clave": "pau2026-ext-s2-13",
     "bloque": "Inmunología",
     "tema": "Bacterias, virus, COVID-19 y antibióticos",
@@ -45794,7 +46480,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1879,
+    "id": 1922,
     "clave": "pau2026-ext-s2-23",
     "bloque": "Inmunología",
     "tema": "Barreras externas, histamina y microbiota",
@@ -45812,7 +46498,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1880,
+    "id": 1923,
     "clave": "pau2026-ext-s2-14",
     "bloque": "Célula",
     "tema": "Membrana plasmática, colesterol y fosfolípidos",
@@ -45830,7 +46516,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej4-op1.webp"
   },
   {
-    "id": 1881,
+    "id": 1924,
     "clave": "pau2026-ext-s2-24",
     "bloque": "Biomoléculas",
     "tema": "Funciones de las proteínas y su síntesis",
@@ -45848,7 +46534,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej4-op2.webp"
   },
   {
-    "id": 1882,
+    "id": 1925,
     "clave": "pau2026-ext-s2-15",
     "bloque": "Genética",
     "tema": "Tipos de mutaciones y agentes mutagénicos",
@@ -45867,7 +46553,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej5-op1.webp"
   },
   {
-    "id": 1883,
+    "id": 1926,
     "clave": "pau2026-ext-s2-25",
     "bloque": "Genética",
     "tema": "Del gen del maíz a la proteína: código genético",
