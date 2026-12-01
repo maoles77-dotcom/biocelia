@@ -1,7 +1,7 @@
 /* ══════════════════════════════════════════════════════════════
-   Generado por tools/generar_banco_historico.py el 2026-10-26.
+   Generado por tools/generar_banco_historico.py el 2026-12-01.
    NO editar a mano: se regenera desde data/historico/pau-*.json.
-   1467 preguntas para Entrenamiento y 1119 para Simulacro,
+   1633 preguntas para Entrenamiento y 1266 para Simulacro,
    de exámenes PAU oficiales con sus criterios de corrección.
    ══════════════════════════════════════════════════════════════ */
 window.BIOCELIA_HISTORICO = {
@@ -36220,6 +36220,4354 @@ window.BIOCELIA_HISTORICO = {
    "f": "Pregunta oficial de la PAU 2025 de Andalucía (primer año del modelo competencial) (Suplente 2, modelo B, opción 2, pregunta 5, 2 puntos). Resaltadas, las palabras clave de los criterios oficiales de corrección: son las que puntúan."
   },
   {
+   "id": "pau2025-aragon-a-2",
+   "block": "Biomoléculas",
+   "topic": "Enzimas: concepto, composición, centro activo, holoenzima, cofactor y coenzima",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Enzimas:</b><br>a) ¿Qué es un enzima? ¿Cuáles son las moléculas constituyentes de los enzimas? ¿Qué enlaces los unen? <span class=\"redactado\">[0,7]</span><br>b) ¿A qué se llama centro activo de un enzima? ¿Se puede unir cualquier molécula a dicho centro? <span class=\"redactado\">[0,65]</span><br>c) Defina holoenzima, cofactor y coenzima <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una enzima es un biocatalizador: acelera las reacciones metabólicas disminuyendo su energía de activación, sin consumirse en ellas. Casi todas son proteínas (también hay ARN con actividad catalítica, las ribozimas); están formadas por aminoácidos unidos mediante enlaces peptídicos, y su estructura tridimensional se mantiene con puentes de hidrógeno, interacciones iónicas, fuerzas de Van der Waals, interacciones hidrofóbicas y puentes disulfuro.</span>",
+    "b) <span class=\"redactado\">El centro activo es la zona de la enzima, formada por unos pocos aminoácidos, a la que se une el sustrato y donde se produce la catálisis. No se puede unir cualquier molécula: por su forma y por la disposición de sus cargas solo encajan el sustrato o sustratos complementarios; de ahí la especificidad de las enzimas.</span>",
+    "c) <span class=\"redactado\">Holoenzima: enzima completa y activa, formada por la parte proteica (apoenzima) y el cofactor. Cofactor: componente no proteico necesario para la actividad; puede ser un ion metálico (Mg²⁺, Zn²⁺, Fe²⁺…) o una molécula orgánica. Coenzima: cofactor orgánico, muchas veces derivado de vitaminas (NAD⁺, FAD, coenzima A), que suele actuar transportando electrones o grupos químicos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 2",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 2, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-3",
+   "block": "Biomoléculas",
+   "topic": "Identificar un fragmento de ARN: nucleótidos, enlaces y función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Dada la molécula indicada en la figura adjunta.</b><br>a) ¿De qué molécula se trata? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué unidades estructurales puede identificar? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué tipo de enlaces? <span class=\"redactado\">[0,5]</span><br>d) ¿Qué importancia biológica de esta molécula puede señalar? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un fragmento de ácido ribonucleico (ARN), una cadena de polinucleótidos: los nucleótidos tienen ribosa (con –OH en el carbono 2′) y entre sus bases está el uracilo (U); se indican los extremos 5′ y 3′.</span>",
+    "b) <span class=\"redactado\">Los nucleótidos (ribonucleótidos), cada uno formado por un grupo fosfato (P), una pentosa (ribosa) y una base nitrogenada (A, U, C).</span>",
+    "c) <span class=\"redactado\">Enlace N-glucosídico entre la base y el carbono 1′ de la ribosa; enlace éster entre el fosfato y el carbono 5′; y enlaces fosfodiéster entre el carbono 3′ de un nucleótido y el 5′ del siguiente, que forman la cadena.</span>",
+    "d) <span class=\"redactado\">El ARN interviene en la expresión de la información genética: el ARNm lleva la información desde el ADN hasta los ribosomas, el ARNt transporta los aminoácidos y el ARNr forma parte de los ribosomas. Algunos ARN tienen actividad catalítica (ribozimas) y en muchos virus el ARN es el material genético.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 3",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-3.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-3.thumb.webp",
+   "imageDesc": "Cadena de tres ribonucleótidos con fosfatos (P), ribosas y las bases A, U y C, con los extremos 5′ y 3′ indicados.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 3, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-4",
+   "block": "Biomoléculas",
+   "topic": "Aldosas y cetosas, ácidos grasos saturados e insaturados, estructura primaria",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique brevemente:</b><br>a) ¿En qué se diferencian las aldosas de las cetosas? <span class=\"redactado\">[0,7]</span><br>b) Diferencias entre ácidos grasos saturados e insaturados. <span class=\"redactado\">[0,65]</span><br>c) Estructura primaria de las proteínas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Las aldosas tienen un grupo aldehído (–CHO) en el carbono 1 (por ejemplo, la glucosa o la ribosa); las cetosas tienen un grupo cetona (C=O) en un carbono interior, normalmente el carbono 2 (por ejemplo, la fructosa o la ribulosa).</span>",
+    "b) <span class=\"redactado\">Los ácidos grasos saturados solo tienen enlaces simples entre carbonos: sus cadenas son rectas, se empaquetan mucho y son sólidos a temperatura ambiente (grasas animales). Los insaturados tienen uno o más dobles enlaces, que forman codos en la cadena: se empaquetan peor, tienen menor punto de fusión y son líquidos a temperatura ambiente (aceites).</span>",
+    "c) <span class=\"redactado\">Es la secuencia de aminoácidos de la cadena polipeptídica, es decir, el orden en que se unen mediante enlaces peptídicos, desde el extremo amino (N-terminal) hasta el carboxilo (C-terminal). Está determinada por la información genética y de ella dependen los demás niveles estructurales y la función de la proteína.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 4",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 4, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-5",
+   "block": "Biomoléculas",
+   "topic": "Ácido oleico y ácido láurico: aceite de oliva y aceite de coco",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En los últimos meses, se ha hablado mucho en los medios de comunicación sobre los beneficios e inconvenientes que tiene la inclusión del aceite de oliva o del aceite de coco en la dieta. El compuesto más abundante del aceite de oliva es el ácido oleico, mientras que en el caso del aceite de coco es el ácido láurico, cuyas fórmulas se representan a la derecha.</b><br>a) ¿A qué tipo de macromoléculas pertenecen? Concrete lo máximo posible, razonando la respuesta. <span class=\"redactado\">[0,7]</span><br>b) Al formar un triglicérido con tres moléculas de ácido láurico, ¿qué tipo de enlace se forma y qué molécula se desprende? <span class=\"redactado\">[0,65]</span><br>c) ¿Por qué en la estantería del supermercado el aceite de oliva está en estado líquido mientras que el aceite de coco aparece en estado sólido? Razone la respuesta. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son ácidos grasos, que pertenecen a los lípidos (biomoléculas, no macromoléculas): cadenas hidrocarbonadas con un grupo carboxilo (–COOH) en un extremo. El ácido oleico es un ácido graso insaturado (monoinsaturado, con un doble enlace) y el láurico es saturado (sin dobles enlaces).</span>",
+    "b) <span class=\"redactado\">Se forma un enlace éster entre el grupo carboxilo de cada ácido graso y un grupo alcohol de la glicerina (reacción de esterificación), y se desprende una molécula de agua por cada enlace: tres moléculas de agua.</span>",
+    "c) <span class=\"redactado\">El doble enlace del ácido oleico forma un codo en la cadena, de modo que las moléculas se empaquetan peor, se establecen menos fuerzas de Van der Waals entre ellas y el punto de fusión es más bajo: el aceite de oliva es líquido. El ácido láurico es saturado, de cadena recta, y sus moléculas se empaquetan bien: su punto de fusión es mayor y el aceite de coco es sólido a temperatura ambiente.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 5",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-5.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-5.thumb.webp",
+   "imageDesc": "Fórmulas del ácido oleico, OH-CO-(CH2)7-CH=CH-(CH2)7-CH3, y del ácido láurico, OH-CO-(CH2)10-CH3.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 5, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-6",
+   "block": "Biomoléculas",
+   "topic": "Glúcidos: clasificar sacarosa, fructosa, almidón, lactosa, celulosa y glucógeno",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación con los glúcidos:</b><br>a) Indique cuál de los siguientes compuestos son monosacáridos, disacáridos o polisacáridos: sacarosa, fructosa, almidón, lactosa, celulosa y glucógeno. <span class=\"redactado\">[0,5]</span><br>b) Indique en qué tipo de organismos se encuentran los polisacáridos indicados en el apartado anterior. <span class=\"redactado\">[0,5]</span><br>c) Diga cuál es la función principal de los polisacáridos indicados en el apartado a de esta cuestión. <span class=\"redactado\">[0,5]</span><br>d) Cite dos monosacáridos que conozca y que no se encuentren en la relación incluida en el apartado a) e indique dónde se pueden encontrar y qué función desempeñan. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Monosacárido: fructosa. Disacáridos: sacarosa y lactosa. Polisacáridos: almidón, celulosa y glucógeno.</span>",
+    "b) <span class=\"redactado\">El almidón y la celulosa se encuentran en vegetales (plantas y algas); el glucógeno, en animales y en hongos (también en algunas bacterias).</span>",
+    "c) <span class=\"redactado\">Almidón: polisacárido de reserva energética de los vegetales. Glucógeno: polisacárido de reserva energética de animales y hongos (en el hígado y en los músculos). Celulosa: polisacárido estructural, principal componente de la pared celular vegetal.</span>",
+    "d) <span class=\"redactado\">Por ejemplo, la glucosa, presente libre en la sangre y en los frutos, principal combustible de las células; y la ribosa, que forma parte de los nucleótidos del ARN y del ATP. También valen la galactosa (forma parte de la lactosa de la leche) o la desoxirribosa (forma parte del ADN).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 6",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 6, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-7",
+   "block": "Biomoléculas",
+   "topic": "Lípidos: esterificación, funciones y ácidos grasos saturados e insaturados",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación a los lípidos:</b><br>a) Tipo de reacción que une los ácidos grasos con la glicerina. Indicar el nombre de la reacción química que resulta. Hacer un esquema. <span class=\"redactado\">[0,7]</span><br>b) Escribir cuatro funciones de los lípidos indicando un ejemplo de lípido para cada función. <span class=\"redactado\">[0,65]</span><br>c) Diferencias entre ácidos grasos saturados e insaturados. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una reacción de esterificación: el grupo carboxilo de cada ácido graso reacciona con un grupo alcohol de la glicerina, se forma un enlace éster y se libera agua. El producto es un acilglicérido (triacilglicérido si se unen tres ácidos grasos). Esquema: glicerina + 3 ácidos grasos → triacilglicérido + 3 H₂O. La reacción inversa, con un álcali, es la saponificación.</span>",
+    "b) <span class=\"redactado\">Reserva energética: triacilglicéridos (grasas del tejido adiposo, aceites de las semillas). Estructural: fosfolípidos y colesterol de las membranas. Hormonal: hormonas esteroideas (testosterona, estrógenos, cortisol). Protectora o impermeabilizante: ceras (cutícula de las hojas, plumas). También vitamínica (vitaminas A, D, E, K) o de aislamiento térmico (grasa subcutánea).</span>",
+    "c) <span class=\"redactado\">Los saturados solo tienen enlaces simples, cadena recta y mayor punto de fusión (sólidos a temperatura ambiente); los insaturados tienen dobles enlaces, que forman codos en la cadena, y menor punto de fusión (líquidos a temperatura ambiente).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 7",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 7, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-8",
+   "block": "Biomoléculas",
+   "topic": "Diferencias entre ADN y ARN: función, composición, estructura y localización",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Indicar las diferencias entre ADN y ARN en cuanto a:</b><br>a) Función. <span class=\"redactado\">[0,5]</span><br>b) Composición. <span class=\"redactado\">[0,5]</span><br>c) Estructura. <span class=\"redactado\">[0,5]</span><br>d) Localización. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Función: el ADN almacena y transmite la información genética; el ARN la expresa, participa en la síntesis de proteínas (ARNm, ARNt, ARNr) y en algunos virus es el material genético.</span>",
+    "b) <span class=\"redactado\">Composición: el ADN tiene desoxirribosa y las bases A, G, C y T; el ARN tiene ribosa y las bases A, G, C y U.</span>",
+    "c) <span class=\"redactado\">Estructura: el ADN suele ser bicatenario, una doble hélice de dos cadenas antiparalelas y complementarias; el ARN suele ser monocatenario y más corto, aunque puede plegarse con zonas de apareamiento interno, como el ARNt.</span>",
+    "d) <span class=\"redactado\">Localización: en eucariotas, el ADN está en el núcleo, las mitocondrias y los cloroplastos; el ARN se forma en el núcleo y se encuentra también en el nucléolo, en el citoplasma y en los ribosomas. En procariotas ambos están en el citoplasma (el ADN, en el nucleoide y en los plásmidos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 8",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 8, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-10",
+   "block": "Biomoléculas",
+   "topic": "Formar un triacilglicérido; triglicéridos y fosfoglicéridos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Forme un triacilglicérido con las siguientes moléculas:</b><br>a) ¿Cómo se llama el enlace que se forma? <span class=\"redactado\">[0,7]</span><br>b) Además del triacilglicérido, ¿qué otra sustancia obtendremos? <span class=\"redactado\">[0,65]</span><br>c) ¿En qué se diferencia un triglicérido de un fosfoglicérido? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Enlace éster: cada grupo –COOH de los ácidos grasos reacciona con uno de los tres –OH de la glicerina (esterificación).</span>",
+    "b) <span class=\"redactado\">Agua: se desprenden tres moléculas de H₂O, una por cada enlace éster.</span>",
+    "c) <span class=\"redactado\">Un triglicérido tiene tres ácidos grasos unidos a la glicerina: es apolar (hidrófobo) y su función es de reserva energética. Un fosfoglicérido tiene dos ácidos grasos y, en el tercer carbono, un ácido fosfórico unido a un alcohol o aminoalcohol: es anfipático (cabeza polar y colas apolares) y su función es estructural, ya que forma la bicapa de las membranas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 10",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-10.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-10.thumb.webp",
+   "imageDesc": "Glicerina (CH2OH-CHOH-CH2OH) junto a tres ácidos grasos: CH3-(CH2)10-COOH, CH3-(CH2)14-COOH y CH3-(CH2)7-CH=CH-(CH2)7-COOH.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 10, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-11",
+   "block": "Biomoléculas",
+   "topic": "Ácidos grasos; triglicéridos y fosfoglicéridos; funciones de los lípidos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Explicar qué es un ácido graso.<br>a) Diferencias entre ácidos grasos saturados e insaturados. <span class=\"redactado\">[0,7]</span><br>b) Diferencias y semejanzas entre triglicéridos y fosfoglicéridos. <span class=\"redactado\">[0,65]</span><br>c) Indicar cuatro funciones de los lípidos. Poner ejemplos. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Un ácido graso es una molécula formada por una larga cadena hidrocarbonada (normalmente con un número par de carbonos, de 12 a 24) con un grupo carboxilo (–COOH) en un extremo. Es anfipático: el carboxilo es polar y la cadena, apolar.</span>",
+    "a) <span class=\"redactado\">Los saturados solo tienen enlaces simples, cadena recta y punto de fusión alto (sólidos a temperatura ambiente); los insaturados tienen uno o más dobles enlaces, que forman codos, y punto de fusión más bajo (líquidos).</span>",
+    "b) <span class=\"redactado\">Semejanzas: ambos son lípidos saponificables, con ácidos grasos unidos por enlaces éster a la glicerina. Diferencias: el triglicérido tiene tres ácidos grasos, es apolar y sirve de reserva energética; el fosfoglicérido tiene dos ácidos grasos y un grupo fosfato unido a un alcohol, es anfipático y forma las membranas.</span>",
+    "c) <span class=\"redactado\">Energética (triacilglicéridos del tejido adiposo), estructural (fosfolípidos y colesterol de las membranas), hormonal (hormonas esteroideas como la testosterona) y protectora (ceras de las hojas y plumas). También vitamínica (vitaminas A, D, E, K).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 11",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 11, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-12",
+   "block": "Biomoléculas",
+   "topic": "Papel de las enzimas en las células",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "¿Qué papel juegan las enzimas en las células? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Las enzimas son biocatalizadores: aceleran las reacciones metabólicas al disminuir su energía de activación, de modo que pueden producirse con rapidez a la temperatura del organismo. No se consumen en la reacción ni cambian su equilibrio, y son específicas, de modo que cada una cataliza una reacción concreta. Así el metabolismo se organiza en rutas, y al regular la cantidad y la actividad de las enzimas (inhibición, alosterismo) la célula controla qué reacciones ocurren, cuándo y a qué velocidad.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 12",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 12, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-13",
+   "block": "Biomoléculas",
+   "topic": "Volumen de una célula en medio salino y en agua destilada; funciones de las sales",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En la gráfica adjunta se representa la variación del volumen de una célula en función del tiempo. La célula fue colocada inicialmente en un medio con alta concentración de sales y a los 10 minutos fue transferida a un medio con agua destilada.</b><br>a) Proponga una explicación razonada a los cambios de volumen que sufre la célula a lo largo del tiempo. <span class=\"redactado\">[1]</span><br>b) Nombre cuatro funciones de las sales minerales. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Al principio el medio es hipertónico: el agua sale de la célula por ósmosis y su volumen disminuye (en una célula animal, crenación; en una vegetal, plasmólisis). A los 10 minutos se pasa a agua destilada, un medio hipotónico: el agua entra en la célula y su volumen aumenta (turgencia), recuperando y superando el volumen inicial hasta que se alcanza el equilibrio o, si la célula no tiene pared, se rompe por lisis.</span>",
+    "b) <span class=\"redactado\">Mantener el equilibrio osmótico; regular el pH (sistemas tampón, como el bicarbonato o el fosfato); funciones estructurales o esqueléticas (carbonato y fosfato cálcico de huesos y conchas); funciones específicas de algunos iones, como la transmisión del impulso nervioso (Na⁺ y K⁺), la contracción muscular o la coagulación (Ca²⁺) y como cofactores enzimáticos (Mg²⁺).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 13",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-13.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-13.thumb.webp",
+   "imageDesc": "Gráfica del volumen celular frente al tiempo (0-20 min): baja desde 2 hasta un mínimo hacia los 9-10 minutos y luego sube hasta 4.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 13, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-15",
+   "block": "Biomoléculas",
+   "topic": "Aminoácidos, enlace peptídico, funciones y niveles estructurales de las proteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes cuestiones:</b><br>a) ¿Cuáles son las unidades estructurales de las proteínas? Escriba su fórmula general. Indicar cómo se llama el enlace que une dos de estas unidades. <span class=\"redactado\">[0,7]</span><br>b) Indicar 5 funciones de las proteínas (poner un ejemplo de cada una de ellas). <span class=\"redactado\">[0,65]</span><br>c) Explique brevemente los diferentes tipos de estructura que se pueden dar en las proteínas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Los aminoácidos. Fórmula general: un carbono α unido a un grupo amino (–NH₂), a un grupo carboxilo (–COOH), a un hidrógeno y a una cadena lateral variable (R): H₂N–CαHR–COOH. Se unen mediante el enlace peptídico (–CO–NH–), entre el carboxilo de un aminoácido y el amino del siguiente, con liberación de agua.</span>",
+    "b) <span class=\"redactado\">Estructural (colágeno, queratina); enzimática (amilasa, ADN polimerasa); transporte (hemoglobina); defensa (anticuerpos o inmunoglobulinas); hormonal (insulina); también contráctil (actina y miosina) o de reserva (ovoalbúmina).</span>",
+    "c) <span class=\"redactado\">Primaria: secuencia de aminoácidos. Secundaria: plegamiento de la cadena en hélice α o en lámina β, mantenido por puentes de hidrógeno entre los grupos –CO– y –NH– de los enlaces peptídicos. Terciaria: plegamiento tridimensional de toda la cadena, estabilizado por enlaces entre las cadenas laterales (puentes disulfuro, puentes de hidrógeno, interacciones iónicas e hidrofóbicas); da proteínas globulares o fibrosas. Cuaternaria: unión de varias cadenas polipeptídicas (subunidades), como en la hemoglobina.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 15",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 15, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-16",
+   "block": "Biomoléculas",
+   "topic": "Definir enzima, centro activo, coenzima y holoenzima",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Defina los siguientes conceptos: enzima, centro activo, coenzima y holoenzima. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Enzima: biocatalizador, casi siempre de naturaleza proteica, que acelera una reacción química concreta disminuyendo su energía de activación, sin consumirse. Centro activo: región de la enzima a la que se une el sustrato y donde se produce la reacción; su forma y sus cargas explican la especificidad. Coenzima: molécula orgánica no proteica, a menudo derivada de una vitamina, que se une a la apoenzima y es necesaria para su actividad, transportando electrones o grupos químicos (NAD⁺, FAD, coenzima A). Holoenzima: enzima completa y activa, formada por la apoenzima (parte proteica) y su cofactor.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 16",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 16, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-17",
+   "block": "Biomoléculas",
+   "topic": "Relacionar biomoléculas con su descripción",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Relacione los términos de ambas columnas (una letra – un número).<br>a. Desoxirribosa · b. Fructosa · c. Sacarosa · d. Celulosa · e. Colesterol · f. Almidón · g. Aminoácido · h. Gliceraldehído · i. Triglicérido · j. Lactosa<br>1) Polisacárido de reserva vegetal · 2) Monosacárido constituyente del ADN · 3) Aldotriosa · 4) Polisacárido estructural · 5) Cetohexosa · 6) Disacárido · 7) Forma parte de la membrana · 8) Componente de las proteínas · 9) Lípido de reserva · 10) Componente de la leche <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">a-2 (desoxirribosa: monosacárido del ADN); b-5 (fructosa: cetohexosa); c-6 (sacarosa: disacárido); d-4 (celulosa: polisacárido estructural); e-7 (colesterol: forma parte de la membrana); f-1 (almidón: polisacárido de reserva vegetal); g-8 (aminoácido: componente de las proteínas); h-3 (gliceraldehído: aldotriosa); i-9 (triglicérido: lípido de reserva); j-10 (lactosa: azúcar de la leche).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 17",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 17, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-18",
+   "block": "Biomoléculas",
+   "topic": "Holoenzima y apoenzima, enlace peptídico, antígeno y anticuerpo, glucógeno y almidón",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique brevemente los siguientes enunciados:</b><br>a) Holoenzima y apoenzima. <span class=\"redactado\">[0,5]</span><br>b) Enlace peptídico. <span class=\"redactado\">[0,5]</span><br>c) Antígeno y anticuerpo. <span class=\"redactado\">[0,5]</span><br>d) Glucógeno y almidón. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La apoenzima es la parte proteica de una enzima que necesita un cofactor para funcionar; la holoenzima es el conjunto activo de apoenzima y cofactor.</span>",
+    "b) <span class=\"redactado\">Enlace covalente de tipo amida (–CO–NH–) que se forma entre el grupo carboxilo de un aminoácido y el grupo amino del siguiente, con liberación de una molécula de agua. Tiene carácter parcial de doble enlace: es rígido, plano, y no permite el giro.</span>",
+    "c) <span class=\"redactado\">Antígeno: molécula que el sistema inmunitario reconoce como extraña y que provoca una respuesta inmunitaria. Anticuerpo (inmunoglobulina): proteína en forma de Y producida por las células plasmáticas (derivadas de los linfocitos B), que se une específicamente al antígeno que provocó su formación.</span>",
+    "d) <span class=\"redactado\">Ambos son homopolisacáridos de reserva formados por α-glucosas unidas por enlaces α(1→4), con ramificaciones α(1→6). El almidón (amilosa y amilopectina) es la reserva de los vegetales; el glucógeno es la reserva de animales y hongos (hígado y músculo), y está más ramificado.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 18",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 18, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-19",
+   "block": "Biomoléculas",
+   "topic": "Lípidos: características; ácidos grasos saturados e insaturados y sus propiedades",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes cuestiones sobre los lípidos:</b><br>a) Citar las características de los lípidos. <span class=\"redactado\">[0,7]</span><br>b) Definir qué son los ácidos grasos saturados e insaturados. <span class=\"redactado\">[0,65]</span><br>c) Propiedades físicas y químicas de los ácidos grasos. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son biomoléculas orgánicas muy heterogéneas formadas por C, H y O (a veces P y N); son insolubles en agua y solubles en disolventes orgánicos apolares (éter, cloroformo, benceno); tienen funciones energéticas, estructurales, reguladoras y protectoras.</span>",
+    "b) <span class=\"redactado\">Saturados: sin dobles enlaces en la cadena hidrocarbonada (por ejemplo, el palmítico). Insaturados: con uno (monoinsaturados, como el oleico) o más dobles enlaces (poliinsaturados, como el linoleico).</span>",
+    "c) <span class=\"redactado\">Físicas: son anfipáticos (cabeza carboxilo polar y cola apolar), por lo que en agua forman micelas, monocapas o bicapas; su punto de fusión aumenta con la longitud de la cadena y disminuye con el número de dobles enlaces. Químicas: forman ésteres con alcoholes (esterificación, como en los acilglicéridos) y, con bases fuertes, sales de ácidos grasos o jabones (saponificación).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 19",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 19, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-20",
+   "block": "Biomoléculas",
+   "topic": "Glúcidos: definición, características químicas, funciones y clasificación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes cuestiones sobre los glúcidos:</b><br>a) Definición. <span class=\"redactado\">[0,5]</span><br>b) Características químicas. <span class=\"redactado\">[0,5]</span><br>c) Funciones. <span class=\"redactado\">[0,5]</span><br>d) Clasificación. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Biomoléculas orgánicas formadas por C, H y O, que químicamente son polihidroxialdehídos o polihidroxicetonas, o moléculas que los liberan por hidrólisis.</span>",
+    "b) <span class=\"redactado\">Tienen varios grupos hidroxilo (–OH) y un grupo carbonilo (aldehído o cetona). Los monosacáridos y muchos disacáridos son solubles, dulces y reductores; los monosacáridos tienen carbonos asimétricos (estereoisomería, formas D y L) y, a partir de cinco carbonos, se ciclan en disolución formando anómeros α y β. Se unen entre sí mediante enlaces O-glucosídicos.</span>",
+    "c) <span class=\"redactado\">Energética (glucosa), de reserva (almidón, glucógeno), estructural (celulosa, quitina), de reconocimiento celular (glucoproteínas y glucolípidos del glucocáliz) y forman parte de otras moléculas (ribosa y desoxirribosa en los ácidos nucleicos).</span>",
+    "d) <span class=\"redactado\">Monosacáridos (osas): no hidrolizables (glucosa, fructosa, ribosa). Ósidos: holósidos, formados solo por monosacáridos (disacáridos como la sacarosa y polisacáridos como el almidón), y heterósidos, con una parte no glucídica (glucoproteínas, glucolípidos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 20",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 20, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-22",
+   "block": "Biomoléculas",
+   "topic": "Fragmento de ARN de E. coli: monómeros, función y localización",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La E. coli es la bacteria más común en nuestro organismo. En una muestra, tras la separación y purificación, se ha obtenido el fragmento de oligonucleótidos adjunto donde cada letra simboliza un tipo de base nitrogenada.</b><br>a) ¿A qué tipo de macromolécula corresponderá el fragmento adjunto? <span class=\"redactado\">[0,5]</span><br>b) ¿Por qué tipo de monómeros está formado este fragmento? ¿Cuál es la composición de cada monómero? <span class=\"redactado\">[0,5]</span><br>c) Indique cuál es la principal función de la macromolécula. <span class=\"redactado\">[0,5]</span><br>d) ¿Dónde podemos encontrar esta molécula dentro de la bacteria? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es ácido ribonucleico (ARN): contiene uracilo (U) y ribosa (con –OH en el carbono 2′).</span>",
+    "b) <span class=\"redactado\">Por ribonucleótidos, cada uno formado por un grupo fosfato, una pentosa (ribosa) y una base nitrogenada (A, G, C o U).</span>",
+    "c) <span class=\"redactado\">Expresar la información genética: participa en la síntesis de proteínas (el ARNm lleva la información, el ARNt transporta los aminoácidos y el ARNr forma los ribosomas).</span>",
+    "d) <span class=\"redactado\">En el citoplasma bacteriano (en los ribosomas y libre en el citosol), ya que las bacterias no tienen núcleo; el ARNm se transcribe junto al nucleoide.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 22",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-22.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-22.thumb.webp",
+   "imageDesc": "Cadena de tres ribonucleótidos con fosfatos (P), ribosas y las bases A, U y C, con los extremos 5′ y 3′ indicados.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 22, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-23",
+   "block": "Biomoléculas",
+   "topic": "Pardeamiento de la manzana: frío, pH ácido y escaldado frente a la polifenoloxidasa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Cuando cortamos algunas frutas como la manzana, podemos observar en pocos minutos el oscurecimiento de la superficie cortada. Este fenómeno se denomina pardeamiento (oscurecimiento) y desde el punto de vista estético es poco deseable para el consumidor. La responsable de este fenómeno es la polifenoloxidasa, una enzima capaz de oxidar los polifenoles en presencia de oxígeno, dando ese color parduzco típico. Entre los diferentes tratamientos que pueden aplicarse para reducir o evitar el pardeamiento, existe la posibilidad de</b><br>a) bajar la temperatura, <span class=\"redactado\">[0,7]</span><br>b) el tratamiento con ácidos para reducir el pH, <span class=\"redactado\">[0,65]</span><br>c) el tratamiento de escaldado a vapor. Explique razonadamente el fundamento de cada uno de estos tres tratamientos. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Bajar la temperatura reduce la energía cinética de las moléculas: hay menos choques eficaces entre la enzima y su sustrato y la velocidad de la reacción disminuye. La enzima no se destruye: al volver a temperatura ambiente recupera la actividad.</span>",
+    "b) <span class=\"redactado\">Cada enzima tiene un pH óptimo; al bajar el pH cambia la ionización de los aminoácidos de la enzima, en especial los del centro activo, se altera su estructura tridimensional y la enzima pierde actividad (puede llegar a desnaturalizarse).</span>",
+    "c) <span class=\"redactado\">El escaldado (calor) desnaturaliza la enzima: se rompen los enlaces que mantienen su estructura terciaria, se pierde la forma del centro activo y la enzima se inactiva de manera irreversible.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 23",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 23, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-24",
+   "block": "Biomoléculas",
+   "topic": "Difusión, ósmosis y transporte activo de una sustancia A",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La concentración extracelular de una sustancia A es de 0,09 mol/L, mientras que su concentración intracelular es de 0,01 mol/L:</b><br>a) Si esta sustancia A puede difundir a través de la membrana, ¿en qué sentido será su difusión neta y hasta qué momento se difundirá? <span class=\"redactado\">[0,5]</span><br>b) Imagine ahora que esta célula es impermeable a la sustancia A y solo difunde el solvente, ¿cómo se denomina este fenómeno? ¿Hacia dónde se moverá el solvente y hasta qué momento? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué ocurrirá con el volumen celular y cómo se llama el fenómeno en las células eucariotas? <span class=\"redactado\">[0,5]</span><br>d) Ante las mismas concentraciones del enunciado, otra célula es capaz de expulsar la sustancia A al exterior. Indique qué tipo de transporte se estará utilizando en este caso y cuáles son las características principales en este tipo de transporte. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La difusión neta será desde el exterior (0,09 mol/L) hacia el interior (0,01 mol/L), a favor de gradiente, hasta que se igualen las concentraciones a ambos lados de la membrana (equilibrio dinámico).</span>",
+    "b) <span class=\"redactado\">Es la ósmosis. El disolvente (agua) se moverá desde el medio hipotónico (el interior celular) hacia el hipertónico (el exterior) hasta que las concentraciones se igualen.</span>",
+    "c) <span class=\"redactado\">La célula pierde agua y su volumen disminuye: en las células animales se llama crenación (y, si tienen pared, como las vegetales, plasmólisis).</span>",
+    "d) <span class=\"redactado\">Transporte activo, ya que la sustancia sale en contra de su gradiente de concentración. Necesita energía (normalmente ATP), está mediado por proteínas transportadoras específicas (bombas), que pueden saturarse, y permite mantener concentraciones distintas dentro y fuera de la célula.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 24",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 24, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-25",
+   "block": "Biomoléculas",
+   "topic": "Cuatro funciones de las proteínas con un ejemplo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Explique muy brevemente cuatro posibles funciones de las proteínas, indicando un ejemplo de proteína para cada función. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Estructural: forman estructuras celulares y tisulares resistentes (colágeno de tendones y huesos, queratina del pelo). Enzimática: catalizan las reacciones del metabolismo (amilasa, ADN polimerasa). Transporte: llevan sustancias por la sangre o a través de las membranas (hemoglobina, que transporta O₂; bombas y canales de membrana). Defensa: los anticuerpos o inmunoglobulinas reconocen y neutralizan antígenos. También son válidas la hormonal (insulina), la contráctil (actina y miosina) o la de reserva (ovoalbúmina, caseína).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 25",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 25, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-26",
+   "block": "Biomoléculas",
+   "topic": "Identificar colesterol, ATP, ARNt y un fragmento de ADN",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda a las siguientes cuestiones referentes a las figuras adjuntas:</b><br>a) Identifique las siguientes moléculas, indicando el tipo de biomoléculas que son y sus componentes (cuando sea posible). <span class=\"redactado\">[1]</span><br>b) Explique muy brevemente una función importante para cada una de las moléculas. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">A: colesterol, un lípido insaponificable del grupo de los esteroides (núcleo de ciclopentanoperhidrofenantreno con un grupo –OH). B: ATP (adenosín trifosfato), un nucleótido formado por adenina, ribosa y tres grupos fosfato. C: ARN de transferencia (ARNt), un ácido nucleico formado por ribonucleótidos, con forma de hoja de trébol. D: fragmento de una cadena de ADN, formado por desoxirribonucleótidos (fosfato, desoxirribosa y bases A, G, C, T).</span>",
+    "b) <span class=\"redactado\">Colesterol: forma parte de las membranas de las células animales, a las que da estabilidad, y es precursor de las hormonas esteroideas, la vitamina D y los ácidos biliares. ATP: molécula que almacena y transfiere energía en el metabolismo. ARNt: transporta los aminoácidos hasta los ribosomas y los coloca según el codón del ARNm gracias a su anticodón. ADN: almacena y transmite la información genética.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 26",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-26.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-26.thumb.webp",
+   "imageDesc": "A: colesterol; B: ATP; C: ARN de transferencia en hoja de trébol; D: fragmento de una cadena de ADN con extremos 5′ y 3′.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 26, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-27",
+   "block": "Biomoléculas",
+   "topic": "Pez marino en agua dulce",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "¿Qué sucedería si introducimos un pez marino en un acuario con agua dulce? Razone la respuesta. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">El medio interno de un pez marino está adaptado al agua de mar, más concentrada en sales. En agua dulce, el medio externo es hipotónico respecto a sus células y líquidos corporales: el agua entra por ósmosis a través de las branquias y de la piel, las células se hinchan y pueden llegar a romperse, y el pez no puede eliminar tanta agua ni retener las sales que pierde. Se rompe su equilibrio osmótico y acaba muriendo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 27",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 27, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-28",
+   "block": "Biomoléculas",
+   "topic": "Mecanismo general de la acción enzimática",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Explique el mecanismo general de acción enzimática <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">El sustrato (S) se une al centro activo de la enzima (E) y forma el complejo enzima-sustrato (ES), gracias a interacciones débiles entre el sustrato y los aminoácidos del centro activo; la unión es específica (modelo de la llave y la cerradura o, mejor, del ajuste inducido, en el que la enzima cambia algo de forma al unirse el sustrato). En el complejo se debilitan unos enlaces y se forman otros, lo que reduce la energía de activación, y el sustrato se transforma en producto (P). Finalmente el producto se libera y la enzima queda intacta, lista para actuar de nuevo: E + S ⇄ ES → E + P.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 28",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 28, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-30",
+   "block": "Biomoléculas",
+   "topic": "Diferencias entre ADN y ARN: composición, localización, función y estructura",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Diferencias entre ADN y ARN atendiendo a:</b><br>a) Composición <span class=\"redactado\">[0,5]</span><br>b) Localización <span class=\"redactado\">[0,5]</span><br>c) Función <span class=\"redactado\">[0,5]</span><br>d) Estructura <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Composición: el ADN tiene desoxirribosa y las bases A, G, C y T; el ARN tiene ribosa y las bases A, G, C y U.</span>",
+    "b) <span class=\"redactado\">Localización: en eucariotas, el ADN está en el núcleo, las mitocondrias y los cloroplastos; el ARN, en el núcleo, el nucléolo, el citoplasma y los ribosomas. En procariotas, ambos están en el citoplasma.</span>",
+    "c) <span class=\"redactado\">Función: el ADN almacena y transmite la información genética; el ARN participa en su expresión (síntesis de proteínas).</span>",
+    "d) <span class=\"redactado\">Estructura: el ADN es una doble hélice de dos cadenas antiparalelas y complementarias; el ARN suele ser una sola cadena, más corta, que puede plegarse sobre sí misma, como el ARNt.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 30",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 30, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-31",
+   "block": "Biomoléculas",
+   "topic": "Definición de glúcido y función de glucosa, ribosa, celulosa, almidón y glucógeno",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Definir que es un glúcido. Citar la función que le parezca más relevante de los siguientes glúcidos: glucosa, ribosa, celulosa, almidón, glucógeno. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Un glúcido es una biomolécula orgánica formada por C, H y O, que es un polihidroxialdehído o una polihidroxicetona, o una molécula que los libera por hidrólisis. Glucosa: principal combustible celular, se oxida en la respiración para obtener energía. Ribosa: forma parte de los nucleótidos del ARN y del ATP. Celulosa: polisacárido estructural de la pared celular vegetal. Almidón: polisacárido de reserva energética de los vegetales. Glucógeno: polisacárido de reserva energética de animales y hongos, en el hígado y los músculos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 31",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 31, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-33",
+   "block": "Biomoléculas",
+   "topic": "Funciones biológicas de los glúcidos y de las proteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique brevemente:</b><br>a) Funciones biológicas de los glúcidos. <span class=\"redactado\">[1]</span><br>b) Funciones biológicas de las proteínas. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Energética (glucosa), de reserva (almidón en vegetales y glucógeno en animales), estructural (celulosa de la pared vegetal y quitina del exoesqueleto de artrópodos y de la pared de los hongos), de reconocimiento celular (oligosacáridos del glucocáliz) y forman parte de otras moléculas (ribosa y desoxirribosa de los ácidos nucleicos).</span>",
+    "b) <span class=\"redactado\">Estructural (colágeno, queratina), enzimática (amilasa), transporte (hemoglobina), defensa (anticuerpos), hormonal (insulina), contráctil (actina y miosina), de reserva (ovoalbúmina) y homeostática (regulación del pH y de la presión osmótica).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 33",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 33, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-34",
+   "block": "Biomoléculas",
+   "topic": "Papel de los coenzimas, la clorofila, las histonas y la ARN polimerasa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique brevemente el papel de:</b><br>a) Los coenzimas. <span class=\"redactado\">[0,5]</span><br>b) La clorofila. <span class=\"redactado\">[0,5]</span><br>c) Las histonas. <span class=\"redactado\">[0,5]</span><br>d) La enzima RNA polimerasa. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son moléculas orgánicas no proteicas, muchas derivadas de vitaminas, que se unen a la apoenzima y son necesarias para su actividad; actúan transportando electrones o grupos químicos de una reacción a otra (NAD⁺, FAD, coenzima A).</span>",
+    "b) <span class=\"redactado\">Es el pigmento fotosintético de los cloroplastos: absorbe la energía de la luz y, en el centro de reacción de los fotosistemas, cede electrones excitados, iniciando la fase luminosa de la fotosíntesis.</span>",
+    "c) <span class=\"redactado\">Son proteínas básicas que se asocian al ADN de los eucariotas formando los nucleosomas; empaquetan el ADN en la cromatina y en los cromosomas y participan en la regulación de la expresión génica.</span>",
+    "d) <span class=\"redactado\">Es la enzima que sintetiza ARN a partir de un molde de ADN (transcripción), uniendo ribonucleótidos complementarios en sentido 5′→3′.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 34",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 34, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-35",
+   "block": "Biomoléculas",
+   "topic": "Fenómenos osmóticos: plasmólisis y turgencia",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Fenómenos osmóticos: plasmólisis y turgencia. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La ósmosis es el paso de agua a través de una membrana semipermeable desde el medio hipotónico (menos concentrado) hacia el hipertónico (más concentrado). Plasmólisis: si una célula vegetal se coloca en un medio hipertónico, pierde agua, la vacuola se reduce y la membrana plasmática se separa de la pared celular; en una célula animal se llama crenación. Turgencia: en un medio hipotónico la célula vegetal gana agua, la vacuola se hincha y presiona contra la pared, que impide que reviente; da rigidez a las plantas herbáceas. Una célula animal, sin pared, se hincharía hasta romperse (lisis; hemólisis en los glóbulos rojos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 35",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 35, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-36",
+   "block": "Biomoléculas",
+   "topic": "Características de los carbohidratos; efecto de una enzima; sitio activo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique:</b><br>a) ¿Qué características comunes tienen los carbohidratos? <span class=\"redactado\">[0,7]</span><br>b) ¿Cómo afecta una enzima a una reacción? ¿Qué ocurriría con la reacción en ausencia de la enzima? <span class=\"redactado\">[0,65]</span><br>c) ¿Qué es el sitio activo de un enzima? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Están formados por C, H y O; son polihidroxialdehídos o polihidroxicetonas (o los liberan por hidrólisis), con varios grupos –OH y un grupo carbonilo; los sencillos son solubles en agua, dulces y reductores, y se unen mediante enlaces O-glucosídicos.</span>",
+    "b) <span class=\"redactado\">La enzima disminuye la energía de activación de la reacción, de modo que esta ocurre mucho más rápido a la temperatura celular, sin modificar su equilibrio ni consumirse. Sin la enzima, la reacción se produciría igualmente, pero tan despacio que en la práctica no tendría lugar a una velocidad útil para la célula.</span>",
+    "c) <span class=\"redactado\">Es la zona de la enzima, formada por unos pocos aminoácidos, donde se une específicamente el sustrato y se produce la reacción.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 36",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 36, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-37",
+   "block": "Biomoléculas",
+   "topic": "Celulosa del algodón y fibroína de la seda: lámina β, enlace peptídico y orgánulo de síntesis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Algunas de nuestras prendas de vestir tienen un origen vegetal y están hechas de algodón, que contiene celulosa. Otras, como la seda, son de origen animal. La seda está formada por una proteína que forma láminas b con cadenas que repiten una secuencia de glicina-serina-glicina-alanina-glicina-alanina.</b><br>a) ¿Qué es la celulosa? ¿Qué función tiene en el vegetal de origen? ¿De qué estructura forma parte? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué es una lámina b? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué tipo de enlace unirá a la glicina con la serina? Exprese la formación del enlace de una forma general. <span class=\"redactado\">[0,5]</span><br>d) ¿En qué orgánulo de las células del gusano de seda se habrán formado estos enlaces y sintetizado la proteína? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La celulosa es un homopolisacárido estructural formado por moléculas de β-D-glucosa unidas por enlaces β(1→4), sin ramificar; las cadenas se unen por puentes de hidrógeno formando microfibrillas. Da resistencia y rigidez al vegetal y forma parte de la pared celular.</span>",
+    "b) <span class=\"redactado\">Es una estructura secundaria de las proteínas en la que la cadena polipeptídica se dispone en zigzag y varios segmentos se colocan uno junto a otro, paralelos o antiparalelos, unidos por puentes de hidrógeno entre los grupos –CO– y –NH– de cadenas vecinas.</span>",
+    "c) <span class=\"redactado\">Un enlace peptídico. De forma general: R₁–COOH + H₂N–R₂ → R₁–CO–NH–R₂ + H₂O, es decir, el grupo carboxilo de la glicina reacciona con el grupo amino de la serina y se libera una molécula de agua.</span>",
+    "d) <span class=\"redactado\">En los ribosomas, que en una proteína de secreción como la fibroína están unidos al retículo endoplasmático rugoso; después pasa al aparato de Golgi para su secreción.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 37",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 37, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-38",
+   "block": "Metabolismo",
+   "topic": "ATP: tipo de molécula, papel y síntesis en mitocondrias y cloroplastos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación al metabolismo energético de las células, responda a las siguientes cuestiones:</b><br>a) ¿Qué tipo de molécula es el ATP? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué papel desempeña? <span class=\"redactado\">[0,5]</span><br>c) ¿Cómo desempeña su papel? <span class=\"redactado\">[0,5]</span><br>d) ¿Qué papel juegan las membranas en la síntesis de ATP en las mitocondrias y en los cloroplastos? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un nucleótido (adenosín trifosfato) formado por adenina, ribosa y tres grupos fosfato.</span>",
+    "b) <span class=\"redactado\">Es la molécula que almacena y transfiere energía en las células: acopla las reacciones que liberan energía (catabólicas) con las que la consumen (anabólicas, transporte activo, contracción).</span>",
+    "c) <span class=\"redactado\">Los enlaces entre los fosfatos son enlaces de alta energía: al hidrolizarse el ATP en ADP + Pi se libera energía que se usa en otras reacciones, y al fosforilarse el ADP se almacena energía en forma de ATP.</span>",
+    "d) <span class=\"redactado\">En la membrana interna de las mitocondrias y en la membrana de los tilacoides se encuentran las cadenas de transporte de electrones, que bombean protones y crean un gradiente electroquímico. Los protones vuelven a atravesar la membrana a través de la ATP sintasa, que aprovecha ese flujo para sintetizar ATP (teoría quimiosmótica): fosforilación oxidativa en la mitocondria y fotofosforilación en el cloroplasto.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 38",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 38, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-39",
+   "block": "Biomoléculas",
+   "topic": "Suero fisiológico isotónico, hipertónico e hipotónico con glóbulos rojos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "La concentración salina en el interior de los glóbulos rojos de la sangre de las personas es del 0,9%. El suero fisiológico que se inyecta por vía intravenosa a los enfermos también posee una concentración del 0,9%. ¿Por qué es importante que las disoluciones salinas en alimentación intravenosa sean isotónicas con el medio intracelular de los glóbulos rojos? ¿Qué ocurriría si el medio fuera hipertónico? ¿Y si fuera hipotónico? <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Si la disolución es isotónica, la concentración es igual dentro y fuera del glóbulo rojo: entra y sale la misma cantidad de agua y la célula mantiene su forma y su función. Si fuera hipertónica, el agua saldría de los glóbulos rojos por ósmosis y se arrugarían (crenación). Si fuera hipotónica, el agua entraría en ellos, se hincharían y acabarían rompiéndose (hemólisis).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 39",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 39, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-40",
+   "block": "Biomoléculas",
+   "topic": "Tejido vegetal o animal en soluciones hipotónicas e hipertónicas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Si un tejido vegetal o animal se introduce en soluciones de diferentes concentraciones osmóticas:</b><br>a) ¿Qué ocurriría si la solución utilizada fuera hipotónica? Razone la respuesta. <span class=\"redactado\">[0,5]</span><br>b) ¿Qué ocurriría si la solución utilizada fuera hipertónica? Razone la respuesta. <span class=\"redactado\">[0,5]</span><br>c) Explique con qué propiedad de la membrana plasmática están relacionadas las respuestas de los apartados anteriores. <span class=\"redactado\">[0,5]</span><br>d) Cite dos ejemplos: uno relacionado con la respuesta del apartado a) y otro con la respuesta del apartado b). <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El agua entraría en las células por ósmosis, ya que el medio está menos concentrado que el interior. Las células animales se hincharían hasta romperse (lisis); las vegetales se hincharían pero la pared impediría que se rompieran (turgencia).</span>",
+    "b) <span class=\"redactado\">El agua saldría de las células: las animales se arrugarían (crenación) y en las vegetales la vacuola se reduciría y la membrana se separaría de la pared (plasmólisis).</span>",
+    "c) <span class=\"redactado\">Con la permeabilidad selectiva de la membrana plasmática, que es semipermeable: deja pasar el agua (también por las acuaporinas) pero no muchos solutos.</span>",
+    "d) <span class=\"redactado\">Hipotónica: la hemólisis de los glóbulos rojos en agua destilada, o la turgencia de las plantas regadas. Hipertónica: la plasmólisis de las células de una hoja de lechuga aliñada con sal, o la conservación de alimentos en salazón o en almíbar.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 40",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 40, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-42",
+   "block": "Biomoléculas",
+   "topic": "Células en disoluciones de distinta concentración salina: ósmosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "En la figura se representan células (animales o vegetales) que están en disolución con diferente concentración salina. Explica cómo tiene que ser la concentración salina de la disolución en cada caso y cómo se puede explicar ese cambio de forma. ¿Cuál es el nombre de este proceso y que repercusiones tiene en los seres vivos? <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">A: medio hipertónico. El agua sale de la célula por ósmosis: en la vegetal, la vacuola se reduce y la membrana se separa de la pared (plasmólisis); en el glóbulo rojo, se arruga (crenación). B: medio isotónico. Entra y sale la misma cantidad de agua y la célula conserva su forma. C: medio hipotónico. El agua entra: la célula vegetal se pone turgente (la pared impide que se rompa) y la animal se hincha y puede romperse (hemólisis). El proceso es la ósmosis, el paso del agua a través de una membrana semipermeable desde el medio menos concentrado al más concentrado. Repercusiones: los seres vivos tienen que mantener su medio interno isotónico con sus células (regulación osmótica); la turgencia mantiene erguidas las plantas herbáceas y la apertura de los estomas, y la ósmosis permite la absorción de agua por las raíces.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 42",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-42.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-42.thumb.webp",
+   "imageDesc": "Células vegetales (arriba) y glóbulos rojos (abajo) en tres disoluciones A, B y C, con flechas de entrada y salida de agua.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 42, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-44",
+   "block": "Biomoléculas",
+   "topic": "Sistemas tampón: el plasma frente a una disolución de cloruro sódico",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Al añadir un ácido a una disolución de cloruro sódico se produce un gran descenso en el pH. Sin embargo, si se añade la misma cantidad de ácido al plasma sanguíneo, apenas cambia el pH. Propón una explicación para este hecho. ¿Cuáles serían las consecuencias de las variaciones bruscas de pH en los seres vivos? <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">El plasma sanguíneo contiene sistemas tampón o amortiguadores (sobre todo el tampón bicarbonato, H₂CO₃/HCO₃⁻, y también fosfato y proteínas), formados por un ácido débil y su base conjugada: cuando se añade un ácido, la base conjugada capta los H⁺ y el pH apenas cambia. La disolución de cloruro sódico no tiene tampón, por lo que los H⁺ añadidos bajan mucho el pH. Las variaciones bruscas de pH alteran la carga de las proteínas y desnaturalizan las enzimas, que dejan de funcionar, lo que altera el metabolismo y puede causar la muerte celular (por ejemplo, la acidosis o la alcalosis).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 44",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 44, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-46",
+   "block": "Biomoléculas",
+   "topic": "El agua: estructura, propiedades, funciones y disoluciones coloidales",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas sobre el agua:</b><br>a) Describa la estructura de la molécula de agua y represéntela mediante un esquema. <span class=\"redactado\">[0,5]</span><br>b) Enumere cuatro de sus propiedades fisicoquímicas relacionándolas con sus funciones biológicas <span class=\"redactado\">[0,5]</span><br>c) Enumere cuatro de las funciones biológicas del agua relacionándolas con las propiedades fisicoquímicas que las hacen posibles <span class=\"redactado\">[0,5]</span><br>d) Explique qué es una disolución coloidal e indica su importancia en los seres vivos. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un átomo de oxígeno unido a dos de hidrógeno por enlaces covalentes, con un ángulo de unos 104,5°. El oxígeno, más electronegativo, atrae los electrones: queda con carga parcial negativa y los hidrógenos con carga parcial positiva, así que es una molécula dipolar que forma puentes de hidrógeno con otras moléculas de agua. Esquema: H–O–H en forma de V con δ⁻ en el oxígeno y δ⁺ en los hidrógenos.</span>",
+    "b) <span class=\"redactado\">Elevado poder disolvente (por su polaridad), que la hace el medio donde ocurren las reacciones; elevado calor específico, que la convierte en amortiguador térmico; elevado calor de vaporización, que permite refrigerar mediante la transpiración y el sudor; elevada cohesión y adhesión (capilaridad), que permite el ascenso de la savia; y menor densidad del hielo que del agua líquida, que permite la vida bajo el hielo.</span>",
+    "c) <span class=\"redactado\">Disolvente y medio de reacción (poder disolvente), transporte de sustancias (disolvente y capilaridad), termorreguladora (calor específico y de vaporización), estructural o de sostén (cohesión: esqueleto hidrostático, turgencia) y amortiguadora en las articulaciones (incompresibilidad, líquido sinovial).</span>",
+    "d) <span class=\"redactado\">Es una dispersión en agua de partículas de gran tamaño (macromoléculas como las proteínas), que no sedimentan. Pueden estar en estado de sol (fluido) o de gel (semisólido); el citoplasma es un coloide, y el paso de sol a gel interviene en el movimiento celular y en la formación de pseudópodos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 46",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 46, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-47",
+   "block": "Biomoléculas",
+   "topic": "Oligoelementos y biomoléculas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Define el concepto de oligoelemento y pon dos ejemplos nombrando qué papel juegan en el funcionamiento del organismo. Define biomolécula y haz el esquema de los mismos. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Un oligoelemento es un bioelemento que se encuentra en los seres vivos en proporción muy pequeña (menos del 0,1 %), pero que es imprescindible. Por ejemplo: el hierro (Fe), que forma parte del grupo hemo de la hemoglobina y transporta el oxígeno; el yodo (I), que forma parte de las hormonas tiroideas; el magnesio y el cobalto también son ejemplos (el Mg en la clorofila, el Co en la vitamina B12). Una biomolécula (principio inmediato) es una molécula que forma parte de los seres vivos, constituida por bioelementos. Esquema: inorgánicas (agua, sales minerales, gases) y orgánicas (glúcidos, lípidos, proteínas y ácidos nucleicos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 47",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 47, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-48",
+   "block": "Biomoléculas",
+   "topic": "La molécula de agua: características y puentes de hidrógeno",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Describa tres características de esta molécula ¿Qué tipo de enlace se establece entre varias moléculas de esta sustancia? Cite dos propiedades que dependen de ese enlace. El enlace que acaba de describir estabiliza una serie de estructuras de macromoléculas orgánicas. Cite dos de estas macromoléculas. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Tres características: está formada por un átomo de oxígeno y dos de hidrógeno unidos por enlaces covalentes; su forma es angular, de unos 104,5°; y es dipolar, con carga parcial negativa en el oxígeno y positiva en los hidrógenos (eléctricamente neutra en conjunto). Entre varias moléculas de agua se establecen puentes de hidrógeno. Dependen de ellos, por ejemplo, su elevado calor específico y de vaporización, su elevada cohesión y tensión superficial, que sea líquida a temperatura ambiente y la menor densidad del hielo. Los puentes de hidrógeno estabilizan la estructura secundaria y terciaria de las proteínas y la doble hélice del ADN (entre las bases complementarias); también unen las cadenas de celulosa.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 48",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-48.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-48.thumb.webp",
+   "imageDesc": "Modelo de esferas de la molécula de agua: un oxígeno grande unido a dos hidrógenos.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 48, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-49",
+   "block": "Biomoléculas",
+   "topic": "Celulosa como nutriente; jabones y saponificación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) Explique la razón por la que siendo la celulosa el polisacárido más abundante de la Tierra, no es utilizado como nutriente por todos los seres vivos. <span class=\"redactado\">[1]</span><br>b) ¿De qué tipo de lípidos se podría obtener un jabón? ¿Cómo se llama la reacción química que lleva a su formación? <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La celulosa está formada por glucosas unidas por enlaces β(1→4), y la mayoría de los animales, incluido el ser humano, no tienen la enzima capaz de romper estos enlaces (celulasa). Solo la producen algunos microorganismos (bacterias, protozoos, hongos); los rumiantes y las termitas la aprovechan gracias a los microorganismos simbiontes de su tubo digestivo.</span>",
+    "b) <span class=\"redactado\">De los lípidos saponificables, que contienen ácidos grasos, como los triacilglicéridos (grasas y aceites). La reacción es la saponificación: hidrólisis de los enlaces éster con una base fuerte (NaOH o KOH), que da glicerina y sales de ácidos grasos (jabones).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 49",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 49, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-51",
+   "block": "Biomoléculas",
+   "topic": "Relacionar glúcidos con su descripción",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Relacione los términos de ambas columnas:<br>a. Desoxirribosa · b. Fructosa · c. Sacarosa · d. Quitina · e. Almidón · f. Gliceraldehído<br>1) Polisacárido de reserva vegetal · 2) Monosacárido constituyente del ADN · 3) Aldotriosa · 4) Polisacárido estructural · 5) Cetohexosa · 6) Disacárido <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">a-2 (desoxirribosa: monosacárido del ADN); b-5 (fructosa: cetohexosa); c-6 (sacarosa: disacárido); d-4 (quitina: polisacárido estructural); e-1 (almidón: polisacárido de reserva vegetal); f-3 (gliceraldehído: aldotriosa).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 51",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 51, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-52",
+   "block": "Biomoléculas",
+   "topic": "Celulosa de la pared vegetal y otros polisacáridos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Las paredes de las células vegetales están formadas mayoritariamente de un homopolisacárido:</b><br>a) ¿De qué compuesto se trata? <span class=\"redactado\">[0,7]</span><br>b) ¿Qué estructura tiene dicho compuesto? <span class=\"redactado\">[0,65]</span><br>c) Indica qué otras biomoléculas poliméricas tienen una composición parecida a la molécula indicada anteriormente, señala para cada una de ellas su función biológica. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La celulosa.</span>",
+    "b) <span class=\"redactado\">Es un homopolisacárido lineal de β-D-glucosas unidas por enlaces β(1→4). Las cadenas son rectas y se disponen paralelas, unidas entre sí por puentes de hidrógeno, formando microfibrillas y fibras muy resistentes e insolubles.</span>",
+    "c) <span class=\"redactado\">El almidón, polímero de α-glucosa (amilosa y amilopectina), es la reserva energética de los vegetales. El glucógeno, también de α-glucosa y muy ramificado, es la reserva energética de animales y hongos. La quitina, polímero de N-acetilglucosamina unida por enlaces β(1→4), tiene función estructural en el exoesqueleto de los artrópodos y en la pared celular de los hongos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 52",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 52, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-54",
+   "block": "Biomoléculas",
+   "topic": "Semejanzas y diferencias entre celulosa y almidón",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Las células vegetales presentan unas biomoléculas muy características, como la celulosa, y el almidón:</b><br>a) Indique las semejanzas y las diferencias más importantes entre la celulosa y el almidón. <span class=\"redactado\">[1]</span><br>b) Indique en qué parte de la célula se encuentra la celulosa y la importancia biológica de la misma. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Semejanzas: ambos son homopolisacáridos vegetales formados por glucosas unidas por enlaces O-glucosídicos. Diferencias: el almidón está formado por α-glucosas con enlaces α(1→4), y α(1→6) en las ramificaciones de la amilopectina, adopta forma helicoidal, puede ser digerido por la mayoría de los seres vivos y es la reserva energética; la celulosa está formada por β-glucosas con enlaces β(1→4), es lineal y forma fibras unidas por puentes de hidrógeno, muy pocos organismos pueden digerirla y tiene función estructural.</span>",
+    "b) <span class=\"redactado\">En la pared celular, por fuera de la membrana plasmática. Da forma, rigidez y resistencia a la célula vegetal, la protege y le permite soportar la presión de turgencia sin romperse. Además es la biomolécula orgánica más abundante de la Tierra y la fibra de la dieta.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 54",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 54, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-55",
+   "block": "Biomoléculas",
+   "topic": "Glucógeno, celulosa y almidón; glucoproteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) ¿Qué tienen en común el glucógeno, la celulosa y el almidón? <span class=\"redactado\">[0,4]</span><br>b) ¿En qué se diferencian desde el punto de vista de su estructura y su función? <span class=\"redactado\">[0,4]</span><br>c) ¿Qué son las glucoproteínas? <span class=\"redactado\">[0,4]</span><br>d) ¿En qué parte de la célula suelen estar presentes? <span class=\"redactado\">[0,4]</span><br>e) ¿Qué papel biológico desempeñan allí? <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Los tres son homopolisacáridos formados por moléculas de glucosa unidas por enlaces O-glucosídicos.</span>",
+    "b) <span class=\"redactado\">El almidón y el glucógeno están formados por α-glucosas con enlaces α(1→4) y ramificaciones α(1→6) (el glucógeno, más ramificado) y son de reserva energética: el almidón en vegetales y el glucógeno en animales y hongos. La celulosa está formada por β-glucosas con enlaces β(1→4), es lineal, forma fibras y tiene función estructural en la pared vegetal.</span>",
+    "c) <span class=\"redactado\">Son heteroproteínas formadas por una proteína unida covalentemente a una parte glucídica (oligosacáridos).</span>",
+    "d) <span class=\"redactado\">En la cara externa de la membrana plasmática, formando parte del glucocáliz; también se secretan (algunas hormonas, anticuerpos, mucinas).</span>",
+    "e) <span class=\"redactado\">Intervienen en el reconocimiento celular: son marcadores de la identidad de la célula (antígenos de los grupos sanguíneos, del complejo mayor de histocompatibilidad), actúan como receptores de hormonas y otras señales, y participan en la adhesión entre células y en la protección de la superficie celular.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 55",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 55, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-56",
+   "block": "Biomoléculas",
+   "topic": "Celulosa y glucógeno: estructura, enlace, función y localización",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Referente a los polisacáridos:</b><br>a) Escriba la estructura, enlace característico, función y localización celular de la celulosa. <span class=\"redactado\">[1]</span><br>b) Escriba la estructura, enlaces característicos, función y localización fundamental del glucógeno. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Celulosa: cadena lineal de β-D-glucosas unidas por enlaces β(1→4); las cadenas se unen por puentes de hidrógeno formando microfibrillas. Función estructural. Se encuentra en la pared celular de las células vegetales.</span>",
+    "b) <span class=\"redactado\">Glucógeno: polímero muy ramificado de α-D-glucosas unidas por enlaces α(1→4) en las cadenas y α(1→6) en las ramificaciones (cada 8-12 glucosas). Función de reserva energética. Se encuentra en el citoplasma (en gránulos) de las células animales, sobre todo en el hígado y en los músculos, y en los hongos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 56",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 56, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-57",
+   "block": "Biomoléculas",
+   "topic": "Monosacáridos: definición, aldosas y cetosas; dos polisacáridos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) Defina qué son los monosacáridos y cite dos funciones biológicas. <span class=\"redactado\">[0,7]</span><br>b) Indique el nombre que reciben en función de la posición de los grupos funcionales y ponga un ejemplo de cada uno. <span class=\"redactado\">[0,65]</span><br>c) Nombre dos polisacáridos importantes, indicando dos características estructurales o funcionales de cada uno de ellos. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son los glúcidos más sencillos, que no se pueden hidrolizar en otros menores: polihidroxialdehídos o polihidroxicetonas de 3 a 7 carbonos, solubles, dulces y reductores. Funciones: energética (la glucosa es el principal combustible celular) y estructural, como componentes de otras moléculas (ribosa y desoxirribosa en los ácidos nucleicos).</span>",
+    "b) <span class=\"redactado\">Aldosas, si el grupo carbonilo es un aldehído en el carbono 1 (glucosa, ribosa, gliceraldehído); cetosas, si es una cetona en un carbono interior (fructosa, ribulosa, dihidroxiacetona).</span>",
+    "c) <span class=\"redactado\">Almidón: polímero de α-glucosa con enlaces α(1→4) y α(1→6), reserva energética de los vegetales. Celulosa: polímero lineal de β-glucosa con enlaces β(1→4), forma fibras y tiene función estructural en la pared vegetal. También valen el glucógeno o la quitina.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 57",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 57, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-59",
+   "block": "Biomoléculas",
+   "topic": "Papel de glucosa, ribosa, celulosa, almidón y glucógeno",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Cite el papel que le parezca más relevante de los desempeñados por los siguientes glúcidos: glucosa, ribosa, celulosa, almidón, glucógeno. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Glucosa: principal fuente de energía de las células (se oxida en la glucólisis y la respiración celular). Ribosa: componente de los nucleótidos del ARN y del ATP. Celulosa: polisacárido estructural de la pared celular vegetal. Almidón: polisacárido de reserva energética de los vegetales. Glucógeno: polisacárido de reserva energética de animales (hígado y músculo) y hongos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 59",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 59, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-60",
+   "block": "Biomoléculas",
+   "topic": "Identificar el glucógeno (o la amilopectina): enlaces y ejemplos de polisacáridos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) ¿Qué molécula se representa en la imagen adjunta? <span class=\"redactado\">[0,5]</span><br>b) ¿A qué grupo de biomoléculas pertenece? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué tipo de enlace une a los monómeros de esta imagen? <span class=\"redactado\">[0,5]</span><br>d) Cite tres ejemplos de este tipo de moléculas y diga en dónde las podemos encontrar. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un polisacárido ramificado formado por moléculas de α-glucosa: glucógeno (o amilopectina, la fracción ramificada del almidón).</span>",
+    "b) <span class=\"redactado\">A los glúcidos, en concreto a los polisacáridos (homopolisacáridos).</span>",
+    "c) <span class=\"redactado\">El enlace O-glucosídico: α(1→4) en las cadenas lineales y α(1→6) en los puntos de ramificación.</span>",
+    "d) <span class=\"redactado\">Almidón, en los plastos (amiloplastos) de las células vegetales, por ejemplo en los tubérculos y semillas; glucógeno, en el citoplasma de las células del hígado y del músculo y en los hongos; celulosa, en la pared de las células vegetales. También la quitina, en el exoesqueleto de los artrópodos y la pared de los hongos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 60",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-60.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-60.thumb.webp",
+   "imageDesc": "Fragmento de polisacárido ramificado: cadenas de glucosas en anillo unidas entre sí con un punto de ramificación.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 60, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-61",
+   "block": "Biomoléculas",
+   "topic": "Homopolisacáridos: almidón, glucógeno y celulosa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Homopolisacáridos en los seres vivos:</b><br>a) Enumere los tres principales. <span class=\"redactado\">[0,7]</span><br>b) Explique las características químicas y estructura molecular de cada uno de ellos <span class=\"redactado\">[0,65]</span><br>c) Diga dónde se encuentran principalmente cada uno en los seres vivos y qué función cumplen en los organismos que los contienen. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Almidón, glucógeno y celulosa (también la quitina).</span>",
+    "b) <span class=\"redactado\">Almidón: polímero de α-D-glucosa formado por amilosa, cadena helicoidal sin ramificar con enlaces α(1→4), y amilopectina, ramificada, con enlaces α(1→6) cada 15-30 glucosas. Glucógeno: polímero de α-D-glucosa, como la amilopectina pero más ramificado (cada 8-12 glucosas). Celulosa: polímero lineal de β-D-glucosa con enlaces β(1→4); las cadenas se unen por puentes de hidrógeno y forman microfibrillas.</span>",
+    "c) <span class=\"redactado\">Almidón: en los plastos de las células vegetales (semillas, tubérculos, raíces), función de reserva energética. Glucógeno: en el citoplasma de las células animales (hígado y músculo) y de los hongos, función de reserva energética. Celulosa: en la pared celular vegetal, función estructural.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 61",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 61, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-62",
+   "block": "Biomoléculas",
+   "topic": "Glúcidos: características, clasificación, pentosas y hexosas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Características generales y clasificación de los glúcidos. Cite dos pentosas y dos hexosas. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Los glúcidos están formados por C, H y O; son polihidroxialdehídos o polihidroxicetonas, o compuestos que los liberan por hidrólisis. Se clasifican en monosacáridos u osas (no hidrolizables; aldosas o cetosas, según el grupo carbonilo, y triosas, tetrosas, pentosas, hexosas…, según el número de carbonos) y ósidos: holósidos (solo monosacáridos: disacáridos, oligosacáridos y polisacáridos) y heterósidos (con una parte no glucídica: glucolípidos y glucoproteínas). Pentosas: ribosa y desoxirribosa (también ribulosa). Hexosas: glucosa y fructosa (también galactosa).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 62",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 62, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-63",
+   "block": "Biomoléculas",
+   "topic": "El colesterol: por qué es necesario, tipo de molécula y grupo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) ¿Por qué el colesterol es necesario para las células? <span class=\"redactado\">[0,35]</span><br>b) ¿Qué tipo de molécula es? <span class=\"redactado\">[0,35]</span><br>c) ¿A qué grupo general de biomoléculas pertenece? <span class=\"redactado\">[0,3]</span> <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Forma parte de las membranas de las células animales, donde regula su fluidez y les da estabilidad, y es el precursor de las hormonas esteroideas (sexuales y corticoides), de la vitamina D y de los ácidos biliares.</span>",
+    "b) <span class=\"redactado\">Es un esteroide: un derivado del ciclopentanoperhidrofenantreno (esterano), con un grupo –OH en el carbono 3 y una cadena lateral; es anfipático.</span>",
+    "c) <span class=\"redactado\">A los lípidos, en concreto a los lípidos insaponificables.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 63",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 63, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-64",
+   "block": "Biomoléculas",
+   "topic": "Lípidos de la bicapa de las membranas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Todas las membranas celulares presentan una bicapa lipídica como estructura básica común. Indique los diferentes lípidos que podemos encontrar en ella. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Fosfolípidos (fosfoglicéridos, como la fosfatidilcolina, y esfingomielinas), que son los más abundantes y, por ser anfipáticos, forman la bicapa; glucolípidos (cerebrósidos y gangliósidos), en la cara externa, que participan en el glucocáliz y en el reconocimiento celular; y colesterol, en las membranas de las células animales, que regula la fluidez y da estabilidad (en las vegetales hay otros esteroles).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 64",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 64, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-65",
+   "block": "Biomoléculas",
+   "topic": "Productos de la hidrólisis de un fosfolípido",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Si hidrolizamos un fosfolípido, ¿qué moléculas obtendríamos? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Si se trata de un fosfoglicérido, se obtienen glicerina, dos ácidos grasos, ácido fosfórico y un alcohol o aminoalcohol (por ejemplo, la colina, la etanolamina o la serina). Si es una esfingomielina, se obtienen esfingosina, un ácido graso, ácido fosfórico y colina (o etanolamina).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 65",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 65, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-66",
+   "block": "Biomoléculas",
+   "topic": "Lípidos con función estructural, hormonal y de reserva",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "<b>Con relación a los lípidos:</b><br>a) Nombre un lípido con función estructural, indique su localización celular <span class=\"redactado\">[0,35]</span><br>b) Nombre un lípido con función hormonal <span class=\"redactado\">[0,35]</span><br>c) Nombre un lípido con función energética o de reserva <span class=\"redactado\">[0,3]</span> <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Los fosfolípidos (o el colesterol), que se localizan en las membranas celulares, formando la bicapa lipídica.</span>",
+    "b) <span class=\"redactado\">Las hormonas esteroideas, como la testosterona, los estrógenos, la progesterona o el cortisol (también las prostaglandinas).</span>",
+    "c) <span class=\"redactado\">Los triacilglicéridos o grasas, en el tejido adiposo de los animales y en los aceites de las semillas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 66",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 66, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-67",
+   "block": "Biomoléculas",
+   "topic": "Triglicéridos y fosfoglicéridos: diferencias y semejanzas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Escriba las diferencias y semejanzas entre los triglicéridos y los fosfoglicéridos, tanto de composición como de estructura y función. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Semejanzas: ambos son lípidos saponificables formados por glicerina unida mediante enlaces éster a ácidos grasos. Diferencias de composición: el triglicérido tiene tres ácidos grasos; el fosfoglicérido, dos ácidos grasos y un ácido fosfórico unido a su vez a un alcohol o aminoalcohol. De estructura: el triglicérido es apolar (hidrófobo), mientras que el fosfoglicérido es anfipático, con una cabeza polar y dos colas apolares, por lo que forma bicapas y micelas en el agua. De función: el triglicérido es de reserva energética y aislamiento térmico; el fosfoglicérido es estructural, forma la bicapa de las membranas celulares.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 67",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 67, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-68",
+   "block": "Biomoléculas",
+   "topic": "Esterificación, acilglicéridos y jabones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) ¿Qué tipo de reacción une a los ácidos grasos con la glicerina? <span class=\"redactado\">[0,35]</span><br>b) ¿Qué tipo de compuesto resulta? <span class=\"redactado\">[0,35]</span><br>c) ¿De qué tipo de lípidos se podría obtener un jabón? <span class=\"redactado\">[0,3]</span> <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La esterificación: el grupo carboxilo de un ácido graso reacciona con un grupo alcohol de la glicerina, se forma un enlace éster y se libera una molécula de agua.</span>",
+    "b) <span class=\"redactado\">Un acilglicérido (mono-, di- o triacilglicérido, según los ácidos grasos que se unan); con tres, una grasa neutra o triglicérido.</span>",
+    "c) <span class=\"redactado\">De los lípidos saponificables, que contienen ácidos grasos (sobre todo los triacilglicéridos): al tratarlos con una base fuerte (NaOH o KOH) se produce la saponificación, que da glicerina y sales de ácidos grasos o jabones.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 68",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 68, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-70",
+   "block": "Biomoléculas",
+   "topic": "Lípidos: definición, clasificación, anfipáticos y bicapa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Todos los seres vivos presentan lípidos en su composición:</b><br>a) ¿Qué es un lípido? <span class=\"redactado\">[0,5]</span><br>b) Según su estructura molecular, nombre los tipos de lípidos (puede realizar un esquema para ello). <span class=\"redactado\">[0,5]</span><br>c) ¿Cuál es el significado de anfipático? ¿En qué moléculas se presenta este comportamiento? <span class=\"redactado\">[0,5]</span><br>d) Dibuje la disposición en la que se encuentran en las membranas. ¿Qué nombre recibe esta disposición? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Biomoléculas orgánicas muy diversas, formadas por C, H y O (a veces P y N), insolubles en agua y solubles en disolventes orgánicos apolares.</span>",
+    "b) <span class=\"redactado\">Saponificables, que contienen ácidos grasos: acilglicéridos, ceras y lípidos de membrana (fosfoglicéridos, esfingolípidos). Insaponificables, sin ácidos grasos: terpenos (carotenoides, vitaminas A, E, K), esteroides (colesterol, hormonas esteroideas, vitamina D) y eicosanoides (prostaglandinas). Los ácidos grasos son la base de los primeros.</span>",
+    "c) <span class=\"redactado\">Una molécula anfipática tiene una parte polar (hidrófila) y otra apolar (hidrófoba). Se presenta en los ácidos grasos, los fosfolípidos, los glucolípidos y, en menor grado, el colesterol.</span>",
+    "d) <span class=\"redactado\">Las cabezas polares quedan hacia el agua, a ambos lados, y las colas apolares hacia el interior, enfrentadas entre sí: es la bicapa lipídica.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 70",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 70, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-72",
+   "block": "Biomoléculas",
+   "topic": "Fosfolípidos: composición, saponificación y anfipatía",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) Explique la composición y estructura de los fosfolípidos e indique el nombre de los enlaces que se establecen entre sus componentes. <span class=\"redactado\">[0,7]</span><br>b) Explique por qué son lípidos saponificables. <span class=\"redactado\">[0,65]</span><br>c) Indique qué propiedad de los fosfolípidos les permite formar la estructura básica de las membranas celulares. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un fosfoglicérido está formado por glicerina, dos ácidos grasos unidos a los carbonos 1 y 2 mediante enlaces éster, y un ácido fosfórico unido al carbono 3 por un enlace éster (fosfoéster), al que a su vez se une un alcohol o aminoalcohol (colina, etanolamina, serina…) por otro enlace éster (en conjunto, un enlace fosfodiéster).</span>",
+    "b) <span class=\"redactado\">Porque contienen ácidos grasos unidos mediante enlaces éster, que se rompen al tratarlos con una base fuerte (hidrólisis alcalina), formando sales de ácidos grasos (jabones).</span>",
+    "c) <span class=\"redactado\">Su carácter anfipático: tienen una cabeza polar (fosfato y alcohol) y dos colas apolares (cadenas de los ácidos grasos). En el agua se colocan con las cabezas hacia el medio acuoso y las colas hacia el interior, formando espontáneamente bicapas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 72",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 72, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-73",
+   "block": "Biomoléculas",
+   "topic": "Acilglicéridos, ácidos grasos, fosfolípidos, micelas y bicapas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación a los lípidos:</b><br>a) ¿Qué es un acilglicérido? <span class=\"redactado\">[0,3]</span><br>b) ¿Cómo definiría un ácido graso? <span class=\"redactado\">[0,3]</span><br>c) Cuando se habla de ácidos grasos saturados e insaturados, ¿qué se quiere decir? <span class=\"redactado\">[0,3]</span><br>d) ¿Cómo es la estructura de un fosfolípido? <span class=\"redactado\">[0,3]</span><br>e) ¿Cuál es la razón por la que los fosfolípidos se orientan espontáneamente en agua formando películas o micelas? <span class=\"redactado\">[0,3]</span><br>f) ¿Qué importante función tienen las micelas en las células? <span class=\"redactado\">[0,25]</span><br>g) ¿Qué es una bicapa lipídica? <span class=\"redactado\">[0,25]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un lípido saponificable formado por glicerina esterificada con uno, dos o tres ácidos grasos.</span>",
+    "b) <span class=\"redactado\">Un ácido carboxílico de cadena larga: una cadena hidrocarbonada, con número par de carbonos, y un grupo –COOH en un extremo.</span>",
+    "c) <span class=\"redactado\">Los saturados solo tienen enlaces simples entre carbonos; los insaturados tienen uno (monoinsaturados) o varios (poliinsaturados) dobles enlaces.</span>",
+    "d) <span class=\"redactado\">Una cabeza polar (glicerina con un grupo fosfato y un alcohol o aminoalcohol) y dos colas apolares (dos ácidos grasos).</span>",
+    "e) <span class=\"redactado\">Porque son anfipáticos: las cabezas polares interaccionan con el agua y las colas hidrófobas se agrupan entre sí, evitando el contacto con ella.</span>",
+    "f) <span class=\"redactado\">Las micelas permiten dispersar los lípidos en el medio acuoso; en el tubo digestivo, las sales biliares forman micelas que emulsionan las grasas y facilitan su digestión y absorción.</span>",
+    "g) <span class=\"redactado\">Una doble capa de lípidos anfipáticos con las colas hidrófobas hacia el interior y las cabezas polares hacia los dos lados acuosos. Es la estructura básica de todas las membranas celulares.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 73",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 73, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-75",
+   "block": "Biomoléculas",
+   "topic": "Ácido linoleico: tipo de molécula, función, propiedad y dobles enlaces",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "En relación con la fórmula adjunta: CH<sub>3</sub>–(CH<sub>2</sub>)<sub>4</sub>–CH=CH–CH<sub>2</sub>–CH=CH–(CH<sub>2</sub>)<sub>7</sub>–COOH<br>a) ¿Qué tipo de biomolécula representa? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué función puede tener en un organismo? <span class=\"redactado\">[0,5]</span><br>c) Explica una propiedad de esta molécula. <span class=\"redactado\">[0,5]</span><br>d) ¿Qué importancia tienen los enlaces marcados? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un ácido graso poliinsaturado (con dos dobles enlaces), el ácido linoleico; es un lípido.</span>",
+    "b) <span class=\"redactado\">Forma parte de los lípidos saponificables (triglicéridos de reserva y fosfolípidos de las membranas); es un ácido graso esencial que los animales deben tomar en la dieta, y es precursor de otras moléculas como las prostaglandinas.</span>",
+    "c) <span class=\"redactado\">Es anfipático: el grupo carboxilo es polar y la cadena hidrocarbonada, apolar, de modo que en agua forma micelas o monocapas. También se puede citar que forma ésteres (esterificación) y jabones con bases fuertes (saponificación), o que su punto de fusión es bajo.</span>",
+    "d) <span class=\"redactado\">Los dobles enlaces forman codos en la cadena: las moléculas se empaquetan peor, el punto de fusión baja (líquido a temperatura ambiente) y, en las membranas, aumentan la fluidez.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 75",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 75, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-76",
+   "block": "Biomoléculas",
+   "topic": "Colesterol: tipo de biomolécula; otros esteroides y su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En relación con la fórmula adjunta</b><br>a) ¿Qué tipo de biomolécula representa? <span class=\"redactado\">[1]</span><br>b) Escribe el nombre de dos biomoléculas que pertenezcan a ese grupo indicando la función de cada una de ellas. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un esteroide (el colesterol), un lípido insaponificable derivado del ciclopentanoperhidrofenantreno.</span>",
+    "b) <span class=\"redactado\">Por ejemplo, el colesterol, que forma parte de las membranas de las células animales y es precursor de otros esteroides; la testosterona (o los estrógenos), hormona sexual; el cortisol, hormona que regula el metabolismo de la glucosa; la vitamina D, que regula la absorción de calcio; o los ácidos biliares, que emulsionan las grasas en la digestión.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 76",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-76.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-76.thumb.webp",
+   "imageDesc": "Fórmula del colesterol, con sus carbonos numerados, cuatro anillos y un grupo –OH.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 76, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-78",
+   "block": "Biomoléculas",
+   "topic": "Comportamiento de los lípidos anfipáticos en el agua: bicapa y micela",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "¿Qué tipo de moléculas tienen el comportamiento que se indica en las figuras adjuntas cuando se ponen en contacto con el agua? ¿Por qué muestran este comportamiento? (las estructuras están rodeadas de agua) <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Son moléculas anfipáticas, como los fosfolípidos (o los ácidos grasos y los jabones), que tienen una parte polar o hidrófila (P) y una parte apolar o hidrófoba (U). En el agua, las partes polares se orientan hacia el medio acuoso, con el que forman interacciones, mientras que las colas apolares se agrupan entre sí, evitando el contacto con el agua. Así se forman espontáneamente bicapas (1) o micelas (2), estructuras con el interior hidrófobo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 78",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-78.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-78.thumb.webp",
+   "imageDesc": "1: bicapa con cabezas polares (P) hacia el agua y colas apolares (U) en el interior; 2: micela esférica con las colas hacia el centro.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 78, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-81",
+   "block": "Biomoléculas",
+   "topic": "La secuencia de aminoácidos determina la estructura y la función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Explique el significado de la siguiente expresión: “la secuencia de los aminoácidos determina la estructura y la función de una proteína”. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La estructura primaria (el orden de los aminoácidos) determina cómo se pliega la cadena: según qué cadenas laterales haya y en qué posición, se forman puentes de hidrógeno, puentes disulfuro, interacciones iónicas e hidrofóbicas que dan las estructuras secundaria, terciaria y, en su caso, cuaternaria. La función depende de esa forma tridimensional (por ejemplo, del centro activo de una enzima o del sitio de unión de un anticuerpo). Por eso un cambio en la secuencia, como el de un solo aminoácido en la hemoglobina de la anemia falciforme, puede alterar la forma y la función de la proteína.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 81",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 81, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-83",
+   "block": "Biomoléculas",
+   "topic": "Relación entre la actividad enzimática y las vitaminas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "¿Qué relación existe entre la actividad enzimática y las vitaminas? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Muchas enzimas necesitan coenzimas para funcionar, y muchas coenzimas derivan de vitaminas, sobre todo de las hidrosolubles del grupo B: el NAD⁺ y el NADP⁺ derivan de la niacina (B3), el FAD de la riboflavina (B2) y la coenzima A del ácido pantoténico (B5). Si falta una vitamina, no se forma la coenzima, las enzimas correspondientes no pueden actuar y aparecen las enfermedades carenciales (avitaminosis).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 83",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 83, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-86",
+   "block": "Biomoléculas",
+   "topic": "El tripéptido Ala-Gly-Ser; función y nivel estructural; funciones no proteicas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Las proteínas son biopolímeros constituidas por la combinación de unidades llamadas aminoácidos.</b><br>a) La figura adjunta muestra la estructura general de un aminoácido. El grupo R es para la Alanina –CH3, la Glicina -H y la Serina – CH2OH. Escriba la fórmula del tripéptido Ala-Gly-Ser. Tenga en cuenta que la Alanina es el extremo amino (con el grupo amino libre) del tripéptido. <span class=\"redactado\">[0,7]</span><br>b) ¿De qué nivel estructural depende la función biológica de una proteína? <span class=\"redactado\">[0,65]</span><br>c) Indique cuál de las siguientes funciones no puede ser desempeñada por proteínas: i. constituyente de las membranas biológicas, ii. almacenamiento de información genética, iii. catálisis de reacciones metabólicas, iv. transporte de sustancias a través de membranas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">H₂N–CH(CH₃)–CO–NH–CH₂–CO–NH–CH(CH₂OH)–COOH. La alanina queda con el grupo amino libre (N-terminal), la glicina en el centro y la serina con el grupo carboxilo libre (C-terminal), unidas por dos enlaces peptídicos (–CO–NH–).</span>",
+    "b) <span class=\"redactado\">De la estructura tridimensional, es decir, de la estructura terciaria (o de la cuaternaria, si tiene varias cadenas), que a su vez depende de la secuencia de aminoácidos (estructura primaria).</span>",
+    "c) <span class=\"redactado\">La ii, el almacenamiento de la información genética, que corresponde a los ácidos nucleicos (ADN).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 86",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-86.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-86.thumb.webp",
+   "imageDesc": "Fórmula general de un aminoácido: carbono central unido a H, a un grupo amino (NH2), a un grupo carboxilo (COOH) y a un radical R.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 86, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-87",
+   "block": "Biomoléculas",
+   "topic": "Proteínas globulares: estructura terciaria, funciones y desnaturalización",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación a las proteínas globulares:</b><br>a) Explique brevemente en qué consiste la estructura terciaria de las proteínas <span class=\"redactado\">[0,5]</span><br>b) Indique cuatro funciones biológicas desempeñadas por proteínas globulares, señalando un ejemplo de proteína en cada caso <span class=\"redactado\">[0,5]</span><br>c) Describa brevemente el proceso de desnaturalización de las proteínas. <span class=\"redactado\">[0,5]</span><br>d) Mencione, aplicando un caso práctico, un caso de desnaturalización, indicando qué tipo de agente lo provoca y qué influencia tiene sobre la función biológica de la proteína <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es la disposición tridimensional que adopta toda la cadena polipeptídica al plegarse sobre sí misma; en las proteínas globulares, la forma es más o menos esférica, con las cadenas laterales hidrófobas hacia el interior y las polares hacia el exterior. Se mantiene por enlaces entre las cadenas laterales: puentes disulfuro, puentes de hidrógeno, interacciones iónicas e interacciones hidrofóbicas.</span>",
+    "b) <span class=\"redactado\">Enzimática (amilasa salival), transporte (hemoglobina), defensa (inmunoglobulinas o anticuerpos) y hormonal (insulina); también de reserva (ovoalbúmina) o contráctil (actina).</span>",
+    "c) <span class=\"redactado\">Es la pérdida de la estructura tridimensional (secundaria, terciaria y cuaternaria) de una proteína por la rotura de los enlaces débiles que la mantienen, sin que se rompan los enlaces peptídicos. La proteína pierde su función biológica y, a menudo, su solubilidad (precipita).</span>",
+    "d) <span class=\"redactado\">Por ejemplo, al freír un huevo, el calor desnaturaliza la ovoalbúmina, que se vuelve blanca e insoluble y deja de ser una proteína de reserva soluble; o la fiebre muy alta, que desnaturaliza enzimas y altera el metabolismo. Otro caso es la acidez del estómago, que desnaturaliza las proteínas de los alimentos y facilita su digestión.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 87",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 87, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-88",
+   "block": "Biomoléculas",
+   "topic": "Desnaturalización de las proteínas: concepto, factores, enlaces y reversibilidad",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Desnaturalización de las proteínas. Contestar razonando, las siguientes cuestiones:</b><br>a) Concepto <span class=\"redactado\">[0,5]</span><br>b) Factores que desnaturalizan las proteínas <span class=\"redactado\">[0,5]</span><br>c) ¿Qué tipos de enlaces se rompen durante el proceso? <span class=\"redactado\">[0,5]</span><br>d) ¿Puede ser reversible? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Pérdida de la estructura tridimensional nativa (secundaria, terciaria y cuaternaria) de una proteína, que pierde su función biológica, aunque conserve su estructura primaria.</span>",
+    "b) <span class=\"redactado\">Cambios de temperatura (calor), cambios de pH, cambios en la concentración salina, disolventes orgánicos (alcohol), detergentes, metales pesados y agitación intensa.</span>",
+    "c) <span class=\"redactado\">Los enlaces que mantienen la conformación: puentes de hidrógeno, interacciones iónicas, interacciones hidrofóbicas y fuerzas de Van der Waals (a veces también puentes disulfuro). No se rompen los enlaces peptídicos.</span>",
+    "d) <span class=\"redactado\">Sí, si el cambio es suave y la estructura primaria se mantiene: al restablecerse las condiciones, la proteína puede recuperar su forma y su función (renaturalización). Si el cambio es intenso, la desnaturalización es irreversible, como al cocer un huevo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 88",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 88, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-90",
+   "block": "Biomoléculas",
+   "topic": "Niveles estructurales de las proteínas; desnaturalizar la albúmina del huevo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Las proteínas son macromoléculas esenciales en los seres vivos:</b><br>a) Explique los distintos tipos de estructuras que existen en las proteínas <span class=\"redactado\">[1]</span><br>b) Suponga que dispone de albúmina de huevo en un tubo de ensayo. Diseñe dos experiencias físicas o químicas sencillas que alteren la conformación nativa de esa proteína y explique brevemente el porqué de la alteración en cada caso. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Primaria: secuencia de aminoácidos unidos por enlaces peptídicos. Secundaria: plegamiento regular de la cadena (hélice α o lámina β), estabilizado por puentes de hidrógeno entre grupos –CO– y –NH– de los enlaces peptídicos. Terciaria: conformación tridimensional de toda la cadena, por enlaces entre cadenas laterales (puentes disulfuro, puentes de hidrógeno, interacciones iónicas e hidrofóbicas). Cuaternaria: asociación de varias cadenas polipeptídicas (por ejemplo, las cuatro de la hemoglobina).</span>",
+    "b) <span class=\"redactado\">Calentar el tubo al baño maría o a la llama: el calor aumenta la agitación de las moléculas y rompe los puentes de hidrógeno y otras interacciones débiles; la albúmina se vuelve blanca y precipita. Añadir un ácido (por ejemplo, ácido clorhídrico o vinagre) o alcohol: el cambio de pH altera las cargas de las cadenas laterales y rompe las interacciones iónicas y los puentes de hidrógeno (el alcohol altera las interacciones hidrofóbicas); la proteína se desnaturaliza y coagula.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 90",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 90, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-92",
+   "block": "Biomoléculas",
+   "topic": "Funciones estructural, catalítica, transportadora y de reconocimiento de las proteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Explique brevemente la función estructural, catalítica, transportadora y de reconocimiento celular de las proteínas. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Estructural: forman estructuras resistentes, como el colágeno de huesos, tendones y cartílagos, la queratina del pelo y las uñas o las proteínas del citoesqueleto (tubulina, actina). Catalítica: las enzimas aceleran las reacciones metabólicas disminuyendo su energía de activación (amilasa, ADN polimerasa). Transportadora: transportan sustancias por la sangre (la hemoglobina lleva el O₂, la albúmina transporta ácidos grasos) o a través de las membranas (canales, permeasas, bomba de Na⁺/K⁺). Reconocimiento celular: las glucoproteínas de la membrana actúan como receptores de hormonas y neurotransmisores, y como marcadores de identidad celular (antígenos del complejo mayor de histocompatibilidad); también los anticuerpos reconocen antígenos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 92",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 92, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-95",
+   "block": "Biomoléculas",
+   "topic": "Solubilidad y desnaturalización de las proteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "<b>Defina los siguientes conceptos relacionados con las propiedades de las proteínas:</b><br>a) solubilidad <span class=\"redactado\">[0,5]</span><br>b) desnaturalización <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Solubilidad: las proteínas globulares son solubles en agua porque sus cadenas laterales polares e ionizadas quedan en la superficie y se rodean de una capa de moléculas de agua (capa de solvatación), formando disoluciones coloidales; las fibrosas suelen ser insolubles. La solubilidad depende del pH y de la concentración salina.</span>",
+    "b) <span class=\"redactado\">Desnaturalización: pérdida de la estructura tridimensional nativa por la rotura de los enlaces débiles que la mantienen (por calor, pH, sales, disolventes orgánicos…), sin afectar a los enlaces peptídicos; la proteína pierde su función y suele precipitar. Puede ser reversible (renaturalización) o irreversible.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 95",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 95, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-96",
+   "block": "Biomoléculas",
+   "topic": "Polisacáridos y proteínas: monómeros, enlaces y funciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Los polisacáridos y las proteínas son polímeros que desempeñan numerosas funciones biológicas. Partiendo de esta premisa, indique:</b><br>a) ¿Cuáles son los monómeros estructurales de cada uno de esos tipos de biomoléculas? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué tipos de enlaces unen a dichos monómeros? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué funciones biológicas cumplen la celulosa, el glucógeno y el almidón? <span class=\"redactado\">[0,5]</span><br>d) ¿Qué funciones desempeñan la insulina, la hemoglobina y el colágeno? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">De los polisacáridos, los monosacáridos (en la celulosa, el almidón y el glucógeno, la glucosa); de las proteínas, los aminoácidos.</span>",
+    "b) <span class=\"redactado\">Los monosacáridos se unen por enlaces O-glucosídicos y los aminoácidos por enlaces peptídicos.</span>",
+    "c) <span class=\"redactado\">Celulosa: estructural, en la pared celular vegetal. Glucógeno: reserva energética de animales y hongos. Almidón: reserva energética de los vegetales.</span>",
+    "d) <span class=\"redactado\">Insulina: hormona que disminuye la glucosa en la sangre, favoreciendo que entre en las células. Hemoglobina: transporta el oxígeno en la sangre. Colágeno: estructural, da resistencia a tendones, huesos, cartílagos y piel.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 96",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 96, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-98",
+   "block": "Biomoléculas",
+   "topic": "Estructuras de las proteínas, enzimas, centro activo e inhibición",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Observe las estructuras del dibujo:</b><br>a) Identifique las estructuras del dibujo y diga a qué tipo de macromoléculas pertenecen. <span class=\"redactado\">[0,35]</span><br>b) ¿Qué es la estructura cuaternaria? Ponga un ejemplo de molécula con dicha estructura. <span class=\"redactado\">[0,35]</span><br>c) ¿Qué es una enzima? ¿Puede aparecer la estructura C en una enzima? <span class=\"redactado\">[0,35]</span><br>d) ¿En qué medida puede afectar la concentración de sustrato a una reacción enzimática? <span class=\"redactado\">[0,35]</span><br>e) ¿Qué es el centro activo de una enzima? <span class=\"redactado\">[0,3]</span><br>f) ¿Qué es un inhibidor enzimático? Diferencias entre inhibidor competitivo y no competitivo. <span class=\"redactado\">[0,3]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">A: estructura primaria (secuencia de aminoácidos, con un extremo amino y otro carboxilo); B: estructura secundaria en lámina β (hoja plegada); C: estructura secundaria en hélice α. Pertenecen a las proteínas.</span>",
+    "b) <span class=\"redactado\">Es la asociación de varias cadenas polipeptídicas (subunidades), cada una con su estructura terciaria, mediante enlaces débiles y a veces puentes disulfuro. Ejemplo: la hemoglobina, con cuatro cadenas.</span>",
+    "c) <span class=\"redactado\">Una enzima es un biocatalizador, generalmente una proteína, que acelera una reacción química disminuyendo su energía de activación. Sí: las enzimas son proteínas globulares cuya estructura terciaria contiene, normalmente, tramos en hélice α y en lámina β.</span>",
+    "d) <span class=\"redactado\">Al aumentar la concentración de sustrato aumenta la velocidad de la reacción, porque hay más choques entre enzima y sustrato; a concentraciones altas todas las enzimas están ocupadas (saturación) y se alcanza la velocidad máxima, que ya no aumenta.</span>",
+    "e) <span class=\"redactado\">Es la región de la enzima, formada por unos pocos aminoácidos, a la que se une el sustrato de forma específica y donde se produce la catálisis.</span>",
+    "f) <span class=\"redactado\">Una sustancia que disminuye o anula la actividad de una enzima. El competitivo se parece al sustrato y compite con él por el centro activo; su efecto se reduce aumentando la concentración de sustrato. El no competitivo se une a la enzima en otro lugar distinto del centro activo, cambia su forma o impide la catálisis, y su efecto no desaparece aunque aumente el sustrato.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 98",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-98.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-98.thumb.webp",
+   "imageDesc": "A: cadena de aminoácidos con un extremo carboxilo y otro amino; B: lámina plegada; C: hélice.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 98, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-100",
+   "block": "Biomoléculas",
+   "topic": "Estructura terciaria y cuaternaria, desnaturalización y funciones de las proteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Con referencia a las proteínas:</b><br>a) Defina estructura terciaria y cuaternaria de una proteína <span class=\"redactado\">[0,7]</span><br>b) Explique el significado del término “desnaturalización” aplicado a las proteínas. <span class=\"redactado\">[0,65]</span><br>c) Diga cuatro funciones de las proteínas indicando un ejemplo en cada caso. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Terciaria: conformación tridimensional que adopta toda la cadena polipeptídica al plegarse, estabilizada por enlaces entre las cadenas laterales (puentes disulfuro, puentes de hidrógeno, interacciones iónicas e hidrofóbicas); da proteínas globulares o fibrosas. Cuaternaria: asociación de varias cadenas polipeptídicas, cada una con su estructura terciaria, unidas por enlaces débiles o puentes disulfuro (por ejemplo, la hemoglobina o los anticuerpos).</span>",
+    "b) <span class=\"redactado\">Pérdida de la conformación tridimensional nativa de la proteína (por calor, pH, sales, disolventes…) por la rotura de enlaces débiles, sin que se rompan los enlaces peptídicos; la proteína pierde su función. Puede ser reversible o irreversible.</span>",
+    "c) <span class=\"redactado\">Estructural (colágeno), enzimática (amilasa), transporte (hemoglobina) y defensa (anticuerpos); también hormonal (insulina) o contráctil (actina, miosina).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 100",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 100, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-102",
+   "block": "Célula",
+   "topic": "Orgánulo de la síntesis de proteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "En relación con las proteínas, indique: ¿En qué orgánulo citoplasmático se produce la síntesis de las proteínas? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">En los ribosomas, que pueden estar libres en el citosol (proteínas que se quedan en el citoplasma o van al núcleo, las mitocondrias…) o unidos al retículo endoplasmático rugoso (proteínas de membrana, de secreción o de los lisosomas). También hay ribosomas en las mitocondrias y en los cloroplastos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 102",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 102, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-105",
+   "block": "Biomoléculas",
+   "topic": "Aminoácido: polimerización, enlace peptídico y orden de unión",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda las siguientes cuestiones:</b><br>a) ¿A qué tipo de molécula corresponde la esquematizada a continuación? <span class=\"redactado\">[0,5]</span><br>b) ¿A qué tipo de moléculas da lugar su polimerización? <span class=\"redactado\">[0,5]</span><br>c) ¿Cómo se llama el enlace mediante el que se unen estas moléculas? <span class=\"redactado\">[0,5]</span><br>d) ¿Cómo se determina el orden según el que se unen? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un aminoácido: un carbono central unido a un grupo amino (–NH₂), un grupo carboxilo (–COOH), un hidrógeno y una cadena lateral (R).</span>",
+    "b) <span class=\"redactado\">A péptidos: dipéptidos, oligopéptidos y polipéptidos, que forman las proteínas.</span>",
+    "c) <span class=\"redactado\">Enlace peptídico.</span>",
+    "d) <span class=\"redactado\">Por la información genética: la secuencia de nucleótidos del gen (ADN) se transcribe en un ARNm, y sus codones se traducen en los ribosomas siguiendo el código genético, de modo que cada codón indica qué aminoácido se añade.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 105",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-105.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-105.thumb.webp",
+   "imageDesc": "Fórmula general de un aminoácido con los grupos amino y carboxilo y el radical R.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 105, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-106",
+   "block": "Biomoléculas",
+   "topic": "La α-amilasa de la saliva: cantidad tras la reacción, pH, naturaleza y apoenzima",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La saliva es una secreción exocrina compleja. La cantidad de secreción es de 1 a 1,5 litros/día para una persona adulta; el pH oscila de 6,2 a 7,4; entre sus componentes salivales, la enzima α-amilasa que cataliza la hidrólisis de ciertos polisacáridos</b><br>a) ¿Qué cantidad de enzima queda después de la reacción de hidrólisis? <span class=\"redactado\">[0,5]</span><br>b) ¿Cómo afecta la variación de pH a la enzima a-amilasa? <span class=\"redactado\">[0,5]</span><br>c) ¿Cuál es la naturaleza química de la enzima? <span class=\"redactado\">[0,5]</span><br>d) ¿Qué es una apoenzima? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La misma cantidad que había al principio: las enzimas son catalizadores, no se consumen ni se alteran en la reacción y pueden volver a actuar.</span>",
+    "b) <span class=\"redactado\">Cada enzima tiene un pH óptimo (para la amilasa salival, cercano a la neutralidad, unos 6,8-7). Si el pH se aleja de él, cambia la ionización de los aminoácidos, se altera la estructura del centro activo y disminuye la actividad; con cambios intensos, como la acidez del estómago, la enzima se desnaturaliza y se inactiva.</span>",
+    "c) <span class=\"redactado\">Es una proteína (globular).</span>",
+    "d) <span class=\"redactado\">Es la parte proteica de una enzima que necesita un cofactor; sola es inactiva, y unida al cofactor forma la holoenzima. Por ejemplo, la α-amilasa necesita iones Ca²⁺ y Cl⁻ como cofactores.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 106",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 106, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-107",
+   "block": "Biomoléculas",
+   "topic": "Actividad de dos enzimas frente a la temperatura",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En la gráfica adjunta se representa la variación de la actividad de dos enzimas, A y B, respecto a la temperatura</b><br>a) Explica qué diferencias hay entre las dos enzimas respecto a su comportamiento frente a la temperatura. <span class=\"redactado\">[1]</span><br>b) ¿Cuáles son sus temperaturas óptimas? <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Ambas aumentan su actividad con la temperatura hasta un máximo (temperatura óptima) y después la pierden rápidamente porque se desnaturalizan. La enzima A tiene un intervalo de actividad estrecho, con una actividad máxima alta y una caída brusca; la enzima B actúa en un intervalo más amplio de temperaturas, tiene una actividad máxima menor y es algo más resistente al calor, ya que su actividad se mantiene hasta temperaturas más altas.</span>",
+    "b) <span class=\"redactado\">La de A está en torno a 35-36 °C y la de B en torno a 38-40 °C.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 107",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-107.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-107.thumb.webp",
+   "imageDesc": "Velocidad de reacción frente a temperatura (20-50 °C): A, curva continua alta y estrecha con máximo hacia 35 °C; B, curva punteada más ancha y baja con máximo hacia 38-40 °C.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 107, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-108",
+   "block": "Biomoléculas",
+   "topic": "La RuBisCo: cantidad tras la reacción, especificidad, naturaleza y centro activo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La RuBisCo es la enzima clave en el proceso que usan las plantas. Es una enzima relativamente lenta: sólo transforma unas 3 moléculas de sustrato por segundo.</b><br>a) ¿Qué cantidad de enzima queda después de la reacción? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué significa que la actividad enzimática es específica? <span class=\"redactado\">[0,5]</span><br>c) ¿Cuál es la naturaleza del enzima? <span class=\"redactado\">[0,5]</span><br>d) Define el concepto de Centro activo <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La misma que al principio: la enzima no se consume en la reacción y queda libre para catalizar otra.</span>",
+    "b) <span class=\"redactado\">Que cada enzima actúa sobre un sustrato concreto (o un grupo de sustratos muy parecidos) y cataliza un tipo de reacción determinado, porque solo encajan en su centro activo las moléculas con la forma y las cargas complementarias.</span>",
+    "c) <span class=\"redactado\">Es una proteína (de estructura cuaternaria, con varias subunidades).</span>",
+    "d) <span class=\"redactado\">Región de la enzima, formada por unos pocos aminoácidos, a la que se une el sustrato y donde tiene lugar la catálisis.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 108",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 108, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-110",
+   "block": "Biomoléculas",
+   "topic": "Temperatura y acción enzimática; conservación de alimentos congelados",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "¿Cómo afectan los cambios de temperatura a la acción enzimática? ¿Tiene algo que ver con el hecho de que conservemos los alimentos congelados? Razónelo <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Al subir la temperatura aumenta la velocidad de la reacción, porque las moléculas se mueven más y chocan con más frecuencia, hasta la temperatura óptima; por encima, la enzima se desnaturaliza y pierde la actividad de forma irreversible. Al bajar la temperatura la actividad disminuye mucho, pero la enzima no se destruye. Por eso congelamos los alimentos: a bajas temperaturas casi se detienen tanto las enzimas del propio alimento como las de los microorganismos, y se retrasan su crecimiento y la descomposición; al descongelarlos vuelven a actuar.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 110",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 110, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-111",
+   "block": "Biomoléculas",
+   "topic": "Enzimas: naturaleza, temperatura, saturación, inhibidores, niveles estructurales e intolerancia a la lactosa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Respecto a las enzimas:</b><br>a) ¿A qué tipo de macromoléculas pertenecen y cuáles son sus componentes básicos? <span class=\"redactado\">[0,35]</span><br>b) ¿Cómo influye en una reacción enzimática la temperatura? <span class=\"redactado\">[0,35]</span><br>c) ¿Qué quiere decir que una enzima se ha saturado? <span class=\"redactado\">[0,35]</span><br>d) ¿Qué es un inhibidor? <span class=\"redactado\">[0,35]</span><br>e) ¿Poseen las enzimas diferentes niveles estructurales? ¿Cuáles? <span class=\"redactado\">[0,3]</span><br>f) ¿Qué le ocurriría a una persona que careciera, por ejemplo, de la enzima que degrada la lactosa de la leche? <span class=\"redactado\">[0,3]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son proteínas (casi todas), formadas por aminoácidos; muchas necesitan además un cofactor (ion metálico o coenzima).</span>",
+    "b) <span class=\"redactado\">Al aumentar la temperatura aumenta la velocidad de la reacción hasta un valor óptimo; por encima, la enzima se desnaturaliza y la actividad cae.</span>",
+    "c) <span class=\"redactado\">Que todas sus moléculas tienen el centro activo ocupado por el sustrato: la reacción ha alcanzado la velocidad máxima y, aunque se añada más sustrato, no va más deprisa.</span>",
+    "d) <span class=\"redactado\">Una sustancia que disminuye o anula la actividad de una enzima, de forma reversible (competitiva o no competitiva) o irreversible.</span>",
+    "e) <span class=\"redactado\">Sí: primaria, secundaria, terciaria y, si tienen varias cadenas, cuaternaria.</span>",
+    "f) <span class=\"redactado\">No podría hidrolizar la lactosa (por falta de lactasa): la lactosa llegaría sin digerir al intestino grueso, donde la fermentan las bacterias, y produciría gases, dolor abdominal y diarrea (intolerancia a la lactosa).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 111",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 111, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-114",
+   "block": "Biomoléculas",
+   "topic": "Composición, actuación e inactivación de las enzimas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Indique la composición química de los enzimas y explique cómo actúan y de qué manera podría inactivarlos <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Son proteínas (algunas son ARN, las ribozimas); unas están formadas solo por aminoácidos y otras necesitan un cofactor (ion metálico o coenzima). Actúan uniendo el sustrato a su centro activo, de forma específica, y formando el complejo enzima-sustrato, lo que disminuye la energía de activación de la reacción; después se libera el producto y la enzima queda intacta. Se pueden inactivar desnaturalizándolas (calor, cambios de pH, disolventes, metales pesados) o con inhibidores, que bloquean el centro activo (competitivos) o se unen a otro sitio de la enzima (no competitivos), o de forma irreversible.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 114",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 114, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-115",
+   "block": "Biomoléculas",
+   "topic": "Hexoquinasa: factores que afectan a la velocidad, sustrato y cofactores",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En las células de todos los seres vivos, las reacciones catalizadas se agrupan en rutas metabólicas. En el esquema adjunto se representa una de estas reacciones catalizada por la hexoquinasa.</b><br>a) Indique dos factores físico-químicos que afectan a la velocidad de una reacción enzimática. <span class=\"redactado\">[0,7]</span><br>b) ¿Qué ocurre si se aumenta la concentración de ATP y Glucosa en la reacción? <span class=\"redactado\">[0,65]</span><br>c) Indique la diferencia entre cofactor y coenzima <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La temperatura y el pH (también la concentración de sustrato y de enzima, y la presencia de inhibidores o activadores).</span>",
+    "b) <span class=\"redactado\">La velocidad de la reacción aumenta, porque hay más choques entre la enzima y sus sustratos, hasta que todas las moléculas de hexoquinasa están ocupadas (saturación): a partir de ahí se alcanza la velocidad máxima y ya no aumenta, aunque se añada más sustrato.</span>",
+    "c) <span class=\"redactado\">Cofactor es cualquier componente no proteico que necesita una enzima para ser activa; puede ser un ion metálico (como el Mg²⁺ que necesita la hexoquinasa) o una molécula orgánica. Coenzima es un cofactor de naturaleza orgánica, a menudo derivado de vitaminas (NAD⁺, FAD, coenzima A).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 115",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-115.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-115.thumb.webp",
+   "imageDesc": "Glucosa + ATP → glucosa-6-fosfato + ADP + H+, reacción catalizada por la hexoquinasa.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 115, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-116",
+   "block": "Biomoléculas",
+   "topic": "Nucleótidos de ADN y ARN, enlaces de la doble hélice y ADN extranuclear",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Los ácidos nucleicos son biomoléculas complejas formadas por monómeros conocidos como nucleótidos.</b><br>a) Indique los tres componentes de un nucleótido de ADN. ¿En que difiere de un nucleótido de ARN? <span class=\"redactado\">[0,7]</span><br>b) ¿Qué enlaces contribuyen a estabilizar la doble hélice? <span class=\"redactado\">[0,65]</span><br>c) Además del núcleo, ¿qué orgánulos contienen moléculas de ADN en una célula animal? ¿Y en una célula vegetal? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un grupo fosfato, una pentosa (desoxirribosa) y una base nitrogenada (A, G, C o T). El nucleótido de ARN tiene ribosa en lugar de desoxirribosa, y uracilo en lugar de timina.</span>",
+    "b) <span class=\"redactado\">Los puentes de hidrógeno entre las bases complementarias (dos entre A y T, tres entre G y C) y las interacciones hidrofóbicas y de Van der Waals entre las bases apiladas; además, los enlaces fosfodiéster forman el esqueleto de cada cadena.</span>",
+    "c) <span class=\"redactado\">En una célula animal, las mitocondrias; en una célula vegetal, las mitocondrias y los cloroplastos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 116",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 116, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-117",
+   "block": "Genética",
+   "topic": "Niveles de empaquetamiento del ADN: cromosoma, solenoide y nucleosoma",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La figura representa los niveles de organización de una macromolécula.</b><br>a) ¿De qué macromolécula se trata? <span class=\"redactado\">[0,5]</span><br>b) Identifica los números con cada una de las siguientes estructuras: solenoide, telómero, histona, centrómero, nucleosoma. <span class=\"redactado\">[0,5]</span><br>c) ¿Cuál es la naturaleza química del número 5? <span class=\"redactado\">[0,5]</span><br>d) ¿Cuál es la principal función de la estructura englobada en el recuadro A? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Del ADN (cromatina), con sus niveles de empaquetamiento hasta el cromosoma.</span>",
+    "b) <span class=\"redactado\">1: telómero; 2: centrómero; 3: solenoide (fibra de 300 Å); 4: nucleosoma; 5: histona.</span>",
+    "c) <span class=\"redactado\">Es una proteína: las histonas son proteínas básicas, ricas en lisina y arginina.</span>",
+    "d) <span class=\"redactado\">El cromosoma metafásico permite repartir el ADN de forma ordenada y equitativa entre las dos células hijas durante la división celular; cada cromosoma tiene dos cromátidas hermanas idénticas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 117",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-117.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-117.thumb.webp",
+   "imageDesc": "Empaquetamiento del ADN: doble hélice, nucleosomas (4), fibra de 300 Å (3) y cromosoma metafásico en el recuadro A con telómero (1) y centrómero (2); 5 señala una histona.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 117, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-119",
+   "block": "Genética",
+   "topic": "El ADN como portador de la información genética; cambio de una base",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>El ADN como molécula portadora de la información genética:</b><br>a) Describa la relación entre su estructura y su función <span class=\"redactado\">[1]</span><br>b) ¿Qué sucederá si se cambia una base de la secuencia del ADN? <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El ADN es una doble hélice de dos cadenas complementarias y antiparalelas. La información está en la secuencia de bases, que puede ser muy variada; la complementariedad (A-T, G-C) permite que cada cadena sirva de molde para copiar la otra (replicación semiconservativa) y para transcribir el ARNm. La estabilidad de la doble hélice protege la información, y los puentes de hidrógeno, débiles, permiten separar las cadenas cuando hace falta.</span>",
+    "b) <span class=\"redactado\">Se produce una mutación puntual (por sustitución). Puede ser silenciosa, si el nuevo codón codifica el mismo aminoácido (el código está degenerado); de cambio de sentido, si cambia el aminoácido, lo que puede alterar o no la función de la proteína; o sin sentido, si aparece un codón de terminación y la proteína queda incompleta. Si ocurre en una célula germinal, se transmite a la descendencia.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 119",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 119, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-121",
+   "block": "Genética",
+   "topic": "Secuencia que codifica una enzima de ratón: ADN o ARNm y número de aminoácidos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Un estudiante de bachillerato ha buscado en la página web del NCBI (National Center for Biotechnology Information) la secuencia que codifica una enzima de ratón. A continuación se reproduce una parte de la secuencia, que ha transcrito en su cuaderno: AATGGCTACAGACTCTCGG</b><br>a) Al leer la página web, al estudiante no le ha quedado claro si la secuencia corresponde al ARNm o a una de las cadenas del ADN. Razone de cuál de estas moléculas se trata. <span class=\"redactado\">[0,7]</span><br>b) La secuencia completa tiene 810 nucleótidos. ¿Cuál es el número máximo de aminoácidos que puede contener esta proteína? Justifique la respuesta. <span class=\"redactado\">[0,65]</span><br>c) No obstante, es muy probable que el número de aminoácidos de la proteína sea inferior al calculado en el apartado b). Explique por qué. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es ADN: contiene timina (T) y no uracilo (U), que sería la base propia del ARN.</span>",
+    "b) <span class=\"redactado\">270 aminoácidos como máximo: cada aminoácido está codificado por un codón de tres nucleótidos, y 810 / 3 = 270 codones (en realidad, 269, ya que uno debe ser el codón de terminación, que no codifica ningún aminoácido).</span>",
+    "c) <span class=\"redactado\">Porque, si es la secuencia del gen, incluye regiones que no se traducen: en eucariotas, los intrones (que se eliminan en la maduración del ARNm), y las regiones no traducidas de los extremos; además, la traducción empieza en el primer AUG y acaba en el codón de terminación. También la proteína puede perder aminoácidos después de la traducción (por ejemplo, la metionina inicial o un péptido señal).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 121",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 121, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-122",
+   "block": "Biomoléculas",
+   "topic": "Ácido nucleico monocatenario con uracilo: composición, función y localización",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Un fragmento de un ácido nucleico monocatenario de una célula está constituido por un 30% de Uracilo.</b><br>a) ¿Cuál es la composición química de uno de esos nucleótidos? <span class=\"redactado\">[0,5]</span><br>b) Nombra otros nucleótidos que pueden ser componentes de este fragmento de ácido nucleico. <span class=\"redactado\">[0,5]</span><br>c) ¿Cuál es la principal función de este tipo de ácido nucleico? <span class=\"redactado\">[0,5]</span><br>d) ¿En qué lugar de la célula se localiza para realizar su función? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un ribonucleótido de uracilo (uridín monofosfato): una base nitrogenada (uracilo), una pentosa (ribosa) y un grupo fosfato.</span>",
+    "b) <span class=\"redactado\">Ribonucleótidos de adenina, guanina y citosina.</span>",
+    "c) <span class=\"redactado\">Es ARN, cuya principal función es la expresión de la información genética: síntesis de proteínas (el ARNm lleva la información, el ARNt transporta los aminoácidos y el ARNr forma los ribosomas).</span>",
+    "d) <span class=\"redactado\">Se forma en el núcleo y realiza su función en el citoplasma, en los ribosomas (libres o unidos al retículo endoplasmático rugoso); también en las mitocondrias y los cloroplastos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 122",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 122, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-124",
+   "block": "Biomoléculas",
+   "topic": "Proporción de bases a partir de la adenina o la guanina (reglas de Chargaff)",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "El análisis de la proporción de adenina del cromosoma 21 humano ha resultado ser del 33% y la proporción de guanina del cromosoma 23 del 27%. Indicar la proporción del resto de bases nitrogenadas de ambos cromosomas. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">En el ADN bicatenario, A = T y G = C (reglas de Chargaff, por la complementariedad de bases). Cromosoma 21: A = 33 % → T = 33 %; G + C = 100 − 66 = 34 % → G = 17 % y C = 17 %. Cromosoma 23 (en la especie humana no existe un cromosoma 23 como tal; se aplica igual el razonamiento): G = 27 % → C = 27 %; A + T = 100 − 54 = 46 % → A = 23 % y T = 23 %.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 124",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 124, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-125",
+   "block": "Biomoléculas",
+   "topic": "Nucleótidos del ADN, tipos de ácidos nucleicos y funciones y localización del ARN",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>La estructura y propiedades de los ácidos nucleicos dependen en gran medida de las unidades nitrogenadas constituyentes.</b><br>a) ¿Cuál es la composición de las unidades que constituyen el ADN? <span class=\"redactado\">[0,5]</span><br>b) A nivel estructural, ¿qué diferencias hay entre los tipos de ácidos nucleicos? <span class=\"redactado\">[0,5]</span><br>c) ¿Cuáles son las principales funciones de los ARN? <span class=\"redactado\">[0,5]</span><br>d) ¿En qué lugar de la célula se localiza cada tipo ARN? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Los desoxirribonucleótidos, formados por un grupo fosfato, una desoxirribosa y una base nitrogenada (adenina, guanina, citosina o timina).</span>",
+    "b) <span class=\"redactado\">El ADN suele ser una doble hélice de dos cadenas antiparalelas y complementarias, unidas por puentes de hidrógeno entre sus bases, muy larga y asociada a proteínas (histonas en eucariotas). El ARN suele ser una sola cadena, más corta, que puede plegarse con tramos de apareamiento interno (como la hoja de trébol del ARNt).</span>",
+    "c) <span class=\"redactado\">ARNm: lleva la información del ADN hasta los ribosomas, donde se traduce a proteína. ARNt: transporta los aminoácidos y, mediante su anticodón, los coloca según los codones del ARNm. ARNr: forma, junto con proteínas, los ribosomas y cataliza la formación del enlace peptídico. También hay ARN pequeños con funciones reguladoras y de maduración.</span>",
+    "d) <span class=\"redactado\">Todos se sintetizan en el núcleo (el ARNr en el nucléolo). El ARNm y el ARNt pasan al citoplasma, donde actúan en los ribosomas; el ARNr forma parte de los ribosomas, libres en el citosol o unidos al retículo endoplasmático rugoso. Hay ARN propios en las mitocondrias y los cloroplastos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 125",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 125, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-127",
+   "block": "Biomoléculas",
+   "topic": "Nucleótidos de ARN y ADN; tipos de ARN y su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Cite las diferencias básicas de composición química entre los nucleótidos del ARN y del ADN.<br>a) En relación al ARN: i. ¿Qué tipo de molécula es? ii. ¿Cómo está constituida? iii. Indique las clases de este tipo de molécula que conozca y explique la función de cada una de ellas. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Diferencias de composición: los nucleótidos del ADN tienen desoxirribosa y las bases A, G, C y T; los del ARN tienen ribosa y las bases A, G, C y U.</span>",
+    "a) <span class=\"redactado\">i. Es un ácido nucleico (ácido ribonucleico). ii. Por una cadena de ribonucleótidos (fosfato, ribosa y base nitrogenada) unidos por enlaces fosfodiéster 5′→3′; suele ser monocatenaria. iii. ARN mensajero: copia la información de un gen y la lleva a los ribosomas. ARN de transferencia: transporta los aminoácidos al ribosoma y los coloca según el código mediante su anticodón. ARN ribosómico: forma parte de los ribosomas, donde se sintetizan las proteínas. También el ARN nucleolar, precursor del ARNr, y los ARN pequeños nucleares, que intervienen en la eliminación de los intrones.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 127",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 127, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-128",
+   "block": "Biomoléculas",
+   "topic": "Composición, estructura y funciones de los nucleótidos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Describa la composición química de un nucleótido y represente su estructura general. Explique dos de sus funciones. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Un nucleótido está formado por una base nitrogenada (púrica, como la adenina y la guanina, o pirimidínica, como la citosina, la timina y el uracilo), una pentosa (ribosa o desoxirribosa) y uno o varios grupos fosfato. La base se une al carbono 1′ de la pentosa por un enlace N-glucosídico (y forma un nucleósido), y el fosfato se une al carbono 5′ por un enlace éster. Esquema: fosfato–(C5′) pentosa (C1′)–base. Funciones: son los monómeros de los ácidos nucleicos (ADN y ARN), que almacenan y expresan la información genética; transportan energía (ATP); forman parte de coenzimas (NAD⁺, FAD, coenzima A); y actúan como mensajeros intracelulares (AMP cíclico).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 128",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 128, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-130",
+   "block": "Biomoléculas",
+   "topic": "Diferencias estructurales, funcionales y de localización entre ADN y ARN",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Establezca las diferencias estructurales, funcionales y de localización celular entre el ADN y el ARN. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Estructura: el ADN tiene desoxirribosa y las bases A, G, C y T, y suele ser una doble hélice de dos cadenas antiparalelas y complementarias, muy larga; el ARN tiene ribosa y las bases A, G, C y U, y suele ser una sola cadena, más corta, que puede plegarse sobre sí misma. Función: el ADN almacena y transmite la información genética (se replica); el ARN la expresa, al participar en la síntesis de proteínas (ARNm, ARNt y ARNr), y en algunos virus es el material genético. Localización: en eucariotas, el ADN está en el núcleo, las mitocondrias y los cloroplastos; el ARN, en el núcleo y el nucléolo, en el citoplasma y en los ribosomas (y en mitocondrias y cloroplastos). En procariotas, ambos están en el citoplasma.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 130",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 130, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-132",
+   "block": "Biomoléculas",
+   "topic": "Enlace fosfodiéster, nucleosoma, nucleótido e histonas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explica brevemente los siguientes conceptos:</b><br>a) Enlace fosfodiéster. <span class=\"redactado\">[0,5]</span><br>b) nucleosoma <span class=\"redactado\">[0,5]</span><br>c) nucleótido <span class=\"redactado\">[0,5]</span><br>d) histonas <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Enlace que une los nucleótidos de una cadena de ácido nucleico: el grupo fosfato del carbono 5′ de un nucleótido se une por un enlace éster al –OH del carbono 3′ del siguiente, de modo que el fosfato forma dos enlaces éster.</span>",
+    "b) <span class=\"redactado\">Unidad básica de empaquetamiento de la cromatina: un octámero de histonas (dos de cada H2A, H2B, H3 y H4) alrededor del cual se enrollan unos 146 pares de bases de ADN, unido al siguiente por un ADN espaciador (y la histona H1). Da la fibra de 100 Å, o collar de perlas.</span>",
+    "c) <span class=\"redactado\">Monómero de los ácidos nucleicos, formado por una base nitrogenada, una pentosa (ribosa o desoxirribosa) y uno o varios grupos fosfato.</span>",
+    "d) <span class=\"redactado\">Proteínas básicas (ricas en lisina y arginina, con carga positiva) que se unen al ADN de los eucariotas, con carga negativa, y lo empaquetan formando los nucleosomas; intervienen también en la regulación de la expresión génica.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 132",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 132, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-133",
+   "block": "Metabolismo",
+   "topic": "Mecanismos de síntesis de ATP y su localización",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Referente a la formación de ATP en los procesos biológicos:</b><br>a) Indique sus mecanismos de síntesis. <span class=\"redactado\">[1]</span><br>b) Para cada mecanismo de síntesis de ATP, cite un proceso biológico e indique su localización celular y a nivel de orgánulo. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Fosforilación a nivel de sustrato: un grupo fosfato pasa de un compuesto rico en energía al ADP. Fosforilación oxidativa: la ATP sintasa aprovecha el gradiente de protones creado por la cadena de transporte electrónico de la respiración. Fotofosforilación: la ATP sintasa aprovecha el gradiente de protones creado por el transporte de electrones impulsado por la luz.</span>",
+    "b) <span class=\"redactado\">A nivel de sustrato: en la glucólisis, en el citosol, y en el ciclo de Krebs, en la matriz mitocondrial. Oxidativa: en la cadena respiratoria de la membrana interna de las mitocondrias (crestas). Fotofosforilación: en la fase luminosa de la fotosíntesis, en la membrana de los tilacoides de los cloroplastos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 133",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 133, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-134",
+   "block": "Biomoléculas",
+   "topic": "Fragmento de ADN: pentosas, bases, puentes de hidrógeno y procesos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En relación con la figura adjunta, conteste las siguientes cuestiones:</b><br>a) ¿Qué tipo de biomolécula representa? <span class=\"redactado\">[0,5]</span><br>b) Indique el nombre de las moléculas incluidas en los recuadros 1 y 2 e identifique los enlaces señalizados con puntos. <span class=\"redactado\">[0,5]</span><br>c) Identifique el enlace señalado con la flecha <span class=\"redactado\">[0,5]</span><br>d) Cite los procesos biológicos relacionados con esta molécula y explique brevemente el significado biológico de cada uno. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un fragmento de ADN bicatenario (doble cadena de desoxirribonucleótidos, antiparalelas).</span>",
+    "b) <span class=\"redactado\">1: desoxirribosa (pentosa) con los grupos fosfato, que forman el esqueleto de cada cadena; 2: bases nitrogenadas complementarias. Los puntos son puentes de hidrógeno entre bases complementarias: dos entre A y T y tres entre G y C.</span>",
+    "c) <span class=\"redactado\">El enlace fosfodiéster entre nucleótidos consecutivos de una misma cadena (entre el carbono 3′ de una desoxirribosa y el 5′ de la siguiente, a través del fosfato).</span>",
+    "d) <span class=\"redactado\">Replicación: el ADN se copia de forma semiconservativa antes de la división celular, para que cada célula hija reciba la misma información genética. Transcripción: se copia la información de un gen en un ARN, primer paso de la expresión génica. Mutación y reparación: los cambios en la secuencia son la fuente de variabilidad genética, y la reparación los corrige para mantener la información.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 134",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-134.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-134.thumb.webp",
+   "imageDesc": "Fragmento de ADN de doble cadena: las columnas 1 son los esqueletos de desoxirribosa y fosfato con extremos 5′ y 3′ opuestos; la columna 2, las bases emparejadas unidas por puntos.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 134, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-137",
+   "block": "Biomoléculas",
+   "topic": "Identificar ARNt, ADN, ARN y ATP",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Identifica las siguientes moléculas, indicando el tipo de biomoléculas que son, sus componentes en su caso y una función biológica importante: <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">A: ARN de transferencia (ARNt), un ácido nucleico formado por ribonucleótidos (fosfato, ribosa y bases A, G, C, U); transporta los aminoácidos al ribosoma durante la traducción. B: fragmento de una cadena de ADN, un ácido nucleico formado por desoxirribonucleótidos (fosfato, desoxirribosa sin –OH en el carbono 2′ y bases como la timina); almacena la información genética. C: fragmento de una cadena de ARN, formado por ribonucleótidos (ribosa con –OH en el carbono 2′ y uracilo); expresa la información genética (por ejemplo, como ARN mensajero). D: ATP (adenosín trifosfato), un nucleótido formado por adenina, ribosa y tres grupos fosfato; almacena y transfiere energía en las reacciones del metabolismo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 137",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-137.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-137.thumb.webp",
+   "imageDesc": "A: ARN de transferencia en hoja de trébol; B: cadena de tres desoxirribonucleótidos; C: cadena de tres ribonucleótidos; D: ATP.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 137, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-138",
+   "block": "Biomoléculas",
+   "topic": "Completar un nucleótido: fosfato, ribosa y citosina",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Dada la fórmula siguiente:</b><br>a) Completa dicha figura e indica de qué molécula se trata <span class=\"redactado\">[0,7]</span><br>b) Cuáles son sus componentes moleculares <span class=\"redactado\">[0,65]</span><br>c) Esta molécula es un monómero de una macromolécula importante en los seres vivos. Indica de qué macromolécula se trata y su importancia biológica. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Hay que unir el fosfato al carbono 5′ de la pentosa (enlace éster, liberando agua) y la base nitrogenada al carbono 1′ (enlace N-glucosídico). Se obtiene un nucleótido; como la pentosa es ribosa (tiene –OH en el carbono 2′) y la base es citosina, es el citidín monofosfato (CMP).</span>",
+    "b) <span class=\"redactado\">Un ácido fosfórico (grupo fosfato), una pentosa (ribosa) y una base nitrogenada pirimidínica (citosina).</span>",
+    "c) <span class=\"redactado\">Es un monómero del ARN (ácido ribonucleico), cuya función es expresar la información genética: participa en la síntesis de proteínas como ARN mensajero, de transferencia y ribosómico.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 138",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-138.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-138.thumb.webp",
+   "imageDesc": "Ácido fosfórico, una pentosa en anillo con el –OH del carbono 2′ y la base citosina, sin unir.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 138, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-139",
+   "block": "Biomoléculas",
+   "topic": "Eritrocitos en tres disoluciones de NaCl: crenación, isotonía y hemólisis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "La imagen adjunta representa una suspensión de eritrocitos introducidos en tres disoluciones de NaCl de diferente concentración: A = 0,9 %; B = 0,09 %; C = 3 %. ¿A cuál corresponde cada una? Justifícalo indicando qué proceso sucede en cada caso. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La primera imagen (glóbulos rojos arrugados) corresponde a C = 3 %, un medio hipertónico: los eritrocitos pierden agua por ósmosis y se arrugan (crenación). La segunda (glóbulos con su forma normal) corresponde a A = 0,9 %, un medio isotónico, con la misma concentración que su interior: entra y sale la misma cantidad de agua. La tercera (glóbulos hinchados, alguno roto) corresponde a B = 0,09 %, un medio hipotónico: el agua entra en los eritrocitos, que se hinchan y estallan (hemólisis).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 139",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-139.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-139.thumb.webp",
+   "imageDesc": "Tres círculos con glóbulos rojos: en el primero, arrugados; en el segundo, con forma normal bicóncava; en el tercero, hinchados y uno roto.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 139, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-140",
+   "block": "Biomoléculas",
+   "topic": "Polisacáridos α y β: diferencias estructurales y funcionales",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "¿Qué diferencias encontramos tanto estructurales como funcionales entre los polisacáridos alfa y beta? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Los polisacáridos α (almidón y glucógeno) están formados por α-glucosas unidas por enlaces α(1→4) y α(1→6) en las ramificaciones; las cadenas adoptan forma helicoidal, son más solubles y la mayoría de los organismos tienen enzimas para hidrolizarlas: su función es de reserva energética. Los polisacáridos β (celulosa y quitina) tienen enlaces β(1→4), que dan cadenas lineales y rectas; estas se unen entre sí por puentes de hidrógeno y forman fibras muy resistentes e insolubles, que muy pocos organismos pueden digerir: su función es estructural.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 140",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 140, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-141",
+   "block": "Biomoléculas",
+   "topic": "Grasas saturadas e insaturadas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "¿Qué diferencias existen entre las grasas saturadas e insaturadas? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Las grasas saturadas tienen ácidos grasos sin dobles enlaces, de cadenas rectas que se empaquetan bien: su punto de fusión es alto y son sólidas a temperatura ambiente; abundan en las grasas animales (sebo, mantequilla). Las insaturadas tienen ácidos grasos con uno o más dobles enlaces, que forman codos en las cadenas: se empaquetan peor, su punto de fusión es bajo y son líquidas a temperatura ambiente (aceites); abundan en los vegetales y en el pescado azul.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 141",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 141, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-142",
+   "block": "Biomoléculas",
+   "topic": "Lípidos anfipáticos y su ventaja para los seres vivos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "¿Qué significa que un lípido sea anfipático y qué ventajas tiene para los seres vivos? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Un lípido es anfipático cuando tiene una parte polar o hidrófila (por ejemplo, la cabeza con el fosfato de un fosfolípido) y otra apolar o hidrófoba (las colas de ácidos grasos). En el agua se organizan espontáneamente formando bicapas, con las colas en el interior y las cabezas hacia el agua. Esto permite formar las membranas biológicas, que separan la célula del medio y crean compartimentos (orgánulos) con composición distinta; también permite emulsionar las grasas en la digestión (micelas de las sales biliares).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 142",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 142, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-143",
+   "block": "Biomoléculas",
+   "topic": "Comportamiento anfótero de los aminoácidos y regulación del pH",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "¿Qué ventaja tiene para los seres vivos el que los aminoácidos tengan comportamiento anfótero? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Un aminoácido tiene un grupo ácido (–COOH) y otro básico (–NH₂), de modo que en disolución puede comportarse como ácido, cediendo protones, o como base, captándolos (en el punto isoeléctrico forma un ion dipolar). Por eso los aminoácidos y las proteínas actúan como amortiguadores o tampones: neutralizan los cambios de pH del medio y mantienen el pH constante, lo que es imprescindible para que las enzimas y otras proteínas funcionen.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 143",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 143, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-144",
+   "block": "Biomoléculas",
+   "topic": "Importancia de la temperatura corporal para el metabolismo: la fiebre",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": true,
+   "q": "Cuando enfermamos y tenemos fiebre lo primero que hacen los médicos es bajar la temperatura corporal antes que tratar la enfermedad. ¿Por qué es tan importante que la temperatura sea la adecuada para nuestro metabolismo? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Las reacciones del metabolismo están catalizadas por enzimas, que son proteínas con una temperatura óptima de actividad (en el ser humano, unos 37 °C). Si la temperatura sube mucho, como en una fiebre alta, se rompen los enlaces débiles que mantienen la estructura tridimensional de las enzimas, que se desnaturalizan y pierden su función de forma irreversible; el metabolismo se altera y se pueden dañar órganos como el cerebro. Por eso hay que bajar la fiebre para proteger las enzimas y el resto de las proteínas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 144",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 144, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-145",
+   "block": "Biomoléculas",
+   "topic": "Temperatura óptima y desnaturalización de una enzima",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Observa la figura e indica por qué pasar de 0ºC a 40ºC aumenta la velocidad de reacción, acercarse a 50ºC la disminuye, y por qué este paso es irreversible mientras que disminuir de 40ºC a 0ºC sé es un paso reversible. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Entre 0 y 40 °C, al aumentar la temperatura aumenta la energía cinética de las moléculas y la frecuencia de los choques entre la enzima y el sustrato, por lo que la velocidad aumenta hasta la temperatura óptima (unos 40 °C, zona A). Por encima, al acercarse a 50 °C (zona B), la agitación rompe los enlaces débiles que mantienen la estructura terciaria: la enzima se desnaturaliza, pierde la forma del centro activo y la velocidad cae. Este paso es irreversible porque la proteína no recupera su conformación nativa. En cambio, al bajar de 40 a 0 °C solo disminuye la velocidad de las moléculas y de los choques; la estructura de la enzima no se altera, y al volver a calentarla recupera su actividad.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 145",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-145.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-145.thumb.webp",
+   "imageDesc": "Velocidad de reacción frente a temperatura (0-60 °C): sube hasta un máximo hacia 40 °C y cae bruscamente hasta anularse antes de 55 °C.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 145, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-146",
+   "block": "Genética",
+   "topic": "Transcribir, traducir y mutar una secuencia de ADN",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Escribe la secuencia de ARNm que se transcribiría de la siguiente cadena de ADN y la secuencia de aminoácidos que resultaría de la traducción: 3′…TACAAGTACTTGTTTCTT…5′.<br>a) Supón que las dos G del ADN se cambian por A, ¿cómo afectarían estas mutaciones a la secuencia de aminoácidos? ¿Qué tipo de mutación sería? <span class=\"redactado\">[1]</span><br>b) Y si se eliminan las G del ADN, ¿cómo afectaría en este caso y qué tipo de mutación sería? <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Cadena molde: 3′ TAC AAG TAC TTG TTT CTT 5′. ARNm: 5′ AUG UUC AUG AAC AAA GAA 3′. Aminoácidos (según el código genético): Met – Phe – Met – Asn – Lys – Glu.</span>",
+    "a) <span class=\"redactado\">Al cambiar las dos G por A, el ADN queda 3′ TAC AAA TAC TTA TTT CTT 5′ y el ARNm, 5′ AUG UUU AUG AAU AAA GAA 3′: UUU codifica fenilalanina y AAU asparagina, igual que antes, de modo que la secuencia de aminoácidos no cambia. Son mutaciones génicas puntuales de sustitución (transiciones), silenciosas, gracias a la degeneración del código genético.</span>",
+    "b) <span class=\"redactado\">Al eliminar las dos G, el ADN queda 3′ TAC AAT ACT TTT TCT T 5′ y el ARNm, 5′ AUG UUA UGA … 3′: se desplaza el marco de lectura y aparece un codón de terminación (UGA), de modo que el péptido queda en Met – Leu. Son mutaciones puntuales por deleción, que cambian el marco de lectura.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 146",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 146, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-147",
+   "block": "Genética",
+   "topic": "Tipos de mutaciones puntuales en una hebra de ADN",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "En una determinada hebra de ADN se han producido las siguientes alteraciones. En lugar de una A hay una G, en lugar de una T hay una C, en vez de una G hay una C, y además falta un nucleótido de C. ¿Qué tipo de mutación es cada una de ellas? ¿Cuál es la más importante? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">A por G: sustitución de tipo transición (una purina por otra purina). T por C: transición (una pirimidina por otra pirimidina). G por C: transversión (una purina por una pirimidina). Falta de una C: deleción. Las tres primeras son sustituciones que afectan, como mucho, a un codón y a un aminoácido, y pueden ser silenciosas. La más importante suele ser la deleción, porque desplaza el marco de lectura desde ese punto: cambian todos los codones siguientes y puede aparecer un codón de terminación prematuro, lo que suele dar una proteína no funcional.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 147",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 147, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-148",
+   "block": "Genética",
+   "topic": "Completar una tabla de ADN, ARNm, ARNt y aminoácidos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Completa la siguiente tabla considerando que la lectura es de izquierda a derecha. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La cadena de ADN de la derecha es la codificante (en el tercer triplete tiene T donde el ARNm tiene U) y la de la izquierda, la molde. Primer triplete: ADN molde CGT, codificante GCA; ARNm GCA; anticodón del ARNt CGU; alanina (Ala). Segundo: el triptófano solo tiene el codón UGG, así que ARNm UGG; ADN molde ACC, codificante TGG; ARNt ACC. Tercero: ADN codificante TGA, molde ACT; ARNm UGA, que es un codón de terminación: no le corresponde ningún ARNt ni aminoácido, y ahí acaba la traducción. Cuarto: anticodón GCA, así que ARNm CGU; ADN molde GCA, codificante CGT; arginina (Arg).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 148",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-148.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-148.thumb.webp",
+   "imageDesc": "Tabla de cuatro columnas (ADN de doble cadena, ARNm, ARNt y aminoácido) con cuatro grupos de tres filas; solo están rellenas algunas casillas: C en el ADN del primero, C y A en su ARNm; Trp en el segundo; T, G y A en el ADN y U en el ARNm del tercero; G, C y A en el ARNt del cuarto.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 148, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-149",
+   "block": "Genética",
+   "topic": "Diferencias entre el ARNm eucariótico y el procariótico",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "¿Qué diferencias hay entre un ARNm eucariótico y otro procariótico? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">El ARNm eucariótico se transcribe en el núcleo y madura antes de salir al citoplasma: se le añade una caperuza (7-metilguanosina) en el extremo 5′ y una cola de poli-A en el 3′, y se eliminan los intrones y se unen los exones (corte y empalme); suele ser monocistrónico (un solo gen) y tiene una vida más larga. El procariótico no tiene intrones ni madura, no tiene caperuza ni cola de poli-A, suele ser policistrónico (varios genes) y se traduce a la vez que se transcribe, porque no hay núcleo; su vida media es muy corta.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 149",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 149, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-150",
+   "block": "Biomoléculas",
+   "topic": "Densidad anómala, calor específico y polaridad del agua",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "¿Qué ventajas tiene para los seres vivos la densidad anómala del agua, su elevado calor específico y el que sea una molécula dipolar? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Densidad anómala: el hielo es menos denso que el agua líquida, así que flota y forma una capa aislante que impide que se congele el agua de debajo; permite la vida acuática en los climas fríos. Elevado calor específico: el agua absorbe mucho calor sin apenas cambiar su temperatura, por lo que amortigua los cambios térmicos de los organismos y del medio (función termorreguladora). Molécula dipolar: le da un gran poder disolvente para las sustancias polares e iónicas, de modo que es el medio en el que ocurren las reacciones y se transportan las sustancias, y permite los puentes de hidrógeno, responsables de la cohesión y de las demás propiedades.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 150",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 150, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-151",
+   "block": "Célula",
+   "topic": "Orgánulos que intervienen en la síntesis de una glucosidasa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Una célula quiere sintetizar una glucosidasa. Indica todos los orgánulos que intervienen en este proceso indicando brevemente la función de cada uno. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Núcleo: contiene el gen de la enzima, que se transcribe en un ARNm; el nucléolo forma las subunidades de los ribosomas. Ribosomas: traducen el ARNm y sintetizan la proteína. Retículo endoplasmático rugoso: los ribosomas unidos a él introducen la proteína en su luz, donde se pliega y empieza su glucosilación. Aparato de Golgi: modifica la enzima (glucosilación), la marca y la empaqueta en vesículas; si es una enzima lisosómica, la envía a los lisosomas (y, si es de secreción, al exterior por exocitosis). Mitocondrias: aportan el ATP necesario para todo el proceso.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 151",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 151, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-152",
+   "block": "Biomoléculas",
+   "topic": "Porcentajes de bases en una muestra de ADN forense",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": true,
+   "q": "Imagine que usted trabaja en un laboratorio de genética forense, donde está analizando una muestra de ADN recuperada en una escena del crimen. Al examinar la secuencia de ADN de doble cadena, descubre que contiene un 30% de adenina. a) Con base en este descubrimiento, indique los porcentajes de las demás bases nitrogenadas presentes en esta molécula de ADN. Razone su respuesta aplicando las reglas de emparejamiento de bases complementarias en el ADN. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">En el ADN bicatenario, la adenina se empareja con la timina y la guanina con la citosina, de modo que A = T y G = C (reglas de Chargaff). Si A = 30 %, T = 30 %; las demás bases suman 100 − 60 = 40 %, así que G = 20 % y C = 20 %.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 152",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 152, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-154",
+   "block": "Biomoléculas",
+   "topic": "Contenido de bases de un ácido nucleico bicatenario",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Respecto a los ácidos nucleicos y los mecanismos de expresión génica: Un determinado ácido nucleico bicatenario está compuesto por un 50% de purinas y un 50% de pirimidinas. Sabiendo que el contenido de Adenina es del 30% ¿Cuál es su contenido en Timina, Guanina y Citosina? ¿Qué tipo de ácido nucleico es y por qué? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Si A = 30 %, T = 30 % (A se empareja con T); G + C = 40 %, así que G = 20 % y C = 20 %. Purinas (A + G) = 50 % y pirimidinas (T + C) = 50 %, lo que concuerda con los datos. Es ADN: es bicatenario, contiene timina (no uracilo) y cumple las reglas de complementariedad (A = T y G = C). Un ARN bicatenario tendría uracilo en vez de timina.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 154",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 154, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-156",
+   "block": "Biomoléculas",
+   "topic": "Estructura y tipos de ARN; transcripción",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En septiembre de 2024, un equipo de científicos logró sintetizar ARN mensajero de manera más eficiente, lo que podría mejorar las vacunas basadas en ARN, como las que se han utilizado para combatir la COVID-19. En la entrevista con el líder del equipo, se explicó cómo esta tecnología aprovecha el proceso natural de transcripción que ocurre en las células eucariotas para producir proteínas.</b><br>a) Explique la estructura del ARN. <span class=\"redactado\">[0,7]</span><br>b) Cite los diferentes tipos de ARN que participan en los procesos celulares. Describa también la función de cada uno. <span class=\"redactado\">[0,65]</span><br>c) Defina qué es la transcripción, indicando en qué parte de la célula eucariota se realiza. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El ARN es un polímero de ribonucleótidos (fosfato, ribosa y una base: A, G, C o U) unidos por enlaces fosfodiéster 5′→3′. Suele ser monocatenario, aunque puede plegarse formando tramos de doble hélice por complementariedad de bases (A-U, G-C), como en el ARNt (hoja de trébol) y el ARNr.</span>",
+    "b) <span class=\"redactado\">ARN mensajero (ARNm): copia la información de un gen y la lleva a los ribosomas, donde se traduce en una proteína. ARN de transferencia (ARNt): transporta los aminoácidos y los coloca según el codón mediante su anticodón. ARN ribosómico (ARNr): forma parte de los ribosomas y cataliza la formación del enlace peptídico. Otros: ARN nucleolar, precursor del ARNr, y ARN pequeños, que intervienen en la maduración del ARNm y en la regulación génica.</span>",
+    "c) <span class=\"redactado\">Es la síntesis de una molécula de ARN complementaria a un fragmento de una de las cadenas del ADN (la molde), catalizada por la ARN polimerasa. En la célula eucariota se realiza en el núcleo (y también en las mitocondrias y los cloroplastos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 156",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 156, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-158",
+   "block": "Biomoléculas",
+   "topic": "Asociar propiedades del agua con sus consecuencias",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Asocie el número asignado a las siguientes propiedades del agua: (1) calor de vaporización y calor específico altos, (2) capilaridad, (3) la densidad del hielo es menor que la del agua líquida, (4) altos puntos de fusión y de ebullición, con las características identificadas con letras a continuación:<br>A. Se mantiene líquida entre 0 y 100 °C · B. Papel termorregulador en los seres vivos · C. Facilita el transporte de agua y nutrientes en los organismos · D. Facilita la supervivencia de organismos acuáticos en ambientes polares <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">1-B (calor de vaporización y calor específico altos: papel termorregulador); 2-C (capilaridad: transporte de agua y nutrientes, como el ascenso de la savia); 3-D (hielo menos denso: supervivencia de los organismos acuáticos en ambientes polares, bajo la capa de hielo); 4-A (altos puntos de fusión y ebullición: se mantiene líquida entre 0 y 100 °C).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 158 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 158 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-159",
+   "block": "Biomoléculas",
+   "topic": "Ejemplos de biomoléculas según su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Ponga un ejemplo de cada una de las siguientes biomoléculas: glúcido con función de combustible metabólico, lípido con función de reserva energética, ARN con función estructural, proteína con función de defensa. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Glúcido combustible metabólico: la glucosa. Lípido de reserva energética: un triacilglicérido (grasa del tejido adiposo o aceite). ARN con función estructural: el ARN ribosómico, que forma los ribosomas. Proteína de defensa: una inmunoglobulina o anticuerpo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 159 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 159 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-160",
+   "block": "Biomoléculas",
+   "topic": "Función y naturaleza química de las enzimas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Explique cuál es la función de los enzimas en las reacciones biológicas e indique cuál es su naturaleza química. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Las enzimas son biocatalizadores: aceleran las reacciones químicas de los seres vivos disminuyendo su energía de activación, sin consumirse ni alterar el equilibrio, y de forma específica. Su naturaleza química es proteica (proteínas globulares); muchas necesitan además un cofactor (ion metálico o coenzima), y algunos ARN tienen también actividad catalítica (ribozimas).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 160 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 160 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-161",
+   "block": "Biomoléculas",
+   "topic": "Ejemplos: aldohexosa, lípido insaponificable, disacárido, proteína estructural y fosfolípido",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Indique un ejemplo de cada una de las biomoléculas siguientes: aldohexosa, lípido no saponificable, disacárido, proteína estructural, fosfolípido de membrana. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Aldohexosa: glucosa (o galactosa). Lípido no saponificable: colesterol (u otro esteroide o terpeno). Disacárido: sacarosa (o lactosa o maltosa). Proteína estructural: colágeno (o queratina). Fosfolípido de membrana: fosfatidilcolina o lecitina (o esfingomielina).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 161 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 161 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-162",
+   "block": "Biomoléculas",
+   "topic": "Célula vegetal en medio hipertónico e hipotónico",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Con relación a las células vegetales, ¿qué ocurriría si introducimos una célula vegetal en una solución hipertónica? ¿Y en una hipotónica? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">En una solución hipertónica, la célula pierde agua por ósmosis, la vacuola se reduce y la membrana plasmática se separa de la pared celular: es la plasmólisis. En una solución hipotónica, el agua entra en la célula, la vacuola se hincha y la membrana presiona contra la pared, que impide que la célula estalle: la célula queda turgente (turgencia).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 162 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 162 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-163",
+   "block": "Biomoléculas",
+   "topic": "Polisacárido animal y polisacárido vegetal y su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Con respecto a los componentes de las células, cite un ejemplo de polisacárido de origen animal y otro de origen vegetal e indique, en cada caso, su función en las células respectivas. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Origen animal: el glucógeno, reserva energética de glucosa, sobre todo en el hígado (mantiene la glucemia) y en los músculos (aporta energía para la contracción); también la quitina del exoesqueleto de los artrópodos, de función estructural. Origen vegetal: el almidón, reserva energética en los plastos, o la celulosa, componente estructural de la pared celular.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 163 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 163 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-164",
+   "block": "Biomoléculas",
+   "topic": "Hemoglobina, actina y NADH: tipo de biomolécula y función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Indique a qué tipo de biomolécula corresponden las siguientes y asócielo con su función: hemoglobina, actina, NADH. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Hemoglobina: proteína (heteroproteína con grupo hemo, de estructura cuaternaria) que transporta el oxígeno en la sangre. Actina: proteína que forma los microfilamentos del citoesqueleto e interviene, con la miosina, en la contracción muscular y en los movimientos celulares. NADH: nucleótido (coenzima, dinucleótido de nicotinamida y adenina, en su forma reducida) que transporta electrones y protones en las reacciones redox del metabolismo, por ejemplo hasta la cadena respiratoria.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 164 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 164 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-165",
+   "block": "Biomoléculas",
+   "topic": "Formación del enlace peptídico",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Indique la reacción que está representada en la figura, explique los grupos y moléculas implicadas en esta reacción y especifique qué tipo de macromoléculas se forman. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Es la formación de un enlace peptídico entre dos aminoácidos. Intervienen el grupo carboxilo del primer aminoácido y el grupo amino del segundo; se unen el carbono del carboxilo y el nitrógeno del amino formando un enlace amida (–CO–NH–), y se libera una molécula de agua (reacción de condensación). Se forma un dipéptido; al repetirse la reacción se forman polipéptidos y proteínas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 165 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-165.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-165.thumb.webp",
+   "imageDesc": "Reacción de dos aminoácidos (radicales R1 y R2) que dan un dipéptido y una molécula de agua.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 165 (recogida de la PAU de Madrid), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-166",
+   "block": "Biomoléculas",
+   "topic": "Anfipático, anfótero, anómero y enantiómero",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Defina brevemente los siguientes términos: anfipático, anfótero, anómero y enantiómero. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Anfipático: molécula con una parte polar (hidrófila) y otra apolar (hidrófoba), como un fosfolípido. Anfótero: sustancia que puede comportarse como ácido o como base según el pH del medio, como los aminoácidos. Anómeros: isómeros que aparecen al ciclarse un monosacárido y que se diferencian en la posición del –OH del carbono anomérico (α o β). Enantiómeros: estereoisómeros que son imágenes especulares no superponibles (formas D y L), como la D-glucosa y la L-glucosa.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 166 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 166 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-167",
+   "block": "Biomoléculas",
+   "topic": "Temperatura y actividad de una enzima; centro activo y coenzimas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La gráfica adjunta muestra la velocidad de reacción de un enzima en función de la temperatura.</b><br>a) Explique razonadamente la variación de la actividad catalizadora de la enzima e indique si una vez superados los 50º C se recupera la actividad enzimática. <span class=\"redactado\">[0,7]</span><br>b) Defina centro activo. <span class=\"redactado\">[0,65]</span><br>c) Defina coenzima y cite dos ejemplos. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Hasta unos 37-38 °C la actividad aumenta con la temperatura, porque las moléculas se mueven más deprisa y hay más choques entre enzima y sustrato (zona A); a esa temperatura óptima la velocidad es máxima. A partir de ahí la enzima se desnaturaliza, pierde la forma del centro activo y la actividad cae bruscamente (zona B). Una vez superados los 50 °C no se recupera la actividad, porque la desnaturalización es irreversible.</span>",
+    "b) <span class=\"redactado\">Región de la enzima formada por unos pocos aminoácidos, en la que se une específicamente el sustrato y tiene lugar la catálisis.</span>",
+    "c) <span class=\"redactado\">Molécula orgánica no proteica, a menudo derivada de vitaminas, que se une a la apoenzima y es necesaria para su actividad, ya que transporta electrones o grupos químicos. Ejemplos: NAD⁺, FAD, coenzima A.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 167 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-167.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-167.thumb.webp",
+   "imageDesc": "Velocidad de reacción frente a temperatura (10-60 °C): sube hasta un máximo hacia 38 °C (zona A) y cae bruscamente hasta anularse hacia 48 °C (zona B).",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 167 (recogida de la PAU de Madrid), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-168",
+   "block": "Biomoléculas",
+   "topic": "Fosfoglicérido: comportamiento en el agua y función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Indique el tipo de molécula representada en la figura adjunta. Explique su comportamiento en disoluciones acuosas e indique su función biológica. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Es un fosfoglicérido (fosfolípido) de fosfatidiletanolamina: glicerina con dos ácidos grasos (uno saturado y otro insaturado) y un grupo fosfato unido a la etanolamina. Es anfipático: la cabeza polar (fosfato y etanolamina) es hidrófila y las dos colas de ácidos grasos son hidrófobas. En el agua se orienta con las cabezas hacia el medio acuoso y las colas hacia el interior, formando bicapas, micelas o liposomas. Su función es estructural: forma la bicapa lipídica de las membranas celulares.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 168 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-168.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-168.thumb.webp",
+   "imageDesc": "Fórmula de un fosfoglicérido: glicerina unida a un ácido esteárico, a un ácido oleico y a un fosfato unido a etanolamina (NH3-CH2-CH2-O-PO2-O-).",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 168 (recogida de la PAU de Madrid), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-169",
+   "block": "Biomoléculas",
+   "topic": "Asociar moléculas con su tipo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Asocie cada molécula con el tipo al que pertenece.<br>a. Colesterol · b. Hemoglobina · c. Quitina · d. Esfingomielina · e. Insulina · f. ATP · g. Vitamina A · h. Queratina<br>A. Polisacárido · B. Lípido complejo saponificable · C. Heteroproteína · D. Lípido esteroide · E. Nucleótido · F. Proteína con función hormonal · G. Proteína fibrosa · H. Isoprenoide o terpeno <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">a-D (colesterol: lípido esteroide); b-C (hemoglobina: heteroproteína); c-A (quitina: polisacárido); d-B (esfingomielina: lípido complejo saponificable); e-F (insulina: proteína con función hormonal); f-E (ATP: nucleótido); g-H (vitamina A: isoprenoide o terpeno); h-G (queratina: proteína fibrosa).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 169 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 169 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-170",
+   "block": "Biomoléculas",
+   "topic": "Sacarosa: monómeros, enlace dicarbonílico y poder reductor",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Al analizar una muestra de azúcar de mesa se ha aislado la molécula de la figura. Al someterla a una prueba (Fehling), se ha encontrado que no tiene poder reductor.</b><br>a) Indique el nombre de la molécula, el nombre de los monómeros que la componen y a qué tipo específico de glúcido pertenece. <span class=\"redactado\">[0,7]</span><br>b) Nombre el enlace que está señalado por la letra A. Indique si este enlace es mono o dicarbonílico y explique por qué la molécula no tiene poder reductor. <span class=\"redactado\">[0,65]</span><br>c) Cite dos moléculas similares, que tengan el mismo número de monómeros. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es la sacarosa, formada por α-D-glucosa y β-D-fructosa. Es un disacárido (glúcido).</span>",
+    "b) <span class=\"redactado\">Es un enlace O-glucosídico α(1→2) (α-1,β-2) entre el carbono 1 de la glucosa y el carbono 2 de la fructosa. Es dicarbonílico, porque se establece entre los dos carbonos anoméricos (que tenían los grupos carbonilo). Por eso la molécula no tiene ningún carbono anomérico libre y no puede reducir el reactivo de Fehling: no tiene poder reductor.</span>",
+    "c) <span class=\"redactado\">Otros disacáridos: la maltosa (dos glucosas), la lactosa (galactosa y glucosa) o la celobiosa (dos glucosas con enlace β).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 170 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-170.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-170.thumb.webp",
+   "imageDesc": "Fórmula de la sacarosa (glucosa y fructosa en anillo) con una flecha A que señala el oxígeno del enlace entre ambas.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 170 (recogida de la PAU de Madrid), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-171",
+   "block": "Biomoléculas",
+   "topic": "Estructura secundaria y terciaria de las proteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El Nobel de Química de 2017 fue otorgado a los investigadores J. Frank, R. Henderson y J. Dubochet por su aportación al desarrollo de tecnologías que permiten generar imágenes tridimensionales de biomoléculas para conocer su estructura y función.</b><br>a) Indique dos modelos de estructura secundaria de las proteínas. <span class=\"redactado\">[1]</span><br>b) Explique brevemente en qué consiste la estructura terciaria de las proteínas y las fuerzas y enlaces implicados. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La hélice α y la lámina β (hoja plegada).</span>",
+    "b) <span class=\"redactado\">Es la conformación tridimensional que adopta la cadena polipeptídica completa al plegarse sobre sí misma (globular o fibrosa), que depende de la secuencia de aminoácidos y determina su función. La mantienen enlaces entre las cadenas laterales de los aminoácidos: puentes disulfuro (covalentes, entre cisteínas), puentes de hidrógeno, interacciones iónicas (electrostáticas), interacciones hidrofóbicas y fuerzas de Van der Waals.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 171 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 171 (recogida de la PAU de Madrid), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-172",
+   "block": "Biomoléculas",
+   "topic": "Asociar biomoléculas con una característica estructural",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Asocie cada biomolécula con una característica estructural propia.<br>1. Colesterol · 2. Queratina · 3. ARN transferente · 4. Inmunoglobulina · 5. Glucógeno · 6. ADN · 7. Hemoglobina · 8. Galactosa<br>a. Heteroproteína con cuatro cadenas y grupo prostético porfirínico · b. Cadenas antiparalelas · c. Posee una estructura de ciclopentanoperhidrofenantreno · d. Epímero de la glucosa · e. Holoproteína fibrosa muy rica en azufre · f. Polímero ramificado · g. Glicoproteína globular · h. Tiene una estructura en 2D de trébol <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">1-c (colesterol: ciclopentanoperhidrofenantreno); 2-e (queratina: holoproteína fibrosa rica en azufre); 3-h (ARN de transferencia: estructura en trébol); 4-g (inmunoglobulina: glucoproteína globular); 5-f (glucógeno: polímero ramificado); 6-b (ADN: cadenas antiparalelas); 7-a (hemoglobina: heteroproteína de cuatro cadenas con grupo prostético porfirínico); 8-d (galactosa: epímero de la glucosa).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 172 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 172 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-173",
+   "block": "Biomoléculas",
+   "topic": "Factores de la actividad enzimática, centro activo e inhibidor",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "a) Cite dos factores que influyan en la actividad enzimática. <span class=\"redactado\">[0,5]</span><br>b) Explique dos efectos de uno de ellos. <span class=\"redactado\">[0,5]</span><br>c) Indique qué es el centro activo y qué relación existe entre el mismo y la especificidad enzimática. <span class=\"redactado\">[0,5]</span><br>d) Defina inhibidor enzimático. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La temperatura y el pH (también la concentración de sustrato, de enzima y la presencia de inhibidores).</span>",
+    "b) <span class=\"redactado\">Por ejemplo, la temperatura: al aumentar, crece la velocidad de la reacción hasta la temperatura óptima, porque hay más choques entre enzima y sustrato; por encima de ella, la enzima se desnaturaliza y pierde la actividad de forma irreversible. A bajas temperaturas la actividad disminuye, pero la enzima no se destruye.</span>",
+    "c) <span class=\"redactado\">Es la región de la enzima donde se une el sustrato y tiene lugar la reacción. Su forma tridimensional y los grupos de sus aminoácidos son complementarios del sustrato, de modo que solo este puede unirse: de ahí la especificidad.</span>",
+    "d) <span class=\"redactado\">Sustancia que disminuye o anula la actividad de una enzima, uniéndose al centro activo (competitivo) o a otra zona de la enzima (no competitivo), de forma reversible o irreversible.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 173 (recogida de la PAU de Andalucía)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 173 (recogida de la PAU de Andalucía), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-178",
+   "block": "Biomoléculas",
+   "topic": "Catalasa del hígado: burbujeo con agua oxigenada y efecto de hervirlo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En un tubo de ensayo se pone un trozo de hígado fresco y se le añade agua oxigenada, produciéndose inmediatamente un burbujeo.</b><br>a) Proporcione una explicación razonada a este hecho. <span class=\"redactado\">[1]</span><br>b) A continuación, el trozo de hígado se hierve y posteriormente se le añade agua oxigenada que, ahora, no burbujea. Razone el motivo de este cambio. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El hígado contiene la enzima catalasa (en los peroxisomas), que descompone el peróxido de hidrógeno en agua y oxígeno: 2 H₂O₂ → 2 H₂O + O₂. El burbujeo es el oxígeno que se desprende.</span>",
+    "b) <span class=\"redactado\">Al hervir el hígado, la catalasa, que es una proteína, se desnaturaliza: se rompen los enlaces que mantienen su estructura tridimensional, se pierde la forma del centro activo y la enzima deja de ser activa de forma irreversible. Sin enzima, el agua oxigenada se descompone tan despacio que no se ve burbujeo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 178 (recogida de la PAU de Andalucía)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 178 (recogida de la PAU de Andalucía), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-220",
+   "block": "Biomoléculas",
+   "topic": "El ATP: papel, procesos en que se obtiene y en que se utiliza",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "¿Qué papel juega esta molécula en las células? Cita dos procesos en los que se obtenga y un proceso en el que se utilice. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Es el ATP (adenosín trifosfato), un nucleótido que actúa como molécula transportadora de energía: almacena en los enlaces entre sus fosfatos la energía que liberan las reacciones catabólicas y la cede, al hidrolizarse a ADP + Pi, a los procesos que la necesitan. Se obtiene, por ejemplo, en la respiración celular (glucólisis, ciclo de Krebs y fosforilación oxidativa en la mitocondria) y en la fase luminosa de la fotosíntesis (fotofosforilación); también en las fermentaciones. Se utiliza, por ejemplo, en el ciclo de Calvin, en la síntesis de proteínas (anabolismo), en el transporte activo (bomba de Na⁺/K⁺) o en la contracción muscular.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 220 (recogida de la PAU de Andalucía)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-220.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-220.thumb.webp",
+   "imageDesc": "Fórmula del ATP: tres grupos fosfato unidos a una ribosa que lleva la base adenina.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 220 (recogida de la PAU de Andalucía), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-243",
+   "block": "Biomoléculas",
+   "topic": "Estructura terciaria y efecto del pH",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Explique la estructura terciaria de las proteínas. ¿Puede un cambio de pH provocar la pérdida de dicha estructura? Justifique la respuesta. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La estructura terciaria es la conformación tridimensional que adopta toda la cadena polipeptídica al plegarse sobre sí misma (globular o fibrosa). Se mantiene por enlaces entre las cadenas laterales de los aminoácidos: puentes disulfuro, puentes de hidrógeno, interacciones iónicas (entre grupos con carga), interacciones hidrofóbicas y fuerzas de Van der Waals. Sí: un cambio de pH modifica la ionización de los grupos ácidos y básicos de las cadenas laterales, de modo que se rompen las interacciones iónicas y los puentes de hidrógeno; la proteína pierde su conformación (se desnaturaliza) y con ella su función.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 243 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 243 (recogida de la PAU de La Rioja), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-244",
+   "block": "Biomoléculas",
+   "topic": "Glucógeno y celulosa: diferencias estructurales y funcionales",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Señale las diferencias estructurales y funcionales entre el glucógeno y la celulosa. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Estructurales: el glucógeno está formado por α-D-glucosas unidas por enlaces α(1→4), con muchas ramificaciones α(1→6) (cada 8-12 glucosas), y adopta forma helicoidal y compacta; la celulosa está formada por β-D-glucosas unidas por enlaces β(1→4), sin ramificar, en cadenas rectas que se unen por puentes de hidrógeno formando microfibrillas. Funcionales: el glucógeno es un polisacárido de reserva energética de animales (hígado y músculo) y hongos, que se hidroliza con facilidad cuando hace falta glucosa; la celulosa es un polisacárido estructural que forma la pared de las células vegetales, y casi ningún animal puede digerirla.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 244 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 244 (recogida de la PAU de La Rioja), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-245",
+   "block": "Biomoléculas",
+   "topic": "Fosfolípidos: composición, enlaces, localización y anfipatía",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Explique la composición química de los fosfolípidos, haciendo referencia al tipo de enlaces que unen a sus componentes. ¿En qué estructura celular se localizan mayoritariamente los fosfolípidos? Explique qué significa que los fosfolípidos son compuestos anfipáticos y su implicación en la organización de dicha estructura. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Un fosfoglicérido está formado por glicerina, dos ácidos grasos unidos a los carbonos 1 y 2 mediante enlaces éster, y un ácido fosfórico unido al carbono 3 también por un enlace éster; al fosfato se une un alcohol o aminoalcohol (colina, etanolamina, serina), por otro enlace éster (fosfodiéster). Se localizan mayoritariamente en las membranas celulares (membrana plasmática y membranas de los orgánulos). Son anfipáticos porque tienen una cabeza polar e hidrófila (el fosfato y el alcohol) y dos colas apolares e hidrófobas (los ácidos grasos). Por eso, en un medio acuoso se disponen en bicapa, con las cabezas hacia el agua de los dos lados y las colas hacia el interior, formando la estructura básica de la membrana, una barrera semipermeable.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 245 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 245 (recogida de la PAU de La Rioja), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-246",
+   "block": "Biomoléculas",
+   "topic": "Tres propiedades del agua y su importancia biológica",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "El agua tiene numerosas propiedades que la hacen imprescindible para el desarrollo y mantenimiento de la vida. Explique tres de ellas. Explique por qué son importantes para los seres vivos. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Elevado poder disolvente, por ser una molécula dipolar: disuelve las sustancias polares e iónicas, y es el medio donde ocurren las reacciones del metabolismo y por el que se transportan las sustancias. Elevado calor específico (y de vaporización), por los puentes de hidrógeno: amortigua los cambios de temperatura y permite refrigerar el cuerpo mediante el sudor y la transpiración (función termorreguladora). Elevada cohesión y adhesión (capilaridad y tensión superficial): permite el ascenso de la savia por los vasos de las plantas y forma esqueletos hidrostáticos. También se puede citar la menor densidad del hielo, que permite la vida bajo el hielo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 246 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 246 (recogida de la PAU de La Rioja), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-247",
+   "block": "Biomoléculas",
+   "topic": "Tipos de biomoléculas; colágeno y celulosa: monómeros y enlaces",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Señale qué tipo de biomoléculas son las siguientes: colágeno, actina, lactosa, ácido desoxirribonucleico, celulosa y colesterol. Respecto al colágeno y la celulosa ¿qué monómeros los forman y qué tipos de enlaces presentan cada una de estas moléculas? <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Colágeno: proteína. Actina: proteína. Lactosa: glúcido (disacárido). Ácido desoxirribonucleico: ácido nucleico. Celulosa: glúcido (polisacárido). Colesterol: lípido (esteroide). El colágeno está formado por aminoácidos (sobre todo glicina, prolina e hidroxiprolina) unidos por enlaces peptídicos; sus tres cadenas forman una triple hélice que se mantiene por puentes de hidrógeno. La celulosa está formada por β-D-glucosas unidas por enlaces O-glucosídicos β(1→4); sus cadenas se unen entre sí por puentes de hidrógeno.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 247 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 247 (recogida de la PAU de La Rioja), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-248",
+   "block": "Genética",
+   "topic": "Tipos de ARN en la traducción y su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Nombre los tipos de ARN que intervienen en la traducción y explique la función de cada uno de ellos. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">ARN mensajero (ARNm): lleva la información copiada de un gen, en forma de codones, desde el núcleo hasta los ribosomas, donde se traduce. ARN de transferencia (ARNt): cada uno se une a un aminoácido concreto y, mediante su anticodón, lo coloca frente al codón complementario del ARNm. ARN ribosómico (ARNr): junto con proteínas forma las subunidades de los ribosomas, donde se une el ARNm y se forma el enlace peptídico (tiene actividad catalítica).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 248 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 248 (recogida de la PAU de La Rioja), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-249",
+   "block": "Biomoléculas",
+   "topic": "Lípidos saponificables e insaponificables: ejemplos y funciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Diferencie claramente entre lípidos saponificables y no saponificares, indicando ai menos dos ejemplos de cada uno de ellos y sus funciones en los organismos. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Los saponificables contienen ácidos grasos, unidos por enlaces éster, y forman jabones al tratarlos con una base fuerte (saponificación); los insaponificables no tienen ácidos grasos y no forman jabones. Saponificables: los triacilglicéridos (reserva energética y aislamiento térmico), los fosfolípidos (forman las membranas) y las ceras (protección e impermeabilización de hojas y plumas). Insaponificables: los esteroides, como el colesterol (forma parte de las membranas animales) y las hormonas sexuales (función hormonal); y los terpenos, como los carotenoides (pigmentos fotosintéticos) o las vitaminas A, E y K.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 249 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 249 (recogida de la PAU de La Rioja), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-250",
+   "block": "Biomoléculas",
+   "topic": "Dos monosacáridos, dos disacáridos y dos polisacáridos y sus funciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Nombre dos monosacáridos, dos disacáridos y dos polisacáridos, y señale sus funciones en los seres vivos. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Monosacáridos: glucosa, principal combustible celular; ribosa, componente del ARN y del ATP (también la fructosa, energética, o la desoxirribosa, del ADN). Disacáridos: sacarosa, forma en que se transportan los azúcares por la savia elaborada de las plantas; lactosa, azúcar de la leche, fuente de energía para las crías de los mamíferos (también la maltosa, procedente de la digestión del almidón). Polisacáridos: almidón, reserva energética de los vegetales; celulosa, componente estructural de la pared vegetal (también el glucógeno, reserva de los animales, o la quitina, estructural en artrópodos y hongos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 250 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 250 (recogida de la PAU de La Rioja), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-251",
+   "block": "Biomoléculas",
+   "topic": "Clasificación de los polisacáridos por su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Realice una clasificación de polisacáridos atendiendo a su función. Cite tres ejemplos e indique las estructuras celulares y los seres vivos en los que se encuentran. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">De reserva: el almidón, en los plastos (amiloplastos) de las células vegetales (semillas, tubérculos); el glucógeno, en el citoplasma de las células animales, sobre todo del hígado y del músculo, y en los hongos. Estructurales: la celulosa, en la pared celular de las células vegetales; la quitina, en el exoesqueleto de los artrópodos y en la pared celular de los hongos; también la peptidoglucana (mureína) de la pared bacteriana.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 251 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 251 (recogida de la PAU de La Rioja), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-254",
+   "block": "Biomoléculas",
+   "topic": "El enlace peptídico y su relación con los caracteres hereditarios",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El modelo representa un enlace característico de un grupo de moléculas de gran interés biológico.</b><br>a) Indique de qué enlace químico se trata, qué tipo de moléculas se unen mediante él, y qué moléculas origina. Describa cuáles son sus propiedades principales. <span class=\"redactado\">[1]</span><br>b) Explique la relación existente entre algunas de las moléculas formadas por este tipo de enlaces y la expresión de los caracteres hereditarios. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es el enlace peptídico, que une aminoácidos y origina péptidos y proteínas. Se forma entre el grupo carboxilo de un aminoácido y el grupo amino del siguiente, con liberación de agua. Es un enlace covalente de tipo amida (–CO–NH–) con carácter parcial de doble enlace: es muy estable, rígido y no permite el giro; los átomos del grupo peptídico quedan en un mismo plano, lo que condiciona el plegamiento de la cadena.</span>",
+    "b) <span class=\"redactado\">Las proteínas son la expresión de la información genética: la secuencia de nucleótidos de cada gen se transcribe en un ARNm y se traduce en una secuencia de aminoácidos unidos por enlaces peptídicos. Esa secuencia determina la estructura y la función de la proteína (enzimas, proteínas estructurales…), que a su vez da lugar a los caracteres hereditarios.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 254 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-254.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-254.thumb.webp",
+   "imageDesc": "Modelo de bolas de dos aminoácidos unidos por un enlace peptídico, con el plano del grupo peptídico sombreado.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 254 (recogida de la PAU de Asturias), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-255",
+   "block": "Biomoléculas",
+   "topic": "Enlace peptídico y niveles estructurales de las enzimas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Las enzimas, en su actuación, se caracterizan por su especificidad con el sustrato, y esto determina las propiedades de cada uno de los seres vivos. La especificidad de las enzimas está determinada por sus características estructurales.</b><br>a) Las biomoléculas a las que pertenecen las enzimas están formadas por monómeros que se unen entre sí por un tipo característico de enlace. Identifique estas moléculas. Utilizando un esquema, describa brevemente este enlace. <span class=\"redactado\">[1]</span><br>b) En estas moléculas existen tres o cuatro niveles estructurales; descríbalos (puede ayudarse de esquemas). <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son las proteínas, formadas por aminoácidos unidos mediante enlaces peptídicos. Esquema: H₂N–CHR₁–COOH + H₂N–CHR₂–COOH → H₂N–CHR₁–CO–NH–CHR₂–COOH + H₂O. El carboxilo del primer aminoácido reacciona con el amino del segundo y se libera una molécula de agua; el enlace C–N tiene carácter parcial de doble enlace, por lo que es rígido y plano.</span>",
+    "b) <span class=\"redactado\">Primaria: secuencia de aminoácidos. Secundaria: plegamiento de la cadena en hélice α o en lámina β, por puentes de hidrógeno entre los grupos de los enlaces peptídicos. Terciaria: conformación tridimensional de toda la cadena, por enlaces entre las cadenas laterales (puentes disulfuro, puentes de hidrógeno, interacciones iónicas e hidrofóbicas); en ella se forma el centro activo. Cuaternaria: unión de varias cadenas polipeptídicas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 255 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 255 (recogida de la PAU de Asturias), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-256",
+   "block": "Biomoléculas",
+   "topic": "Proteínas: seis funciones; formación de triacilglicéridos; desnaturalización",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Identifique el grupo de sustancias al que pertenece la molécula representada en la ilustración. Explique seis funciones de este tipo de moléculas, citando un ejemplo en cada caso.</b><br>a) Explique mediante un esquema como se forma un triacilglicérido. ¿Cómo se denomina este proceso? <span class=\"redactado\">[1]</span><br>b) Una propiedad de las proteínas es la desnaturalización. Explique qué es este proceso y mencione dos factores que pueden desencadenar dicho proceso. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La molécula es un tripéptido (péptido de tres aminoácidos, con dos enlaces peptídicos): pertenece a las proteínas. Funciones: estructural (colágeno), enzimática (amilasa), transporte (hemoglobina), defensa (anticuerpos), hormonal (insulina) y contráctil (actina y miosina); también de reserva (ovoalbúmina).</span>",
+    "a) <span class=\"redactado\">Glicerina + 3 ácidos grasos → triacilglicérido + 3 H₂O: cada –OH de la glicerina reacciona con el –COOH de un ácido graso y se forma un enlace éster. El proceso se denomina esterificación.</span>",
+    "b) <span class=\"redactado\">Es la pérdida de la estructura tridimensional nativa (secundaria, terciaria y cuaternaria) de una proteína por la rotura de los enlaces débiles que la mantienen, sin romperse los enlaces peptídicos; la proteína pierde su función. Factores: el aumento de la temperatura y los cambios de pH (también sales, disolventes orgánicos o metales pesados).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 256 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-256.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-256.thumb.webp",
+   "imageDesc": "Tripéptido en modelo de bolas: tres aminoácidos con radicales R1, R2 y R3 unidos por dos enlaces peptídicos.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 256 (recogida de la PAU de Asturias), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-257",
+   "block": "Biomoléculas",
+   "topic": "Ácido graso saturado: insaturaciones, fusión y anfipatía; hidrólisis de un triglicérido",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Respecto a la molécula representada en la imagen, indique a qué grupo de biomoléculas pertenece y responda de forma razonada:</b><br>a) ¿Presenta insaturaciones? <span class=\"redactado\">[0,4]</span><br>b) Su temperatura de fusión, ¿Será alta o baja? <span class=\"redactado\">[0,4]</span><br>c) ¿Es una molécula anfipática? <span class=\"redactado\">[0,4]</span><br>d) Explique, de forma esquemática, la reacción mediante la cual se hidroliza un triglicérido. <span class=\"redactado\">[0,4]</span><br>e) Los terpenos, esteroides, glucolípidos y esfingolípidos, pertenecen todos ellos al grupo de las biomoléculas conocidas como lípidos. ¿Son todos ellos saponificables? Justifique su respuesta. <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Es un ácido graso (lípido) saturado.</span>",
+    "a) <span class=\"redactado\">No: todos los enlaces entre carbonos son simples; es un ácido graso saturado.</span>",
+    "b) <span class=\"redactado\">Relativamente alta, porque la cadena es recta y las moléculas se empaquetan bien, con muchas fuerzas de Van der Waals entre ellas (aunque menor que la de ácidos grasos saturados más largos).</span>",
+    "c) <span class=\"redactado\">Sí: el grupo carboxilo es polar (hidrófilo) y la cadena hidrocarbonada es apolar (hidrófoba).</span>",
+    "d) <span class=\"redactado\">Triacilglicérido + 3 H₂O → glicerina + 3 ácidos grasos, por rotura de los enlaces éster (catalizada por lipasas). Si se hace con una base fuerte (NaOH o KOH), se obtienen glicerina y jabones: es la saponificación.</span>",
+    "e) <span class=\"redactado\">No. Los glucolípidos y los esfingolípidos contienen ácidos grasos y son saponificables; los terpenos y los esteroides no tienen ácidos grasos y son insaponificables.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 257 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-257.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-257.thumb.webp",
+   "imageDesc": "Fórmula desarrollada de un ácido graso saturado, con su grupo carboxilo.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 257 (recogida de la PAU de Asturias), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-258",
+   "block": "Biomoléculas",
+   "topic": "Glucosa y almidón: enlace y función; enlace peptídico; lípidos saponificables",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda las preguntas referentes a la siguiente figura:</b><br>a) Identifique el grupo de substancias al que pertenecen los compuestos 1 y 2 de la ilustración. Señale qué tipo de enlace permite la formación del compuesto 2 y explique cuál es su función (la del compuesto 2). <span class=\"redactado\">[0,7]</span><br>b) Indique, utilizando un esquema, en qué consiste el enlace peptídico. <span class=\"redactado\">[0,65]</span><br>c) Explique cuál es la diferencia entre lípidos saponificables y no saponificables. Cite tres lípidos de cada uno de los dos tipos. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son glúcidos: 1 es un monosacárido (α-D-glucosa) y 2 un polisacárido de α-glucosas (la amilosa del almidón o un tramo del glucógeno). El compuesto 2 se forma mediante enlaces O-glucosídicos α(1→4), con liberación de agua. Su función es de reserva energética (en los vegetales, el almidón; en los animales, el glucógeno).</span>",
+    "b) <span class=\"redactado\">Es el enlace covalente que se forma entre el grupo carboxilo de un aminoácido y el grupo amino del siguiente, con liberación de una molécula de agua: H₂N–CHR₁–COOH + H₂N–CHR₂–COOH → H₂N–CHR₁–CO–NH–CHR₂–COOH + H₂O. Es un enlace amida rígido y plano.</span>",
+    "c) <span class=\"redactado\">Los saponificables contienen ácidos grasos unidos por enlaces éster y forman jabones con una base fuerte; los insaponificables no tienen ácidos grasos. Saponificables: triacilglicéridos, fosfoglicéridos y ceras (también esfingolípidos). Insaponificables: colesterol, hormonas esteroideas y carotenoides (u otros terpenos, como la vitamina A).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 258 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-258.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-258.thumb.webp",
+   "imageDesc": "1: una α-D-glucosa; flecha hacia 2: cadena de glucosas unidas por enlaces 1-4.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 258 (recogida de la PAU de Asturias), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-259",
+   "block": "Biomoléculas",
+   "topic": "Enzimas: concepto, relación con la estructura y papel de los coenzimas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación con la actividad enzimática:</b><br>a) ¿Qué es un enzima? Explique la actividad enzimática en relación con la estructura de la proteína. <span class=\"redactado\">[1]</span><br>b) ¿Qué papel juegan los coenzimas en las reacciones metabólicas? Explíquelo mediante un ejemplo. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una enzima es un biocatalizador, casi siempre una proteína, que acelera una reacción específica al disminuir su energía de activación. La actividad depende de su estructura tridimensional (terciaria o cuaternaria): el plegamiento de la cadena forma el centro activo, una zona con la forma y las cargas adecuadas para que solo se una el sustrato específico. Si la estructura se altera (desnaturalización), se deforma el centro activo y la enzima pierde la actividad.</span>",
+    "b) <span class=\"redactado\">Los coenzimas son moléculas orgánicas no proteicas que se unen a la apoenzima y son necesarios para su actividad: aceptan o ceden electrones o grupos químicos y los transportan de una reacción a otra. Por ejemplo, el NAD⁺ acepta electrones e hidrógeno en las deshidrogenaciones de la glucólisis y del ciclo de Krebs, se reduce a NADH y los lleva hasta la cadena respiratoria, donde se oxida de nuevo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 259 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 259 (recogida de la PAU de Asturias), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-260",
+   "block": "Biomoléculas",
+   "topic": "Lámina β de la lisozima, inhibición enzimática y centro activo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "La figura representa la conformación tridimensional del esqueleto de una proteína (lisozima). Se muestra de forma ampliada la región A, que presenta un tipo característico de estructura secundaria.<br>a) ¿Qué tipo es ese? ¿Qué tipo de fuerzas, o relaciones entre átomos, mantiene esta estructura secundaria? <span class=\"redactado\">[0,7]</span><br>b) El metabolismo puede regularse mediante cambios en la actividad enzimática (inhibición). Describa, muy brevemente, un sistema de inhibición enzimático (puede ayudarse de un esquema). <span class=\"redactado\">[0,65]</span><br>c) En este enzima, el centro activo está situado en la zona B. ¿Qué es el centro activo de un enzima? (puede ayudarse de un esquema) <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es una lámina β (hoja plegada): la cadena se dispone en zigzag y varios segmentos se sitúan uno al lado de otro. Se mantiene por puentes de hidrógeno entre los grupos –CO– y –NH– de los enlaces peptídicos de segmentos contiguos.</span>",
+    "b) <span class=\"redactado\">Por ejemplo, la inhibición competitiva: el inhibidor, de forma parecida al sustrato, ocupa el centro activo e impide que se una el sustrato; es reversible y su efecto disminuye si aumenta la concentración de sustrato. En la inhibición no competitiva el inhibidor se une a otro lugar de la enzima y altera su forma o su actividad. También vale la inhibición por retroalimentación, en la que el producto final de una ruta inhibe la primera enzima, que es alostérica.</span>",
+    "c) <span class=\"redactado\">Es la región de la enzima, formada por unos pocos aminoácidos, a la que se une el sustrato de forma específica y donde se produce la catálisis; tiene una forma y unas cargas complementarias del sustrato.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 260 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-260.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-260.thumb.webp",
+   "imageDesc": "Estructura de cintas de la lisozima con hélices verdes y láminas rojas; la región A, ampliada, son láminas en flechas paralelas; B señala una hendidura.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 260 (recogida de la PAU de Asturias), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-261",
+   "block": "Biomoléculas",
+   "topic": "El ARN de transferencia: composición, estructura y función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Observa esta molécula:</b><br>a) ¿Qué tipo de molécula se representa en la figura adjunta? Explica cuál es su composición y estructura. <span class=\"redactado\">[1]</span><br>b) ¿Qué función tienen estas moléculas en el metabolismo celular? Explica el papel de las zonas señaladas con (1) y (2). <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un ARN de transferencia (ARNt). Está formado por una cadena de unos 70-90 ribonucleótidos (fosfato, ribosa y bases, algunas poco frecuentes o modificadas) unidos por enlaces fosfodiéster. Se pliega sobre sí misma por apareamiento de bases complementarias en algunos tramos, formando brazos y bucles: en el plano tiene forma de hoja de trébol, y en el espacio, de L.</span>",
+    "b) <span class=\"redactado\">Transporta los aminoácidos hasta los ribosomas y los coloca en el orden indicado por el ARNm durante la traducción (síntesis de proteínas). 1: bucle del anticodón, con el triplete de bases complementario del codón del ARNm, que determina dónde se coloca el aminoácido. 2: extremo 3′ (aceptor), terminado en CCA, al que se une el aminoácido correspondiente.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 261 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-261.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-261.thumb.webp",
+   "imageDesc": "Esquema de un ARNt en hoja de trébol: 1 señala el bucle inferior (anticodón) y 2 el extremo superior de la cadena (extremo aceptor).",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 261 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-262",
+   "block": "Biomoléculas",
+   "topic": "Síndrome de Sanfilippo: enzimas, lisosomas y causa genética",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El síndrome de Sanfilippo está considerado como una de las llamadas enfermedades raras. Esta enfermedad se produce porque falta una enzima de los lisosomas, que es responsable de la degradación de un mucopolisacárido que se acumula en la célula.</b><br>a) Indica brevemente qué es una enzima, sus características bioquímicas y la función que desarrollan en la célula. <span class=\"redactado\">[0,7]</span><br>b) Indica qué son los lisosomas, en qué tipo de células se encuentran y los procesos celulares en los que participan. <span class=\"redactado\">[0,65]</span><br>c) Indica cuál puede ser la causa de que los enfermos del síndrome de Sanfilippo carezcan de esa enzima clave. Razona tu respuesta. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una enzima es un biocatalizador que acelera las reacciones químicas disminuyendo su energía de activación. Características: casi todas son proteínas (globulares), muchas necesitan cofactores, son específicas de su sustrato, no se consumen en la reacción, actúan en pequeñas cantidades y su actividad depende de la temperatura y del pH. En la célula catalizan todas las reacciones del metabolismo y permiten regularlo.</span>",
+    "b) <span class=\"redactado\">Los lisosomas son vesículas rodeadas de membrana, formadas en el aparato de Golgi, que contienen enzimas hidrolíticas (hidrolasas ácidas) que actúan a pH ácido. Se encuentran en las células eucariotas, sobre todo en las animales. Participan en la digestión intracelular de sustancias captadas por endocitosis o fagocitosis (heterofagia), en la autofagia (destrucción de orgánulos dañados) y en la autólisis celular.</span>",
+    "c) <span class=\"redactado\">Una mutación en el gen que codifica la enzima: si el gen está alterado, la enzima no se sintetiza o se sintetiza sin actividad, y el mucopolisacárido se acumula en los lisosomas. Es una enfermedad hereditaria, que se transmite de padres a hijos (de herencia autosómica recesiva).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 262 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 262 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-263",
+   "block": "Biomoléculas",
+   "topic": "Definiciones de monosacáridos, péptidos, lípidos y nucleótidos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación con las biomoléculas sencillas:</b><br>a) Define el significado de los términos: monosacárido, aldosa, cetosa, pentosa y hexosa. Razona tus respuestas. <span class=\"redactado\">[0,5]</span><br>b) Define el significado de los términos: dipéptido, aminoácido, enlace peptídico. Razona tus respuestas. <span class=\"redactado\">[0,5]</span><br>c) Define el significado de los términos: ácido graso, glicerol, triglicérido, y fosfolípido. Razona tus respuestas. <span class=\"redactado\">[0,5]</span><br>d) Define el significado de los términos: base púrica, base pirimidínica, nucleósido, nucleótido y polinucleotido. Razona tus respuestas. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Monosacárido: glúcido sencillo, no hidrolizable, que es un polihidroxialdehído o una polihidroxicetona. Aldosa: monosacárido con grupo aldehído (glucosa). Cetosa: monosacárido con grupo cetona (fructosa). Pentosa: monosacárido de cinco carbonos (ribosa). Hexosa: monosacárido de seis carbonos (glucosa).</span>",
+    "b) <span class=\"redactado\">Aminoácido: molécula con un grupo amino y un grupo carboxilo unidos al mismo carbono (α), un hidrógeno y una cadena lateral R; es el monómero de las proteínas. Enlace peptídico: enlace amida (–CO–NH–) entre el carboxilo de un aminoácido y el amino de otro, con liberación de agua. Dipéptido: molécula formada por dos aminoácidos unidos por un enlace peptídico.</span>",
+    "c) <span class=\"redactado\">Ácido graso: ácido carboxílico de cadena hidrocarbonada larga. Glicerol: alcohol de tres carbonos, con tres grupos –OH (propanotriol). Triglicérido: lípido formado por la esterificación del glicerol con tres ácidos grasos. Fosfolípido: lípido anfipático con un grupo fosfato; en los fosfoglicéridos, glicerol con dos ácidos grasos y un fosfato unido a un alcohol.</span>",
+    "d) <span class=\"redactado\">Base púrica: base nitrogenada de dos anillos (adenina y guanina). Base pirimidínica: base nitrogenada de un anillo (citosina, timina y uracilo). Nucleósido: base nitrogenada unida a una pentosa mediante un enlace N-glucosídico. Nucleótido: nucleósido unido a uno o varios grupos fosfato. Polinucleótido: cadena de nucleótidos unidos por enlaces fosfodiéster (ácido nucleico).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 263 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 263 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-264",
+   "block": "Biomoléculas",
+   "topic": "Lípidos: colesterol, fosfoglicérido, triacilglicérido y ácido graso",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En la imagen se muestran esquemáticamente diferentes estructuras de un tipo de biomoléculas:</b><br>a) Identifica de qué tipo de biomoléculas se trata y dentro de ellas a qué grupo de estas biomoléculas corresponde cada imagen. ¿Serán o no solubles en agua? Razona la respuesta. <span class=\"redactado\">[1]</span><br>b) Explica brevemente qué funciones realizan estas biomoléculas en la célula. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son lípidos. A: un esteroide (colesterol). B: un fosfoglicérido (fosfolípido; aquí, fosfatidiletanolamina). C: un triacilglicérido (grasa neutra). D: un ácido graso insaturado. Ninguno es soluble en agua, porque predominan las partes apolares (cadenas hidrocarbonadas y anillos). El fosfoglicérido y el ácido graso son anfipáticos y en agua forman bicapas o micelas; el colesterol tiene solo un pequeño grupo –OH polar; el triacilglicérido es totalmente apolar y forma gotas.</span>",
+    "b) <span class=\"redactado\">El colesterol forma parte de las membranas animales, a las que da estabilidad, y es precursor de hormonas esteroideas y de la vitamina D. Los fosfoglicéridos forman la bicapa de las membranas. El triacilglicérido es una reserva energética y aísla del frío. Los ácidos grasos forman parte de los lípidos saponificables y se oxidan para obtener energía (β-oxidación).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 264 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-264.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-264.thumb.webp",
+   "imageDesc": "A: colesterol; B: fosfoglicérido con dos cadenas y una cabeza de fosfato y etanolamina; C: un triacilglicérido; D: ácido graso con un doble enlace.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 264 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-265",
+   "block": "Biomoléculas",
+   "topic": "Aminoácido, monosacárido y nucleótido: grupos funcionales, polímeros y funciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En la imagen se muestra esquemáticamente la estructura de 3 tipos de biomoléculas:</b><br>a) Identifica de qué tipo de biomoléculas se trata y cuáles son sus grupos funcionales. <span class=\"redactado\">[0,7]</span><br>b) Indica en cada caso, qué tipos de macromoléculas están constituidas por estas moléculas sencillas, e indica el enlace químico que se establece para unir estas moléculas entre sí. <span class=\"redactado\">[0,65]</span><br>c) Explica brevemente qué funciones realizan en la célula las macromoléculas formadas por moléculas del tipo (C). Razona tu respuesta. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">A: un aminoácido (grupos amino y carboxilo). B: un monosacárido, la glucosa (grupos hidroxilo y, en forma abierta, aldehído; en el anillo, el –OH hemiacetálico). C: un nucleótido (grupo fosfato, pentosa con grupos hidroxilo y base nitrogenada con grupos amino).</span>",
+    "b) <span class=\"redactado\">A forma proteínas, mediante enlaces peptídicos. B forma polisacáridos (almidón, glucógeno, celulosa), mediante enlaces O-glucosídicos. C forma ácidos nucleicos (ADN y ARN), mediante enlaces fosfodiéster.</span>",
+    "c) <span class=\"redactado\">Los ácidos nucleicos almacenan, transmiten y expresan la información genética: el ADN la guarda y la transmite a las células hijas al replicarse; el ARN la expresa en la síntesis de proteínas, que son las que llevan a cabo las funciones celulares.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 265 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-265.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-265.thumb.webp",
+   "imageDesc": "A: aminoácido; B: glucosa en anillo; C: nucleótido de adenina.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 265 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-266",
+   "block": "Biomoléculas",
+   "topic": "Proteína, ácido nucleico y polisacárido: monómeros, enlaces y funciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Los esquemas A, B y C representan fragmentos de biomoléculas mucho mayores.</b><br>a) Identifica a qué tipo de biomoléculas pertenecen cada uno de ellos. <span class=\"redactado\">[0,5]</span><br>b) Indica qué moléculas sencillas son las que componen cada una de estas moléculas complejas. <span class=\"redactado\">[0,5]</span><br>c) Indica qué tipos de enlaces se establecen entre las moléculas sencillas que originan las macromoléculas indicadas en A y C. <span class=\"redactado\">[0,5]</span><br>d) Indica brevemente qué funciones realizan en la célula las macromoléculas indicadas en A, B y C. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">A: una proteína (cadena polipeptídica). B: un ácido nucleico (ARN, por el uracilo). C: un polisacárido ramificado (glucógeno o amilopectina).</span>",
+    "b) <span class=\"redactado\">A: aminoácidos. B: nucleótidos (ribonucleótidos: fosfato, ribosa y bases C, A, U, G). C: monosacáridos (α-glucosa).</span>",
+    "c) <span class=\"redactado\">A: enlaces peptídicos. C: enlaces O-glucosídicos α(1→4) y, en las ramificaciones, α(1→6).</span>",
+    "d) <span class=\"redactado\">A: las proteínas tienen funciones estructurales, enzimáticas, de transporte, defensa, hormonales… B: el ARN expresa la información genética en la síntesis de proteínas. C: el glucógeno es la reserva energética de los animales (y la amilopectina, del almidón, la de los vegetales).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 266 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-266.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-266.thumb.webp",
+   "imageDesc": "A: cadena de aminoácidos con radicales R; B: cadena de nucleótidos con fosfatos (P), pentosas y las bases C, A, U y G; C: polisacárido ramificado de glucosas.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 266 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-267",
+   "block": "Biomoléculas",
+   "topic": "Ácidos grasos, fosfolípidos, funciones de los lípidos e insaturación en las membranas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Respecto a los lípidos:</b><br>a) Define brevemente lo que es un ácido graso, un ácido graso poliinsaturado, y un fosfolípido. ¿A cuál de los dos grandes tipos de lípidos pertenece este último? <span class=\"redactado\">[0,7]</span><br>b) ¿Qué funciones realizan los lípidos en los animales? ¿Y en los vegetales? Razona tus respuestas. <span class=\"redactado\">[0,65]</span><br>c) Indica qué importancia tiene la insaturación de los ácidos grasos de los fosfolípidos en la permeabilidad de una membrana biológica. Razona tu respuesta. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Ácido graso: ácido carboxílico de cadena hidrocarbonada larga, con número par de carbonos. Ácido graso poliinsaturado: el que tiene dos o más dobles enlaces en la cadena (linoleico, linolénico). Fosfolípido: lípido anfipático con un grupo fosfato, formado (en los fosfoglicéridos) por glicerina, dos ácidos grasos, fosfato y un alcohol. Pertenece a los lípidos saponificables.</span>",
+    "b) <span class=\"redactado\">En los animales: reserva energética y aislamiento térmico (triacilglicéridos del tejido adiposo), estructural (fosfolípidos y colesterol de las membranas), hormonal (hormonas esteroideas) y protectora (ceras). En los vegetales: reserva energética en las semillas (aceites), estructural (fosfolípidos de las membranas), protectora e impermeabilizante (ceras de la cutícula) y pigmentos fotosintéticos (carotenoides).</span>",
+    "c) <span class=\"redactado\">Los dobles enlaces de los ácidos grasos forman codos en las colas de los fosfolípidos, que se empaquetan peor: la bicapa es más fluida y más permeable. Cuantos más ácidos grasos insaturados (y más cortos), más fluida es la membrana; con más saturados es más rígida y menos permeable.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 267 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 267 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-268",
+   "block": "Biomoléculas",
+   "topic": "Bioelementos y biomoléculas orgánicas e inorgánicas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Bioelementos y biomoléculas:</b><br>a) Define brevemente qué es un bioelemento primario, un bioelemento secundario y un oligoelemento. Pon ejemplos de cada tipo. <span class=\"redactado\">[0,7]</span><br>b) Indica entre estas biomoléculas, cuáles son orgánicas y cuáles inorgánicas. ¿Cuáles son los grupos funcionales que presentan las que son orgánicas? Razona tus respuestas. <span class=\"redactado\">[0,65]</span><br>c) Indica las principales funciones de las biomoléculas inorgánicas en los seres vivos. Razona tu respuesta. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Bioelementos primarios: los más abundantes (cerca del 96 % de la materia viva) y que forman las biomoléculas: C, H, O, N, P y S. Secundarios: están en menor proporción, como el Na, K, Ca, Mg y Cl. Oligoelementos: están en cantidades muy pequeñas (menos del 0,1 %) pero son imprescindibles, como el Fe, I, Cu, Zn o Co.</span>",
+    "b) <span class=\"redactado\">Orgánicas: A (aminoácido, con grupos amino y carboxilo), B (una cetosa, con grupo cetona y grupos hidroxilo), E (una aldosa, con grupo aldehído e hidroxilos) y F (un ácido graso insaturado, con grupo carboxilo). Inorgánicas: C (agua) y D (bicarbonato sódico, una sal mineral); no tienen esqueleto de carbono e hidrógeno.</span>",
+    "c) <span class=\"redactado\">El agua: disolvente y medio de reacción, transporte, termorreguladora, estructural (turgencia). Las sales minerales: estructural cuando están precipitadas (huesos, conchas); y disueltas, mantienen el equilibrio osmótico, regulan el pH (tampón bicarbonato) y tienen funciones específicas (impulso nervioso, contracción muscular, cofactores enzimáticos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 268 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-268.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-268.thumb.webp",
+   "imageDesc": "A: aminoácido; B: cetosa (CH2OH-CO-…); C: molécula de agua; D: bicarbonato sódico; E: aldohexosa; F: ácido graso con un doble enlace.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 268 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-269",
+   "block": "Biomoléculas",
+   "topic": "Identificar aminoácido, cetosa, aldosa y ácido graso; enlaces y macromoléculas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Identifica cada una de estas estructuras. Indica qué grupo, o grupos funcionales, presentan cada una de estas biomoléculas.</b><br>a) Indica qué enlaces se dan entre dos monosacáridos, o entre dos aminoácidos, y cómo se denominan los productos resultantes. Razona tus respuestas. <span class=\"redactado\">[1]</span><br>b) Indica qué biomoléculas más complejas contienen en su estructura las biomoléculas sencillas del tipo del punto (A), y cuáles son sus funciones en la célula. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">A: aminoácido (grupos amino y carboxilo). B: cetohexosa, la fructosa (grupo cetona y grupos hidroxilo). D: aldohexosa, la glucosa (grupo aldehído y grupos hidroxilo). C: ácido graso insaturado (grupo carboxilo y un doble enlace).</span>",
+    "a) <span class=\"redactado\">Dos monosacáridos se unen mediante un enlace O-glucosídico entre dos grupos –OH, con liberación de agua, y forman un disacárido. Dos aminoácidos se unen mediante un enlace peptídico entre el carboxilo de uno y el amino del otro, con liberación de agua, y forman un dipéptido.</span>",
+    "b) <span class=\"redactado\">Los aminoácidos forman los péptidos y las proteínas, que tienen funciones estructurales, enzimáticas, de transporte, defensa, hormonales y contráctiles, entre otras.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 269 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-269.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-269.thumb.webp",
+   "imageDesc": "A: aminoácido; B: cetohexosa; D: aldohexosa; C: ácido graso con un doble enlace.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 269 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-270",
+   "block": "Biomoléculas",
+   "topic": "La arginina del anuncio: aminoácido, proteínas y enlace peptídico",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En un anuncio sobre productos para el cuidado del cabello, citan la arginina, describiéndola “como la proteína esencial para el crecimiento del cabello”. Su estructura es la siguiente:</b><br>a) ¿Qué tipo de molécula es la arginina? Cita las propiedades más importantes de este tipo de moléculas. ¿Cuál es el error bioquímico de la descripción del anuncio? <span class=\"redactado\">[0,7]</span><br>b) ¿Qué son las proteínas? Cita las características fundamentales de las proteínas. <span class=\"redactado\">[0,65]</span><br>c) Cuando se unen dos moléculas del mismo tipo que la arginina ¿Qué tipo de enlace químico forman? Describe las características de este tipo de enlace. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un aminoácido (básico, por el grupo guanidino de su cadena lateral). Propiedades: son solubles en agua, cristalinos y, salvo la glicina, ópticamente activos (estereoisomería D y L, con formas L en las proteínas); tienen comportamiento anfótero, como ácidos o bases según el pH, lo que les permite actuar como tampones. El error es llamar proteína a la arginina: es un aminoácido, un monómero de las proteínas.</span>",
+    "b) <span class=\"redactado\">Son macromoléculas formadas por una o varias cadenas de aminoácidos unidos por enlaces peptídicos. Características: tienen una estructura tridimensional específica (niveles primario a cuaternario) de la que depende su función; pueden desnaturalizarse; son específicas de cada especie e individuo; y desempeñan funciones muy variadas (estructural, enzimática, transporte, defensa, hormonal…).</span>",
+    "c) <span class=\"redactado\">Un enlace peptídico: el carboxilo de un aminoácido se une al amino del otro con liberación de agua. Es un enlace covalente de tipo amida (–CO–NH–), con carácter parcial de doble enlace, por lo que es rígido, plano y no permite el giro.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 270 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-270.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-270.thumb.webp",
+   "imageDesc": "Fórmula de la arginina: cadena con un grupo guanidino en un extremo y un carbono con NH2 y COOH en el otro.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 270 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-271",
+   "block": "Biomoléculas",
+   "topic": "Enzimas: especificidad, coenzimas y gráficas de sustrato, pH y temperatura",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Los enzimas y la actividad de los enzimas:</b><br>a) Describe brevemente qué tipo de molécula son los enzimas y qué función realizan en la célula. <span class=\"redactado\">[0,5]</span><br>b) ¿Qué quiere decir que los enzimas son “muy específicos”? Razona tu respuesta. <span class=\"redactado\">[0,5]</span><br>c) ¿Qué es y qué función tiene una coenzima? Nombra alguna coenzima que conozcas. <span class=\"redactado\">[0,5]</span><br>d) En las Figuras (a), (b) y (c) se ilustran el efecto que en la actividad (v) de un enzima ejercen la concentración de su sustrato, así como el pH y la temperatura a los que transcurre la reacción. Identifica cuál es el gráfico que ilustra cada uno de los efectos mencionados. Razona tu respuesta. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son proteínas (globulares), algunas con cofactores. Actúan como biocatalizadores: aceleran las reacciones del metabolismo disminuyendo su energía de activación.</span>",
+    "b) <span class=\"redactado\">Que cada enzima solo actúa sobre un sustrato (o sustratos muy parecidos) y cataliza un tipo de reacción determinado, porque su centro activo tiene una forma y unas cargas complementarias de ese sustrato.</span>",
+    "c) <span class=\"redactado\">Una coenzima es una molécula orgánica no proteica que se une a la apoenzima y es necesaria para su actividad: transporta electrones o grupos químicos. Por ejemplo, el NAD⁺, el FAD o la coenzima A.</span>",
+    "d) <span class=\"redactado\">La gráfica (b) es la de la concentración de sustrato: la velocidad aumenta y se estabiliza en un máximo (saturación de la enzima). La gráfica (a) es la de la temperatura: la velocidad aumenta poco a poco hasta el óptimo y cae bruscamente por desnaturalización. La gráfica (c) es la del pH: la actividad es máxima a un pH óptimo y disminuye de forma más o menos simétrica a ambos lados.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 271 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-271.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-271.thumb.webp",
+   "imageDesc": "Tres gráficas de velocidad (v): a, sube y cae bruscamente; b, sube y se estabiliza; c, campana simétrica.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 271 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-272",
+   "block": "Biomoléculas",
+   "topic": "El agua líquida, solubilidad, turgencia y plasmólisis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>El agua:</b><br>a) Explica brevemente por qué el agua es un líquido a 20ºC y no un gas. <span class=\"redactado\">[0,7]</span><br>b) Explica brevemente por qué se disuelve en agua un monosacárido y no lo hace un triglicérido. Razona tu respuesta. <span class=\"redactado\">[0,65]</span><br>c) Define los conceptos de “turgencia” y “plasmólisis” e ilústralos con un dibujo esquemático. Pon un ejemplo de cuándo se producen estos fenómenos en una célula. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Porque sus moléculas, dipolares, están unidas entre sí por puentes de hidrógeno, que se rompen y se forman continuamente; esto hace que, siendo una molécula pequeña, tenga puntos de fusión y de ebullición muy altos y sea líquida a temperatura ambiente.</span>",
+    "b) <span class=\"redactado\">El monosacárido es una molécula polar, con muchos grupos –OH que forman puentes de hidrógeno con el agua, de modo que se disuelve. El triglicérido es apolar (no tiene grupos polares libres): no puede interaccionar con el agua y es insoluble.</span>",
+    "c) <span class=\"redactado\">Turgencia: estado de una célula vegetal que, en un medio hipotónico, ha ganado agua por ósmosis; la vacuola se hincha y la membrana presiona contra la pared. Plasmólisis: en un medio hipertónico, la célula pierde agua, la vacuola se reduce y la membrana se separa de la pared. Dibujo: una célula con la vacuola grande apretada contra la pared (turgente) y otra con el protoplasto encogido y separado de la pared (plasmolizada). Ejemplos: las plantas se marchitan si les falta agua (pérdida de turgencia) y se recuperan al regarlas; las hojas de lechuga se ablandan al echarles sal (plasmólisis).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 272 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 272 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-273",
+   "block": "Biomoléculas",
+   "topic": "Aminoácidos: estructura, aminoácidos esenciales, enlace peptídico y proteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) Dibuja la estructura de un aminoácido e indica cuales son sus grupos funcionales más característicos. <span class=\"redactado\">[0,5]</span><br>b) Indica cuántos aminoácidos distintos aparecen en las proteínas y menciona el nombre de los que conozcas. ¿Qué son los aminoácidos esenciales? Indica el nombre de algún aminoácido esencial para los humanos. <span class=\"redactado\">[0,5]</span><br>c) Cuando se unen químicamente dos aminoácidos, ¿a qué moléculas dan lugar y qué tipo de enlace se forma? ¿Qué propiedades tiene este enlace? <span class=\"redactado\">[0,5]</span><br>d) ¿Cómo se llaman las macromoléculas constituidas por cientos de aminoácidos y qué funciones desempeñan? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">H₂N–CαHR–COOH: un carbono α unido a un hidrógeno, a una cadena lateral variable (R), a un grupo amino (–NH₂) y a un grupo carboxilo (–COOH), que son los grupos funcionales característicos.</span>",
+    "b) <span class=\"redactado\">20 aminoácidos (proteinogénicos). Por ejemplo, glicina, alanina, valina, leucina, serina, cisteína, ácido glutámico, lisina, triptófano… Los aminoácidos esenciales son los que un organismo no puede sintetizar y debe tomar en la dieta; en el ser humano, por ejemplo, la lisina, el triptófano, la valina, la leucina o la metionina.</span>",
+    "c) <span class=\"redactado\">A un dipéptido y una molécula de agua; se forma un enlace peptídico (–CO–NH–), covalente de tipo amida, con carácter parcial de doble enlace: es rígido, plano y no permite el giro.</span>",
+    "d) <span class=\"redactado\">Proteínas (polipéptidos). Funciones: estructural, enzimática, transporte, defensa, hormonal, contráctil, de reserva y homeostática.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 273 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 273 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-274",
+   "block": "Biomoléculas",
+   "topic": "Ácidos grasos, fosfolípidos anfipáticos y lípidos insaponificables",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) ¿Qué diferencia hay entre los ácidos grasos saturados e insaturados? <span class=\"redactado\">[0,7]</span><br>b) ¿Qué tipo o tipos de lípidos constituyen la estructura básica de las membranas celulares?, y ¿En qué consiste la propiedad de estas moléculas de ser anfipáticas? Haz un esquema de este comportamiento relacionándolo con las membranas. <span class=\"redactado\">[0,65]</span><br>c) ¿Qué son lípidos insaponificables? Pon algunos ejemplos. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Los saturados no tienen dobles enlaces, su cadena es recta y su punto de fusión alto (sólidos a temperatura ambiente); los insaturados tienen uno o más dobles enlaces, con codos en la cadena, y punto de fusión bajo (líquidos).</span>",
+    "b) <span class=\"redactado\">Los fosfolípidos (fosfoglicéridos y esfingomielinas), junto con glucolípidos y colesterol. Son anfipáticos porque tienen una cabeza polar (hidrófila) y colas apolares (hidrófobas): en el agua se colocan formando una bicapa, con las cabezas hacia el medio acuoso de los dos lados y las colas enfrentadas en el interior, que es la estructura básica de la membrana. Esquema: dos filas de círculos (cabezas) mirando hacia fuera, con dos colas cada uno hacia el centro.</span>",
+    "c) <span class=\"redactado\">Son los lípidos que no tienen ácidos grasos y, por tanto, no forman jabones con una base. Ejemplos: el colesterol y las hormonas esteroideas (esteroides); los carotenoides y las vitaminas A, E y K (terpenos); las prostaglandinas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 274 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 274 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-275",
+   "block": "Biomoléculas",
+   "topic": "Triacilglicéridos saturado e insaturado: hidrólisis y funciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) ¿Qué tipo de biomoléculas se muestran en las figuras adjuntas? ¿A qué tipo de biomoléculas pertenecen? <span class=\"redactado\">[0,5]</span><br>b) ¿Cómo se denominan las moléculas que se obtienen cuando se hidrolizan? <span class=\"redactado\">[0,5]</span><br>c) ¿A qué se deben las diferencias estructurales que se observan entre las moléculas 1 y 2? Explícalo brevemente. <span class=\"redactado\">[0,5]</span><br>d) ¿Qué funciones desempeñan este tipo de moléculas en las células? Explícalo brevemente. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son triacilglicéridos (grasas neutras), que pertenecen a los lípidos saponificables.</span>",
+    "b) <span class=\"redactado\">Glicerina (glicerol) y ácidos grasos (si la hidrólisis es con una base fuerte, glicerina y jabones).</span>",
+    "c) <span class=\"redactado\">La molécula 1 tiene ácidos grasos saturados, de cadena recta; la 2 tiene ácidos grasos insaturados, cuyos dobles enlaces forman codos en la cadena. Por eso la 1 se empaqueta mejor y es sólida a temperatura ambiente (grasa), y la 2 es líquida (aceite).</span>",
+    "d) <span class=\"redactado\">Reserva energética (son la reserva más eficaz, con más energía por gramo que los glúcidos), aislamiento térmico y protección mecánica de órganos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 275 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-275.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-275.thumb.webp",
+   "imageDesc": "Modelos espaciales de dos triacilglicéridos: 1, con tres cadenas rectas; 2, con cadenas dobladas.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 275 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-276",
+   "block": "Biomoléculas",
+   "topic": "La glucosa y sus disacáridos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Abajo aparece la estructura de una biomolécula.</b><br>a) Indica su nombre. <span class=\"redactado\">[0,5]</span><br>b) ¿De qué tipo de principios inmediatos forma parte? <span class=\"redactado\">[0,5]</span><br>c) Si se enlazan dos de estas moléculas ¿Qué clase de molécula resultaría? <span class=\"redactado\">[0,5]</span><br>d) ¿Cuál es la función de las moléculas que resultan del enlace de dos de estas moléculas y dónde se encuentran en la naturaleza? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Glucosa (α-D-glucopiranosa).</span>",
+    "b) <span class=\"redactado\">De los glúcidos; es un monosacárido (una aldohexosa).</span>",
+    "c) <span class=\"redactado\">Un disacárido: por ejemplo, la maltosa, con enlace α(1→4), o la celobiosa, con enlace β(1→4).</span>",
+    "d) <span class=\"redactado\">La maltosa procede de la hidrólisis del almidón y se encuentra en las semillas germinadas (como la cebada malteada); es una fuente de energía, ya que al hidrolizarse libera glucosa. La celobiosa procede de la hidrólisis de la celulosa de las plantas. La sacarosa y la lactosa también contienen glucosa, unida a fructosa o a galactosa.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 276 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-276.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-276.thumb.webp",
+   "imageDesc": "Fórmula en anillo de la α-D-glucosa.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 276 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-297",
+   "block": "Biomoléculas",
+   "topic": "Identificar glúcidos, lípidos y otras biomoléculas por su fórmula",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "En la siguiente imagen se muestra la fórmula de diferentes biomoléculas:<br>a) Dos de las fórmulas corresponden a la glucosa y a la ribosa. Indica la letra de cada una y el grupo de biomoléculas (glúcidos, lípidos, proteínas o ácidos nucleicos) al que pertenece cada una de ellas. <span class=\"redactado\">[0,5]</span><br>b) Si uniéramos dos moléculas de glucosa, ¿qué tipo de biomolécula obtendríamos? ¿Y si uniéramos unos cuantos miles? <span class=\"redactado\">[0,5]</span><br>c) Tres de las fórmulas de la figura corresponden, respectivamente, a un ácido graso, a la glicerina y al colesterol. Indica en una tabla qué fórmulas corresponden a cada uno y el grupo de biomoléculas al que pertenece cada uno. <span class=\"redactado\">[0,5]</span><br>d) Si uniésemos 3 moléculas de ácido graso y una de glicerina, ¿qué obtendríamos? Escribe la función biológica de la molécula orgánica resultante. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Glucosa: C, glúcido. Ribosa: E, glúcido.</span>",
+    "b) <span class=\"redactado\">Dos glucosas: un disacárido (maltosa, por ejemplo). Varios miles: un polisacárido (almidón, glucógeno o celulosa).</span>",
+    "c) <span class=\"redactado\">Ácido graso: A, lípido. Glicerina: H, lípido (forma parte de los lípidos). Colesterol: B, lípido.</span>",
+    "d) <span class=\"redactado\">Un triacilglicérido (grasa). Su función es de reserva energética (también de aislamiento térmico y protección).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 297 (recogida de la PAU de Cataluña)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-297.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-297.thumb.webp",
+   "imageDesc": "Nueve fórmulas: A, ácido graso; B, colesterol; C, glucosa; D, guanina; E, ribosa; F, lisina; G, timina; H, glicerina; I, alanina.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 297 (recogida de la PAU de Cataluña), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-298",
+   "block": "Biomoléculas",
+   "topic": "Leche materna: un triacilglicérido y la lactosa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La leche materna es un fluido con una composición que cambia para adaptarse a las necesidades del lactante. Se han identificado más de 200 componentes en la leche humana. En un análisis rutinario de una muestra de leche humana, un investigador detecta la molécula siguiente:</b><br>a) Teniendo en cuenta la estructura de esta biomolécula, responde las siguientes cuestiones: i) tipo de biomolécula ii) grupo general de biomoléculas orgánicas a las que pertenece iii) ¿Cuáles son sus componentes? iv) ¿Qué tipo de enlace las une? <span class=\"redactado\">[0,7]</span><br>b) Nombra cuatro funciones biológicas de este grupo general de biomoléculas <span class=\"redactado\">[0,65]</span><br>c) Los investigadores también detectaron en la leche la molécula de la imagen. Teniendo en cuenta su estructura, responde las siguientes cuestiones: i) tipo concreto de biomolécula ii) grupo general de biomolécula orgánica al que pertenece iii) ¿Cuáles son sus componentes? iv) ¿Qué tipo de enlace los une? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">i) Un triacilglicérido (grasa neutra). ii) Lípidos (saponificables). iii) Glicerina y tres ácidos grasos (saturados). iv) Enlaces éster.</span>",
+    "b) <span class=\"redactado\">Reserva energética, aislamiento térmico, protección mecánica de órganos y, en otros lípidos del grupo, estructural (fosfolípidos y colesterol de las membranas), hormonal (hormonas esteroideas) o vitamínica (vitaminas A, D, E, K).</span>",
+    "c) <span class=\"redactado\">i) La lactosa, un disacárido. ii) Glúcidos. iii) Una molécula de β-D-galactosa y una de D-glucosa. iv) Un enlace O-glucosídico β(1→4).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 298 (recogida de la PAU de Cataluña)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-298.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-298.thumb.webp",
+   "imageDesc": "Arriba, un triacilglicérido con tres cadenas de ácidos grasos; abajo, la lactosa: galactosa y glucosa unidas por un enlace β 1-4.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 298 (recogida de la PAU de Cataluña), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-a-299",
+   "block": "Biomoléculas",
+   "topic": "Alimentos que liberan glucosa al digerirse",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Las personas diabéticas han de controlar la glucosa en su dieta. Los alimentos siguientes no contienen glucosa libre, pero algunos de ellos contienen moléculas que, al ser hidrolizadas por las enzimas del tubo digestivo, sí liberan glucosa:<br>· Azúcar: contiene sacarosa · Aceite: contiene triacilglicéridos · Pan: contiene almidón · Leche: contiene lactosa · Lechuga: contiene celulosa<br>Indica cuáles de estos alimentos pueden liberar glucosa una vez hidrolizados por las enzimas digestivas (sí/no) y justifica la respuesta para cada uno. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Azúcar: sí; la sacarosa se hidroliza (sacarasa) en glucosa y fructosa. Aceite: no; los triacilglicéridos se hidrolizan en glicerina y ácidos grasos, no contienen glucosa. Pan: sí; el almidón es un polímero de α-glucosa y las amilasas y la maltasa lo hidrolizan hasta glucosa. Leche: sí; la lactosa se hidroliza (lactasa) en galactosa y glucosa. Lechuga: no; la celulosa está formada por glucosa, pero sus enlaces β(1→4) no pueden romperlos nuestras enzimas digestivas (no tenemos celulasa), de modo que no libera glucosa.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 299 (recogida de la PAU de Cataluña)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 299 (recogida de la PAU de Cataluña), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
    "id": "pau2025-andalucia-modelo-1",
    "block": "Biomoléculas",
    "topic": "Identificar glucosa, maltosa, sacarosa y almidón por sus propiedades",
@@ -68477,6 +72825,3852 @@ window.BIOCELIA_HISTORICO = {
     "verificado": true
    },
    "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-2",
+   "block": "Biomoléculas",
+   "topic": "Enzimas: concepto, composición, centro activo, holoenzima, cofactor y coenzima",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Enzimas:</b><br>a) ¿Qué es un enzima? ¿Cuáles son las moléculas constituyentes de los enzimas? ¿Qué enlaces los unen? <span class=\"redactado\">[0,7]</span><br>b) ¿A qué se llama centro activo de un enzima? ¿Se puede unir cualquier molécula a dicho centro? <span class=\"redactado\">[0,65]</span><br>c) Defina holoenzima, cofactor y coenzima <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una enzima es un biocatalizador: acelera las reacciones metabólicas disminuyendo su energía de activación, sin consumirse en ellas. Casi todas son proteínas (también hay ARN con actividad catalítica, las ribozimas); están formadas por aminoácidos unidos mediante enlaces peptídicos, y su estructura tridimensional se mantiene con puentes de hidrógeno, interacciones iónicas, fuerzas de Van der Waals, interacciones hidrofóbicas y puentes disulfuro.</span>",
+    "b) <span class=\"redactado\">El centro activo es la zona de la enzima, formada por unos pocos aminoácidos, a la que se une el sustrato y donde se produce la catálisis. No se puede unir cualquier molécula: por su forma y por la disposición de sus cargas solo encajan el sustrato o sustratos complementarios; de ahí la especificidad de las enzimas.</span>",
+    "c) <span class=\"redactado\">Holoenzima: enzima completa y activa, formada por la parte proteica (apoenzima) y el cofactor. Cofactor: componente no proteico necesario para la actividad; puede ser un ion metálico (Mg²⁺, Zn²⁺, Fe²⁺…) o una molécula orgánica. Coenzima: cofactor orgánico, muchas veces derivado de vitaminas (NAD⁺, FAD, coenzima A), que suele actuar transportando electrones o grupos químicos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 2",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-3",
+   "block": "Biomoléculas",
+   "topic": "Identificar un fragmento de ARN: nucleótidos, enlaces y función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Dada la molécula indicada en la figura adjunta.</b><br>a) ¿De qué molécula se trata? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué unidades estructurales puede identificar? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué tipo de enlaces? <span class=\"redactado\">[0,5]</span><br>d) ¿Qué importancia biológica de esta molécula puede señalar? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un fragmento de ácido ribonucleico (ARN), una cadena de polinucleótidos: los nucleótidos tienen ribosa (con –OH en el carbono 2′) y entre sus bases está el uracilo (U); se indican los extremos 5′ y 3′.</span>",
+    "b) <span class=\"redactado\">Los nucleótidos (ribonucleótidos), cada uno formado por un grupo fosfato (P), una pentosa (ribosa) y una base nitrogenada (A, U, C).</span>",
+    "c) <span class=\"redactado\">Enlace N-glucosídico entre la base y el carbono 1′ de la ribosa; enlace éster entre el fosfato y el carbono 5′; y enlaces fosfodiéster entre el carbono 3′ de un nucleótido y el 5′ del siguiente, que forman la cadena.</span>",
+    "d) <span class=\"redactado\">El ARN interviene en la expresión de la información genética: el ARNm lleva la información desde el ADN hasta los ribosomas, el ARNt transporta los aminoácidos y el ARNr forma parte de los ribosomas. Algunos ARN tienen actividad catalítica (ribozimas) y en muchos virus el ARN es el material genético.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 3",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-3.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-3.thumb.webp",
+   "imageDesc": "Cadena de tres ribonucleótidos con fosfatos (P), ribosas y las bases A, U y C, con los extremos 5′ y 3′ indicados.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-4",
+   "block": "Biomoléculas",
+   "topic": "Aldosas y cetosas, ácidos grasos saturados e insaturados, estructura primaria",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique brevemente:</b><br>a) ¿En qué se diferencian las aldosas de las cetosas? <span class=\"redactado\">[0,7]</span><br>b) Diferencias entre ácidos grasos saturados e insaturados. <span class=\"redactado\">[0,65]</span><br>c) Estructura primaria de las proteínas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Las aldosas tienen un grupo aldehído (–CHO) en el carbono 1 (por ejemplo, la glucosa o la ribosa); las cetosas tienen un grupo cetona (C=O) en un carbono interior, normalmente el carbono 2 (por ejemplo, la fructosa o la ribulosa).</span>",
+    "b) <span class=\"redactado\">Los ácidos grasos saturados solo tienen enlaces simples entre carbonos: sus cadenas son rectas, se empaquetan mucho y son sólidos a temperatura ambiente (grasas animales). Los insaturados tienen uno o más dobles enlaces, que forman codos en la cadena: se empaquetan peor, tienen menor punto de fusión y son líquidos a temperatura ambiente (aceites).</span>",
+    "c) <span class=\"redactado\">Es la secuencia de aminoácidos de la cadena polipeptídica, es decir, el orden en que se unen mediante enlaces peptídicos, desde el extremo amino (N-terminal) hasta el carboxilo (C-terminal). Está determinada por la información genética y de ella dependen los demás niveles estructurales y la función de la proteína.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 4",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-5",
+   "block": "Biomoléculas",
+   "topic": "Ácido oleico y ácido láurico: aceite de oliva y aceite de coco",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En los últimos meses, se ha hablado mucho en los medios de comunicación sobre los beneficios e inconvenientes que tiene la inclusión del aceite de oliva o del aceite de coco en la dieta. El compuesto más abundante del aceite de oliva es el ácido oleico, mientras que en el caso del aceite de coco es el ácido láurico, cuyas fórmulas se representan a la derecha.</b><br>a) ¿A qué tipo de macromoléculas pertenecen? Concrete lo máximo posible, razonando la respuesta. <span class=\"redactado\">[0,7]</span><br>b) Al formar un triglicérido con tres moléculas de ácido láurico, ¿qué tipo de enlace se forma y qué molécula se desprende? <span class=\"redactado\">[0,65]</span><br>c) ¿Por qué en la estantería del supermercado el aceite de oliva está en estado líquido mientras que el aceite de coco aparece en estado sólido? Razone la respuesta. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son ácidos grasos, que pertenecen a los lípidos (biomoléculas, no macromoléculas): cadenas hidrocarbonadas con un grupo carboxilo (–COOH) en un extremo. El ácido oleico es un ácido graso insaturado (monoinsaturado, con un doble enlace) y el láurico es saturado (sin dobles enlaces).</span>",
+    "b) <span class=\"redactado\">Se forma un enlace éster entre el grupo carboxilo de cada ácido graso y un grupo alcohol de la glicerina (reacción de esterificación), y se desprende una molécula de agua por cada enlace: tres moléculas de agua.</span>",
+    "c) <span class=\"redactado\">El doble enlace del ácido oleico forma un codo en la cadena, de modo que las moléculas se empaquetan peor, se establecen menos fuerzas de Van der Waals entre ellas y el punto de fusión es más bajo: el aceite de oliva es líquido. El ácido láurico es saturado, de cadena recta, y sus moléculas se empaquetan bien: su punto de fusión es mayor y el aceite de coco es sólido a temperatura ambiente.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 5",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-5.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-5.thumb.webp",
+   "imageDesc": "Fórmulas del ácido oleico, OH-CO-(CH2)7-CH=CH-(CH2)7-CH3, y del ácido láurico, OH-CO-(CH2)10-CH3.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-6",
+   "block": "Biomoléculas",
+   "topic": "Glúcidos: clasificar sacarosa, fructosa, almidón, lactosa, celulosa y glucógeno",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación con los glúcidos:</b><br>a) Indique cuál de los siguientes compuestos son monosacáridos, disacáridos o polisacáridos: sacarosa, fructosa, almidón, lactosa, celulosa y glucógeno. <span class=\"redactado\">[0,5]</span><br>b) Indique en qué tipo de organismos se encuentran los polisacáridos indicados en el apartado anterior. <span class=\"redactado\">[0,5]</span><br>c) Diga cuál es la función principal de los polisacáridos indicados en el apartado a de esta cuestión. <span class=\"redactado\">[0,5]</span><br>d) Cite dos monosacáridos que conozca y que no se encuentren en la relación incluida en el apartado a) e indique dónde se pueden encontrar y qué función desempeñan. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Monosacárido: fructosa. Disacáridos: sacarosa y lactosa. Polisacáridos: almidón, celulosa y glucógeno.</span>",
+    "b) <span class=\"redactado\">El almidón y la celulosa se encuentran en vegetales (plantas y algas); el glucógeno, en animales y en hongos (también en algunas bacterias).</span>",
+    "c) <span class=\"redactado\">Almidón: polisacárido de reserva energética de los vegetales. Glucógeno: polisacárido de reserva energética de animales y hongos (en el hígado y en los músculos). Celulosa: polisacárido estructural, principal componente de la pared celular vegetal.</span>",
+    "d) <span class=\"redactado\">Por ejemplo, la glucosa, presente libre en la sangre y en los frutos, principal combustible de las células; y la ribosa, que forma parte de los nucleótidos del ARN y del ATP. También valen la galactosa (forma parte de la lactosa de la leche) o la desoxirribosa (forma parte del ADN).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 6",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-7",
+   "block": "Biomoléculas",
+   "topic": "Lípidos: esterificación, funciones y ácidos grasos saturados e insaturados",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación a los lípidos:</b><br>a) Tipo de reacción que une los ácidos grasos con la glicerina. Indicar el nombre de la reacción química que resulta. Hacer un esquema. <span class=\"redactado\">[0,7]</span><br>b) Escribir cuatro funciones de los lípidos indicando un ejemplo de lípido para cada función. <span class=\"redactado\">[0,65]</span><br>c) Diferencias entre ácidos grasos saturados e insaturados. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una reacción de esterificación: el grupo carboxilo de cada ácido graso reacciona con un grupo alcohol de la glicerina, se forma un enlace éster y se libera agua. El producto es un acilglicérido (triacilglicérido si se unen tres ácidos grasos). Esquema: glicerina + 3 ácidos grasos → triacilglicérido + 3 H₂O. La reacción inversa, con un álcali, es la saponificación.</span>",
+    "b) <span class=\"redactado\">Reserva energética: triacilglicéridos (grasas del tejido adiposo, aceites de las semillas). Estructural: fosfolípidos y colesterol de las membranas. Hormonal: hormonas esteroideas (testosterona, estrógenos, cortisol). Protectora o impermeabilizante: ceras (cutícula de las hojas, plumas). También vitamínica (vitaminas A, D, E, K) o de aislamiento térmico (grasa subcutánea).</span>",
+    "c) <span class=\"redactado\">Los saturados solo tienen enlaces simples, cadena recta y mayor punto de fusión (sólidos a temperatura ambiente); los insaturados tienen dobles enlaces, que forman codos en la cadena, y menor punto de fusión (líquidos a temperatura ambiente).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 7",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-8",
+   "block": "Biomoléculas",
+   "topic": "Diferencias entre ADN y ARN: función, composición, estructura y localización",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Indicar las diferencias entre ADN y ARN en cuanto a:</b><br>a) Función. <span class=\"redactado\">[0,5]</span><br>b) Composición. <span class=\"redactado\">[0,5]</span><br>c) Estructura. <span class=\"redactado\">[0,5]</span><br>d) Localización. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Función: el ADN almacena y transmite la información genética; el ARN la expresa, participa en la síntesis de proteínas (ARNm, ARNt, ARNr) y en algunos virus es el material genético.</span>",
+    "b) <span class=\"redactado\">Composición: el ADN tiene desoxirribosa y las bases A, G, C y T; el ARN tiene ribosa y las bases A, G, C y U.</span>",
+    "c) <span class=\"redactado\">Estructura: el ADN suele ser bicatenario, una doble hélice de dos cadenas antiparalelas y complementarias; el ARN suele ser monocatenario y más corto, aunque puede plegarse con zonas de apareamiento interno, como el ARNt.</span>",
+    "d) <span class=\"redactado\">Localización: en eucariotas, el ADN está en el núcleo, las mitocondrias y los cloroplastos; el ARN se forma en el núcleo y se encuentra también en el nucléolo, en el citoplasma y en los ribosomas. En procariotas ambos están en el citoplasma (el ADN, en el nucleoide y en los plásmidos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 8",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-10",
+   "block": "Biomoléculas",
+   "topic": "Formar un triacilglicérido; triglicéridos y fosfoglicéridos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Forme un triacilglicérido con las siguientes moléculas:</b><br>a) ¿Cómo se llama el enlace que se forma? <span class=\"redactado\">[0,7]</span><br>b) Además del triacilglicérido, ¿qué otra sustancia obtendremos? <span class=\"redactado\">[0,65]</span><br>c) ¿En qué se diferencia un triglicérido de un fosfoglicérido? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Enlace éster: cada grupo –COOH de los ácidos grasos reacciona con uno de los tres –OH de la glicerina (esterificación).</span>",
+    "b) <span class=\"redactado\">Agua: se desprenden tres moléculas de H₂O, una por cada enlace éster.</span>",
+    "c) <span class=\"redactado\">Un triglicérido tiene tres ácidos grasos unidos a la glicerina: es apolar (hidrófobo) y su función es de reserva energética. Un fosfoglicérido tiene dos ácidos grasos y, en el tercer carbono, un ácido fosfórico unido a un alcohol o aminoalcohol: es anfipático (cabeza polar y colas apolares) y su función es estructural, ya que forma la bicapa de las membranas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 10",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-10.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-10.thumb.webp",
+   "imageDesc": "Glicerina (CH2OH-CHOH-CH2OH) junto a tres ácidos grasos: CH3-(CH2)10-COOH, CH3-(CH2)14-COOH y CH3-(CH2)7-CH=CH-(CH2)7-COOH.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-11",
+   "block": "Biomoléculas",
+   "topic": "Ácidos grasos; triglicéridos y fosfoglicéridos; funciones de los lípidos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Explicar qué es un ácido graso.<br>a) Diferencias entre ácidos grasos saturados e insaturados. <span class=\"redactado\">[0,7]</span><br>b) Diferencias y semejanzas entre triglicéridos y fosfoglicéridos. <span class=\"redactado\">[0,65]</span><br>c) Indicar cuatro funciones de los lípidos. Poner ejemplos. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Un ácido graso es una molécula formada por una larga cadena hidrocarbonada (normalmente con un número par de carbonos, de 12 a 24) con un grupo carboxilo (–COOH) en un extremo. Es anfipático: el carboxilo es polar y la cadena, apolar.</span>",
+    "a) <span class=\"redactado\">Los saturados solo tienen enlaces simples, cadena recta y punto de fusión alto (sólidos a temperatura ambiente); los insaturados tienen uno o más dobles enlaces, que forman codos, y punto de fusión más bajo (líquidos).</span>",
+    "b) <span class=\"redactado\">Semejanzas: ambos son lípidos saponificables, con ácidos grasos unidos por enlaces éster a la glicerina. Diferencias: el triglicérido tiene tres ácidos grasos, es apolar y sirve de reserva energética; el fosfoglicérido tiene dos ácidos grasos y un grupo fosfato unido a un alcohol, es anfipático y forma las membranas.</span>",
+    "c) <span class=\"redactado\">Energética (triacilglicéridos del tejido adiposo), estructural (fosfolípidos y colesterol de las membranas), hormonal (hormonas esteroideas como la testosterona) y protectora (ceras de las hojas y plumas). También vitamínica (vitaminas A, D, E, K).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 11",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-13",
+   "block": "Biomoléculas",
+   "topic": "Volumen de una célula en medio salino y en agua destilada; funciones de las sales",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En la gráfica adjunta se representa la variación del volumen de una célula en función del tiempo. La célula fue colocada inicialmente en un medio con alta concentración de sales y a los 10 minutos fue transferida a un medio con agua destilada.</b><br>a) Proponga una explicación razonada a los cambios de volumen que sufre la célula a lo largo del tiempo. <span class=\"redactado\">[1]</span><br>b) Nombre cuatro funciones de las sales minerales. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Al principio el medio es hipertónico: el agua sale de la célula por ósmosis y su volumen disminuye (en una célula animal, crenación; en una vegetal, plasmólisis). A los 10 minutos se pasa a agua destilada, un medio hipotónico: el agua entra en la célula y su volumen aumenta (turgencia), recuperando y superando el volumen inicial hasta que se alcanza el equilibrio o, si la célula no tiene pared, se rompe por lisis.</span>",
+    "b) <span class=\"redactado\">Mantener el equilibrio osmótico; regular el pH (sistemas tampón, como el bicarbonato o el fosfato); funciones estructurales o esqueléticas (carbonato y fosfato cálcico de huesos y conchas); funciones específicas de algunos iones, como la transmisión del impulso nervioso (Na⁺ y K⁺), la contracción muscular o la coagulación (Ca²⁺) y como cofactores enzimáticos (Mg²⁺).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 13",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-13.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-13.thumb.webp",
+   "imageDesc": "Gráfica del volumen celular frente al tiempo (0-20 min): baja desde 2 hasta un mínimo hacia los 9-10 minutos y luego sube hasta 4.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-15",
+   "block": "Biomoléculas",
+   "topic": "Aminoácidos, enlace peptídico, funciones y niveles estructurales de las proteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes cuestiones:</b><br>a) ¿Cuáles son las unidades estructurales de las proteínas? Escriba su fórmula general. Indicar cómo se llama el enlace que une dos de estas unidades. <span class=\"redactado\">[0,7]</span><br>b) Indicar 5 funciones de las proteínas (poner un ejemplo de cada una de ellas). <span class=\"redactado\">[0,65]</span><br>c) Explique brevemente los diferentes tipos de estructura que se pueden dar en las proteínas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Los aminoácidos. Fórmula general: un carbono α unido a un grupo amino (–NH₂), a un grupo carboxilo (–COOH), a un hidrógeno y a una cadena lateral variable (R): H₂N–CαHR–COOH. Se unen mediante el enlace peptídico (–CO–NH–), entre el carboxilo de un aminoácido y el amino del siguiente, con liberación de agua.</span>",
+    "b) <span class=\"redactado\">Estructural (colágeno, queratina); enzimática (amilasa, ADN polimerasa); transporte (hemoglobina); defensa (anticuerpos o inmunoglobulinas); hormonal (insulina); también contráctil (actina y miosina) o de reserva (ovoalbúmina).</span>",
+    "c) <span class=\"redactado\">Primaria: secuencia de aminoácidos. Secundaria: plegamiento de la cadena en hélice α o en lámina β, mantenido por puentes de hidrógeno entre los grupos –CO– y –NH– de los enlaces peptídicos. Terciaria: plegamiento tridimensional de toda la cadena, estabilizado por enlaces entre las cadenas laterales (puentes disulfuro, puentes de hidrógeno, interacciones iónicas e hidrofóbicas); da proteínas globulares o fibrosas. Cuaternaria: unión de varias cadenas polipeptídicas (subunidades), como en la hemoglobina.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 15",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-17",
+   "block": "Biomoléculas",
+   "topic": "Relacionar biomoléculas con su descripción",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Relacione los términos de ambas columnas (una letra – un número).<br>a. Desoxirribosa · b. Fructosa · c. Sacarosa · d. Celulosa · e. Colesterol · f. Almidón · g. Aminoácido · h. Gliceraldehído · i. Triglicérido · j. Lactosa<br>1) Polisacárido de reserva vegetal · 2) Monosacárido constituyente del ADN · 3) Aldotriosa · 4) Polisacárido estructural · 5) Cetohexosa · 6) Disacárido · 7) Forma parte de la membrana · 8) Componente de las proteínas · 9) Lípido de reserva · 10) Componente de la leche <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">a-2 (desoxirribosa: monosacárido del ADN); b-5 (fructosa: cetohexosa); c-6 (sacarosa: disacárido); d-4 (celulosa: polisacárido estructural); e-7 (colesterol: forma parte de la membrana); f-1 (almidón: polisacárido de reserva vegetal); g-8 (aminoácido: componente de las proteínas); h-3 (gliceraldehído: aldotriosa); i-9 (triglicérido: lípido de reserva); j-10 (lactosa: azúcar de la leche).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 17",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-18",
+   "block": "Biomoléculas",
+   "topic": "Holoenzima y apoenzima, enlace peptídico, antígeno y anticuerpo, glucógeno y almidón",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique brevemente los siguientes enunciados:</b><br>a) Holoenzima y apoenzima. <span class=\"redactado\">[0,5]</span><br>b) Enlace peptídico. <span class=\"redactado\">[0,5]</span><br>c) Antígeno y anticuerpo. <span class=\"redactado\">[0,5]</span><br>d) Glucógeno y almidón. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La apoenzima es la parte proteica de una enzima que necesita un cofactor para funcionar; la holoenzima es el conjunto activo de apoenzima y cofactor.</span>",
+    "b) <span class=\"redactado\">Enlace covalente de tipo amida (–CO–NH–) que se forma entre el grupo carboxilo de un aminoácido y el grupo amino del siguiente, con liberación de una molécula de agua. Tiene carácter parcial de doble enlace: es rígido, plano, y no permite el giro.</span>",
+    "c) <span class=\"redactado\">Antígeno: molécula que el sistema inmunitario reconoce como extraña y que provoca una respuesta inmunitaria. Anticuerpo (inmunoglobulina): proteína en forma de Y producida por las células plasmáticas (derivadas de los linfocitos B), que se une específicamente al antígeno que provocó su formación.</span>",
+    "d) <span class=\"redactado\">Ambos son homopolisacáridos de reserva formados por α-glucosas unidas por enlaces α(1→4), con ramificaciones α(1→6). El almidón (amilosa y amilopectina) es la reserva de los vegetales; el glucógeno es la reserva de animales y hongos (hígado y músculo), y está más ramificado.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 18",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-19",
+   "block": "Biomoléculas",
+   "topic": "Lípidos: características; ácidos grasos saturados e insaturados y sus propiedades",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes cuestiones sobre los lípidos:</b><br>a) Citar las características de los lípidos. <span class=\"redactado\">[0,7]</span><br>b) Definir qué son los ácidos grasos saturados e insaturados. <span class=\"redactado\">[0,65]</span><br>c) Propiedades físicas y químicas de los ácidos grasos. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son biomoléculas orgánicas muy heterogéneas formadas por C, H y O (a veces P y N); son insolubles en agua y solubles en disolventes orgánicos apolares (éter, cloroformo, benceno); tienen funciones energéticas, estructurales, reguladoras y protectoras.</span>",
+    "b) <span class=\"redactado\">Saturados: sin dobles enlaces en la cadena hidrocarbonada (por ejemplo, el palmítico). Insaturados: con uno (monoinsaturados, como el oleico) o más dobles enlaces (poliinsaturados, como el linoleico).</span>",
+    "c) <span class=\"redactado\">Físicas: son anfipáticos (cabeza carboxilo polar y cola apolar), por lo que en agua forman micelas, monocapas o bicapas; su punto de fusión aumenta con la longitud de la cadena y disminuye con el número de dobles enlaces. Químicas: forman ésteres con alcoholes (esterificación, como en los acilglicéridos) y, con bases fuertes, sales de ácidos grasos o jabones (saponificación).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 19",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-20",
+   "block": "Biomoléculas",
+   "topic": "Glúcidos: definición, características químicas, funciones y clasificación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes cuestiones sobre los glúcidos:</b><br>a) Definición. <span class=\"redactado\">[0,5]</span><br>b) Características químicas. <span class=\"redactado\">[0,5]</span><br>c) Funciones. <span class=\"redactado\">[0,5]</span><br>d) Clasificación. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Biomoléculas orgánicas formadas por C, H y O, que químicamente son polihidroxialdehídos o polihidroxicetonas, o moléculas que los liberan por hidrólisis.</span>",
+    "b) <span class=\"redactado\">Tienen varios grupos hidroxilo (–OH) y un grupo carbonilo (aldehído o cetona). Los monosacáridos y muchos disacáridos son solubles, dulces y reductores; los monosacáridos tienen carbonos asimétricos (estereoisomería, formas D y L) y, a partir de cinco carbonos, se ciclan en disolución formando anómeros α y β. Se unen entre sí mediante enlaces O-glucosídicos.</span>",
+    "c) <span class=\"redactado\">Energética (glucosa), de reserva (almidón, glucógeno), estructural (celulosa, quitina), de reconocimiento celular (glucoproteínas y glucolípidos del glucocáliz) y forman parte de otras moléculas (ribosa y desoxirribosa en los ácidos nucleicos).</span>",
+    "d) <span class=\"redactado\">Monosacáridos (osas): no hidrolizables (glucosa, fructosa, ribosa). Ósidos: holósidos, formados solo por monosacáridos (disacáridos como la sacarosa y polisacáridos como el almidón), y heterósidos, con una parte no glucídica (glucoproteínas, glucolípidos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 20",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-22",
+   "block": "Biomoléculas",
+   "topic": "Fragmento de ARN de E. coli: monómeros, función y localización",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La E. coli es la bacteria más común en nuestro organismo. En una muestra, tras la separación y purificación, se ha obtenido el fragmento de oligonucleótidos adjunto donde cada letra simboliza un tipo de base nitrogenada.</b><br>a) ¿A qué tipo de macromolécula corresponderá el fragmento adjunto? <span class=\"redactado\">[0,5]</span><br>b) ¿Por qué tipo de monómeros está formado este fragmento? ¿Cuál es la composición de cada monómero? <span class=\"redactado\">[0,5]</span><br>c) Indique cuál es la principal función de la macromolécula. <span class=\"redactado\">[0,5]</span><br>d) ¿Dónde podemos encontrar esta molécula dentro de la bacteria? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es ácido ribonucleico (ARN): contiene uracilo (U) y ribosa (con –OH en el carbono 2′).</span>",
+    "b) <span class=\"redactado\">Por ribonucleótidos, cada uno formado por un grupo fosfato, una pentosa (ribosa) y una base nitrogenada (A, G, C o U).</span>",
+    "c) <span class=\"redactado\">Expresar la información genética: participa en la síntesis de proteínas (el ARNm lleva la información, el ARNt transporta los aminoácidos y el ARNr forma los ribosomas).</span>",
+    "d) <span class=\"redactado\">En el citoplasma bacteriano (en los ribosomas y libre en el citosol), ya que las bacterias no tienen núcleo; el ARNm se transcribe junto al nucleoide.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 22",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-22.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-22.thumb.webp",
+   "imageDesc": "Cadena de tres ribonucleótidos con fosfatos (P), ribosas y las bases A, U y C, con los extremos 5′ y 3′ indicados.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-23",
+   "block": "Biomoléculas",
+   "topic": "Pardeamiento de la manzana: frío, pH ácido y escaldado frente a la polifenoloxidasa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Cuando cortamos algunas frutas como la manzana, podemos observar en pocos minutos el oscurecimiento de la superficie cortada. Este fenómeno se denomina pardeamiento (oscurecimiento) y desde el punto de vista estético es poco deseable para el consumidor. La responsable de este fenómeno es la polifenoloxidasa, una enzima capaz de oxidar los polifenoles en presencia de oxígeno, dando ese color parduzco típico. Entre los diferentes tratamientos que pueden aplicarse para reducir o evitar el pardeamiento, existe la posibilidad de</b><br>a) bajar la temperatura, <span class=\"redactado\">[0,7]</span><br>b) el tratamiento con ácidos para reducir el pH, <span class=\"redactado\">[0,65]</span><br>c) el tratamiento de escaldado a vapor. Explique razonadamente el fundamento de cada uno de estos tres tratamientos. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Bajar la temperatura reduce la energía cinética de las moléculas: hay menos choques eficaces entre la enzima y su sustrato y la velocidad de la reacción disminuye. La enzima no se destruye: al volver a temperatura ambiente recupera la actividad.</span>",
+    "b) <span class=\"redactado\">Cada enzima tiene un pH óptimo; al bajar el pH cambia la ionización de los aminoácidos de la enzima, en especial los del centro activo, se altera su estructura tridimensional y la enzima pierde actividad (puede llegar a desnaturalizarse).</span>",
+    "c) <span class=\"redactado\">El escaldado (calor) desnaturaliza la enzima: se rompen los enlaces que mantienen su estructura terciaria, se pierde la forma del centro activo y la enzima se inactiva de manera irreversible.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 23",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-24",
+   "block": "Biomoléculas",
+   "topic": "Difusión, ósmosis y transporte activo de una sustancia A",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La concentración extracelular de una sustancia A es de 0,09 mol/L, mientras que su concentración intracelular es de 0,01 mol/L:</b><br>a) Si esta sustancia A puede difundir a través de la membrana, ¿en qué sentido será su difusión neta y hasta qué momento se difundirá? <span class=\"redactado\">[0,5]</span><br>b) Imagine ahora que esta célula es impermeable a la sustancia A y solo difunde el solvente, ¿cómo se denomina este fenómeno? ¿Hacia dónde se moverá el solvente y hasta qué momento? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué ocurrirá con el volumen celular y cómo se llama el fenómeno en las células eucariotas? <span class=\"redactado\">[0,5]</span><br>d) Ante las mismas concentraciones del enunciado, otra célula es capaz de expulsar la sustancia A al exterior. Indique qué tipo de transporte se estará utilizando en este caso y cuáles son las características principales en este tipo de transporte. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La difusión neta será desde el exterior (0,09 mol/L) hacia el interior (0,01 mol/L), a favor de gradiente, hasta que se igualen las concentraciones a ambos lados de la membrana (equilibrio dinámico).</span>",
+    "b) <span class=\"redactado\">Es la ósmosis. El disolvente (agua) se moverá desde el medio hipotónico (el interior celular) hacia el hipertónico (el exterior) hasta que las concentraciones se igualen.</span>",
+    "c) <span class=\"redactado\">La célula pierde agua y su volumen disminuye: en las células animales se llama crenación (y, si tienen pared, como las vegetales, plasmólisis).</span>",
+    "d) <span class=\"redactado\">Transporte activo, ya que la sustancia sale en contra de su gradiente de concentración. Necesita energía (normalmente ATP), está mediado por proteínas transportadoras específicas (bombas), que pueden saturarse, y permite mantener concentraciones distintas dentro y fuera de la célula.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 24",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-25",
+   "block": "Biomoléculas",
+   "topic": "Cuatro funciones de las proteínas con un ejemplo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Explique muy brevemente cuatro posibles funciones de las proteínas, indicando un ejemplo de proteína para cada función. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Estructural: forman estructuras celulares y tisulares resistentes (colágeno de tendones y huesos, queratina del pelo). Enzimática: catalizan las reacciones del metabolismo (amilasa, ADN polimerasa). Transporte: llevan sustancias por la sangre o a través de las membranas (hemoglobina, que transporta O₂; bombas y canales de membrana). Defensa: los anticuerpos o inmunoglobulinas reconocen y neutralizan antígenos. También son válidas la hormonal (insulina), la contráctil (actina y miosina) o la de reserva (ovoalbúmina, caseína).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 25",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-26",
+   "block": "Biomoléculas",
+   "topic": "Identificar colesterol, ATP, ARNt y un fragmento de ADN",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda a las siguientes cuestiones referentes a las figuras adjuntas:</b><br>a) Identifique las siguientes moléculas, indicando el tipo de biomoléculas que son y sus componentes (cuando sea posible). <span class=\"redactado\">[1]</span><br>b) Explique muy brevemente una función importante para cada una de las moléculas. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">A: colesterol, un lípido insaponificable del grupo de los esteroides (núcleo de ciclopentanoperhidrofenantreno con un grupo –OH). B: ATP (adenosín trifosfato), un nucleótido formado por adenina, ribosa y tres grupos fosfato. C: ARN de transferencia (ARNt), un ácido nucleico formado por ribonucleótidos, con forma de hoja de trébol. D: fragmento de una cadena de ADN, formado por desoxirribonucleótidos (fosfato, desoxirribosa y bases A, G, C, T).</span>",
+    "b) <span class=\"redactado\">Colesterol: forma parte de las membranas de las células animales, a las que da estabilidad, y es precursor de las hormonas esteroideas, la vitamina D y los ácidos biliares. ATP: molécula que almacena y transfiere energía en el metabolismo. ARNt: transporta los aminoácidos hasta los ribosomas y los coloca según el codón del ARNm gracias a su anticodón. ADN: almacena y transmite la información genética.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 26",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-26.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-26.thumb.webp",
+   "imageDesc": "A: colesterol; B: ATP; C: ARN de transferencia en hoja de trébol; D: fragmento de una cadena de ADN con extremos 5′ y 3′.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-30",
+   "block": "Biomoléculas",
+   "topic": "Diferencias entre ADN y ARN: composición, localización, función y estructura",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Diferencias entre ADN y ARN atendiendo a:</b><br>a) Composición <span class=\"redactado\">[0,5]</span><br>b) Localización <span class=\"redactado\">[0,5]</span><br>c) Función <span class=\"redactado\">[0,5]</span><br>d) Estructura <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Composición: el ADN tiene desoxirribosa y las bases A, G, C y T; el ARN tiene ribosa y las bases A, G, C y U.</span>",
+    "b) <span class=\"redactado\">Localización: en eucariotas, el ADN está en el núcleo, las mitocondrias y los cloroplastos; el ARN, en el núcleo, el nucléolo, el citoplasma y los ribosomas. En procariotas, ambos están en el citoplasma.</span>",
+    "c) <span class=\"redactado\">Función: el ADN almacena y transmite la información genética; el ARN participa en su expresión (síntesis de proteínas).</span>",
+    "d) <span class=\"redactado\">Estructura: el ADN es una doble hélice de dos cadenas antiparalelas y complementarias; el ARN suele ser una sola cadena, más corta, que puede plegarse sobre sí misma, como el ARNt.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 30",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-31",
+   "block": "Biomoléculas",
+   "topic": "Definición de glúcido y función de glucosa, ribosa, celulosa, almidón y glucógeno",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Definir que es un glúcido. Citar la función que le parezca más relevante de los siguientes glúcidos: glucosa, ribosa, celulosa, almidón, glucógeno. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Un glúcido es una biomolécula orgánica formada por C, H y O, que es un polihidroxialdehído o una polihidroxicetona, o una molécula que los libera por hidrólisis. Glucosa: principal combustible celular, se oxida en la respiración para obtener energía. Ribosa: forma parte de los nucleótidos del ARN y del ATP. Celulosa: polisacárido estructural de la pared celular vegetal. Almidón: polisacárido de reserva energética de los vegetales. Glucógeno: polisacárido de reserva energética de animales y hongos, en el hígado y los músculos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 31",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-33",
+   "block": "Biomoléculas",
+   "topic": "Funciones biológicas de los glúcidos y de las proteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique brevemente:</b><br>a) Funciones biológicas de los glúcidos. <span class=\"redactado\">[1]</span><br>b) Funciones biológicas de las proteínas. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Energética (glucosa), de reserva (almidón en vegetales y glucógeno en animales), estructural (celulosa de la pared vegetal y quitina del exoesqueleto de artrópodos y de la pared de los hongos), de reconocimiento celular (oligosacáridos del glucocáliz) y forman parte de otras moléculas (ribosa y desoxirribosa de los ácidos nucleicos).</span>",
+    "b) <span class=\"redactado\">Estructural (colágeno, queratina), enzimática (amilasa), transporte (hemoglobina), defensa (anticuerpos), hormonal (insulina), contráctil (actina y miosina), de reserva (ovoalbúmina) y homeostática (regulación del pH y de la presión osmótica).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 33",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-34",
+   "block": "Biomoléculas",
+   "topic": "Papel de los coenzimas, la clorofila, las histonas y la ARN polimerasa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique brevemente el papel de:</b><br>a) Los coenzimas. <span class=\"redactado\">[0,5]</span><br>b) La clorofila. <span class=\"redactado\">[0,5]</span><br>c) Las histonas. <span class=\"redactado\">[0,5]</span><br>d) La enzima RNA polimerasa. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son moléculas orgánicas no proteicas, muchas derivadas de vitaminas, que se unen a la apoenzima y son necesarias para su actividad; actúan transportando electrones o grupos químicos de una reacción a otra (NAD⁺, FAD, coenzima A).</span>",
+    "b) <span class=\"redactado\">Es el pigmento fotosintético de los cloroplastos: absorbe la energía de la luz y, en el centro de reacción de los fotosistemas, cede electrones excitados, iniciando la fase luminosa de la fotosíntesis.</span>",
+    "c) <span class=\"redactado\">Son proteínas básicas que se asocian al ADN de los eucariotas formando los nucleosomas; empaquetan el ADN en la cromatina y en los cromosomas y participan en la regulación de la expresión génica.</span>",
+    "d) <span class=\"redactado\">Es la enzima que sintetiza ARN a partir de un molde de ADN (transcripción), uniendo ribonucleótidos complementarios en sentido 5′→3′.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 34",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-36",
+   "block": "Biomoléculas",
+   "topic": "Características de los carbohidratos; efecto de una enzima; sitio activo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique:</b><br>a) ¿Qué características comunes tienen los carbohidratos? <span class=\"redactado\">[0,7]</span><br>b) ¿Cómo afecta una enzima a una reacción? ¿Qué ocurriría con la reacción en ausencia de la enzima? <span class=\"redactado\">[0,65]</span><br>c) ¿Qué es el sitio activo de un enzima? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Están formados por C, H y O; son polihidroxialdehídos o polihidroxicetonas (o los liberan por hidrólisis), con varios grupos –OH y un grupo carbonilo; los sencillos son solubles en agua, dulces y reductores, y se unen mediante enlaces O-glucosídicos.</span>",
+    "b) <span class=\"redactado\">La enzima disminuye la energía de activación de la reacción, de modo que esta ocurre mucho más rápido a la temperatura celular, sin modificar su equilibrio ni consumirse. Sin la enzima, la reacción se produciría igualmente, pero tan despacio que en la práctica no tendría lugar a una velocidad útil para la célula.</span>",
+    "c) <span class=\"redactado\">Es la zona de la enzima, formada por unos pocos aminoácidos, donde se une específicamente el sustrato y se produce la reacción.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 36",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-37",
+   "block": "Biomoléculas",
+   "topic": "Celulosa del algodón y fibroína de la seda: lámina β, enlace peptídico y orgánulo de síntesis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Algunas de nuestras prendas de vestir tienen un origen vegetal y están hechas de algodón, que contiene celulosa. Otras, como la seda, son de origen animal. La seda está formada por una proteína que forma láminas b con cadenas que repiten una secuencia de glicina-serina-glicina-alanina-glicina-alanina.</b><br>a) ¿Qué es la celulosa? ¿Qué función tiene en el vegetal de origen? ¿De qué estructura forma parte? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué es una lámina b? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué tipo de enlace unirá a la glicina con la serina? Exprese la formación del enlace de una forma general. <span class=\"redactado\">[0,5]</span><br>d) ¿En qué orgánulo de las células del gusano de seda se habrán formado estos enlaces y sintetizado la proteína? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La celulosa es un homopolisacárido estructural formado por moléculas de β-D-glucosa unidas por enlaces β(1→4), sin ramificar; las cadenas se unen por puentes de hidrógeno formando microfibrillas. Da resistencia y rigidez al vegetal y forma parte de la pared celular.</span>",
+    "b) <span class=\"redactado\">Es una estructura secundaria de las proteínas en la que la cadena polipeptídica se dispone en zigzag y varios segmentos se colocan uno junto a otro, paralelos o antiparalelos, unidos por puentes de hidrógeno entre los grupos –CO– y –NH– de cadenas vecinas.</span>",
+    "c) <span class=\"redactado\">Un enlace peptídico. De forma general: R₁–COOH + H₂N–R₂ → R₁–CO–NH–R₂ + H₂O, es decir, el grupo carboxilo de la glicina reacciona con el grupo amino de la serina y se libera una molécula de agua.</span>",
+    "d) <span class=\"redactado\">En los ribosomas, que en una proteína de secreción como la fibroína están unidos al retículo endoplasmático rugoso; después pasa al aparato de Golgi para su secreción.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 37",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-38",
+   "block": "Metabolismo",
+   "topic": "ATP: tipo de molécula, papel y síntesis en mitocondrias y cloroplastos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación al metabolismo energético de las células, responda a las siguientes cuestiones:</b><br>a) ¿Qué tipo de molécula es el ATP? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué papel desempeña? <span class=\"redactado\">[0,5]</span><br>c) ¿Cómo desempeña su papel? <span class=\"redactado\">[0,5]</span><br>d) ¿Qué papel juegan las membranas en la síntesis de ATP en las mitocondrias y en los cloroplastos? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un nucleótido (adenosín trifosfato) formado por adenina, ribosa y tres grupos fosfato.</span>",
+    "b) <span class=\"redactado\">Es la molécula que almacena y transfiere energía en las células: acopla las reacciones que liberan energía (catabólicas) con las que la consumen (anabólicas, transporte activo, contracción).</span>",
+    "c) <span class=\"redactado\">Los enlaces entre los fosfatos son enlaces de alta energía: al hidrolizarse el ATP en ADP + Pi se libera energía que se usa en otras reacciones, y al fosforilarse el ADP se almacena energía en forma de ATP.</span>",
+    "d) <span class=\"redactado\">En la membrana interna de las mitocondrias y en la membrana de los tilacoides se encuentran las cadenas de transporte de electrones, que bombean protones y crean un gradiente electroquímico. Los protones vuelven a atravesar la membrana a través de la ATP sintasa, que aprovecha ese flujo para sintetizar ATP (teoría quimiosmótica): fosforilación oxidativa en la mitocondria y fotofosforilación en el cloroplasto.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 38",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-39",
+   "block": "Biomoléculas",
+   "topic": "Suero fisiológico isotónico, hipertónico e hipotónico con glóbulos rojos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "La concentración salina en el interior de los glóbulos rojos de la sangre de las personas es del 0,9%. El suero fisiológico que se inyecta por vía intravenosa a los enfermos también posee una concentración del 0,9%. ¿Por qué es importante que las disoluciones salinas en alimentación intravenosa sean isotónicas con el medio intracelular de los glóbulos rojos? ¿Qué ocurriría si el medio fuera hipertónico? ¿Y si fuera hipotónico? <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Si la disolución es isotónica, la concentración es igual dentro y fuera del glóbulo rojo: entra y sale la misma cantidad de agua y la célula mantiene su forma y su función. Si fuera hipertónica, el agua saldría de los glóbulos rojos por ósmosis y se arrugarían (crenación). Si fuera hipotónica, el agua entraría en ellos, se hincharían y acabarían rompiéndose (hemólisis).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 39",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-40",
+   "block": "Biomoléculas",
+   "topic": "Tejido vegetal o animal en soluciones hipotónicas e hipertónicas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Si un tejido vegetal o animal se introduce en soluciones de diferentes concentraciones osmóticas:</b><br>a) ¿Qué ocurriría si la solución utilizada fuera hipotónica? Razone la respuesta. <span class=\"redactado\">[0,5]</span><br>b) ¿Qué ocurriría si la solución utilizada fuera hipertónica? Razone la respuesta. <span class=\"redactado\">[0,5]</span><br>c) Explique con qué propiedad de la membrana plasmática están relacionadas las respuestas de los apartados anteriores. <span class=\"redactado\">[0,5]</span><br>d) Cite dos ejemplos: uno relacionado con la respuesta del apartado a) y otro con la respuesta del apartado b). <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El agua entraría en las células por ósmosis, ya que el medio está menos concentrado que el interior. Las células animales se hincharían hasta romperse (lisis); las vegetales se hincharían pero la pared impediría que se rompieran (turgencia).</span>",
+    "b) <span class=\"redactado\">El agua saldría de las células: las animales se arrugarían (crenación) y en las vegetales la vacuola se reduciría y la membrana se separaría de la pared (plasmólisis).</span>",
+    "c) <span class=\"redactado\">Con la permeabilidad selectiva de la membrana plasmática, que es semipermeable: deja pasar el agua (también por las acuaporinas) pero no muchos solutos.</span>",
+    "d) <span class=\"redactado\">Hipotónica: la hemólisis de los glóbulos rojos en agua destilada, o la turgencia de las plantas regadas. Hipertónica: la plasmólisis de las células de una hoja de lechuga aliñada con sal, o la conservación de alimentos en salazón o en almíbar.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 40",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-42",
+   "block": "Biomoléculas",
+   "topic": "Células en disoluciones de distinta concentración salina: ósmosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "En la figura se representan células (animales o vegetales) que están en disolución con diferente concentración salina. Explica cómo tiene que ser la concentración salina de la disolución en cada caso y cómo se puede explicar ese cambio de forma. ¿Cuál es el nombre de este proceso y que repercusiones tiene en los seres vivos? <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">A: medio hipertónico. El agua sale de la célula por ósmosis: en la vegetal, la vacuola se reduce y la membrana se separa de la pared (plasmólisis); en el glóbulo rojo, se arruga (crenación). B: medio isotónico. Entra y sale la misma cantidad de agua y la célula conserva su forma. C: medio hipotónico. El agua entra: la célula vegetal se pone turgente (la pared impide que se rompa) y la animal se hincha y puede romperse (hemólisis). El proceso es la ósmosis, el paso del agua a través de una membrana semipermeable desde el medio menos concentrado al más concentrado. Repercusiones: los seres vivos tienen que mantener su medio interno isotónico con sus células (regulación osmótica); la turgencia mantiene erguidas las plantas herbáceas y la apertura de los estomas, y la ósmosis permite la absorción de agua por las raíces.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 42",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-42.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-42.thumb.webp",
+   "imageDesc": "Células vegetales (arriba) y glóbulos rojos (abajo) en tres disoluciones A, B y C, con flechas de entrada y salida de agua.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-44",
+   "block": "Biomoléculas",
+   "topic": "Sistemas tampón: el plasma frente a una disolución de cloruro sódico",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Al añadir un ácido a una disolución de cloruro sódico se produce un gran descenso en el pH. Sin embargo, si se añade la misma cantidad de ácido al plasma sanguíneo, apenas cambia el pH. Propón una explicación para este hecho. ¿Cuáles serían las consecuencias de las variaciones bruscas de pH en los seres vivos? <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">El plasma sanguíneo contiene sistemas tampón o amortiguadores (sobre todo el tampón bicarbonato, H₂CO₃/HCO₃⁻, y también fosfato y proteínas), formados por un ácido débil y su base conjugada: cuando se añade un ácido, la base conjugada capta los H⁺ y el pH apenas cambia. La disolución de cloruro sódico no tiene tampón, por lo que los H⁺ añadidos bajan mucho el pH. Las variaciones bruscas de pH alteran la carga de las proteínas y desnaturalizan las enzimas, que dejan de funcionar, lo que altera el metabolismo y puede causar la muerte celular (por ejemplo, la acidosis o la alcalosis).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 44",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-46",
+   "block": "Biomoléculas",
+   "topic": "El agua: estructura, propiedades, funciones y disoluciones coloidales",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas sobre el agua:</b><br>a) Describa la estructura de la molécula de agua y represéntela mediante un esquema. <span class=\"redactado\">[0,5]</span><br>b) Enumere cuatro de sus propiedades fisicoquímicas relacionándolas con sus funciones biológicas <span class=\"redactado\">[0,5]</span><br>c) Enumere cuatro de las funciones biológicas del agua relacionándolas con las propiedades fisicoquímicas que las hacen posibles <span class=\"redactado\">[0,5]</span><br>d) Explique qué es una disolución coloidal e indica su importancia en los seres vivos. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un átomo de oxígeno unido a dos de hidrógeno por enlaces covalentes, con un ángulo de unos 104,5°. El oxígeno, más electronegativo, atrae los electrones: queda con carga parcial negativa y los hidrógenos con carga parcial positiva, así que es una molécula dipolar que forma puentes de hidrógeno con otras moléculas de agua. Esquema: H–O–H en forma de V con δ⁻ en el oxígeno y δ⁺ en los hidrógenos.</span>",
+    "b) <span class=\"redactado\">Elevado poder disolvente (por su polaridad), que la hace el medio donde ocurren las reacciones; elevado calor específico, que la convierte en amortiguador térmico; elevado calor de vaporización, que permite refrigerar mediante la transpiración y el sudor; elevada cohesión y adhesión (capilaridad), que permite el ascenso de la savia; y menor densidad del hielo que del agua líquida, que permite la vida bajo el hielo.</span>",
+    "c) <span class=\"redactado\">Disolvente y medio de reacción (poder disolvente), transporte de sustancias (disolvente y capilaridad), termorreguladora (calor específico y de vaporización), estructural o de sostén (cohesión: esqueleto hidrostático, turgencia) y amortiguadora en las articulaciones (incompresibilidad, líquido sinovial).</span>",
+    "d) <span class=\"redactado\">Es una dispersión en agua de partículas de gran tamaño (macromoléculas como las proteínas), que no sedimentan. Pueden estar en estado de sol (fluido) o de gel (semisólido); el citoplasma es un coloide, y el paso de sol a gel interviene en el movimiento celular y en la formación de pseudópodos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 46",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-47",
+   "block": "Biomoléculas",
+   "topic": "Oligoelementos y biomoléculas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Define el concepto de oligoelemento y pon dos ejemplos nombrando qué papel juegan en el funcionamiento del organismo. Define biomolécula y haz el esquema de los mismos. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Un oligoelemento es un bioelemento que se encuentra en los seres vivos en proporción muy pequeña (menos del 0,1 %), pero que es imprescindible. Por ejemplo: el hierro (Fe), que forma parte del grupo hemo de la hemoglobina y transporta el oxígeno; el yodo (I), que forma parte de las hormonas tiroideas; el magnesio y el cobalto también son ejemplos (el Mg en la clorofila, el Co en la vitamina B12). Una biomolécula (principio inmediato) es una molécula que forma parte de los seres vivos, constituida por bioelementos. Esquema: inorgánicas (agua, sales minerales, gases) y orgánicas (glúcidos, lípidos, proteínas y ácidos nucleicos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 47",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-48",
+   "block": "Biomoléculas",
+   "topic": "La molécula de agua: características y puentes de hidrógeno",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Describa tres características de esta molécula ¿Qué tipo de enlace se establece entre varias moléculas de esta sustancia? Cite dos propiedades que dependen de ese enlace. El enlace que acaba de describir estabiliza una serie de estructuras de macromoléculas orgánicas. Cite dos de estas macromoléculas. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Tres características: está formada por un átomo de oxígeno y dos de hidrógeno unidos por enlaces covalentes; su forma es angular, de unos 104,5°; y es dipolar, con carga parcial negativa en el oxígeno y positiva en los hidrógenos (eléctricamente neutra en conjunto). Entre varias moléculas de agua se establecen puentes de hidrógeno. Dependen de ellos, por ejemplo, su elevado calor específico y de vaporización, su elevada cohesión y tensión superficial, que sea líquida a temperatura ambiente y la menor densidad del hielo. Los puentes de hidrógeno estabilizan la estructura secundaria y terciaria de las proteínas y la doble hélice del ADN (entre las bases complementarias); también unen las cadenas de celulosa.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 48",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-48.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-48.thumb.webp",
+   "imageDesc": "Modelo de esferas de la molécula de agua: un oxígeno grande unido a dos hidrógenos.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-49",
+   "block": "Biomoléculas",
+   "topic": "Celulosa como nutriente; jabones y saponificación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) Explique la razón por la que siendo la celulosa el polisacárido más abundante de la Tierra, no es utilizado como nutriente por todos los seres vivos. <span class=\"redactado\">[1]</span><br>b) ¿De qué tipo de lípidos se podría obtener un jabón? ¿Cómo se llama la reacción química que lleva a su formación? <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La celulosa está formada por glucosas unidas por enlaces β(1→4), y la mayoría de los animales, incluido el ser humano, no tienen la enzima capaz de romper estos enlaces (celulasa). Solo la producen algunos microorganismos (bacterias, protozoos, hongos); los rumiantes y las termitas la aprovechan gracias a los microorganismos simbiontes de su tubo digestivo.</span>",
+    "b) <span class=\"redactado\">De los lípidos saponificables, que contienen ácidos grasos, como los triacilglicéridos (grasas y aceites). La reacción es la saponificación: hidrólisis de los enlaces éster con una base fuerte (NaOH o KOH), que da glicerina y sales de ácidos grasos (jabones).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 49",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-52",
+   "block": "Biomoléculas",
+   "topic": "Celulosa de la pared vegetal y otros polisacáridos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Las paredes de las células vegetales están formadas mayoritariamente de un homopolisacárido:</b><br>a) ¿De qué compuesto se trata? <span class=\"redactado\">[0,7]</span><br>b) ¿Qué estructura tiene dicho compuesto? <span class=\"redactado\">[0,65]</span><br>c) Indica qué otras biomoléculas poliméricas tienen una composición parecida a la molécula indicada anteriormente, señala para cada una de ellas su función biológica. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La celulosa.</span>",
+    "b) <span class=\"redactado\">Es un homopolisacárido lineal de β-D-glucosas unidas por enlaces β(1→4). Las cadenas son rectas y se disponen paralelas, unidas entre sí por puentes de hidrógeno, formando microfibrillas y fibras muy resistentes e insolubles.</span>",
+    "c) <span class=\"redactado\">El almidón, polímero de α-glucosa (amilosa y amilopectina), es la reserva energética de los vegetales. El glucógeno, también de α-glucosa y muy ramificado, es la reserva energética de animales y hongos. La quitina, polímero de N-acetilglucosamina unida por enlaces β(1→4), tiene función estructural en el exoesqueleto de los artrópodos y en la pared celular de los hongos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 52",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-54",
+   "block": "Biomoléculas",
+   "topic": "Semejanzas y diferencias entre celulosa y almidón",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Las células vegetales presentan unas biomoléculas muy características, como la celulosa, y el almidón:</b><br>a) Indique las semejanzas y las diferencias más importantes entre la celulosa y el almidón. <span class=\"redactado\">[1]</span><br>b) Indique en qué parte de la célula se encuentra la celulosa y la importancia biológica de la misma. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Semejanzas: ambos son homopolisacáridos vegetales formados por glucosas unidas por enlaces O-glucosídicos. Diferencias: el almidón está formado por α-glucosas con enlaces α(1→4), y α(1→6) en las ramificaciones de la amilopectina, adopta forma helicoidal, puede ser digerido por la mayoría de los seres vivos y es la reserva energética; la celulosa está formada por β-glucosas con enlaces β(1→4), es lineal y forma fibras unidas por puentes de hidrógeno, muy pocos organismos pueden digerirla y tiene función estructural.</span>",
+    "b) <span class=\"redactado\">En la pared celular, por fuera de la membrana plasmática. Da forma, rigidez y resistencia a la célula vegetal, la protege y le permite soportar la presión de turgencia sin romperse. Además es la biomolécula orgánica más abundante de la Tierra y la fibra de la dieta.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 54",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-55",
+   "block": "Biomoléculas",
+   "topic": "Glucógeno, celulosa y almidón; glucoproteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) ¿Qué tienen en común el glucógeno, la celulosa y el almidón? <span class=\"redactado\">[0,4]</span><br>b) ¿En qué se diferencian desde el punto de vista de su estructura y su función? <span class=\"redactado\">[0,4]</span><br>c) ¿Qué son las glucoproteínas? <span class=\"redactado\">[0,4]</span><br>d) ¿En qué parte de la célula suelen estar presentes? <span class=\"redactado\">[0,4]</span><br>e) ¿Qué papel biológico desempeñan allí? <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Los tres son homopolisacáridos formados por moléculas de glucosa unidas por enlaces O-glucosídicos.</span>",
+    "b) <span class=\"redactado\">El almidón y el glucógeno están formados por α-glucosas con enlaces α(1→4) y ramificaciones α(1→6) (el glucógeno, más ramificado) y son de reserva energética: el almidón en vegetales y el glucógeno en animales y hongos. La celulosa está formada por β-glucosas con enlaces β(1→4), es lineal, forma fibras y tiene función estructural en la pared vegetal.</span>",
+    "c) <span class=\"redactado\">Son heteroproteínas formadas por una proteína unida covalentemente a una parte glucídica (oligosacáridos).</span>",
+    "d) <span class=\"redactado\">En la cara externa de la membrana plasmática, formando parte del glucocáliz; también se secretan (algunas hormonas, anticuerpos, mucinas).</span>",
+    "e) <span class=\"redactado\">Intervienen en el reconocimiento celular: son marcadores de la identidad de la célula (antígenos de los grupos sanguíneos, del complejo mayor de histocompatibilidad), actúan como receptores de hormonas y otras señales, y participan en la adhesión entre células y en la protección de la superficie celular.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 55",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-56",
+   "block": "Biomoléculas",
+   "topic": "Celulosa y glucógeno: estructura, enlace, función y localización",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Referente a los polisacáridos:</b><br>a) Escriba la estructura, enlace característico, función y localización celular de la celulosa. <span class=\"redactado\">[1]</span><br>b) Escriba la estructura, enlaces característicos, función y localización fundamental del glucógeno. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Celulosa: cadena lineal de β-D-glucosas unidas por enlaces β(1→4); las cadenas se unen por puentes de hidrógeno formando microfibrillas. Función estructural. Se encuentra en la pared celular de las células vegetales.</span>",
+    "b) <span class=\"redactado\">Glucógeno: polímero muy ramificado de α-D-glucosas unidas por enlaces α(1→4) en las cadenas y α(1→6) en las ramificaciones (cada 8-12 glucosas). Función de reserva energética. Se encuentra en el citoplasma (en gránulos) de las células animales, sobre todo en el hígado y en los músculos, y en los hongos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 56",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-57",
+   "block": "Biomoléculas",
+   "topic": "Monosacáridos: definición, aldosas y cetosas; dos polisacáridos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) Defina qué son los monosacáridos y cite dos funciones biológicas. <span class=\"redactado\">[0,7]</span><br>b) Indique el nombre que reciben en función de la posición de los grupos funcionales y ponga un ejemplo de cada uno. <span class=\"redactado\">[0,65]</span><br>c) Nombre dos polisacáridos importantes, indicando dos características estructurales o funcionales de cada uno de ellos. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son los glúcidos más sencillos, que no se pueden hidrolizar en otros menores: polihidroxialdehídos o polihidroxicetonas de 3 a 7 carbonos, solubles, dulces y reductores. Funciones: energética (la glucosa es el principal combustible celular) y estructural, como componentes de otras moléculas (ribosa y desoxirribosa en los ácidos nucleicos).</span>",
+    "b) <span class=\"redactado\">Aldosas, si el grupo carbonilo es un aldehído en el carbono 1 (glucosa, ribosa, gliceraldehído); cetosas, si es una cetona en un carbono interior (fructosa, ribulosa, dihidroxiacetona).</span>",
+    "c) <span class=\"redactado\">Almidón: polímero de α-glucosa con enlaces α(1→4) y α(1→6), reserva energética de los vegetales. Celulosa: polímero lineal de β-glucosa con enlaces β(1→4), forma fibras y tiene función estructural en la pared vegetal. También valen el glucógeno o la quitina.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 57",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-60",
+   "block": "Biomoléculas",
+   "topic": "Identificar el glucógeno (o la amilopectina): enlaces y ejemplos de polisacáridos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) ¿Qué molécula se representa en la imagen adjunta? <span class=\"redactado\">[0,5]</span><br>b) ¿A qué grupo de biomoléculas pertenece? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué tipo de enlace une a los monómeros de esta imagen? <span class=\"redactado\">[0,5]</span><br>d) Cite tres ejemplos de este tipo de moléculas y diga en dónde las podemos encontrar. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un polisacárido ramificado formado por moléculas de α-glucosa: glucógeno (o amilopectina, la fracción ramificada del almidón).</span>",
+    "b) <span class=\"redactado\">A los glúcidos, en concreto a los polisacáridos (homopolisacáridos).</span>",
+    "c) <span class=\"redactado\">El enlace O-glucosídico: α(1→4) en las cadenas lineales y α(1→6) en los puntos de ramificación.</span>",
+    "d) <span class=\"redactado\">Almidón, en los plastos (amiloplastos) de las células vegetales, por ejemplo en los tubérculos y semillas; glucógeno, en el citoplasma de las células del hígado y del músculo y en los hongos; celulosa, en la pared de las células vegetales. También la quitina, en el exoesqueleto de los artrópodos y la pared de los hongos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 60",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-60.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-60.thumb.webp",
+   "imageDesc": "Fragmento de polisacárido ramificado: cadenas de glucosas en anillo unidas entre sí con un punto de ramificación.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-61",
+   "block": "Biomoléculas",
+   "topic": "Homopolisacáridos: almidón, glucógeno y celulosa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Homopolisacáridos en los seres vivos:</b><br>a) Enumere los tres principales. <span class=\"redactado\">[0,7]</span><br>b) Explique las características químicas y estructura molecular de cada uno de ellos <span class=\"redactado\">[0,65]</span><br>c) Diga dónde se encuentran principalmente cada uno en los seres vivos y qué función cumplen en los organismos que los contienen. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Almidón, glucógeno y celulosa (también la quitina).</span>",
+    "b) <span class=\"redactado\">Almidón: polímero de α-D-glucosa formado por amilosa, cadena helicoidal sin ramificar con enlaces α(1→4), y amilopectina, ramificada, con enlaces α(1→6) cada 15-30 glucosas. Glucógeno: polímero de α-D-glucosa, como la amilopectina pero más ramificado (cada 8-12 glucosas). Celulosa: polímero lineal de β-D-glucosa con enlaces β(1→4); las cadenas se unen por puentes de hidrógeno y forman microfibrillas.</span>",
+    "c) <span class=\"redactado\">Almidón: en los plastos de las células vegetales (semillas, tubérculos, raíces), función de reserva energética. Glucógeno: en el citoplasma de las células animales (hígado y músculo) y de los hongos, función de reserva energética. Celulosa: en la pared celular vegetal, función estructural.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 61",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-62",
+   "block": "Biomoléculas",
+   "topic": "Glúcidos: características, clasificación, pentosas y hexosas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Características generales y clasificación de los glúcidos. Cite dos pentosas y dos hexosas. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Los glúcidos están formados por C, H y O; son polihidroxialdehídos o polihidroxicetonas, o compuestos que los liberan por hidrólisis. Se clasifican en monosacáridos u osas (no hidrolizables; aldosas o cetosas, según el grupo carbonilo, y triosas, tetrosas, pentosas, hexosas…, según el número de carbonos) y ósidos: holósidos (solo monosacáridos: disacáridos, oligosacáridos y polisacáridos) y heterósidos (con una parte no glucídica: glucolípidos y glucoproteínas). Pentosas: ribosa y desoxirribosa (también ribulosa). Hexosas: glucosa y fructosa (también galactosa).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 62",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-67",
+   "block": "Biomoléculas",
+   "topic": "Triglicéridos y fosfoglicéridos: diferencias y semejanzas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Escriba las diferencias y semejanzas entre los triglicéridos y los fosfoglicéridos, tanto de composición como de estructura y función. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Semejanzas: ambos son lípidos saponificables formados por glicerina unida mediante enlaces éster a ácidos grasos. Diferencias de composición: el triglicérido tiene tres ácidos grasos; el fosfoglicérido, dos ácidos grasos y un ácido fosfórico unido a su vez a un alcohol o aminoalcohol. De estructura: el triglicérido es apolar (hidrófobo), mientras que el fosfoglicérido es anfipático, con una cabeza polar y dos colas apolares, por lo que forma bicapas y micelas en el agua. De función: el triglicérido es de reserva energética y aislamiento térmico; el fosfoglicérido es estructural, forma la bicapa de las membranas celulares.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 67",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-70",
+   "block": "Biomoléculas",
+   "topic": "Lípidos: definición, clasificación, anfipáticos y bicapa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Todos los seres vivos presentan lípidos en su composición:</b><br>a) ¿Qué es un lípido? <span class=\"redactado\">[0,5]</span><br>b) Según su estructura molecular, nombre los tipos de lípidos (puede realizar un esquema para ello). <span class=\"redactado\">[0,5]</span><br>c) ¿Cuál es el significado de anfipático? ¿En qué moléculas se presenta este comportamiento? <span class=\"redactado\">[0,5]</span><br>d) Dibuje la disposición en la que se encuentran en las membranas. ¿Qué nombre recibe esta disposición? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Biomoléculas orgánicas muy diversas, formadas por C, H y O (a veces P y N), insolubles en agua y solubles en disolventes orgánicos apolares.</span>",
+    "b) <span class=\"redactado\">Saponificables, que contienen ácidos grasos: acilglicéridos, ceras y lípidos de membrana (fosfoglicéridos, esfingolípidos). Insaponificables, sin ácidos grasos: terpenos (carotenoides, vitaminas A, E, K), esteroides (colesterol, hormonas esteroideas, vitamina D) y eicosanoides (prostaglandinas). Los ácidos grasos son la base de los primeros.</span>",
+    "c) <span class=\"redactado\">Una molécula anfipática tiene una parte polar (hidrófila) y otra apolar (hidrófoba). Se presenta en los ácidos grasos, los fosfolípidos, los glucolípidos y, en menor grado, el colesterol.</span>",
+    "d) <span class=\"redactado\">Las cabezas polares quedan hacia el agua, a ambos lados, y las colas apolares hacia el interior, enfrentadas entre sí: es la bicapa lipídica.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 70",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-72",
+   "block": "Biomoléculas",
+   "topic": "Fosfolípidos: composición, saponificación y anfipatía",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) Explique la composición y estructura de los fosfolípidos e indique el nombre de los enlaces que se establecen entre sus componentes. <span class=\"redactado\">[0,7]</span><br>b) Explique por qué son lípidos saponificables. <span class=\"redactado\">[0,65]</span><br>c) Indique qué propiedad de los fosfolípidos les permite formar la estructura básica de las membranas celulares. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un fosfoglicérido está formado por glicerina, dos ácidos grasos unidos a los carbonos 1 y 2 mediante enlaces éster, y un ácido fosfórico unido al carbono 3 por un enlace éster (fosfoéster), al que a su vez se une un alcohol o aminoalcohol (colina, etanolamina, serina…) por otro enlace éster (en conjunto, un enlace fosfodiéster).</span>",
+    "b) <span class=\"redactado\">Porque contienen ácidos grasos unidos mediante enlaces éster, que se rompen al tratarlos con una base fuerte (hidrólisis alcalina), formando sales de ácidos grasos (jabones).</span>",
+    "c) <span class=\"redactado\">Su carácter anfipático: tienen una cabeza polar (fosfato y alcohol) y dos colas apolares (cadenas de los ácidos grasos). En el agua se colocan con las cabezas hacia el medio acuoso y las colas hacia el interior, formando espontáneamente bicapas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 72",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-73",
+   "block": "Biomoléculas",
+   "topic": "Acilglicéridos, ácidos grasos, fosfolípidos, micelas y bicapas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación a los lípidos:</b><br>a) ¿Qué es un acilglicérido? <span class=\"redactado\">[0,3]</span><br>b) ¿Cómo definiría un ácido graso? <span class=\"redactado\">[0,3]</span><br>c) Cuando se habla de ácidos grasos saturados e insaturados, ¿qué se quiere decir? <span class=\"redactado\">[0,3]</span><br>d) ¿Cómo es la estructura de un fosfolípido? <span class=\"redactado\">[0,3]</span><br>e) ¿Cuál es la razón por la que los fosfolípidos se orientan espontáneamente en agua formando películas o micelas? <span class=\"redactado\">[0,3]</span><br>f) ¿Qué importante función tienen las micelas en las células? <span class=\"redactado\">[0,25]</span><br>g) ¿Qué es una bicapa lipídica? <span class=\"redactado\">[0,25]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un lípido saponificable formado por glicerina esterificada con uno, dos o tres ácidos grasos.</span>",
+    "b) <span class=\"redactado\">Un ácido carboxílico de cadena larga: una cadena hidrocarbonada, con número par de carbonos, y un grupo –COOH en un extremo.</span>",
+    "c) <span class=\"redactado\">Los saturados solo tienen enlaces simples entre carbonos; los insaturados tienen uno (monoinsaturados) o varios (poliinsaturados) dobles enlaces.</span>",
+    "d) <span class=\"redactado\">Una cabeza polar (glicerina con un grupo fosfato y un alcohol o aminoalcohol) y dos colas apolares (dos ácidos grasos).</span>",
+    "e) <span class=\"redactado\">Porque son anfipáticos: las cabezas polares interaccionan con el agua y las colas hidrófobas se agrupan entre sí, evitando el contacto con ella.</span>",
+    "f) <span class=\"redactado\">Las micelas permiten dispersar los lípidos en el medio acuoso; en el tubo digestivo, las sales biliares forman micelas que emulsionan las grasas y facilitan su digestión y absorción.</span>",
+    "g) <span class=\"redactado\">Una doble capa de lípidos anfipáticos con las colas hidrófobas hacia el interior y las cabezas polares hacia los dos lados acuosos. Es la estructura básica de todas las membranas celulares.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 73",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-75",
+   "block": "Biomoléculas",
+   "topic": "Ácido linoleico: tipo de molécula, función, propiedad y dobles enlaces",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "En relación con la fórmula adjunta: CH<sub>3</sub>–(CH<sub>2</sub>)<sub>4</sub>–CH=CH–CH<sub>2</sub>–CH=CH–(CH<sub>2</sub>)<sub>7</sub>–COOH<br>a) ¿Qué tipo de biomolécula representa? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué función puede tener en un organismo? <span class=\"redactado\">[0,5]</span><br>c) Explica una propiedad de esta molécula. <span class=\"redactado\">[0,5]</span><br>d) ¿Qué importancia tienen los enlaces marcados? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un ácido graso poliinsaturado (con dos dobles enlaces), el ácido linoleico; es un lípido.</span>",
+    "b) <span class=\"redactado\">Forma parte de los lípidos saponificables (triglicéridos de reserva y fosfolípidos de las membranas); es un ácido graso esencial que los animales deben tomar en la dieta, y es precursor de otras moléculas como las prostaglandinas.</span>",
+    "c) <span class=\"redactado\">Es anfipático: el grupo carboxilo es polar y la cadena hidrocarbonada, apolar, de modo que en agua forma micelas o monocapas. También se puede citar que forma ésteres (esterificación) y jabones con bases fuertes (saponificación), o que su punto de fusión es bajo.</span>",
+    "d) <span class=\"redactado\">Los dobles enlaces forman codos en la cadena: las moléculas se empaquetan peor, el punto de fusión baja (líquido a temperatura ambiente) y, en las membranas, aumentan la fluidez.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 75",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-76",
+   "block": "Biomoléculas",
+   "topic": "Colesterol: tipo de biomolécula; otros esteroides y su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En relación con la fórmula adjunta</b><br>a) ¿Qué tipo de biomolécula representa? <span class=\"redactado\">[1]</span><br>b) Escribe el nombre de dos biomoléculas que pertenezcan a ese grupo indicando la función de cada una de ellas. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un esteroide (el colesterol), un lípido insaponificable derivado del ciclopentanoperhidrofenantreno.</span>",
+    "b) <span class=\"redactado\">Por ejemplo, el colesterol, que forma parte de las membranas de las células animales y es precursor de otros esteroides; la testosterona (o los estrógenos), hormona sexual; el cortisol, hormona que regula el metabolismo de la glucosa; la vitamina D, que regula la absorción de calcio; o los ácidos biliares, que emulsionan las grasas en la digestión.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 76",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-76.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-76.thumb.webp",
+   "imageDesc": "Fórmula del colesterol, con sus carbonos numerados, cuatro anillos y un grupo –OH.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-78",
+   "block": "Biomoléculas",
+   "topic": "Comportamiento de los lípidos anfipáticos en el agua: bicapa y micela",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "¿Qué tipo de moléculas tienen el comportamiento que se indica en las figuras adjuntas cuando se ponen en contacto con el agua? ¿Por qué muestran este comportamiento? (las estructuras están rodeadas de agua) <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Son moléculas anfipáticas, como los fosfolípidos (o los ácidos grasos y los jabones), que tienen una parte polar o hidrófila (P) y una parte apolar o hidrófoba (U). En el agua, las partes polares se orientan hacia el medio acuoso, con el que forman interacciones, mientras que las colas apolares se agrupan entre sí, evitando el contacto con el agua. Así se forman espontáneamente bicapas (1) o micelas (2), estructuras con el interior hidrófobo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 78",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-78.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-78.thumb.webp",
+   "imageDesc": "1: bicapa con cabezas polares (P) hacia el agua y colas apolares (U) en el interior; 2: micela esférica con las colas hacia el centro.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-86",
+   "block": "Biomoléculas",
+   "topic": "El tripéptido Ala-Gly-Ser; función y nivel estructural; funciones no proteicas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Las proteínas son biopolímeros constituidas por la combinación de unidades llamadas aminoácidos.</b><br>a) La figura adjunta muestra la estructura general de un aminoácido. El grupo R es para la Alanina –CH3, la Glicina -H y la Serina – CH2OH. Escriba la fórmula del tripéptido Ala-Gly-Ser. Tenga en cuenta que la Alanina es el extremo amino (con el grupo amino libre) del tripéptido. <span class=\"redactado\">[0,7]</span><br>b) ¿De qué nivel estructural depende la función biológica de una proteína? <span class=\"redactado\">[0,65]</span><br>c) Indique cuál de las siguientes funciones no puede ser desempeñada por proteínas: i. constituyente de las membranas biológicas, ii. almacenamiento de información genética, iii. catálisis de reacciones metabólicas, iv. transporte de sustancias a través de membranas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">H₂N–CH(CH₃)–CO–NH–CH₂–CO–NH–CH(CH₂OH)–COOH. La alanina queda con el grupo amino libre (N-terminal), la glicina en el centro y la serina con el grupo carboxilo libre (C-terminal), unidas por dos enlaces peptídicos (–CO–NH–).</span>",
+    "b) <span class=\"redactado\">De la estructura tridimensional, es decir, de la estructura terciaria (o de la cuaternaria, si tiene varias cadenas), que a su vez depende de la secuencia de aminoácidos (estructura primaria).</span>",
+    "c) <span class=\"redactado\">La ii, el almacenamiento de la información genética, que corresponde a los ácidos nucleicos (ADN).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 86",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-86.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-86.thumb.webp",
+   "imageDesc": "Fórmula general de un aminoácido: carbono central unido a H, a un grupo amino (NH2), a un grupo carboxilo (COOH) y a un radical R.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-87",
+   "block": "Biomoléculas",
+   "topic": "Proteínas globulares: estructura terciaria, funciones y desnaturalización",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación a las proteínas globulares:</b><br>a) Explique brevemente en qué consiste la estructura terciaria de las proteínas <span class=\"redactado\">[0,5]</span><br>b) Indique cuatro funciones biológicas desempeñadas por proteínas globulares, señalando un ejemplo de proteína en cada caso <span class=\"redactado\">[0,5]</span><br>c) Describa brevemente el proceso de desnaturalización de las proteínas. <span class=\"redactado\">[0,5]</span><br>d) Mencione, aplicando un caso práctico, un caso de desnaturalización, indicando qué tipo de agente lo provoca y qué influencia tiene sobre la función biológica de la proteína <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es la disposición tridimensional que adopta toda la cadena polipeptídica al plegarse sobre sí misma; en las proteínas globulares, la forma es más o menos esférica, con las cadenas laterales hidrófobas hacia el interior y las polares hacia el exterior. Se mantiene por enlaces entre las cadenas laterales: puentes disulfuro, puentes de hidrógeno, interacciones iónicas e interacciones hidrofóbicas.</span>",
+    "b) <span class=\"redactado\">Enzimática (amilasa salival), transporte (hemoglobina), defensa (inmunoglobulinas o anticuerpos) y hormonal (insulina); también de reserva (ovoalbúmina) o contráctil (actina).</span>",
+    "c) <span class=\"redactado\">Es la pérdida de la estructura tridimensional (secundaria, terciaria y cuaternaria) de una proteína por la rotura de los enlaces débiles que la mantienen, sin que se rompan los enlaces peptídicos. La proteína pierde su función biológica y, a menudo, su solubilidad (precipita).</span>",
+    "d) <span class=\"redactado\">Por ejemplo, al freír un huevo, el calor desnaturaliza la ovoalbúmina, que se vuelve blanca e insoluble y deja de ser una proteína de reserva soluble; o la fiebre muy alta, que desnaturaliza enzimas y altera el metabolismo. Otro caso es la acidez del estómago, que desnaturaliza las proteínas de los alimentos y facilita su digestión.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 87",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-88",
+   "block": "Biomoléculas",
+   "topic": "Desnaturalización de las proteínas: concepto, factores, enlaces y reversibilidad",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Desnaturalización de las proteínas. Contestar razonando, las siguientes cuestiones:</b><br>a) Concepto <span class=\"redactado\">[0,5]</span><br>b) Factores que desnaturalizan las proteínas <span class=\"redactado\">[0,5]</span><br>c) ¿Qué tipos de enlaces se rompen durante el proceso? <span class=\"redactado\">[0,5]</span><br>d) ¿Puede ser reversible? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Pérdida de la estructura tridimensional nativa (secundaria, terciaria y cuaternaria) de una proteína, que pierde su función biológica, aunque conserve su estructura primaria.</span>",
+    "b) <span class=\"redactado\">Cambios de temperatura (calor), cambios de pH, cambios en la concentración salina, disolventes orgánicos (alcohol), detergentes, metales pesados y agitación intensa.</span>",
+    "c) <span class=\"redactado\">Los enlaces que mantienen la conformación: puentes de hidrógeno, interacciones iónicas, interacciones hidrofóbicas y fuerzas de Van der Waals (a veces también puentes disulfuro). No se rompen los enlaces peptídicos.</span>",
+    "d) <span class=\"redactado\">Sí, si el cambio es suave y la estructura primaria se mantiene: al restablecerse las condiciones, la proteína puede recuperar su forma y su función (renaturalización). Si el cambio es intenso, la desnaturalización es irreversible, como al cocer un huevo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 88",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-90",
+   "block": "Biomoléculas",
+   "topic": "Niveles estructurales de las proteínas; desnaturalizar la albúmina del huevo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Las proteínas son macromoléculas esenciales en los seres vivos:</b><br>a) Explique los distintos tipos de estructuras que existen en las proteínas <span class=\"redactado\">[1]</span><br>b) Suponga que dispone de albúmina de huevo en un tubo de ensayo. Diseñe dos experiencias físicas o químicas sencillas que alteren la conformación nativa de esa proteína y explique brevemente el porqué de la alteración en cada caso. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Primaria: secuencia de aminoácidos unidos por enlaces peptídicos. Secundaria: plegamiento regular de la cadena (hélice α o lámina β), estabilizado por puentes de hidrógeno entre grupos –CO– y –NH– de los enlaces peptídicos. Terciaria: conformación tridimensional de toda la cadena, por enlaces entre cadenas laterales (puentes disulfuro, puentes de hidrógeno, interacciones iónicas e hidrofóbicas). Cuaternaria: asociación de varias cadenas polipeptídicas (por ejemplo, las cuatro de la hemoglobina).</span>",
+    "b) <span class=\"redactado\">Calentar el tubo al baño maría o a la llama: el calor aumenta la agitación de las moléculas y rompe los puentes de hidrógeno y otras interacciones débiles; la albúmina se vuelve blanca y precipita. Añadir un ácido (por ejemplo, ácido clorhídrico o vinagre) o alcohol: el cambio de pH altera las cargas de las cadenas laterales y rompe las interacciones iónicas y los puentes de hidrógeno (el alcohol altera las interacciones hidrofóbicas); la proteína se desnaturaliza y coagula.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 90",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-92",
+   "block": "Biomoléculas",
+   "topic": "Funciones estructural, catalítica, transportadora y de reconocimiento de las proteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Explique brevemente la función estructural, catalítica, transportadora y de reconocimiento celular de las proteínas. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Estructural: forman estructuras resistentes, como el colágeno de huesos, tendones y cartílagos, la queratina del pelo y las uñas o las proteínas del citoesqueleto (tubulina, actina). Catalítica: las enzimas aceleran las reacciones metabólicas disminuyendo su energía de activación (amilasa, ADN polimerasa). Transportadora: transportan sustancias por la sangre (la hemoglobina lleva el O₂, la albúmina transporta ácidos grasos) o a través de las membranas (canales, permeasas, bomba de Na⁺/K⁺). Reconocimiento celular: las glucoproteínas de la membrana actúan como receptores de hormonas y neurotransmisores, y como marcadores de identidad celular (antígenos del complejo mayor de histocompatibilidad); también los anticuerpos reconocen antígenos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 92",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-96",
+   "block": "Biomoléculas",
+   "topic": "Polisacáridos y proteínas: monómeros, enlaces y funciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Los polisacáridos y las proteínas son polímeros que desempeñan numerosas funciones biológicas. Partiendo de esta premisa, indique:</b><br>a) ¿Cuáles son los monómeros estructurales de cada uno de esos tipos de biomoléculas? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué tipos de enlaces unen a dichos monómeros? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué funciones biológicas cumplen la celulosa, el glucógeno y el almidón? <span class=\"redactado\">[0,5]</span><br>d) ¿Qué funciones desempeñan la insulina, la hemoglobina y el colágeno? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">De los polisacáridos, los monosacáridos (en la celulosa, el almidón y el glucógeno, la glucosa); de las proteínas, los aminoácidos.</span>",
+    "b) <span class=\"redactado\">Los monosacáridos se unen por enlaces O-glucosídicos y los aminoácidos por enlaces peptídicos.</span>",
+    "c) <span class=\"redactado\">Celulosa: estructural, en la pared celular vegetal. Glucógeno: reserva energética de animales y hongos. Almidón: reserva energética de los vegetales.</span>",
+    "d) <span class=\"redactado\">Insulina: hormona que disminuye la glucosa en la sangre, favoreciendo que entre en las células. Hemoglobina: transporta el oxígeno en la sangre. Colágeno: estructural, da resistencia a tendones, huesos, cartílagos y piel.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 96",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-98",
+   "block": "Biomoléculas",
+   "topic": "Estructuras de las proteínas, enzimas, centro activo e inhibición",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Observe las estructuras del dibujo:</b><br>a) Identifique las estructuras del dibujo y diga a qué tipo de macromoléculas pertenecen. <span class=\"redactado\">[0,35]</span><br>b) ¿Qué es la estructura cuaternaria? Ponga un ejemplo de molécula con dicha estructura. <span class=\"redactado\">[0,35]</span><br>c) ¿Qué es una enzima? ¿Puede aparecer la estructura C en una enzima? <span class=\"redactado\">[0,35]</span><br>d) ¿En qué medida puede afectar la concentración de sustrato a una reacción enzimática? <span class=\"redactado\">[0,35]</span><br>e) ¿Qué es el centro activo de una enzima? <span class=\"redactado\">[0,3]</span><br>f) ¿Qué es un inhibidor enzimático? Diferencias entre inhibidor competitivo y no competitivo. <span class=\"redactado\">[0,3]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">A: estructura primaria (secuencia de aminoácidos, con un extremo amino y otro carboxilo); B: estructura secundaria en lámina β (hoja plegada); C: estructura secundaria en hélice α. Pertenecen a las proteínas.</span>",
+    "b) <span class=\"redactado\">Es la asociación de varias cadenas polipeptídicas (subunidades), cada una con su estructura terciaria, mediante enlaces débiles y a veces puentes disulfuro. Ejemplo: la hemoglobina, con cuatro cadenas.</span>",
+    "c) <span class=\"redactado\">Una enzima es un biocatalizador, generalmente una proteína, que acelera una reacción química disminuyendo su energía de activación. Sí: las enzimas son proteínas globulares cuya estructura terciaria contiene, normalmente, tramos en hélice α y en lámina β.</span>",
+    "d) <span class=\"redactado\">Al aumentar la concentración de sustrato aumenta la velocidad de la reacción, porque hay más choques entre enzima y sustrato; a concentraciones altas todas las enzimas están ocupadas (saturación) y se alcanza la velocidad máxima, que ya no aumenta.</span>",
+    "e) <span class=\"redactado\">Es la región de la enzima, formada por unos pocos aminoácidos, a la que se une el sustrato de forma específica y donde se produce la catálisis.</span>",
+    "f) <span class=\"redactado\">Una sustancia que disminuye o anula la actividad de una enzima. El competitivo se parece al sustrato y compite con él por el centro activo; su efecto se reduce aumentando la concentración de sustrato. El no competitivo se une a la enzima en otro lugar distinto del centro activo, cambia su forma o impide la catálisis, y su efecto no desaparece aunque aumente el sustrato.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 98",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-98.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-98.thumb.webp",
+   "imageDesc": "A: cadena de aminoácidos con un extremo carboxilo y otro amino; B: lámina plegada; C: hélice.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-100",
+   "block": "Biomoléculas",
+   "topic": "Estructura terciaria y cuaternaria, desnaturalización y funciones de las proteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Con referencia a las proteínas:</b><br>a) Defina estructura terciaria y cuaternaria de una proteína <span class=\"redactado\">[0,7]</span><br>b) Explique el significado del término “desnaturalización” aplicado a las proteínas. <span class=\"redactado\">[0,65]</span><br>c) Diga cuatro funciones de las proteínas indicando un ejemplo en cada caso. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Terciaria: conformación tridimensional que adopta toda la cadena polipeptídica al plegarse, estabilizada por enlaces entre las cadenas laterales (puentes disulfuro, puentes de hidrógeno, interacciones iónicas e hidrofóbicas); da proteínas globulares o fibrosas. Cuaternaria: asociación de varias cadenas polipeptídicas, cada una con su estructura terciaria, unidas por enlaces débiles o puentes disulfuro (por ejemplo, la hemoglobina o los anticuerpos).</span>",
+    "b) <span class=\"redactado\">Pérdida de la conformación tridimensional nativa de la proteína (por calor, pH, sales, disolventes…) por la rotura de enlaces débiles, sin que se rompan los enlaces peptídicos; la proteína pierde su función. Puede ser reversible o irreversible.</span>",
+    "c) <span class=\"redactado\">Estructural (colágeno), enzimática (amilasa), transporte (hemoglobina) y defensa (anticuerpos); también hormonal (insulina) o contráctil (actina, miosina).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 100",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-105",
+   "block": "Biomoléculas",
+   "topic": "Aminoácido: polimerización, enlace peptídico y orden de unión",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda las siguientes cuestiones:</b><br>a) ¿A qué tipo de molécula corresponde la esquematizada a continuación? <span class=\"redactado\">[0,5]</span><br>b) ¿A qué tipo de moléculas da lugar su polimerización? <span class=\"redactado\">[0,5]</span><br>c) ¿Cómo se llama el enlace mediante el que se unen estas moléculas? <span class=\"redactado\">[0,5]</span><br>d) ¿Cómo se determina el orden según el que se unen? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un aminoácido: un carbono central unido a un grupo amino (–NH₂), un grupo carboxilo (–COOH), un hidrógeno y una cadena lateral (R).</span>",
+    "b) <span class=\"redactado\">A péptidos: dipéptidos, oligopéptidos y polipéptidos, que forman las proteínas.</span>",
+    "c) <span class=\"redactado\">Enlace peptídico.</span>",
+    "d) <span class=\"redactado\">Por la información genética: la secuencia de nucleótidos del gen (ADN) se transcribe en un ARNm, y sus codones se traducen en los ribosomas siguiendo el código genético, de modo que cada codón indica qué aminoácido se añade.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 105",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-105.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-105.thumb.webp",
+   "imageDesc": "Fórmula general de un aminoácido con los grupos amino y carboxilo y el radical R.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-106",
+   "block": "Biomoléculas",
+   "topic": "La α-amilasa de la saliva: cantidad tras la reacción, pH, naturaleza y apoenzima",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La saliva es una secreción exocrina compleja. La cantidad de secreción es de 1 a 1,5 litros/día para una persona adulta; el pH oscila de 6,2 a 7,4; entre sus componentes salivales, la enzima α-amilasa que cataliza la hidrólisis de ciertos polisacáridos</b><br>a) ¿Qué cantidad de enzima queda después de la reacción de hidrólisis? <span class=\"redactado\">[0,5]</span><br>b) ¿Cómo afecta la variación de pH a la enzima a-amilasa? <span class=\"redactado\">[0,5]</span><br>c) ¿Cuál es la naturaleza química de la enzima? <span class=\"redactado\">[0,5]</span><br>d) ¿Qué es una apoenzima? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La misma cantidad que había al principio: las enzimas son catalizadores, no se consumen ni se alteran en la reacción y pueden volver a actuar.</span>",
+    "b) <span class=\"redactado\">Cada enzima tiene un pH óptimo (para la amilasa salival, cercano a la neutralidad, unos 6,8-7). Si el pH se aleja de él, cambia la ionización de los aminoácidos, se altera la estructura del centro activo y disminuye la actividad; con cambios intensos, como la acidez del estómago, la enzima se desnaturaliza y se inactiva.</span>",
+    "c) <span class=\"redactado\">Es una proteína (globular).</span>",
+    "d) <span class=\"redactado\">Es la parte proteica de una enzima que necesita un cofactor; sola es inactiva, y unida al cofactor forma la holoenzima. Por ejemplo, la α-amilasa necesita iones Ca²⁺ y Cl⁻ como cofactores.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 106",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-107",
+   "block": "Biomoléculas",
+   "topic": "Actividad de dos enzimas frente a la temperatura",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En la gráfica adjunta se representa la variación de la actividad de dos enzimas, A y B, respecto a la temperatura</b><br>a) Explica qué diferencias hay entre las dos enzimas respecto a su comportamiento frente a la temperatura. <span class=\"redactado\">[1]</span><br>b) ¿Cuáles son sus temperaturas óptimas? <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Ambas aumentan su actividad con la temperatura hasta un máximo (temperatura óptima) y después la pierden rápidamente porque se desnaturalizan. La enzima A tiene un intervalo de actividad estrecho, con una actividad máxima alta y una caída brusca; la enzima B actúa en un intervalo más amplio de temperaturas, tiene una actividad máxima menor y es algo más resistente al calor, ya que su actividad se mantiene hasta temperaturas más altas.</span>",
+    "b) <span class=\"redactado\">La de A está en torno a 35-36 °C y la de B en torno a 38-40 °C.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 107",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-107.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-107.thumb.webp",
+   "imageDesc": "Velocidad de reacción frente a temperatura (20-50 °C): A, curva continua alta y estrecha con máximo hacia 35 °C; B, curva punteada más ancha y baja con máximo hacia 38-40 °C.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-108",
+   "block": "Biomoléculas",
+   "topic": "La RuBisCo: cantidad tras la reacción, especificidad, naturaleza y centro activo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La RuBisCo es la enzima clave en el proceso que usan las plantas. Es una enzima relativamente lenta: sólo transforma unas 3 moléculas de sustrato por segundo.</b><br>a) ¿Qué cantidad de enzima queda después de la reacción? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué significa que la actividad enzimática es específica? <span class=\"redactado\">[0,5]</span><br>c) ¿Cuál es la naturaleza del enzima? <span class=\"redactado\">[0,5]</span><br>d) Define el concepto de Centro activo <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La misma que al principio: la enzima no se consume en la reacción y queda libre para catalizar otra.</span>",
+    "b) <span class=\"redactado\">Que cada enzima actúa sobre un sustrato concreto (o un grupo de sustratos muy parecidos) y cataliza un tipo de reacción determinado, porque solo encajan en su centro activo las moléculas con la forma y las cargas complementarias.</span>",
+    "c) <span class=\"redactado\">Es una proteína (de estructura cuaternaria, con varias subunidades).</span>",
+    "d) <span class=\"redactado\">Región de la enzima, formada por unos pocos aminoácidos, a la que se une el sustrato y donde tiene lugar la catálisis.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 108",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-111",
+   "block": "Biomoléculas",
+   "topic": "Enzimas: naturaleza, temperatura, saturación, inhibidores, niveles estructurales e intolerancia a la lactosa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Respecto a las enzimas:</b><br>a) ¿A qué tipo de macromoléculas pertenecen y cuáles son sus componentes básicos? <span class=\"redactado\">[0,35]</span><br>b) ¿Cómo influye en una reacción enzimática la temperatura? <span class=\"redactado\">[0,35]</span><br>c) ¿Qué quiere decir que una enzima se ha saturado? <span class=\"redactado\">[0,35]</span><br>d) ¿Qué es un inhibidor? <span class=\"redactado\">[0,35]</span><br>e) ¿Poseen las enzimas diferentes niveles estructurales? ¿Cuáles? <span class=\"redactado\">[0,3]</span><br>f) ¿Qué le ocurriría a una persona que careciera, por ejemplo, de la enzima que degrada la lactosa de la leche? <span class=\"redactado\">[0,3]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son proteínas (casi todas), formadas por aminoácidos; muchas necesitan además un cofactor (ion metálico o coenzima).</span>",
+    "b) <span class=\"redactado\">Al aumentar la temperatura aumenta la velocidad de la reacción hasta un valor óptimo; por encima, la enzima se desnaturaliza y la actividad cae.</span>",
+    "c) <span class=\"redactado\">Que todas sus moléculas tienen el centro activo ocupado por el sustrato: la reacción ha alcanzado la velocidad máxima y, aunque se añada más sustrato, no va más deprisa.</span>",
+    "d) <span class=\"redactado\">Una sustancia que disminuye o anula la actividad de una enzima, de forma reversible (competitiva o no competitiva) o irreversible.</span>",
+    "e) <span class=\"redactado\">Sí: primaria, secundaria, terciaria y, si tienen varias cadenas, cuaternaria.</span>",
+    "f) <span class=\"redactado\">No podría hidrolizar la lactosa (por falta de lactasa): la lactosa llegaría sin digerir al intestino grueso, donde la fermentan las bacterias, y produciría gases, dolor abdominal y diarrea (intolerancia a la lactosa).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 111",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-114",
+   "block": "Biomoléculas",
+   "topic": "Composición, actuación e inactivación de las enzimas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Indique la composición química de los enzimas y explique cómo actúan y de qué manera podría inactivarlos <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Son proteínas (algunas son ARN, las ribozimas); unas están formadas solo por aminoácidos y otras necesitan un cofactor (ion metálico o coenzima). Actúan uniendo el sustrato a su centro activo, de forma específica, y formando el complejo enzima-sustrato, lo que disminuye la energía de activación de la reacción; después se libera el producto y la enzima queda intacta. Se pueden inactivar desnaturalizándolas (calor, cambios de pH, disolventes, metales pesados) o con inhibidores, que bloquean el centro activo (competitivos) o se unen a otro sitio de la enzima (no competitivos), o de forma irreversible.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 114",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-115",
+   "block": "Biomoléculas",
+   "topic": "Hexoquinasa: factores que afectan a la velocidad, sustrato y cofactores",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En las células de todos los seres vivos, las reacciones catalizadas se agrupan en rutas metabólicas. En el esquema adjunto se representa una de estas reacciones catalizada por la hexoquinasa.</b><br>a) Indique dos factores físico-químicos que afectan a la velocidad de una reacción enzimática. <span class=\"redactado\">[0,7]</span><br>b) ¿Qué ocurre si se aumenta la concentración de ATP y Glucosa en la reacción? <span class=\"redactado\">[0,65]</span><br>c) Indique la diferencia entre cofactor y coenzima <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La temperatura y el pH (también la concentración de sustrato y de enzima, y la presencia de inhibidores o activadores).</span>",
+    "b) <span class=\"redactado\">La velocidad de la reacción aumenta, porque hay más choques entre la enzima y sus sustratos, hasta que todas las moléculas de hexoquinasa están ocupadas (saturación): a partir de ahí se alcanza la velocidad máxima y ya no aumenta, aunque se añada más sustrato.</span>",
+    "c) <span class=\"redactado\">Cofactor es cualquier componente no proteico que necesita una enzima para ser activa; puede ser un ion metálico (como el Mg²⁺ que necesita la hexoquinasa) o una molécula orgánica. Coenzima es un cofactor de naturaleza orgánica, a menudo derivado de vitaminas (NAD⁺, FAD, coenzima A).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 115",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-115.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-115.thumb.webp",
+   "imageDesc": "Glucosa + ATP → glucosa-6-fosfato + ADP + H+, reacción catalizada por la hexoquinasa.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-116",
+   "block": "Biomoléculas",
+   "topic": "Nucleótidos de ADN y ARN, enlaces de la doble hélice y ADN extranuclear",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Los ácidos nucleicos son biomoléculas complejas formadas por monómeros conocidos como nucleótidos.</b><br>a) Indique los tres componentes de un nucleótido de ADN. ¿En que difiere de un nucleótido de ARN? <span class=\"redactado\">[0,7]</span><br>b) ¿Qué enlaces contribuyen a estabilizar la doble hélice? <span class=\"redactado\">[0,65]</span><br>c) Además del núcleo, ¿qué orgánulos contienen moléculas de ADN en una célula animal? ¿Y en una célula vegetal? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un grupo fosfato, una pentosa (desoxirribosa) y una base nitrogenada (A, G, C o T). El nucleótido de ARN tiene ribosa en lugar de desoxirribosa, y uracilo en lugar de timina.</span>",
+    "b) <span class=\"redactado\">Los puentes de hidrógeno entre las bases complementarias (dos entre A y T, tres entre G y C) y las interacciones hidrofóbicas y de Van der Waals entre las bases apiladas; además, los enlaces fosfodiéster forman el esqueleto de cada cadena.</span>",
+    "c) <span class=\"redactado\">En una célula animal, las mitocondrias; en una célula vegetal, las mitocondrias y los cloroplastos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 116",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-117",
+   "block": "Genética",
+   "topic": "Niveles de empaquetamiento del ADN: cromosoma, solenoide y nucleosoma",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La figura representa los niveles de organización de una macromolécula.</b><br>a) ¿De qué macromolécula se trata? <span class=\"redactado\">[0,5]</span><br>b) Identifica los números con cada una de las siguientes estructuras: solenoide, telómero, histona, centrómero, nucleosoma. <span class=\"redactado\">[0,5]</span><br>c) ¿Cuál es la naturaleza química del número 5? <span class=\"redactado\">[0,5]</span><br>d) ¿Cuál es la principal función de la estructura englobada en el recuadro A? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Del ADN (cromatina), con sus niveles de empaquetamiento hasta el cromosoma.</span>",
+    "b) <span class=\"redactado\">1: telómero; 2: centrómero; 3: solenoide (fibra de 300 Å); 4: nucleosoma; 5: histona.</span>",
+    "c) <span class=\"redactado\">Es una proteína: las histonas son proteínas básicas, ricas en lisina y arginina.</span>",
+    "d) <span class=\"redactado\">El cromosoma metafásico permite repartir el ADN de forma ordenada y equitativa entre las dos células hijas durante la división celular; cada cromosoma tiene dos cromátidas hermanas idénticas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 117",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-117.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-117.thumb.webp",
+   "imageDesc": "Empaquetamiento del ADN: doble hélice, nucleosomas (4), fibra de 300 Å (3) y cromosoma metafásico en el recuadro A con telómero (1) y centrómero (2); 5 señala una histona.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-119",
+   "block": "Genética",
+   "topic": "El ADN como portador de la información genética; cambio de una base",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>El ADN como molécula portadora de la información genética:</b><br>a) Describa la relación entre su estructura y su función <span class=\"redactado\">[1]</span><br>b) ¿Qué sucederá si se cambia una base de la secuencia del ADN? <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El ADN es una doble hélice de dos cadenas complementarias y antiparalelas. La información está en la secuencia de bases, que puede ser muy variada; la complementariedad (A-T, G-C) permite que cada cadena sirva de molde para copiar la otra (replicación semiconservativa) y para transcribir el ARNm. La estabilidad de la doble hélice protege la información, y los puentes de hidrógeno, débiles, permiten separar las cadenas cuando hace falta.</span>",
+    "b) <span class=\"redactado\">Se produce una mutación puntual (por sustitución). Puede ser silenciosa, si el nuevo codón codifica el mismo aminoácido (el código está degenerado); de cambio de sentido, si cambia el aminoácido, lo que puede alterar o no la función de la proteína; o sin sentido, si aparece un codón de terminación y la proteína queda incompleta. Si ocurre en una célula germinal, se transmite a la descendencia.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 119",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-121",
+   "block": "Genética",
+   "topic": "Secuencia que codifica una enzima de ratón: ADN o ARNm y número de aminoácidos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Un estudiante de bachillerato ha buscado en la página web del NCBI (National Center for Biotechnology Information) la secuencia que codifica una enzima de ratón. A continuación se reproduce una parte de la secuencia, que ha transcrito en su cuaderno: AATGGCTACAGACTCTCGG</b><br>a) Al leer la página web, al estudiante no le ha quedado claro si la secuencia corresponde al ARNm o a una de las cadenas del ADN. Razone de cuál de estas moléculas se trata. <span class=\"redactado\">[0,7]</span><br>b) La secuencia completa tiene 810 nucleótidos. ¿Cuál es el número máximo de aminoácidos que puede contener esta proteína? Justifique la respuesta. <span class=\"redactado\">[0,65]</span><br>c) No obstante, es muy probable que el número de aminoácidos de la proteína sea inferior al calculado en el apartado b). Explique por qué. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es ADN: contiene timina (T) y no uracilo (U), que sería la base propia del ARN.</span>",
+    "b) <span class=\"redactado\">270 aminoácidos como máximo: cada aminoácido está codificado por un codón de tres nucleótidos, y 810 / 3 = 270 codones (en realidad, 269, ya que uno debe ser el codón de terminación, que no codifica ningún aminoácido).</span>",
+    "c) <span class=\"redactado\">Porque, si es la secuencia del gen, incluye regiones que no se traducen: en eucariotas, los intrones (que se eliminan en la maduración del ARNm), y las regiones no traducidas de los extremos; además, la traducción empieza en el primer AUG y acaba en el codón de terminación. También la proteína puede perder aminoácidos después de la traducción (por ejemplo, la metionina inicial o un péptido señal).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 121",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-122",
+   "block": "Biomoléculas",
+   "topic": "Ácido nucleico monocatenario con uracilo: composición, función y localización",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Un fragmento de un ácido nucleico monocatenario de una célula está constituido por un 30% de Uracilo.</b><br>a) ¿Cuál es la composición química de uno de esos nucleótidos? <span class=\"redactado\">[0,5]</span><br>b) Nombra otros nucleótidos que pueden ser componentes de este fragmento de ácido nucleico. <span class=\"redactado\">[0,5]</span><br>c) ¿Cuál es la principal función de este tipo de ácido nucleico? <span class=\"redactado\">[0,5]</span><br>d) ¿En qué lugar de la célula se localiza para realizar su función? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un ribonucleótido de uracilo (uridín monofosfato): una base nitrogenada (uracilo), una pentosa (ribosa) y un grupo fosfato.</span>",
+    "b) <span class=\"redactado\">Ribonucleótidos de adenina, guanina y citosina.</span>",
+    "c) <span class=\"redactado\">Es ARN, cuya principal función es la expresión de la información genética: síntesis de proteínas (el ARNm lleva la información, el ARNt transporta los aminoácidos y el ARNr forma los ribosomas).</span>",
+    "d) <span class=\"redactado\">Se forma en el núcleo y realiza su función en el citoplasma, en los ribosomas (libres o unidos al retículo endoplasmático rugoso); también en las mitocondrias y los cloroplastos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 122",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-125",
+   "block": "Biomoléculas",
+   "topic": "Nucleótidos del ADN, tipos de ácidos nucleicos y funciones y localización del ARN",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>La estructura y propiedades de los ácidos nucleicos dependen en gran medida de las unidades nitrogenadas constituyentes.</b><br>a) ¿Cuál es la composición de las unidades que constituyen el ADN? <span class=\"redactado\">[0,5]</span><br>b) A nivel estructural, ¿qué diferencias hay entre los tipos de ácidos nucleicos? <span class=\"redactado\">[0,5]</span><br>c) ¿Cuáles son las principales funciones de los ARN? <span class=\"redactado\">[0,5]</span><br>d) ¿En qué lugar de la célula se localiza cada tipo ARN? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Los desoxirribonucleótidos, formados por un grupo fosfato, una desoxirribosa y una base nitrogenada (adenina, guanina, citosina o timina).</span>",
+    "b) <span class=\"redactado\">El ADN suele ser una doble hélice de dos cadenas antiparalelas y complementarias, unidas por puentes de hidrógeno entre sus bases, muy larga y asociada a proteínas (histonas en eucariotas). El ARN suele ser una sola cadena, más corta, que puede plegarse con tramos de apareamiento interno (como la hoja de trébol del ARNt).</span>",
+    "c) <span class=\"redactado\">ARNm: lleva la información del ADN hasta los ribosomas, donde se traduce a proteína. ARNt: transporta los aminoácidos y, mediante su anticodón, los coloca según los codones del ARNm. ARNr: forma, junto con proteínas, los ribosomas y cataliza la formación del enlace peptídico. También hay ARN pequeños con funciones reguladoras y de maduración.</span>",
+    "d) <span class=\"redactado\">Todos se sintetizan en el núcleo (el ARNr en el nucléolo). El ARNm y el ARNt pasan al citoplasma, donde actúan en los ribosomas; el ARNr forma parte de los ribosomas, libres en el citosol o unidos al retículo endoplasmático rugoso. Hay ARN propios en las mitocondrias y los cloroplastos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 125",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-127",
+   "block": "Biomoléculas",
+   "topic": "Nucleótidos de ARN y ADN; tipos de ARN y su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Cite las diferencias básicas de composición química entre los nucleótidos del ARN y del ADN.<br>a) En relación al ARN: i. ¿Qué tipo de molécula es? ii. ¿Cómo está constituida? iii. Indique las clases de este tipo de molécula que conozca y explique la función de cada una de ellas. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Diferencias de composición: los nucleótidos del ADN tienen desoxirribosa y las bases A, G, C y T; los del ARN tienen ribosa y las bases A, G, C y U.</span>",
+    "a) <span class=\"redactado\">i. Es un ácido nucleico (ácido ribonucleico). ii. Por una cadena de ribonucleótidos (fosfato, ribosa y base nitrogenada) unidos por enlaces fosfodiéster 5′→3′; suele ser monocatenaria. iii. ARN mensajero: copia la información de un gen y la lleva a los ribosomas. ARN de transferencia: transporta los aminoácidos al ribosoma y los coloca según el código mediante su anticodón. ARN ribosómico: forma parte de los ribosomas, donde se sintetizan las proteínas. También el ARN nucleolar, precursor del ARNr, y los ARN pequeños nucleares, que intervienen en la eliminación de los intrones.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 127",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-128",
+   "block": "Biomoléculas",
+   "topic": "Composición, estructura y funciones de los nucleótidos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Describa la composición química de un nucleótido y represente su estructura general. Explique dos de sus funciones. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Un nucleótido está formado por una base nitrogenada (púrica, como la adenina y la guanina, o pirimidínica, como la citosina, la timina y el uracilo), una pentosa (ribosa o desoxirribosa) y uno o varios grupos fosfato. La base se une al carbono 1′ de la pentosa por un enlace N-glucosídico (y forma un nucleósido), y el fosfato se une al carbono 5′ por un enlace éster. Esquema: fosfato–(C5′) pentosa (C1′)–base. Funciones: son los monómeros de los ácidos nucleicos (ADN y ARN), que almacenan y expresan la información genética; transportan energía (ATP); forman parte de coenzimas (NAD⁺, FAD, coenzima A); y actúan como mensajeros intracelulares (AMP cíclico).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 128",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-130",
+   "block": "Biomoléculas",
+   "topic": "Diferencias estructurales, funcionales y de localización entre ADN y ARN",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Establezca las diferencias estructurales, funcionales y de localización celular entre el ADN y el ARN. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Estructura: el ADN tiene desoxirribosa y las bases A, G, C y T, y suele ser una doble hélice de dos cadenas antiparalelas y complementarias, muy larga; el ARN tiene ribosa y las bases A, G, C y U, y suele ser una sola cadena, más corta, que puede plegarse sobre sí misma. Función: el ADN almacena y transmite la información genética (se replica); el ARN la expresa, al participar en la síntesis de proteínas (ARNm, ARNt y ARNr), y en algunos virus es el material genético. Localización: en eucariotas, el ADN está en el núcleo, las mitocondrias y los cloroplastos; el ARN, en el núcleo y el nucléolo, en el citoplasma y en los ribosomas (y en mitocondrias y cloroplastos). En procariotas, ambos están en el citoplasma.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 130",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-132",
+   "block": "Biomoléculas",
+   "topic": "Enlace fosfodiéster, nucleosoma, nucleótido e histonas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explica brevemente los siguientes conceptos:</b><br>a) Enlace fosfodiéster. <span class=\"redactado\">[0,5]</span><br>b) nucleosoma <span class=\"redactado\">[0,5]</span><br>c) nucleótido <span class=\"redactado\">[0,5]</span><br>d) histonas <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Enlace que une los nucleótidos de una cadena de ácido nucleico: el grupo fosfato del carbono 5′ de un nucleótido se une por un enlace éster al –OH del carbono 3′ del siguiente, de modo que el fosfato forma dos enlaces éster.</span>",
+    "b) <span class=\"redactado\">Unidad básica de empaquetamiento de la cromatina: un octámero de histonas (dos de cada H2A, H2B, H3 y H4) alrededor del cual se enrollan unos 146 pares de bases de ADN, unido al siguiente por un ADN espaciador (y la histona H1). Da la fibra de 100 Å, o collar de perlas.</span>",
+    "c) <span class=\"redactado\">Monómero de los ácidos nucleicos, formado por una base nitrogenada, una pentosa (ribosa o desoxirribosa) y uno o varios grupos fosfato.</span>",
+    "d) <span class=\"redactado\">Proteínas básicas (ricas en lisina y arginina, con carga positiva) que se unen al ADN de los eucariotas, con carga negativa, y lo empaquetan formando los nucleosomas; intervienen también en la regulación de la expresión génica.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 132",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-133",
+   "block": "Metabolismo",
+   "topic": "Mecanismos de síntesis de ATP y su localización",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Referente a la formación de ATP en los procesos biológicos:</b><br>a) Indique sus mecanismos de síntesis. <span class=\"redactado\">[1]</span><br>b) Para cada mecanismo de síntesis de ATP, cite un proceso biológico e indique su localización celular y a nivel de orgánulo. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Fosforilación a nivel de sustrato: un grupo fosfato pasa de un compuesto rico en energía al ADP. Fosforilación oxidativa: la ATP sintasa aprovecha el gradiente de protones creado por la cadena de transporte electrónico de la respiración. Fotofosforilación: la ATP sintasa aprovecha el gradiente de protones creado por el transporte de electrones impulsado por la luz.</span>",
+    "b) <span class=\"redactado\">A nivel de sustrato: en la glucólisis, en el citosol, y en el ciclo de Krebs, en la matriz mitocondrial. Oxidativa: en la cadena respiratoria de la membrana interna de las mitocondrias (crestas). Fotofosforilación: en la fase luminosa de la fotosíntesis, en la membrana de los tilacoides de los cloroplastos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 133",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-134",
+   "block": "Biomoléculas",
+   "topic": "Fragmento de ADN: pentosas, bases, puentes de hidrógeno y procesos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En relación con la figura adjunta, conteste las siguientes cuestiones:</b><br>a) ¿Qué tipo de biomolécula representa? <span class=\"redactado\">[0,5]</span><br>b) Indique el nombre de las moléculas incluidas en los recuadros 1 y 2 e identifique los enlaces señalizados con puntos. <span class=\"redactado\">[0,5]</span><br>c) Identifique el enlace señalado con la flecha <span class=\"redactado\">[0,5]</span><br>d) Cite los procesos biológicos relacionados con esta molécula y explique brevemente el significado biológico de cada uno. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un fragmento de ADN bicatenario (doble cadena de desoxirribonucleótidos, antiparalelas).</span>",
+    "b) <span class=\"redactado\">1: desoxirribosa (pentosa) con los grupos fosfato, que forman el esqueleto de cada cadena; 2: bases nitrogenadas complementarias. Los puntos son puentes de hidrógeno entre bases complementarias: dos entre A y T y tres entre G y C.</span>",
+    "c) <span class=\"redactado\">El enlace fosfodiéster entre nucleótidos consecutivos de una misma cadena (entre el carbono 3′ de una desoxirribosa y el 5′ de la siguiente, a través del fosfato).</span>",
+    "d) <span class=\"redactado\">Replicación: el ADN se copia de forma semiconservativa antes de la división celular, para que cada célula hija reciba la misma información genética. Transcripción: se copia la información de un gen en un ARN, primer paso de la expresión génica. Mutación y reparación: los cambios en la secuencia son la fuente de variabilidad genética, y la reparación los corrige para mantener la información.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 134",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-134.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-134.thumb.webp",
+   "imageDesc": "Fragmento de ADN de doble cadena: las columnas 1 son los esqueletos de desoxirribosa y fosfato con extremos 5′ y 3′ opuestos; la columna 2, las bases emparejadas unidas por puntos.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-137",
+   "block": "Biomoléculas",
+   "topic": "Identificar ARNt, ADN, ARN y ATP",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Identifica las siguientes moléculas, indicando el tipo de biomoléculas que son, sus componentes en su caso y una función biológica importante: <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">A: ARN de transferencia (ARNt), un ácido nucleico formado por ribonucleótidos (fosfato, ribosa y bases A, G, C, U); transporta los aminoácidos al ribosoma durante la traducción. B: fragmento de una cadena de ADN, un ácido nucleico formado por desoxirribonucleótidos (fosfato, desoxirribosa sin –OH en el carbono 2′ y bases como la timina); almacena la información genética. C: fragmento de una cadena de ARN, formado por ribonucleótidos (ribosa con –OH en el carbono 2′ y uracilo); expresa la información genética (por ejemplo, como ARN mensajero). D: ATP (adenosín trifosfato), un nucleótido formado por adenina, ribosa y tres grupos fosfato; almacena y transfiere energía en las reacciones del metabolismo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 137",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-137.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-137.thumb.webp",
+   "imageDesc": "A: ARN de transferencia en hoja de trébol; B: cadena de tres desoxirribonucleótidos; C: cadena de tres ribonucleótidos; D: ATP.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-138",
+   "block": "Biomoléculas",
+   "topic": "Completar un nucleótido: fosfato, ribosa y citosina",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Dada la fórmula siguiente:</b><br>a) Completa dicha figura e indica de qué molécula se trata <span class=\"redactado\">[0,7]</span><br>b) Cuáles son sus componentes moleculares <span class=\"redactado\">[0,65]</span><br>c) Esta molécula es un monómero de una macromolécula importante en los seres vivos. Indica de qué macromolécula se trata y su importancia biológica. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Hay que unir el fosfato al carbono 5′ de la pentosa (enlace éster, liberando agua) y la base nitrogenada al carbono 1′ (enlace N-glucosídico). Se obtiene un nucleótido; como la pentosa es ribosa (tiene –OH en el carbono 2′) y la base es citosina, es el citidín monofosfato (CMP).</span>",
+    "b) <span class=\"redactado\">Un ácido fosfórico (grupo fosfato), una pentosa (ribosa) y una base nitrogenada pirimidínica (citosina).</span>",
+    "c) <span class=\"redactado\">Es un monómero del ARN (ácido ribonucleico), cuya función es expresar la información genética: participa en la síntesis de proteínas como ARN mensajero, de transferencia y ribosómico.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 138",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-138.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-138.thumb.webp",
+   "imageDesc": "Ácido fosfórico, una pentosa en anillo con el –OH del carbono 2′ y la base citosina, sin unir.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-139",
+   "block": "Biomoléculas",
+   "topic": "Eritrocitos en tres disoluciones de NaCl: crenación, isotonía y hemólisis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "La imagen adjunta representa una suspensión de eritrocitos introducidos en tres disoluciones de NaCl de diferente concentración: A = 0,9 %; B = 0,09 %; C = 3 %. ¿A cuál corresponde cada una? Justifícalo indicando qué proceso sucede en cada caso. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La primera imagen (glóbulos rojos arrugados) corresponde a C = 3 %, un medio hipertónico: los eritrocitos pierden agua por ósmosis y se arrugan (crenación). La segunda (glóbulos con su forma normal) corresponde a A = 0,9 %, un medio isotónico, con la misma concentración que su interior: entra y sale la misma cantidad de agua. La tercera (glóbulos hinchados, alguno roto) corresponde a B = 0,09 %, un medio hipotónico: el agua entra en los eritrocitos, que se hinchan y estallan (hemólisis).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 139",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-139.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-139.thumb.webp",
+   "imageDesc": "Tres círculos con glóbulos rojos: en el primero, arrugados; en el segundo, con forma normal bicóncava; en el tercero, hinchados y uno roto.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-145",
+   "block": "Biomoléculas",
+   "topic": "Temperatura óptima y desnaturalización de una enzima",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Observa la figura e indica por qué pasar de 0ºC a 40ºC aumenta la velocidad de reacción, acercarse a 50ºC la disminuye, y por qué este paso es irreversible mientras que disminuir de 40ºC a 0ºC sé es un paso reversible. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Entre 0 y 40 °C, al aumentar la temperatura aumenta la energía cinética de las moléculas y la frecuencia de los choques entre la enzima y el sustrato, por lo que la velocidad aumenta hasta la temperatura óptima (unos 40 °C, zona A). Por encima, al acercarse a 50 °C (zona B), la agitación rompe los enlaces débiles que mantienen la estructura terciaria: la enzima se desnaturaliza, pierde la forma del centro activo y la velocidad cae. Este paso es irreversible porque la proteína no recupera su conformación nativa. En cambio, al bajar de 40 a 0 °C solo disminuye la velocidad de las moléculas y de los choques; la estructura de la enzima no se altera, y al volver a calentarla recupera su actividad.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 145",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-145.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-145.thumb.webp",
+   "imageDesc": "Velocidad de reacción frente a temperatura (0-60 °C): sube hasta un máximo hacia 40 °C y cae bruscamente hasta anularse antes de 55 °C.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-146",
+   "block": "Genética",
+   "topic": "Transcribir, traducir y mutar una secuencia de ADN",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Escribe la secuencia de ARNm que se transcribiría de la siguiente cadena de ADN y la secuencia de aminoácidos que resultaría de la traducción: 3′…TACAAGTACTTGTTTCTT…5′.<br>a) Supón que las dos G del ADN se cambian por A, ¿cómo afectarían estas mutaciones a la secuencia de aminoácidos? ¿Qué tipo de mutación sería? <span class=\"redactado\">[1]</span><br>b) Y si se eliminan las G del ADN, ¿cómo afectaría en este caso y qué tipo de mutación sería? <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Cadena molde: 3′ TAC AAG TAC TTG TTT CTT 5′. ARNm: 5′ AUG UUC AUG AAC AAA GAA 3′. Aminoácidos (según el código genético): Met – Phe – Met – Asn – Lys – Glu.</span>",
+    "a) <span class=\"redactado\">Al cambiar las dos G por A, el ADN queda 3′ TAC AAA TAC TTA TTT CTT 5′ y el ARNm, 5′ AUG UUU AUG AAU AAA GAA 3′: UUU codifica fenilalanina y AAU asparagina, igual que antes, de modo que la secuencia de aminoácidos no cambia. Son mutaciones génicas puntuales de sustitución (transiciones), silenciosas, gracias a la degeneración del código genético.</span>",
+    "b) <span class=\"redactado\">Al eliminar las dos G, el ADN queda 3′ TAC AAT ACT TTT TCT T 5′ y el ARNm, 5′ AUG UUA UGA … 3′: se desplaza el marco de lectura y aparece un codón de terminación (UGA), de modo que el péptido queda en Met – Leu. Son mutaciones puntuales por deleción, que cambian el marco de lectura.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 146",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-148",
+   "block": "Genética",
+   "topic": "Completar una tabla de ADN, ARNm, ARNt y aminoácidos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Completa la siguiente tabla considerando que la lectura es de izquierda a derecha. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La cadena de ADN de la derecha es la codificante (en el tercer triplete tiene T donde el ARNm tiene U) y la de la izquierda, la molde. Primer triplete: ADN molde CGT, codificante GCA; ARNm GCA; anticodón del ARNt CGU; alanina (Ala). Segundo: el triptófano solo tiene el codón UGG, así que ARNm UGG; ADN molde ACC, codificante TGG; ARNt ACC. Tercero: ADN codificante TGA, molde ACT; ARNm UGA, que es un codón de terminación: no le corresponde ningún ARNt ni aminoácido, y ahí acaba la traducción. Cuarto: anticodón GCA, así que ARNm CGU; ADN molde GCA, codificante CGT; arginina (Arg).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 148",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-148.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-148.thumb.webp",
+   "imageDesc": "Tabla de cuatro columnas (ADN de doble cadena, ARNm, ARNt y aminoácido) con cuatro grupos de tres filas; solo están rellenas algunas casillas: C en el ADN del primero, C y A en su ARNm; Trp en el segundo; T, G y A en el ADN y U en el ARNm del tercero; G, C y A en el ARNt del cuarto.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-151",
+   "block": "Célula",
+   "topic": "Orgánulos que intervienen en la síntesis de una glucosidasa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Una célula quiere sintetizar una glucosidasa. Indica todos los orgánulos que intervienen en este proceso indicando brevemente la función de cada uno. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Núcleo: contiene el gen de la enzima, que se transcribe en un ARNm; el nucléolo forma las subunidades de los ribosomas. Ribosomas: traducen el ARNm y sintetizan la proteína. Retículo endoplasmático rugoso: los ribosomas unidos a él introducen la proteína en su luz, donde se pliega y empieza su glucosilación. Aparato de Golgi: modifica la enzima (glucosilación), la marca y la empaqueta en vesículas; si es una enzima lisosómica, la envía a los lisosomas (y, si es de secreción, al exterior por exocitosis). Mitocondrias: aportan el ATP necesario para todo el proceso.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 151",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-156",
+   "block": "Biomoléculas",
+   "topic": "Estructura y tipos de ARN; transcripción",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En septiembre de 2024, un equipo de científicos logró sintetizar ARN mensajero de manera más eficiente, lo que podría mejorar las vacunas basadas en ARN, como las que se han utilizado para combatir la COVID-19. En la entrevista con el líder del equipo, se explicó cómo esta tecnología aprovecha el proceso natural de transcripción que ocurre en las células eucariotas para producir proteínas.</b><br>a) Explique la estructura del ARN. <span class=\"redactado\">[0,7]</span><br>b) Cite los diferentes tipos de ARN que participan en los procesos celulares. Describa también la función de cada uno. <span class=\"redactado\">[0,65]</span><br>c) Defina qué es la transcripción, indicando en qué parte de la célula eucariota se realiza. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El ARN es un polímero de ribonucleótidos (fosfato, ribosa y una base: A, G, C o U) unidos por enlaces fosfodiéster 5′→3′. Suele ser monocatenario, aunque puede plegarse formando tramos de doble hélice por complementariedad de bases (A-U, G-C), como en el ARNt (hoja de trébol) y el ARNr.</span>",
+    "b) <span class=\"redactado\">ARN mensajero (ARNm): copia la información de un gen y la lleva a los ribosomas, donde se traduce en una proteína. ARN de transferencia (ARNt): transporta los aminoácidos y los coloca según el codón mediante su anticodón. ARN ribosómico (ARNr): forma parte de los ribosomas y cataliza la formación del enlace peptídico. Otros: ARN nucleolar, precursor del ARNr, y ARN pequeños, que intervienen en la maduración del ARNm y en la regulación génica.</span>",
+    "c) <span class=\"redactado\">Es la síntesis de una molécula de ARN complementaria a un fragmento de una de las cadenas del ADN (la molde), catalizada por la ARN polimerasa. En la célula eucariota se realiza en el núcleo (y también en las mitocondrias y los cloroplastos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 156",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-165",
+   "block": "Biomoléculas",
+   "topic": "Formación del enlace peptídico",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Indique la reacción que está representada en la figura, explique los grupos y moléculas implicadas en esta reacción y especifique qué tipo de macromoléculas se forman. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Es la formación de un enlace peptídico entre dos aminoácidos. Intervienen el grupo carboxilo del primer aminoácido y el grupo amino del segundo; se unen el carbono del carboxilo y el nitrógeno del amino formando un enlace amida (–CO–NH–), y se libera una molécula de agua (reacción de condensación). Se forma un dipéptido; al repetirse la reacción se forman polipéptidos y proteínas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 165 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-165.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-165.thumb.webp",
+   "imageDesc": "Reacción de dos aminoácidos (radicales R1 y R2) que dan un dipéptido y una molécula de agua.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-167",
+   "block": "Biomoléculas",
+   "topic": "Temperatura y actividad de una enzima; centro activo y coenzimas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La gráfica adjunta muestra la velocidad de reacción de un enzima en función de la temperatura.</b><br>a) Explique razonadamente la variación de la actividad catalizadora de la enzima e indique si una vez superados los 50º C se recupera la actividad enzimática. <span class=\"redactado\">[0,7]</span><br>b) Defina centro activo. <span class=\"redactado\">[0,65]</span><br>c) Defina coenzima y cite dos ejemplos. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Hasta unos 37-38 °C la actividad aumenta con la temperatura, porque las moléculas se mueven más deprisa y hay más choques entre enzima y sustrato (zona A); a esa temperatura óptima la velocidad es máxima. A partir de ahí la enzima se desnaturaliza, pierde la forma del centro activo y la actividad cae bruscamente (zona B). Una vez superados los 50 °C no se recupera la actividad, porque la desnaturalización es irreversible.</span>",
+    "b) <span class=\"redactado\">Región de la enzima formada por unos pocos aminoácidos, en la que se une específicamente el sustrato y tiene lugar la catálisis.</span>",
+    "c) <span class=\"redactado\">Molécula orgánica no proteica, a menudo derivada de vitaminas, que se une a la apoenzima y es necesaria para su actividad, ya que transporta electrones o grupos químicos. Ejemplos: NAD⁺, FAD, coenzima A.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 167 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-167.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-167.thumb.webp",
+   "imageDesc": "Velocidad de reacción frente a temperatura (10-60 °C): sube hasta un máximo hacia 38 °C (zona A) y cae bruscamente hasta anularse hacia 48 °C (zona B).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-168",
+   "block": "Biomoléculas",
+   "topic": "Fosfoglicérido: comportamiento en el agua y función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Indique el tipo de molécula representada en la figura adjunta. Explique su comportamiento en disoluciones acuosas e indique su función biológica. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Es un fosfoglicérido (fosfolípido) de fosfatidiletanolamina: glicerina con dos ácidos grasos (uno saturado y otro insaturado) y un grupo fosfato unido a la etanolamina. Es anfipático: la cabeza polar (fosfato y etanolamina) es hidrófila y las dos colas de ácidos grasos son hidrófobas. En el agua se orienta con las cabezas hacia el medio acuoso y las colas hacia el interior, formando bicapas, micelas o liposomas. Su función es estructural: forma la bicapa lipídica de las membranas celulares.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 168 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-168.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-168.thumb.webp",
+   "imageDesc": "Fórmula de un fosfoglicérido: glicerina unida a un ácido esteárico, a un ácido oleico y a un fosfato unido a etanolamina (NH3-CH2-CH2-O-PO2-O-).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-170",
+   "block": "Biomoléculas",
+   "topic": "Sacarosa: monómeros, enlace dicarbonílico y poder reductor",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Al analizar una muestra de azúcar de mesa se ha aislado la molécula de la figura. Al someterla a una prueba (Fehling), se ha encontrado que no tiene poder reductor.</b><br>a) Indique el nombre de la molécula, el nombre de los monómeros que la componen y a qué tipo específico de glúcido pertenece. <span class=\"redactado\">[0,7]</span><br>b) Nombre el enlace que está señalado por la letra A. Indique si este enlace es mono o dicarbonílico y explique por qué la molécula no tiene poder reductor. <span class=\"redactado\">[0,65]</span><br>c) Cite dos moléculas similares, que tengan el mismo número de monómeros. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es la sacarosa, formada por α-D-glucosa y β-D-fructosa. Es un disacárido (glúcido).</span>",
+    "b) <span class=\"redactado\">Es un enlace O-glucosídico α(1→2) (α-1,β-2) entre el carbono 1 de la glucosa y el carbono 2 de la fructosa. Es dicarbonílico, porque se establece entre los dos carbonos anoméricos (que tenían los grupos carbonilo). Por eso la molécula no tiene ningún carbono anomérico libre y no puede reducir el reactivo de Fehling: no tiene poder reductor.</span>",
+    "c) <span class=\"redactado\">Otros disacáridos: la maltosa (dos glucosas), la lactosa (galactosa y glucosa) o la celobiosa (dos glucosas con enlace β).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 170 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-170.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-170.thumb.webp",
+   "imageDesc": "Fórmula de la sacarosa (glucosa y fructosa en anillo) con una flecha A que señala el oxígeno del enlace entre ambas.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-171",
+   "block": "Biomoléculas",
+   "topic": "Estructura secundaria y terciaria de las proteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El Nobel de Química de 2017 fue otorgado a los investigadores J. Frank, R. Henderson y J. Dubochet por su aportación al desarrollo de tecnologías que permiten generar imágenes tridimensionales de biomoléculas para conocer su estructura y función.</b><br>a) Indique dos modelos de estructura secundaria de las proteínas. <span class=\"redactado\">[1]</span><br>b) Explique brevemente en qué consiste la estructura terciaria de las proteínas y las fuerzas y enlaces implicados. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La hélice α y la lámina β (hoja plegada).</span>",
+    "b) <span class=\"redactado\">Es la conformación tridimensional que adopta la cadena polipeptídica completa al plegarse sobre sí misma (globular o fibrosa), que depende de la secuencia de aminoácidos y determina su función. La mantienen enlaces entre las cadenas laterales de los aminoácidos: puentes disulfuro (covalentes, entre cisteínas), puentes de hidrógeno, interacciones iónicas (electrostáticas), interacciones hidrofóbicas y fuerzas de Van der Waals.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 171 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-173",
+   "block": "Biomoléculas",
+   "topic": "Factores de la actividad enzimática, centro activo e inhibidor",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "a) Cite dos factores que influyan en la actividad enzimática. <span class=\"redactado\">[0,5]</span><br>b) Explique dos efectos de uno de ellos. <span class=\"redactado\">[0,5]</span><br>c) Indique qué es el centro activo y qué relación existe entre el mismo y la especificidad enzimática. <span class=\"redactado\">[0,5]</span><br>d) Defina inhibidor enzimático. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La temperatura y el pH (también la concentración de sustrato, de enzima y la presencia de inhibidores).</span>",
+    "b) <span class=\"redactado\">Por ejemplo, la temperatura: al aumentar, crece la velocidad de la reacción hasta la temperatura óptima, porque hay más choques entre enzima y sustrato; por encima de ella, la enzima se desnaturaliza y pierde la actividad de forma irreversible. A bajas temperaturas la actividad disminuye, pero la enzima no se destruye.</span>",
+    "c) <span class=\"redactado\">Es la región de la enzima donde se une el sustrato y tiene lugar la reacción. Su forma tridimensional y los grupos de sus aminoácidos son complementarios del sustrato, de modo que solo este puede unirse: de ahí la especificidad.</span>",
+    "d) <span class=\"redactado\">Sustancia que disminuye o anula la actividad de una enzima, uniéndose al centro activo (competitivo) o a otra zona de la enzima (no competitivo), de forma reversible o irreversible.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 173 (recogida de la PAU de Andalucía)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-178",
+   "block": "Biomoléculas",
+   "topic": "Catalasa del hígado: burbujeo con agua oxigenada y efecto de hervirlo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En un tubo de ensayo se pone un trozo de hígado fresco y se le añade agua oxigenada, produciéndose inmediatamente un burbujeo.</b><br>a) Proporcione una explicación razonada a este hecho. <span class=\"redactado\">[1]</span><br>b) A continuación, el trozo de hígado se hierve y posteriormente se le añade agua oxigenada que, ahora, no burbujea. Razone el motivo de este cambio. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El hígado contiene la enzima catalasa (en los peroxisomas), que descompone el peróxido de hidrógeno en agua y oxígeno: 2 H₂O₂ → 2 H₂O + O₂. El burbujeo es el oxígeno que se desprende.</span>",
+    "b) <span class=\"redactado\">Al hervir el hígado, la catalasa, que es una proteína, se desnaturaliza: se rompen los enlaces que mantienen su estructura tridimensional, se pierde la forma del centro activo y la enzima deja de ser activa de forma irreversible. Sin enzima, el agua oxigenada se descompone tan despacio que no se ve burbujeo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 178 (recogida de la PAU de Andalucía)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-220",
+   "block": "Biomoléculas",
+   "topic": "El ATP: papel, procesos en que se obtiene y en que se utiliza",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "¿Qué papel juega esta molécula en las células? Cita dos procesos en los que se obtenga y un proceso en el que se utilice. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Es el ATP (adenosín trifosfato), un nucleótido que actúa como molécula transportadora de energía: almacena en los enlaces entre sus fosfatos la energía que liberan las reacciones catabólicas y la cede, al hidrolizarse a ADP + Pi, a los procesos que la necesitan. Se obtiene, por ejemplo, en la respiración celular (glucólisis, ciclo de Krebs y fosforilación oxidativa en la mitocondria) y en la fase luminosa de la fotosíntesis (fotofosforilación); también en las fermentaciones. Se utiliza, por ejemplo, en el ciclo de Calvin, en la síntesis de proteínas (anabolismo), en el transporte activo (bomba de Na⁺/K⁺) o en la contracción muscular.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 220 (recogida de la PAU de Andalucía)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-220.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-220.thumb.webp",
+   "imageDesc": "Fórmula del ATP: tres grupos fosfato unidos a una ribosa que lleva la base adenina.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-243",
+   "block": "Biomoléculas",
+   "topic": "Estructura terciaria y efecto del pH",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Explique la estructura terciaria de las proteínas. ¿Puede un cambio de pH provocar la pérdida de dicha estructura? Justifique la respuesta. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La estructura terciaria es la conformación tridimensional que adopta toda la cadena polipeptídica al plegarse sobre sí misma (globular o fibrosa). Se mantiene por enlaces entre las cadenas laterales de los aminoácidos: puentes disulfuro, puentes de hidrógeno, interacciones iónicas (entre grupos con carga), interacciones hidrofóbicas y fuerzas de Van der Waals. Sí: un cambio de pH modifica la ionización de los grupos ácidos y básicos de las cadenas laterales, de modo que se rompen las interacciones iónicas y los puentes de hidrógeno; la proteína pierde su conformación (se desnaturaliza) y con ella su función.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 243 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-244",
+   "block": "Biomoléculas",
+   "topic": "Glucógeno y celulosa: diferencias estructurales y funcionales",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Señale las diferencias estructurales y funcionales entre el glucógeno y la celulosa. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Estructurales: el glucógeno está formado por α-D-glucosas unidas por enlaces α(1→4), con muchas ramificaciones α(1→6) (cada 8-12 glucosas), y adopta forma helicoidal y compacta; la celulosa está formada por β-D-glucosas unidas por enlaces β(1→4), sin ramificar, en cadenas rectas que se unen por puentes de hidrógeno formando microfibrillas. Funcionales: el glucógeno es un polisacárido de reserva energética de animales (hígado y músculo) y hongos, que se hidroliza con facilidad cuando hace falta glucosa; la celulosa es un polisacárido estructural que forma la pared de las células vegetales, y casi ningún animal puede digerirla.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 244 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-245",
+   "block": "Biomoléculas",
+   "topic": "Fosfolípidos: composición, enlaces, localización y anfipatía",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Explique la composición química de los fosfolípidos, haciendo referencia al tipo de enlaces que unen a sus componentes. ¿En qué estructura celular se localizan mayoritariamente los fosfolípidos? Explique qué significa que los fosfolípidos son compuestos anfipáticos y su implicación en la organización de dicha estructura. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Un fosfoglicérido está formado por glicerina, dos ácidos grasos unidos a los carbonos 1 y 2 mediante enlaces éster, y un ácido fosfórico unido al carbono 3 también por un enlace éster; al fosfato se une un alcohol o aminoalcohol (colina, etanolamina, serina), por otro enlace éster (fosfodiéster). Se localizan mayoritariamente en las membranas celulares (membrana plasmática y membranas de los orgánulos). Son anfipáticos porque tienen una cabeza polar e hidrófila (el fosfato y el alcohol) y dos colas apolares e hidrófobas (los ácidos grasos). Por eso, en un medio acuoso se disponen en bicapa, con las cabezas hacia el agua de los dos lados y las colas hacia el interior, formando la estructura básica de la membrana, una barrera semipermeable.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 245 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-246",
+   "block": "Biomoléculas",
+   "topic": "Tres propiedades del agua y su importancia biológica",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "El agua tiene numerosas propiedades que la hacen imprescindible para el desarrollo y mantenimiento de la vida. Explique tres de ellas. Explique por qué son importantes para los seres vivos. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Elevado poder disolvente, por ser una molécula dipolar: disuelve las sustancias polares e iónicas, y es el medio donde ocurren las reacciones del metabolismo y por el que se transportan las sustancias. Elevado calor específico (y de vaporización), por los puentes de hidrógeno: amortigua los cambios de temperatura y permite refrigerar el cuerpo mediante el sudor y la transpiración (función termorreguladora). Elevada cohesión y adhesión (capilaridad y tensión superficial): permite el ascenso de la savia por los vasos de las plantas y forma esqueletos hidrostáticos. También se puede citar la menor densidad del hielo, que permite la vida bajo el hielo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 246 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-247",
+   "block": "Biomoléculas",
+   "topic": "Tipos de biomoléculas; colágeno y celulosa: monómeros y enlaces",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Señale qué tipo de biomoléculas son las siguientes: colágeno, actina, lactosa, ácido desoxirribonucleico, celulosa y colesterol. Respecto al colágeno y la celulosa ¿qué monómeros los forman y qué tipos de enlaces presentan cada una de estas moléculas? <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Colágeno: proteína. Actina: proteína. Lactosa: glúcido (disacárido). Ácido desoxirribonucleico: ácido nucleico. Celulosa: glúcido (polisacárido). Colesterol: lípido (esteroide). El colágeno está formado por aminoácidos (sobre todo glicina, prolina e hidroxiprolina) unidos por enlaces peptídicos; sus tres cadenas forman una triple hélice que se mantiene por puentes de hidrógeno. La celulosa está formada por β-D-glucosas unidas por enlaces O-glucosídicos β(1→4); sus cadenas se unen entre sí por puentes de hidrógeno.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 247 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-249",
+   "block": "Biomoléculas",
+   "topic": "Lípidos saponificables e insaponificables: ejemplos y funciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Diferencie claramente entre lípidos saponificables y no saponificares, indicando ai menos dos ejemplos de cada uno de ellos y sus funciones en los organismos. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Los saponificables contienen ácidos grasos, unidos por enlaces éster, y forman jabones al tratarlos con una base fuerte (saponificación); los insaponificables no tienen ácidos grasos y no forman jabones. Saponificables: los triacilglicéridos (reserva energética y aislamiento térmico), los fosfolípidos (forman las membranas) y las ceras (protección e impermeabilización de hojas y plumas). Insaponificables: los esteroides, como el colesterol (forma parte de las membranas animales) y las hormonas sexuales (función hormonal); y los terpenos, como los carotenoides (pigmentos fotosintéticos) o las vitaminas A, E y K.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 249 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-250",
+   "block": "Biomoléculas",
+   "topic": "Dos monosacáridos, dos disacáridos y dos polisacáridos y sus funciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Nombre dos monosacáridos, dos disacáridos y dos polisacáridos, y señale sus funciones en los seres vivos. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Monosacáridos: glucosa, principal combustible celular; ribosa, componente del ARN y del ATP (también la fructosa, energética, o la desoxirribosa, del ADN). Disacáridos: sacarosa, forma en que se transportan los azúcares por la savia elaborada de las plantas; lactosa, azúcar de la leche, fuente de energía para las crías de los mamíferos (también la maltosa, procedente de la digestión del almidón). Polisacáridos: almidón, reserva energética de los vegetales; celulosa, componente estructural de la pared vegetal (también el glucógeno, reserva de los animales, o la quitina, estructural en artrópodos y hongos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 250 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-251",
+   "block": "Biomoléculas",
+   "topic": "Clasificación de los polisacáridos por su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Realice una clasificación de polisacáridos atendiendo a su función. Cite tres ejemplos e indique las estructuras celulares y los seres vivos en los que se encuentran. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">De reserva: el almidón, en los plastos (amiloplastos) de las células vegetales (semillas, tubérculos); el glucógeno, en el citoplasma de las células animales, sobre todo del hígado y del músculo, y en los hongos. Estructurales: la celulosa, en la pared celular de las células vegetales; la quitina, en el exoesqueleto de los artrópodos y en la pared celular de los hongos; también la peptidoglucana (mureína) de la pared bacteriana.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 251 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-254",
+   "block": "Biomoléculas",
+   "topic": "El enlace peptídico y su relación con los caracteres hereditarios",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El modelo representa un enlace característico de un grupo de moléculas de gran interés biológico.</b><br>a) Indique de qué enlace químico se trata, qué tipo de moléculas se unen mediante él, y qué moléculas origina. Describa cuáles son sus propiedades principales. <span class=\"redactado\">[1]</span><br>b) Explique la relación existente entre algunas de las moléculas formadas por este tipo de enlaces y la expresión de los caracteres hereditarios. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es el enlace peptídico, que une aminoácidos y origina péptidos y proteínas. Se forma entre el grupo carboxilo de un aminoácido y el grupo amino del siguiente, con liberación de agua. Es un enlace covalente de tipo amida (–CO–NH–) con carácter parcial de doble enlace: es muy estable, rígido y no permite el giro; los átomos del grupo peptídico quedan en un mismo plano, lo que condiciona el plegamiento de la cadena.</span>",
+    "b) <span class=\"redactado\">Las proteínas son la expresión de la información genética: la secuencia de nucleótidos de cada gen se transcribe en un ARNm y se traduce en una secuencia de aminoácidos unidos por enlaces peptídicos. Esa secuencia determina la estructura y la función de la proteína (enzimas, proteínas estructurales…), que a su vez da lugar a los caracteres hereditarios.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 254 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-254.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-254.thumb.webp",
+   "imageDesc": "Modelo de bolas de dos aminoácidos unidos por un enlace peptídico, con el plano del grupo peptídico sombreado.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-255",
+   "block": "Biomoléculas",
+   "topic": "Enlace peptídico y niveles estructurales de las enzimas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Las enzimas, en su actuación, se caracterizan por su especificidad con el sustrato, y esto determina las propiedades de cada uno de los seres vivos. La especificidad de las enzimas está determinada por sus características estructurales.</b><br>a) Las biomoléculas a las que pertenecen las enzimas están formadas por monómeros que se unen entre sí por un tipo característico de enlace. Identifique estas moléculas. Utilizando un esquema, describa brevemente este enlace. <span class=\"redactado\">[1]</span><br>b) En estas moléculas existen tres o cuatro niveles estructurales; descríbalos (puede ayudarse de esquemas). <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son las proteínas, formadas por aminoácidos unidos mediante enlaces peptídicos. Esquema: H₂N–CHR₁–COOH + H₂N–CHR₂–COOH → H₂N–CHR₁–CO–NH–CHR₂–COOH + H₂O. El carboxilo del primer aminoácido reacciona con el amino del segundo y se libera una molécula de agua; el enlace C–N tiene carácter parcial de doble enlace, por lo que es rígido y plano.</span>",
+    "b) <span class=\"redactado\">Primaria: secuencia de aminoácidos. Secundaria: plegamiento de la cadena en hélice α o en lámina β, por puentes de hidrógeno entre los grupos de los enlaces peptídicos. Terciaria: conformación tridimensional de toda la cadena, por enlaces entre las cadenas laterales (puentes disulfuro, puentes de hidrógeno, interacciones iónicas e hidrofóbicas); en ella se forma el centro activo. Cuaternaria: unión de varias cadenas polipeptídicas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 255 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-256",
+   "block": "Biomoléculas",
+   "topic": "Proteínas: seis funciones; formación de triacilglicéridos; desnaturalización",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Identifique el grupo de sustancias al que pertenece la molécula representada en la ilustración. Explique seis funciones de este tipo de moléculas, citando un ejemplo en cada caso.</b><br>a) Explique mediante un esquema como se forma un triacilglicérido. ¿Cómo se denomina este proceso? <span class=\"redactado\">[1]</span><br>b) Una propiedad de las proteínas es la desnaturalización. Explique qué es este proceso y mencione dos factores que pueden desencadenar dicho proceso. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La molécula es un tripéptido (péptido de tres aminoácidos, con dos enlaces peptídicos): pertenece a las proteínas. Funciones: estructural (colágeno), enzimática (amilasa), transporte (hemoglobina), defensa (anticuerpos), hormonal (insulina) y contráctil (actina y miosina); también de reserva (ovoalbúmina).</span>",
+    "a) <span class=\"redactado\">Glicerina + 3 ácidos grasos → triacilglicérido + 3 H₂O: cada –OH de la glicerina reacciona con el –COOH de un ácido graso y se forma un enlace éster. El proceso se denomina esterificación.</span>",
+    "b) <span class=\"redactado\">Es la pérdida de la estructura tridimensional nativa (secundaria, terciaria y cuaternaria) de una proteína por la rotura de los enlaces débiles que la mantienen, sin romperse los enlaces peptídicos; la proteína pierde su función. Factores: el aumento de la temperatura y los cambios de pH (también sales, disolventes orgánicos o metales pesados).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 256 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-256.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-256.thumb.webp",
+   "imageDesc": "Tripéptido en modelo de bolas: tres aminoácidos con radicales R1, R2 y R3 unidos por dos enlaces peptídicos.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-257",
+   "block": "Biomoléculas",
+   "topic": "Ácido graso saturado: insaturaciones, fusión y anfipatía; hidrólisis de un triglicérido",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Respecto a la molécula representada en la imagen, indique a qué grupo de biomoléculas pertenece y responda de forma razonada:</b><br>a) ¿Presenta insaturaciones? <span class=\"redactado\">[0,4]</span><br>b) Su temperatura de fusión, ¿Será alta o baja? <span class=\"redactado\">[0,4]</span><br>c) ¿Es una molécula anfipática? <span class=\"redactado\">[0,4]</span><br>d) Explique, de forma esquemática, la reacción mediante la cual se hidroliza un triglicérido. <span class=\"redactado\">[0,4]</span><br>e) Los terpenos, esteroides, glucolípidos y esfingolípidos, pertenecen todos ellos al grupo de las biomoléculas conocidas como lípidos. ¿Son todos ellos saponificables? Justifique su respuesta. <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Es un ácido graso (lípido) saturado.</span>",
+    "a) <span class=\"redactado\">No: todos los enlaces entre carbonos son simples; es un ácido graso saturado.</span>",
+    "b) <span class=\"redactado\">Relativamente alta, porque la cadena es recta y las moléculas se empaquetan bien, con muchas fuerzas de Van der Waals entre ellas (aunque menor que la de ácidos grasos saturados más largos).</span>",
+    "c) <span class=\"redactado\">Sí: el grupo carboxilo es polar (hidrófilo) y la cadena hidrocarbonada es apolar (hidrófoba).</span>",
+    "d) <span class=\"redactado\">Triacilglicérido + 3 H₂O → glicerina + 3 ácidos grasos, por rotura de los enlaces éster (catalizada por lipasas). Si se hace con una base fuerte (NaOH o KOH), se obtienen glicerina y jabones: es la saponificación.</span>",
+    "e) <span class=\"redactado\">No. Los glucolípidos y los esfingolípidos contienen ácidos grasos y son saponificables; los terpenos y los esteroides no tienen ácidos grasos y son insaponificables.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 257 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-257.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-257.thumb.webp",
+   "imageDesc": "Fórmula desarrollada de un ácido graso saturado, con su grupo carboxilo.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-258",
+   "block": "Biomoléculas",
+   "topic": "Glucosa y almidón: enlace y función; enlace peptídico; lípidos saponificables",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda las preguntas referentes a la siguiente figura:</b><br>a) Identifique el grupo de substancias al que pertenecen los compuestos 1 y 2 de la ilustración. Señale qué tipo de enlace permite la formación del compuesto 2 y explique cuál es su función (la del compuesto 2). <span class=\"redactado\">[0,7]</span><br>b) Indique, utilizando un esquema, en qué consiste el enlace peptídico. <span class=\"redactado\">[0,65]</span><br>c) Explique cuál es la diferencia entre lípidos saponificables y no saponificables. Cite tres lípidos de cada uno de los dos tipos. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son glúcidos: 1 es un monosacárido (α-D-glucosa) y 2 un polisacárido de α-glucosas (la amilosa del almidón o un tramo del glucógeno). El compuesto 2 se forma mediante enlaces O-glucosídicos α(1→4), con liberación de agua. Su función es de reserva energética (en los vegetales, el almidón; en los animales, el glucógeno).</span>",
+    "b) <span class=\"redactado\">Es el enlace covalente que se forma entre el grupo carboxilo de un aminoácido y el grupo amino del siguiente, con liberación de una molécula de agua: H₂N–CHR₁–COOH + H₂N–CHR₂–COOH → H₂N–CHR₁–CO–NH–CHR₂–COOH + H₂O. Es un enlace amida rígido y plano.</span>",
+    "c) <span class=\"redactado\">Los saponificables contienen ácidos grasos unidos por enlaces éster y forman jabones con una base fuerte; los insaponificables no tienen ácidos grasos. Saponificables: triacilglicéridos, fosfoglicéridos y ceras (también esfingolípidos). Insaponificables: colesterol, hormonas esteroideas y carotenoides (u otros terpenos, como la vitamina A).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 258 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-258.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-258.thumb.webp",
+   "imageDesc": "1: una α-D-glucosa; flecha hacia 2: cadena de glucosas unidas por enlaces 1-4.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-259",
+   "block": "Biomoléculas",
+   "topic": "Enzimas: concepto, relación con la estructura y papel de los coenzimas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación con la actividad enzimática:</b><br>a) ¿Qué es un enzima? Explique la actividad enzimática en relación con la estructura de la proteína. <span class=\"redactado\">[1]</span><br>b) ¿Qué papel juegan los coenzimas en las reacciones metabólicas? Explíquelo mediante un ejemplo. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una enzima es un biocatalizador, casi siempre una proteína, que acelera una reacción específica al disminuir su energía de activación. La actividad depende de su estructura tridimensional (terciaria o cuaternaria): el plegamiento de la cadena forma el centro activo, una zona con la forma y las cargas adecuadas para que solo se una el sustrato específico. Si la estructura se altera (desnaturalización), se deforma el centro activo y la enzima pierde la actividad.</span>",
+    "b) <span class=\"redactado\">Los coenzimas son moléculas orgánicas no proteicas que se unen a la apoenzima y son necesarios para su actividad: aceptan o ceden electrones o grupos químicos y los transportan de una reacción a otra. Por ejemplo, el NAD⁺ acepta electrones e hidrógeno en las deshidrogenaciones de la glucólisis y del ciclo de Krebs, se reduce a NADH y los lleva hasta la cadena respiratoria, donde se oxida de nuevo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 259 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-260",
+   "block": "Biomoléculas",
+   "topic": "Lámina β de la lisozima, inhibición enzimática y centro activo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "La figura representa la conformación tridimensional del esqueleto de una proteína (lisozima). Se muestra de forma ampliada la región A, que presenta un tipo característico de estructura secundaria.<br>a) ¿Qué tipo es ese? ¿Qué tipo de fuerzas, o relaciones entre átomos, mantiene esta estructura secundaria? <span class=\"redactado\">[0,7]</span><br>b) El metabolismo puede regularse mediante cambios en la actividad enzimática (inhibición). Describa, muy brevemente, un sistema de inhibición enzimático (puede ayudarse de un esquema). <span class=\"redactado\">[0,65]</span><br>c) En este enzima, el centro activo está situado en la zona B. ¿Qué es el centro activo de un enzima? (puede ayudarse de un esquema) <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es una lámina β (hoja plegada): la cadena se dispone en zigzag y varios segmentos se sitúan uno al lado de otro. Se mantiene por puentes de hidrógeno entre los grupos –CO– y –NH– de los enlaces peptídicos de segmentos contiguos.</span>",
+    "b) <span class=\"redactado\">Por ejemplo, la inhibición competitiva: el inhibidor, de forma parecida al sustrato, ocupa el centro activo e impide que se una el sustrato; es reversible y su efecto disminuye si aumenta la concentración de sustrato. En la inhibición no competitiva el inhibidor se une a otro lugar de la enzima y altera su forma o su actividad. También vale la inhibición por retroalimentación, en la que el producto final de una ruta inhibe la primera enzima, que es alostérica.</span>",
+    "c) <span class=\"redactado\">Es la región de la enzima, formada por unos pocos aminoácidos, a la que se une el sustrato de forma específica y donde se produce la catálisis; tiene una forma y unas cargas complementarias del sustrato.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 260 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-260.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-260.thumb.webp",
+   "imageDesc": "Estructura de cintas de la lisozima con hélices verdes y láminas rojas; la región A, ampliada, son láminas en flechas paralelas; B señala una hendidura.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-261",
+   "block": "Biomoléculas",
+   "topic": "El ARN de transferencia: composición, estructura y función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Observa esta molécula:</b><br>a) ¿Qué tipo de molécula se representa en la figura adjunta? Explica cuál es su composición y estructura. <span class=\"redactado\">[1]</span><br>b) ¿Qué función tienen estas moléculas en el metabolismo celular? Explica el papel de las zonas señaladas con (1) y (2). <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un ARN de transferencia (ARNt). Está formado por una cadena de unos 70-90 ribonucleótidos (fosfato, ribosa y bases, algunas poco frecuentes o modificadas) unidos por enlaces fosfodiéster. Se pliega sobre sí misma por apareamiento de bases complementarias en algunos tramos, formando brazos y bucles: en el plano tiene forma de hoja de trébol, y en el espacio, de L.</span>",
+    "b) <span class=\"redactado\">Transporta los aminoácidos hasta los ribosomas y los coloca en el orden indicado por el ARNm durante la traducción (síntesis de proteínas). 1: bucle del anticodón, con el triplete de bases complementario del codón del ARNm, que determina dónde se coloca el aminoácido. 2: extremo 3′ (aceptor), terminado en CCA, al que se une el aminoácido correspondiente.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 261 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-261.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-261.thumb.webp",
+   "imageDesc": "Esquema de un ARNt en hoja de trébol: 1 señala el bucle inferior (anticodón) y 2 el extremo superior de la cadena (extremo aceptor).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-262",
+   "block": "Biomoléculas",
+   "topic": "Síndrome de Sanfilippo: enzimas, lisosomas y causa genética",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El síndrome de Sanfilippo está considerado como una de las llamadas enfermedades raras. Esta enfermedad se produce porque falta una enzima de los lisosomas, que es responsable de la degradación de un mucopolisacárido que se acumula en la célula.</b><br>a) Indica brevemente qué es una enzima, sus características bioquímicas y la función que desarrollan en la célula. <span class=\"redactado\">[0,7]</span><br>b) Indica qué son los lisosomas, en qué tipo de células se encuentran y los procesos celulares en los que participan. <span class=\"redactado\">[0,65]</span><br>c) Indica cuál puede ser la causa de que los enfermos del síndrome de Sanfilippo carezcan de esa enzima clave. Razona tu respuesta. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una enzima es un biocatalizador que acelera las reacciones químicas disminuyendo su energía de activación. Características: casi todas son proteínas (globulares), muchas necesitan cofactores, son específicas de su sustrato, no se consumen en la reacción, actúan en pequeñas cantidades y su actividad depende de la temperatura y del pH. En la célula catalizan todas las reacciones del metabolismo y permiten regularlo.</span>",
+    "b) <span class=\"redactado\">Los lisosomas son vesículas rodeadas de membrana, formadas en el aparato de Golgi, que contienen enzimas hidrolíticas (hidrolasas ácidas) que actúan a pH ácido. Se encuentran en las células eucariotas, sobre todo en las animales. Participan en la digestión intracelular de sustancias captadas por endocitosis o fagocitosis (heterofagia), en la autofagia (destrucción de orgánulos dañados) y en la autólisis celular.</span>",
+    "c) <span class=\"redactado\">Una mutación en el gen que codifica la enzima: si el gen está alterado, la enzima no se sintetiza o se sintetiza sin actividad, y el mucopolisacárido se acumula en los lisosomas. Es una enfermedad hereditaria, que se transmite de padres a hijos (de herencia autosómica recesiva).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 262 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-263",
+   "block": "Biomoléculas",
+   "topic": "Definiciones de monosacáridos, péptidos, lípidos y nucleótidos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación con las biomoléculas sencillas:</b><br>a) Define el significado de los términos: monosacárido, aldosa, cetosa, pentosa y hexosa. Razona tus respuestas. <span class=\"redactado\">[0,5]</span><br>b) Define el significado de los términos: dipéptido, aminoácido, enlace peptídico. Razona tus respuestas. <span class=\"redactado\">[0,5]</span><br>c) Define el significado de los términos: ácido graso, glicerol, triglicérido, y fosfolípido. Razona tus respuestas. <span class=\"redactado\">[0,5]</span><br>d) Define el significado de los términos: base púrica, base pirimidínica, nucleósido, nucleótido y polinucleotido. Razona tus respuestas. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Monosacárido: glúcido sencillo, no hidrolizable, que es un polihidroxialdehído o una polihidroxicetona. Aldosa: monosacárido con grupo aldehído (glucosa). Cetosa: monosacárido con grupo cetona (fructosa). Pentosa: monosacárido de cinco carbonos (ribosa). Hexosa: monosacárido de seis carbonos (glucosa).</span>",
+    "b) <span class=\"redactado\">Aminoácido: molécula con un grupo amino y un grupo carboxilo unidos al mismo carbono (α), un hidrógeno y una cadena lateral R; es el monómero de las proteínas. Enlace peptídico: enlace amida (–CO–NH–) entre el carboxilo de un aminoácido y el amino de otro, con liberación de agua. Dipéptido: molécula formada por dos aminoácidos unidos por un enlace peptídico.</span>",
+    "c) <span class=\"redactado\">Ácido graso: ácido carboxílico de cadena hidrocarbonada larga. Glicerol: alcohol de tres carbonos, con tres grupos –OH (propanotriol). Triglicérido: lípido formado por la esterificación del glicerol con tres ácidos grasos. Fosfolípido: lípido anfipático con un grupo fosfato; en los fosfoglicéridos, glicerol con dos ácidos grasos y un fosfato unido a un alcohol.</span>",
+    "d) <span class=\"redactado\">Base púrica: base nitrogenada de dos anillos (adenina y guanina). Base pirimidínica: base nitrogenada de un anillo (citosina, timina y uracilo). Nucleósido: base nitrogenada unida a una pentosa mediante un enlace N-glucosídico. Nucleótido: nucleósido unido a uno o varios grupos fosfato. Polinucleótido: cadena de nucleótidos unidos por enlaces fosfodiéster (ácido nucleico).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 263 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-264",
+   "block": "Biomoléculas",
+   "topic": "Lípidos: colesterol, fosfoglicérido, triacilglicérido y ácido graso",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En la imagen se muestran esquemáticamente diferentes estructuras de un tipo de biomoléculas:</b><br>a) Identifica de qué tipo de biomoléculas se trata y dentro de ellas a qué grupo de estas biomoléculas corresponde cada imagen. ¿Serán o no solubles en agua? Razona la respuesta. <span class=\"redactado\">[1]</span><br>b) Explica brevemente qué funciones realizan estas biomoléculas en la célula. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son lípidos. A: un esteroide (colesterol). B: un fosfoglicérido (fosfolípido; aquí, fosfatidiletanolamina). C: un triacilglicérido (grasa neutra). D: un ácido graso insaturado. Ninguno es soluble en agua, porque predominan las partes apolares (cadenas hidrocarbonadas y anillos). El fosfoglicérido y el ácido graso son anfipáticos y en agua forman bicapas o micelas; el colesterol tiene solo un pequeño grupo –OH polar; el triacilglicérido es totalmente apolar y forma gotas.</span>",
+    "b) <span class=\"redactado\">El colesterol forma parte de las membranas animales, a las que da estabilidad, y es precursor de hormonas esteroideas y de la vitamina D. Los fosfoglicéridos forman la bicapa de las membranas. El triacilglicérido es una reserva energética y aísla del frío. Los ácidos grasos forman parte de los lípidos saponificables y se oxidan para obtener energía (β-oxidación).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 264 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-264.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-264.thumb.webp",
+   "imageDesc": "A: colesterol; B: fosfoglicérido con dos cadenas y una cabeza de fosfato y etanolamina; C: un triacilglicérido; D: ácido graso con un doble enlace.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-265",
+   "block": "Biomoléculas",
+   "topic": "Aminoácido, monosacárido y nucleótido: grupos funcionales, polímeros y funciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En la imagen se muestra esquemáticamente la estructura de 3 tipos de biomoléculas:</b><br>a) Identifica de qué tipo de biomoléculas se trata y cuáles son sus grupos funcionales. <span class=\"redactado\">[0,7]</span><br>b) Indica en cada caso, qué tipos de macromoléculas están constituidas por estas moléculas sencillas, e indica el enlace químico que se establece para unir estas moléculas entre sí. <span class=\"redactado\">[0,65]</span><br>c) Explica brevemente qué funciones realizan en la célula las macromoléculas formadas por moléculas del tipo (C). Razona tu respuesta. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">A: un aminoácido (grupos amino y carboxilo). B: un monosacárido, la glucosa (grupos hidroxilo y, en forma abierta, aldehído; en el anillo, el –OH hemiacetálico). C: un nucleótido (grupo fosfato, pentosa con grupos hidroxilo y base nitrogenada con grupos amino).</span>",
+    "b) <span class=\"redactado\">A forma proteínas, mediante enlaces peptídicos. B forma polisacáridos (almidón, glucógeno, celulosa), mediante enlaces O-glucosídicos. C forma ácidos nucleicos (ADN y ARN), mediante enlaces fosfodiéster.</span>",
+    "c) <span class=\"redactado\">Los ácidos nucleicos almacenan, transmiten y expresan la información genética: el ADN la guarda y la transmite a las células hijas al replicarse; el ARN la expresa en la síntesis de proteínas, que son las que llevan a cabo las funciones celulares.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 265 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-265.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-265.thumb.webp",
+   "imageDesc": "A: aminoácido; B: glucosa en anillo; C: nucleótido de adenina.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-266",
+   "block": "Biomoléculas",
+   "topic": "Proteína, ácido nucleico y polisacárido: monómeros, enlaces y funciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Los esquemas A, B y C representan fragmentos de biomoléculas mucho mayores.</b><br>a) Identifica a qué tipo de biomoléculas pertenecen cada uno de ellos. <span class=\"redactado\">[0,5]</span><br>b) Indica qué moléculas sencillas son las que componen cada una de estas moléculas complejas. <span class=\"redactado\">[0,5]</span><br>c) Indica qué tipos de enlaces se establecen entre las moléculas sencillas que originan las macromoléculas indicadas en A y C. <span class=\"redactado\">[0,5]</span><br>d) Indica brevemente qué funciones realizan en la célula las macromoléculas indicadas en A, B y C. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">A: una proteína (cadena polipeptídica). B: un ácido nucleico (ARN, por el uracilo). C: un polisacárido ramificado (glucógeno o amilopectina).</span>",
+    "b) <span class=\"redactado\">A: aminoácidos. B: nucleótidos (ribonucleótidos: fosfato, ribosa y bases C, A, U, G). C: monosacáridos (α-glucosa).</span>",
+    "c) <span class=\"redactado\">A: enlaces peptídicos. C: enlaces O-glucosídicos α(1→4) y, en las ramificaciones, α(1→6).</span>",
+    "d) <span class=\"redactado\">A: las proteínas tienen funciones estructurales, enzimáticas, de transporte, defensa, hormonales… B: el ARN expresa la información genética en la síntesis de proteínas. C: el glucógeno es la reserva energética de los animales (y la amilopectina, del almidón, la de los vegetales).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 266 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-266.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-266.thumb.webp",
+   "imageDesc": "A: cadena de aminoácidos con radicales R; B: cadena de nucleótidos con fosfatos (P), pentosas y las bases C, A, U y G; C: polisacárido ramificado de glucosas.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-267",
+   "block": "Biomoléculas",
+   "topic": "Ácidos grasos, fosfolípidos, funciones de los lípidos e insaturación en las membranas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Respecto a los lípidos:</b><br>a) Define brevemente lo que es un ácido graso, un ácido graso poliinsaturado, y un fosfolípido. ¿A cuál de los dos grandes tipos de lípidos pertenece este último? <span class=\"redactado\">[0,7]</span><br>b) ¿Qué funciones realizan los lípidos en los animales? ¿Y en los vegetales? Razona tus respuestas. <span class=\"redactado\">[0,65]</span><br>c) Indica qué importancia tiene la insaturación de los ácidos grasos de los fosfolípidos en la permeabilidad de una membrana biológica. Razona tu respuesta. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Ácido graso: ácido carboxílico de cadena hidrocarbonada larga, con número par de carbonos. Ácido graso poliinsaturado: el que tiene dos o más dobles enlaces en la cadena (linoleico, linolénico). Fosfolípido: lípido anfipático con un grupo fosfato, formado (en los fosfoglicéridos) por glicerina, dos ácidos grasos, fosfato y un alcohol. Pertenece a los lípidos saponificables.</span>",
+    "b) <span class=\"redactado\">En los animales: reserva energética y aislamiento térmico (triacilglicéridos del tejido adiposo), estructural (fosfolípidos y colesterol de las membranas), hormonal (hormonas esteroideas) y protectora (ceras). En los vegetales: reserva energética en las semillas (aceites), estructural (fosfolípidos de las membranas), protectora e impermeabilizante (ceras de la cutícula) y pigmentos fotosintéticos (carotenoides).</span>",
+    "c) <span class=\"redactado\">Los dobles enlaces de los ácidos grasos forman codos en las colas de los fosfolípidos, que se empaquetan peor: la bicapa es más fluida y más permeable. Cuantos más ácidos grasos insaturados (y más cortos), más fluida es la membrana; con más saturados es más rígida y menos permeable.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 267 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-268",
+   "block": "Biomoléculas",
+   "topic": "Bioelementos y biomoléculas orgánicas e inorgánicas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Bioelementos y biomoléculas:</b><br>a) Define brevemente qué es un bioelemento primario, un bioelemento secundario y un oligoelemento. Pon ejemplos de cada tipo. <span class=\"redactado\">[0,7]</span><br>b) Indica entre estas biomoléculas, cuáles son orgánicas y cuáles inorgánicas. ¿Cuáles son los grupos funcionales que presentan las que son orgánicas? Razona tus respuestas. <span class=\"redactado\">[0,65]</span><br>c) Indica las principales funciones de las biomoléculas inorgánicas en los seres vivos. Razona tu respuesta. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Bioelementos primarios: los más abundantes (cerca del 96 % de la materia viva) y que forman las biomoléculas: C, H, O, N, P y S. Secundarios: están en menor proporción, como el Na, K, Ca, Mg y Cl. Oligoelementos: están en cantidades muy pequeñas (menos del 0,1 %) pero son imprescindibles, como el Fe, I, Cu, Zn o Co.</span>",
+    "b) <span class=\"redactado\">Orgánicas: A (aminoácido, con grupos amino y carboxilo), B (una cetosa, con grupo cetona y grupos hidroxilo), E (una aldosa, con grupo aldehído e hidroxilos) y F (un ácido graso insaturado, con grupo carboxilo). Inorgánicas: C (agua) y D (bicarbonato sódico, una sal mineral); no tienen esqueleto de carbono e hidrógeno.</span>",
+    "c) <span class=\"redactado\">El agua: disolvente y medio de reacción, transporte, termorreguladora, estructural (turgencia). Las sales minerales: estructural cuando están precipitadas (huesos, conchas); y disueltas, mantienen el equilibrio osmótico, regulan el pH (tampón bicarbonato) y tienen funciones específicas (impulso nervioso, contracción muscular, cofactores enzimáticos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 268 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-268.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-268.thumb.webp",
+   "imageDesc": "A: aminoácido; B: cetosa (CH2OH-CO-…); C: molécula de agua; D: bicarbonato sódico; E: aldohexosa; F: ácido graso con un doble enlace.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-269",
+   "block": "Biomoléculas",
+   "topic": "Identificar aminoácido, cetosa, aldosa y ácido graso; enlaces y macromoléculas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Identifica cada una de estas estructuras. Indica qué grupo, o grupos funcionales, presentan cada una de estas biomoléculas.</b><br>a) Indica qué enlaces se dan entre dos monosacáridos, o entre dos aminoácidos, y cómo se denominan los productos resultantes. Razona tus respuestas. <span class=\"redactado\">[1]</span><br>b) Indica qué biomoléculas más complejas contienen en su estructura las biomoléculas sencillas del tipo del punto (A), y cuáles son sus funciones en la célula. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">A: aminoácido (grupos amino y carboxilo). B: cetohexosa, la fructosa (grupo cetona y grupos hidroxilo). D: aldohexosa, la glucosa (grupo aldehído y grupos hidroxilo). C: ácido graso insaturado (grupo carboxilo y un doble enlace).</span>",
+    "a) <span class=\"redactado\">Dos monosacáridos se unen mediante un enlace O-glucosídico entre dos grupos –OH, con liberación de agua, y forman un disacárido. Dos aminoácidos se unen mediante un enlace peptídico entre el carboxilo de uno y el amino del otro, con liberación de agua, y forman un dipéptido.</span>",
+    "b) <span class=\"redactado\">Los aminoácidos forman los péptidos y las proteínas, que tienen funciones estructurales, enzimáticas, de transporte, defensa, hormonales y contráctiles, entre otras.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 269 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-269.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-269.thumb.webp",
+   "imageDesc": "A: aminoácido; B: cetohexosa; D: aldohexosa; C: ácido graso con un doble enlace.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-270",
+   "block": "Biomoléculas",
+   "topic": "La arginina del anuncio: aminoácido, proteínas y enlace peptídico",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En un anuncio sobre productos para el cuidado del cabello, citan la arginina, describiéndola “como la proteína esencial para el crecimiento del cabello”. Su estructura es la siguiente:</b><br>a) ¿Qué tipo de molécula es la arginina? Cita las propiedades más importantes de este tipo de moléculas. ¿Cuál es el error bioquímico de la descripción del anuncio? <span class=\"redactado\">[0,7]</span><br>b) ¿Qué son las proteínas? Cita las características fundamentales de las proteínas. <span class=\"redactado\">[0,65]</span><br>c) Cuando se unen dos moléculas del mismo tipo que la arginina ¿Qué tipo de enlace químico forman? Describe las características de este tipo de enlace. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un aminoácido (básico, por el grupo guanidino de su cadena lateral). Propiedades: son solubles en agua, cristalinos y, salvo la glicina, ópticamente activos (estereoisomería D y L, con formas L en las proteínas); tienen comportamiento anfótero, como ácidos o bases según el pH, lo que les permite actuar como tampones. El error es llamar proteína a la arginina: es un aminoácido, un monómero de las proteínas.</span>",
+    "b) <span class=\"redactado\">Son macromoléculas formadas por una o varias cadenas de aminoácidos unidos por enlaces peptídicos. Características: tienen una estructura tridimensional específica (niveles primario a cuaternario) de la que depende su función; pueden desnaturalizarse; son específicas de cada especie e individuo; y desempeñan funciones muy variadas (estructural, enzimática, transporte, defensa, hormonal…).</span>",
+    "c) <span class=\"redactado\">Un enlace peptídico: el carboxilo de un aminoácido se une al amino del otro con liberación de agua. Es un enlace covalente de tipo amida (–CO–NH–), con carácter parcial de doble enlace, por lo que es rígido, plano y no permite el giro.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 270 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-270.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-270.thumb.webp",
+   "imageDesc": "Fórmula de la arginina: cadena con un grupo guanidino en un extremo y un carbono con NH2 y COOH en el otro.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-271",
+   "block": "Biomoléculas",
+   "topic": "Enzimas: especificidad, coenzimas y gráficas de sustrato, pH y temperatura",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Los enzimas y la actividad de los enzimas:</b><br>a) Describe brevemente qué tipo de molécula son los enzimas y qué función realizan en la célula. <span class=\"redactado\">[0,5]</span><br>b) ¿Qué quiere decir que los enzimas son “muy específicos”? Razona tu respuesta. <span class=\"redactado\">[0,5]</span><br>c) ¿Qué es y qué función tiene una coenzima? Nombra alguna coenzima que conozcas. <span class=\"redactado\">[0,5]</span><br>d) En las Figuras (a), (b) y (c) se ilustran el efecto que en la actividad (v) de un enzima ejercen la concentración de su sustrato, así como el pH y la temperatura a los que transcurre la reacción. Identifica cuál es el gráfico que ilustra cada uno de los efectos mencionados. Razona tu respuesta. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son proteínas (globulares), algunas con cofactores. Actúan como biocatalizadores: aceleran las reacciones del metabolismo disminuyendo su energía de activación.</span>",
+    "b) <span class=\"redactado\">Que cada enzima solo actúa sobre un sustrato (o sustratos muy parecidos) y cataliza un tipo de reacción determinado, porque su centro activo tiene una forma y unas cargas complementarias de ese sustrato.</span>",
+    "c) <span class=\"redactado\">Una coenzima es una molécula orgánica no proteica que se une a la apoenzima y es necesaria para su actividad: transporta electrones o grupos químicos. Por ejemplo, el NAD⁺, el FAD o la coenzima A.</span>",
+    "d) <span class=\"redactado\">La gráfica (b) es la de la concentración de sustrato: la velocidad aumenta y se estabiliza en un máximo (saturación de la enzima). La gráfica (a) es la de la temperatura: la velocidad aumenta poco a poco hasta el óptimo y cae bruscamente por desnaturalización. La gráfica (c) es la del pH: la actividad es máxima a un pH óptimo y disminuye de forma más o menos simétrica a ambos lados.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 271 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-271.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-271.thumb.webp",
+   "imageDesc": "Tres gráficas de velocidad (v): a, sube y cae bruscamente; b, sube y se estabiliza; c, campana simétrica.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-272",
+   "block": "Biomoléculas",
+   "topic": "El agua líquida, solubilidad, turgencia y plasmólisis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>El agua:</b><br>a) Explica brevemente por qué el agua es un líquido a 20ºC y no un gas. <span class=\"redactado\">[0,7]</span><br>b) Explica brevemente por qué se disuelve en agua un monosacárido y no lo hace un triglicérido. Razona tu respuesta. <span class=\"redactado\">[0,65]</span><br>c) Define los conceptos de “turgencia” y “plasmólisis” e ilústralos con un dibujo esquemático. Pon un ejemplo de cuándo se producen estos fenómenos en una célula. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Porque sus moléculas, dipolares, están unidas entre sí por puentes de hidrógeno, que se rompen y se forman continuamente; esto hace que, siendo una molécula pequeña, tenga puntos de fusión y de ebullición muy altos y sea líquida a temperatura ambiente.</span>",
+    "b) <span class=\"redactado\">El monosacárido es una molécula polar, con muchos grupos –OH que forman puentes de hidrógeno con el agua, de modo que se disuelve. El triglicérido es apolar (no tiene grupos polares libres): no puede interaccionar con el agua y es insoluble.</span>",
+    "c) <span class=\"redactado\">Turgencia: estado de una célula vegetal que, en un medio hipotónico, ha ganado agua por ósmosis; la vacuola se hincha y la membrana presiona contra la pared. Plasmólisis: en un medio hipertónico, la célula pierde agua, la vacuola se reduce y la membrana se separa de la pared. Dibujo: una célula con la vacuola grande apretada contra la pared (turgente) y otra con el protoplasto encogido y separado de la pared (plasmolizada). Ejemplos: las plantas se marchitan si les falta agua (pérdida de turgencia) y se recuperan al regarlas; las hojas de lechuga se ablandan al echarles sal (plasmólisis).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 272 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-273",
+   "block": "Biomoléculas",
+   "topic": "Aminoácidos: estructura, aminoácidos esenciales, enlace peptídico y proteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) Dibuja la estructura de un aminoácido e indica cuales son sus grupos funcionales más característicos. <span class=\"redactado\">[0,5]</span><br>b) Indica cuántos aminoácidos distintos aparecen en las proteínas y menciona el nombre de los que conozcas. ¿Qué son los aminoácidos esenciales? Indica el nombre de algún aminoácido esencial para los humanos. <span class=\"redactado\">[0,5]</span><br>c) Cuando se unen químicamente dos aminoácidos, ¿a qué moléculas dan lugar y qué tipo de enlace se forma? ¿Qué propiedades tiene este enlace? <span class=\"redactado\">[0,5]</span><br>d) ¿Cómo se llaman las macromoléculas constituidas por cientos de aminoácidos y qué funciones desempeñan? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">H₂N–CαHR–COOH: un carbono α unido a un hidrógeno, a una cadena lateral variable (R), a un grupo amino (–NH₂) y a un grupo carboxilo (–COOH), que son los grupos funcionales característicos.</span>",
+    "b) <span class=\"redactado\">20 aminoácidos (proteinogénicos). Por ejemplo, glicina, alanina, valina, leucina, serina, cisteína, ácido glutámico, lisina, triptófano… Los aminoácidos esenciales son los que un organismo no puede sintetizar y debe tomar en la dieta; en el ser humano, por ejemplo, la lisina, el triptófano, la valina, la leucina o la metionina.</span>",
+    "c) <span class=\"redactado\">A un dipéptido y una molécula de agua; se forma un enlace peptídico (–CO–NH–), covalente de tipo amida, con carácter parcial de doble enlace: es rígido, plano y no permite el giro.</span>",
+    "d) <span class=\"redactado\">Proteínas (polipéptidos). Funciones: estructural, enzimática, transporte, defensa, hormonal, contráctil, de reserva y homeostática.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 273 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-274",
+   "block": "Biomoléculas",
+   "topic": "Ácidos grasos, fosfolípidos anfipáticos y lípidos insaponificables",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) ¿Qué diferencia hay entre los ácidos grasos saturados e insaturados? <span class=\"redactado\">[0,7]</span><br>b) ¿Qué tipo o tipos de lípidos constituyen la estructura básica de las membranas celulares?, y ¿En qué consiste la propiedad de estas moléculas de ser anfipáticas? Haz un esquema de este comportamiento relacionándolo con las membranas. <span class=\"redactado\">[0,65]</span><br>c) ¿Qué son lípidos insaponificables? Pon algunos ejemplos. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Los saturados no tienen dobles enlaces, su cadena es recta y su punto de fusión alto (sólidos a temperatura ambiente); los insaturados tienen uno o más dobles enlaces, con codos en la cadena, y punto de fusión bajo (líquidos).</span>",
+    "b) <span class=\"redactado\">Los fosfolípidos (fosfoglicéridos y esfingomielinas), junto con glucolípidos y colesterol. Son anfipáticos porque tienen una cabeza polar (hidrófila) y colas apolares (hidrófobas): en el agua se colocan formando una bicapa, con las cabezas hacia el medio acuoso de los dos lados y las colas enfrentadas en el interior, que es la estructura básica de la membrana. Esquema: dos filas de círculos (cabezas) mirando hacia fuera, con dos colas cada uno hacia el centro.</span>",
+    "c) <span class=\"redactado\">Son los lípidos que no tienen ácidos grasos y, por tanto, no forman jabones con una base. Ejemplos: el colesterol y las hormonas esteroideas (esteroides); los carotenoides y las vitaminas A, E y K (terpenos); las prostaglandinas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 274 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-a-275",
+   "block": "Biomoléculas",
+   "topic": "Triacilglicéridos saturado e insaturado: hidrólisis y funciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) ¿Qué tipo de biomoléculas se muestran en las figuras adjuntas? ¿A qué tipo de biomoléculas pertenecen? <span class=\"redactado\">[0,5]</span><br>b) ¿Cómo se denominan las moléculas que se obtienen cuando se hidrolizan? <span class=\"redactado\">[0,5]</span><br>c) ¿A qué se deben las diferencias estructurales que se observan entre las moléculas 1 y 2? Explícalo brevemente. <span class=\"redactado\">[0,5]</span><br>d) ¿Qué funciones desempeñan este tipo de moléculas en las células? Explícalo brevemente. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son triacilglicéridos (grasas neutras), que pertenecen a los lípidos saponificables.</span>",
+    "b) <span class=\"redactado\">Glicerina (glicerol) y ácidos grasos (si la hidrólisis es con una base fuerte, glicerina y jabones).</span>",
+    "c) <span class=\"redactado\">La molécula 1 tiene ácidos grasos saturados, de cadena recta; la 2 tiene ácidos grasos insaturados, cuyos dobles enlaces forman codos en la cadena. Por eso la 1 se empaqueta mejor y es sólida a temperatura ambiente (grasa), y la 2 es líquida (aceite).</span>",
+    "d) <span class=\"redactado\">Reserva energética (son la reserva más eficaz, con más energía por gramo que los glúcidos), aislamiento térmico y protección mecánica de órganos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 275 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-275.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-275.thumb.webp",
+   "imageDesc": "Modelos espaciales de dos triacilglicéridos: 1, con tres cadenas rectas; 2, con cadenas dobladas.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-276",
+   "block": "Biomoléculas",
+   "topic": "La glucosa y sus disacáridos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Abajo aparece la estructura de una biomolécula.</b><br>a) Indica su nombre. <span class=\"redactado\">[0,5]</span><br>b) ¿De qué tipo de principios inmediatos forma parte? <span class=\"redactado\">[0,5]</span><br>c) Si se enlazan dos de estas moléculas ¿Qué clase de molécula resultaría? <span class=\"redactado\">[0,5]</span><br>d) ¿Cuál es la función de las moléculas que resultan del enlace de dos de estas moléculas y dónde se encuentran en la naturaleza? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Glucosa (α-D-glucopiranosa).</span>",
+    "b) <span class=\"redactado\">De los glúcidos; es un monosacárido (una aldohexosa).</span>",
+    "c) <span class=\"redactado\">Un disacárido: por ejemplo, la maltosa, con enlace α(1→4), o la celobiosa, con enlace β(1→4).</span>",
+    "d) <span class=\"redactado\">La maltosa procede de la hidrólisis del almidón y se encuentra en las semillas germinadas (como la cebada malteada); es una fuente de energía, ya que al hidrolizarse libera glucosa. La celobiosa procede de la hidrólisis de la celulosa de las plantas. La sacarosa y la lactosa también contienen glucosa, unida a fructosa o a galactosa.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 276 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-276.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-276.thumb.webp",
+   "imageDesc": "Fórmula en anillo de la α-D-glucosa.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-297",
+   "block": "Biomoléculas",
+   "topic": "Identificar glúcidos, lípidos y otras biomoléculas por su fórmula",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "En la siguiente imagen se muestra la fórmula de diferentes biomoléculas:<br>a) Dos de las fórmulas corresponden a la glucosa y a la ribosa. Indica la letra de cada una y el grupo de biomoléculas (glúcidos, lípidos, proteínas o ácidos nucleicos) al que pertenece cada una de ellas. <span class=\"redactado\">[0,5]</span><br>b) Si uniéramos dos moléculas de glucosa, ¿qué tipo de biomolécula obtendríamos? ¿Y si uniéramos unos cuantos miles? <span class=\"redactado\">[0,5]</span><br>c) Tres de las fórmulas de la figura corresponden, respectivamente, a un ácido graso, a la glicerina y al colesterol. Indica en una tabla qué fórmulas corresponden a cada uno y el grupo de biomoléculas al que pertenece cada uno. <span class=\"redactado\">[0,5]</span><br>d) Si uniésemos 3 moléculas de ácido graso y una de glicerina, ¿qué obtendríamos? Escribe la función biológica de la molécula orgánica resultante. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Glucosa: C, glúcido. Ribosa: E, glúcido.</span>",
+    "b) <span class=\"redactado\">Dos glucosas: un disacárido (maltosa, por ejemplo). Varios miles: un polisacárido (almidón, glucógeno o celulosa).</span>",
+    "c) <span class=\"redactado\">Ácido graso: A, lípido. Glicerina: H, lípido (forma parte de los lípidos). Colesterol: B, lípido.</span>",
+    "d) <span class=\"redactado\">Un triacilglicérido (grasa). Su función es de reserva energética (también de aislamiento térmico y protección).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 297 (recogida de la PAU de Cataluña)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-297.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-297.thumb.webp",
+   "imageDesc": "Nueve fórmulas: A, ácido graso; B, colesterol; C, glucosa; D, guanina; E, ribosa; F, lisina; G, timina; H, glicerina; I, alanina.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-298",
+   "block": "Biomoléculas",
+   "topic": "Leche materna: un triacilglicérido y la lactosa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La leche materna es un fluido con una composición que cambia para adaptarse a las necesidades del lactante. Se han identificado más de 200 componentes en la leche humana. En un análisis rutinario de una muestra de leche humana, un investigador detecta la molécula siguiente:</b><br>a) Teniendo en cuenta la estructura de esta biomolécula, responde las siguientes cuestiones: i) tipo de biomolécula ii) grupo general de biomoléculas orgánicas a las que pertenece iii) ¿Cuáles son sus componentes? iv) ¿Qué tipo de enlace las une? <span class=\"redactado\">[0,7]</span><br>b) Nombra cuatro funciones biológicas de este grupo general de biomoléculas <span class=\"redactado\">[0,65]</span><br>c) Los investigadores también detectaron en la leche la molécula de la imagen. Teniendo en cuenta su estructura, responde las siguientes cuestiones: i) tipo concreto de biomolécula ii) grupo general de biomolécula orgánica al que pertenece iii) ¿Cuáles son sus componentes? iv) ¿Qué tipo de enlace los une? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">i) Un triacilglicérido (grasa neutra). ii) Lípidos (saponificables). iii) Glicerina y tres ácidos grasos (saturados). iv) Enlaces éster.</span>",
+    "b) <span class=\"redactado\">Reserva energética, aislamiento térmico, protección mecánica de órganos y, en otros lípidos del grupo, estructural (fosfolípidos y colesterol de las membranas), hormonal (hormonas esteroideas) o vitamínica (vitaminas A, D, E, K).</span>",
+    "c) <span class=\"redactado\">i) La lactosa, un disacárido. ii) Glúcidos. iii) Una molécula de β-D-galactosa y una de D-glucosa. iv) Un enlace O-glucosídico β(1→4).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 298 (recogida de la PAU de Cataluña)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-a-298.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-a-298.thumb.webp",
+   "imageDesc": "Arriba, un triacilglicérido con tres cadenas de ácidos grasos; abajo, la lactosa: galactosa y glucosa unidas por un enlace β 1-4.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-299",
+   "block": "Biomoléculas",
+   "topic": "Alimentos que liberan glucosa al digerirse",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Las personas diabéticas han de controlar la glucosa en su dieta. Los alimentos siguientes no contienen glucosa libre, pero algunos de ellos contienen moléculas que, al ser hidrolizadas por las enzimas del tubo digestivo, sí liberan glucosa:<br>· Azúcar: contiene sacarosa · Aceite: contiene triacilglicéridos · Pan: contiene almidón · Leche: contiene lactosa · Lechuga: contiene celulosa<br>Indica cuáles de estos alimentos pueden liberar glucosa una vez hidrolizados por las enzimas digestivas (sí/no) y justifica la respuesta para cada uno. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Azúcar: sí; la sacarosa se hidroliza (sacarasa) en glucosa y fructosa. Aceite: no; los triacilglicéridos se hidrolizan en glicerina y ácidos grasos, no contienen glucosa. Pan: sí; el almidón es un polímero de α-glucosa y las amilasas y la maltasa lo hidrolizan hasta glucosa. Leche: sí; la lactosa se hidroliza (lactasa) en galactosa y glucosa. Lechuga: no; la celulosa está formada por glucosa, pero sus enlaces β(1→4) no pueden romperlos nuestras enzimas digestivas (no tenemos celulasa), de modo que no libera glucosa.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 299 (recogida de la PAU de Cataluña)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-a-12+16",
+   "block": "Biomoléculas",
+   "topic": "Papel de las enzimas en las células · Definir enzima, centro activo, coenzima y holoenzima",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> ¿Qué papel juegan las enzimas en las células? <i>(1 punto)</i><br><br><b>II.</b> Defina los siguientes conceptos: enzima, centro activo, coenzima y holoenzima. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Las enzimas son biocatalizadores: aceleran las reacciones metabólicas al disminuir su energía de activación, de modo que pueden producirse con rapidez a la temperatura del organismo. No se consumen en la reacción ni cambian su equilibrio, y son específicas, de modo que cada una cataliza una reacción concreta. Así el metabolismo se organiza en rutas, y al regular la cantidad y la actividad de las enzimas (inhibición, alosterismo) la célula controla qué reacciones ocurren, cuándo y a qué velocidad.</span>",
+    "<b>II.</b> <span class=\"redactado\">Enzima: biocatalizador, casi siempre de naturaleza proteica, que acelera una reacción química concreta disminuyendo su energía de activación, sin consumirse. Centro activo: región de la enzima a la que se une el sustrato y donde se produce la reacción; su forma y sus cargas explican la especificidad. Coenzima: molécula orgánica no proteica, a menudo derivada de una vitamina, que se une a la apoenzima y es necesaria para su actividad, transportando electrones o grupos químicos (NAD⁺, FAD, coenzima A). Holoenzima: enzima completa y activa, formada por la apoenzima (parte proteica) y su cofactor.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-a-12",
+    "pau2025-aragon-a-16"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 12 + Bloque A · Las biomoléculas, pregunta 16",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-27+28",
+   "block": "Biomoléculas",
+   "topic": "Pez marino en agua dulce · Mecanismo general de la acción enzimática",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> ¿Qué sucedería si introducimos un pez marino en un acuario con agua dulce? Razone la respuesta. <i>(1 punto)</i><br><br><b>II.</b> Explique el mecanismo general de acción enzimática <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">El medio interno de un pez marino está adaptado al agua de mar, más concentrada en sales. En agua dulce, el medio externo es hipotónico respecto a sus células y líquidos corporales: el agua entra por ósmosis a través de las branquias y de la piel, las células se hinchan y pueden llegar a romperse, y el pez no puede eliminar tanta agua ni retener las sales que pierde. Se rompe su equilibrio osmótico y acaba muriendo.</span>",
+    "<b>II.</b> <span class=\"redactado\">El sustrato (S) se une al centro activo de la enzima (E) y forma el complejo enzima-sustrato (ES), gracias a interacciones débiles entre el sustrato y los aminoácidos del centro activo; la unión es específica (modelo de la llave y la cerradura o, mejor, del ajuste inducido, en el que la enzima cambia algo de forma al unirse el sustrato). En el complejo se debilitan unos enlaces y se forman otros, lo que reduce la energía de activación, y el sustrato se transforma en producto (P). Finalmente el producto se libera y la enzima queda intacta, lista para actuar de nuevo: E + S ⇄ ES → E + P.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-a-27",
+    "pau2025-aragon-a-28"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 27 + Bloque A · Las biomoléculas, pregunta 28",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-35+51",
+   "block": "Biomoléculas",
+   "topic": "Fenómenos osmóticos: plasmólisis y turgencia · Relacionar glúcidos con su descripción",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Fenómenos osmóticos: plasmólisis y turgencia. <i>(1 punto)</i><br><br><b>II.</b> Relacione los términos de ambas columnas:<br>a. Desoxirribosa · b. Fructosa · c. Sacarosa · d. Quitina · e. Almidón · f. Gliceraldehído<br>1) Polisacárido de reserva vegetal · 2) Monosacárido constituyente del ADN · 3) Aldotriosa · 4) Polisacárido estructural · 5) Cetohexosa · 6) Disacárido <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">La ósmosis es el paso de agua a través de una membrana semipermeable desde el medio hipotónico (menos concentrado) hacia el hipertónico (más concentrado). Plasmólisis: si una célula vegetal se coloca en un medio hipertónico, pierde agua, la vacuola se reduce y la membrana plasmática se separa de la pared celular; en una célula animal se llama crenación. Turgencia: en un medio hipotónico la célula vegetal gana agua, la vacuola se hincha y presiona contra la pared, que impide que reviente; da rigidez a las plantas herbáceas. Una célula animal, sin pared, se hincharía hasta romperse (lisis; hemólisis en los glóbulos rojos).</span>",
+    "<b>II.</b> <span class=\"redactado\">a-2 (desoxirribosa: monosacárido del ADN); b-5 (fructosa: cetohexosa); c-6 (sacarosa: disacárido); d-4 (quitina: polisacárido estructural); e-1 (almidón: polisacárido de reserva vegetal); f-3 (gliceraldehído: aldotriosa).</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-a-35",
+    "pau2025-aragon-a-51"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 35 + Bloque A · Las biomoléculas, pregunta 51",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-59+63",
+   "block": "Biomoléculas",
+   "topic": "Papel de glucosa, ribosa, celulosa, almidón y glucógeno · El colesterol: por qué es necesario, tipo de molécula y grupo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Cite el papel que le parezca más relevante de los desempeñados por los siguientes glúcidos: glucosa, ribosa, celulosa, almidón, glucógeno. <i>(1 punto)</i><br><br><b>II.</b> <b>Responda las siguientes preguntas:</b><br>a) ¿Por qué el colesterol es necesario para las células?<br>b) ¿Qué tipo de molécula es?<br>c) ¿A qué grupo general de biomoléculas pertenece? <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Glucosa: principal fuente de energía de las células (se oxida en la glucólisis y la respiración celular). Ribosa: componente de los nucleótidos del ARN y del ATP. Celulosa: polisacárido estructural de la pared celular vegetal. Almidón: polisacárido de reserva energética de los vegetales. Glucógeno: polisacárido de reserva energética de animales (hígado y músculo) y hongos.</span>",
+    "<b>II.</b> a) <span class=\"redactado\">Forma parte de las membranas de las células animales, donde regula su fluidez y les da estabilidad, y es el precursor de las hormonas esteroideas (sexuales y corticoides), de la vitamina D y de los ácidos biliares.</span>",
+    "<b>II.</b> b) <span class=\"redactado\">Es un esteroide: un derivado del ciclopentanoperhidrofenantreno (esterano), con un grupo –OH en el carbono 3 y una cadena lateral; es anfipático.</span>",
+    "<b>II.</b> c) <span class=\"redactado\">A los lípidos, en concreto a los lípidos insaponificables.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-a-59",
+    "pau2025-aragon-a-63"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 59 + Bloque A · Las biomoléculas, pregunta 63",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-64+65",
+   "block": "Biomoléculas",
+   "topic": "Lípidos de la bicapa de las membranas · Productos de la hidrólisis de un fosfolípido",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Todas las membranas celulares presentan una bicapa lipídica como estructura básica común. Indique los diferentes lípidos que podemos encontrar en ella. <i>(1 punto)</i><br><br><b>II.</b> Si hidrolizamos un fosfolípido, ¿qué moléculas obtendríamos? <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Fosfolípidos (fosfoglicéridos, como la fosfatidilcolina, y esfingomielinas), que son los más abundantes y, por ser anfipáticos, forman la bicapa; glucolípidos (cerebrósidos y gangliósidos), en la cara externa, que participan en el glucocáliz y en el reconocimiento celular; y colesterol, en las membranas de las células animales, que regula la fluidez y da estabilidad (en las vegetales hay otros esteroles).</span>",
+    "<b>II.</b> <span class=\"redactado\">Si se trata de un fosfoglicérido, se obtienen glicerina, dos ácidos grasos, ácido fosfórico y un alcohol o aminoalcohol (por ejemplo, la colina, la etanolamina o la serina). Si es una esfingomielina, se obtienen esfingosina, un ácido graso, ácido fosfórico y colina (o etanolamina).</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-a-64",
+    "pau2025-aragon-a-65"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 64 + Bloque A · Las biomoléculas, pregunta 65",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-66+68",
+   "block": "Biomoléculas",
+   "topic": "Lípidos con función estructural, hormonal y de reserva · Esterificación, acilglicéridos y jabones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> <b>Con relación a los lípidos:</b><br>a) Nombre un lípido con función estructural, indique su localización celular<br>b) Nombre un lípido con función hormonal<br>c) Nombre un lípido con función energética o de reserva <i>(1 punto)</i><br><br><b>II.</b> <b>Responda las siguientes preguntas:</b><br>a) ¿Qué tipo de reacción une a los ácidos grasos con la glicerina?<br>b) ¿Qué tipo de compuesto resulta?<br>c) ¿De qué tipo de lípidos se podría obtener un jabón? <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> a) <span class=\"redactado\">Los fosfolípidos (o el colesterol), que se localizan en las membranas celulares, formando la bicapa lipídica.</span>",
+    "<b>I.</b> b) <span class=\"redactado\">Las hormonas esteroideas, como la testosterona, los estrógenos, la progesterona o el cortisol (también las prostaglandinas).</span>",
+    "<b>I.</b> c) <span class=\"redactado\">Los triacilglicéridos o grasas, en el tejido adiposo de los animales y en los aceites de las semillas.</span>",
+    "<b>II.</b> a) <span class=\"redactado\">La esterificación: el grupo carboxilo de un ácido graso reacciona con un grupo alcohol de la glicerina, se forma un enlace éster y se libera una molécula de agua.</span>",
+    "<b>II.</b> b) <span class=\"redactado\">Un acilglicérido (mono-, di- o triacilglicérido, según los ácidos grasos que se unan); con tres, una grasa neutra o triglicérido.</span>",
+    "<b>II.</b> c) <span class=\"redactado\">De los lípidos saponificables, que contienen ácidos grasos (sobre todo los triacilglicéridos): al tratarlos con una base fuerte (NaOH o KOH) se produce la saponificación, que da glicerina y sales de ácidos grasos o jabones.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-a-66",
+    "pau2025-aragon-a-68"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 66 + Bloque A · Las biomoléculas, pregunta 68",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-81+83",
+   "block": "Biomoléculas",
+   "topic": "La secuencia de aminoácidos determina la estructura y la función · Relación entre la actividad enzimática y las vitaminas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Explique el significado de la siguiente expresión: “la secuencia de los aminoácidos determina la estructura y la función de una proteína”. <i>(1 punto)</i><br><br><b>II.</b> ¿Qué relación existe entre la actividad enzimática y las vitaminas? <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">La estructura primaria (el orden de los aminoácidos) determina cómo se pliega la cadena: según qué cadenas laterales haya y en qué posición, se forman puentes de hidrógeno, puentes disulfuro, interacciones iónicas e hidrofóbicas que dan las estructuras secundaria, terciaria y, en su caso, cuaternaria. La función depende de esa forma tridimensional (por ejemplo, del centro activo de una enzima o del sitio de unión de un anticuerpo). Por eso un cambio en la secuencia, como el de un solo aminoácido en la hemoglobina de la anemia falciforme, puede alterar la forma y la función de la proteína.</span>",
+    "<b>II.</b> <span class=\"redactado\">Muchas enzimas necesitan coenzimas para funcionar, y muchas coenzimas derivan de vitaminas, sobre todo de las hidrosolubles del grupo B: el NAD⁺ y el NADP⁺ derivan de la niacina (B3), el FAD de la riboflavina (B2) y la coenzima A del ácido pantoténico (B5). Si falta una vitamina, no se forma la coenzima, las enzimas correspondientes no pueden actuar y aparecen las enfermedades carenciales (avitaminosis).</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-a-81",
+    "pau2025-aragon-a-83"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 81 + Bloque A · Las biomoléculas, pregunta 83",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-95+102",
+   "block": "Biomoléculas",
+   "topic": "Solubilidad y desnaturalización de las proteínas · Orgánulo de la síntesis de proteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> <b>Defina los siguientes conceptos relacionados con las propiedades de las proteínas:</b><br>a) solubilidad<br>b) desnaturalización <i>(1 punto)</i><br><br><b>II.</b> En relación con las proteínas, indique: ¿En qué orgánulo citoplasmático se produce la síntesis de las proteínas? <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> a) <span class=\"redactado\">Solubilidad: las proteínas globulares son solubles en agua porque sus cadenas laterales polares e ionizadas quedan en la superficie y se rodean de una capa de moléculas de agua (capa de solvatación), formando disoluciones coloidales; las fibrosas suelen ser insolubles. La solubilidad depende del pH y de la concentración salina.</span>",
+    "<b>I.</b> b) <span class=\"redactado\">Desnaturalización: pérdida de la estructura tridimensional nativa por la rotura de los enlaces débiles que la mantienen (por calor, pH, sales, disolventes orgánicos…), sin afectar a los enlaces peptídicos; la proteína pierde su función y suele precipitar. Puede ser reversible (renaturalización) o irreversible.</span>",
+    "<b>II.</b> <span class=\"redactado\">En los ribosomas, que pueden estar libres en el citosol (proteínas que se quedan en el citoplasma o van al núcleo, las mitocondrias…) o unidos al retículo endoplasmático rugoso (proteínas de membrana, de secreción o de los lisosomas). También hay ribosomas en las mitocondrias y en los cloroplastos.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-a-95",
+    "pau2025-aragon-a-102"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 95 + Bloque A · Las biomoléculas, pregunta 102",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-110+124",
+   "block": "Biomoléculas",
+   "topic": "Temperatura y acción enzimática; conservación de alimentos congelados · Proporción de bases a partir de la adenina o la guanina (reglas de Chargaff)",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> ¿Cómo afectan los cambios de temperatura a la acción enzimática? ¿Tiene algo que ver con el hecho de que conservemos los alimentos congelados? Razónelo <i>(1 punto)</i><br><br><b>II.</b> El análisis de la proporción de adenina del cromosoma 21 humano ha resultado ser del 33% y la proporción de guanina del cromosoma 23 del 27%. Indicar la proporción del resto de bases nitrogenadas de ambos cromosomas. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Al subir la temperatura aumenta la velocidad de la reacción, porque las moléculas se mueven más y chocan con más frecuencia, hasta la temperatura óptima; por encima, la enzima se desnaturaliza y pierde la actividad de forma irreversible. Al bajar la temperatura la actividad disminuye mucho, pero la enzima no se destruye. Por eso congelamos los alimentos: a bajas temperaturas casi se detienen tanto las enzimas del propio alimento como las de los microorganismos, y se retrasan su crecimiento y la descomposición; al descongelarlos vuelven a actuar.</span>",
+    "<b>II.</b> <span class=\"redactado\">En el ADN bicatenario, A = T y G = C (reglas de Chargaff, por la complementariedad de bases). Cromosoma 21: A = 33 % → T = 33 %; G + C = 100 − 66 = 34 % → G = 17 % y C = 17 %. Cromosoma 23 (en la especie humana no existe un cromosoma 23 como tal; se aplica igual el razonamiento): G = 27 % → C = 27 %; A + T = 100 − 54 = 46 % → A = 23 % y T = 23 %.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-a-110",
+    "pau2025-aragon-a-124"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 110 + Bloque A · Las biomoléculas, pregunta 124",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-140+141",
+   "block": "Biomoléculas",
+   "topic": "Polisacáridos α y β: diferencias estructurales y funcionales · Grasas saturadas e insaturadas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> ¿Qué diferencias encontramos tanto estructurales como funcionales entre los polisacáridos alfa y beta? <i>(1 punto)</i><br><br><b>II.</b> ¿Qué diferencias existen entre las grasas saturadas e insaturadas? <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Los polisacáridos α (almidón y glucógeno) están formados por α-glucosas unidas por enlaces α(1→4) y α(1→6) en las ramificaciones; las cadenas adoptan forma helicoidal, son más solubles y la mayoría de los organismos tienen enzimas para hidrolizarlas: su función es de reserva energética. Los polisacáridos β (celulosa y quitina) tienen enlaces β(1→4), que dan cadenas lineales y rectas; estas se unen entre sí por puentes de hidrógeno y forman fibras muy resistentes e insolubles, que muy pocos organismos pueden digerir: su función es estructural.</span>",
+    "<b>II.</b> <span class=\"redactado\">Las grasas saturadas tienen ácidos grasos sin dobles enlaces, de cadenas rectas que se empaquetan bien: su punto de fusión es alto y son sólidas a temperatura ambiente; abundan en las grasas animales (sebo, mantequilla). Las insaturadas tienen ácidos grasos con uno o más dobles enlaces, que forman codos en las cadenas: se empaquetan peor, su punto de fusión es bajo y son líquidas a temperatura ambiente (aceites); abundan en los vegetales y en el pescado azul.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-a-140",
+    "pau2025-aragon-a-141"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 140 + Bloque A · Las biomoléculas, pregunta 141",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-142+143",
+   "block": "Biomoléculas",
+   "topic": "Lípidos anfipáticos y su ventaja para los seres vivos · Comportamiento anfótero de los aminoácidos y regulación del pH",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> ¿Qué significa que un lípido sea anfipático y qué ventajas tiene para los seres vivos? <i>(1 punto)</i><br><br><b>II.</b> ¿Qué ventaja tiene para los seres vivos el que los aminoácidos tengan comportamiento anfótero? <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Un lípido es anfipático cuando tiene una parte polar o hidrófila (por ejemplo, la cabeza con el fosfato de un fosfolípido) y otra apolar o hidrófoba (las colas de ácidos grasos). En el agua se organizan espontáneamente formando bicapas, con las colas en el interior y las cabezas hacia el agua. Esto permite formar las membranas biológicas, que separan la célula del medio y crean compartimentos (orgánulos) con composición distinta; también permite emulsionar las grasas en la digestión (micelas de las sales biliares).</span>",
+    "<b>II.</b> <span class=\"redactado\">Un aminoácido tiene un grupo ácido (–COOH) y otro básico (–NH₂), de modo que en disolución puede comportarse como ácido, cediendo protones, o como base, captándolos (en el punto isoeléctrico forma un ion dipolar). Por eso los aminoácidos y las proteínas actúan como amortiguadores o tampones: neutralizan los cambios de pH del medio y mantienen el pH constante, lo que es imprescindible para que las enzimas y otras proteínas funcionen.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-a-142",
+    "pau2025-aragon-a-143"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 142 + Bloque A · Las biomoléculas, pregunta 143",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-144+147",
+   "block": "Biomoléculas",
+   "topic": "Importancia de la temperatura corporal para el metabolismo: la fiebre · Tipos de mutaciones puntuales en una hebra de ADN",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Cuando enfermamos y tenemos fiebre lo primero que hacen los médicos es bajar la temperatura corporal antes que tratar la enfermedad. ¿Por qué es tan importante que la temperatura sea la adecuada para nuestro metabolismo? <i>(1 punto)</i><br><br><b>II.</b> En una determinada hebra de ADN se han producido las siguientes alteraciones. En lugar de una A hay una G, en lugar de una T hay una C, en vez de una G hay una C, y además falta un nucleótido de C. ¿Qué tipo de mutación es cada una de ellas? ¿Cuál es la más importante? <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Las reacciones del metabolismo están catalizadas por enzimas, que son proteínas con una temperatura óptima de actividad (en el ser humano, unos 37 °C). Si la temperatura sube mucho, como en una fiebre alta, se rompen los enlaces débiles que mantienen la estructura tridimensional de las enzimas, que se desnaturalizan y pierden su función de forma irreversible; el metabolismo se altera y se pueden dañar órganos como el cerebro. Por eso hay que bajar la fiebre para proteger las enzimas y el resto de las proteínas.</span>",
+    "<b>II.</b> <span class=\"redactado\">A por G: sustitución de tipo transición (una purina por otra purina). T por C: transición (una pirimidina por otra pirimidina). G por C: transversión (una purina por una pirimidina). Falta de una C: deleción. Las tres primeras son sustituciones que afectan, como mucho, a un codón y a un aminoácido, y pueden ser silenciosas. La más importante suele ser la deleción, porque desplaza el marco de lectura desde ese punto: cambian todos los codones siguientes y puede aparecer un codón de terminación prematuro, lo que suele dar una proteína no funcional.</span>"
+   ],
+   "isNew": true,
+   "competencial": true,
+   "unida": [
+    "pau2025-aragon-a-144",
+    "pau2025-aragon-a-147"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 144 + Bloque A · Las biomoléculas, pregunta 147",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-149+150",
+   "block": "Genética",
+   "topic": "Diferencias entre el ARNm eucariótico y el procariótico · Densidad anómala, calor específico y polaridad del agua",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> ¿Qué diferencias hay entre un ARNm eucariótico y otro procariótico? <i>(1 punto)</i><br><br><b>II.</b> ¿Qué ventajas tiene para los seres vivos la densidad anómala del agua, su elevado calor específico y el que sea una molécula dipolar? <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">El ARNm eucariótico se transcribe en el núcleo y madura antes de salir al citoplasma: se le añade una caperuza (7-metilguanosina) en el extremo 5′ y una cola de poli-A en el 3′, y se eliminan los intrones y se unen los exones (corte y empalme); suele ser monocistrónico (un solo gen) y tiene una vida más larga. El procariótico no tiene intrones ni madura, no tiene caperuza ni cola de poli-A, suele ser policistrónico (varios genes) y se traduce a la vez que se transcribe, porque no hay núcleo; su vida media es muy corta.</span>",
+    "<b>II.</b> <span class=\"redactado\">Densidad anómala: el hielo es menos denso que el agua líquida, así que flota y forma una capa aislante que impide que se congele el agua de debajo; permite la vida acuática en los climas fríos. Elevado calor específico: el agua absorbe mucho calor sin apenas cambiar su temperatura, por lo que amortigua los cambios térmicos de los organismos y del medio (función termorreguladora). Molécula dipolar: le da un gran poder disolvente para las sustancias polares e iónicas, de modo que es el medio en el que ocurren las reacciones y se transportan las sustancias, y permite los puentes de hidrógeno, responsables de la cohesión y de las demás propiedades.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-a-149",
+    "pau2025-aragon-a-150"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 149 + Bloque A · Las biomoléculas, pregunta 150",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-152+154",
+   "block": "Biomoléculas",
+   "topic": "Porcentajes de bases en una muestra de ADN forense · Contenido de bases de un ácido nucleico bicatenario",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Imagine que usted trabaja en un laboratorio de genética forense, donde está analizando una muestra de ADN recuperada en una escena del crimen. Al examinar la secuencia de ADN de doble cadena, descubre que contiene un 30% de adenina. a) Con base en este descubrimiento, indique los porcentajes de las demás bases nitrogenadas presentes en esta molécula de ADN. Razone su respuesta aplicando las reglas de emparejamiento de bases complementarias en el ADN. <i>(1 punto)</i><br><br><b>II.</b> Respecto a los ácidos nucleicos y los mecanismos de expresión génica: Un determinado ácido nucleico bicatenario está compuesto por un 50% de purinas y un 50% de pirimidinas. Sabiendo que el contenido de Adenina es del 30% ¿Cuál es su contenido en Timina, Guanina y Citosina? ¿Qué tipo de ácido nucleico es y por qué? <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> a) <span class=\"redactado\">En el ADN bicatenario, la adenina se empareja con la timina y la guanina con la citosina, de modo que A = T y G = C (reglas de Chargaff). Si A = 30 %, T = 30 %; las demás bases suman 100 − 60 = 40 %, así que G = 20 % y C = 20 %.</span>",
+    "<b>II.</b> <span class=\"redactado\">Si A = 30 %, T = 30 % (A se empareja con T); G + C = 40 %, así que G = 20 % y C = 20 %. Purinas (A + G) = 50 % y pirimidinas (T + C) = 50 %, lo que concuerda con los datos. Es ADN: es bicatenario, contiene timina (no uracilo) y cumple las reglas de complementariedad (A = T y G = C). Un ARN bicatenario tendría uracilo en vez de timina.</span>"
+   ],
+   "isNew": true,
+   "competencial": true,
+   "unida": [
+    "pau2025-aragon-a-152",
+    "pau2025-aragon-a-154"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 152 + Bloque A · Las biomoléculas, pregunta 154",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-158+159",
+   "block": "Biomoléculas",
+   "topic": "Asociar propiedades del agua con sus consecuencias · Ejemplos de biomoléculas según su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Asocie el número asignado a las siguientes propiedades del agua: (1) calor de vaporización y calor específico altos, (2) capilaridad, (3) la densidad del hielo es menor que la del agua líquida, (4) altos puntos de fusión y de ebullición, con las características identificadas con letras a continuación:<br>A. Se mantiene líquida entre 0 y 100 °C · B. Papel termorregulador en los seres vivos · C. Facilita el transporte de agua y nutrientes en los organismos · D. Facilita la supervivencia de organismos acuáticos en ambientes polares <i>(1 punto)</i><br><br><b>II.</b> Ponga un ejemplo de cada una de las siguientes biomoléculas: glúcido con función de combustible metabólico, lípido con función de reserva energética, ARN con función estructural, proteína con función de defensa. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">1-B (calor de vaporización y calor específico altos: papel termorregulador); 2-C (capilaridad: transporte de agua y nutrientes, como el ascenso de la savia); 3-D (hielo menos denso: supervivencia de los organismos acuáticos en ambientes polares, bajo la capa de hielo); 4-A (altos puntos de fusión y ebullición: se mantiene líquida entre 0 y 100 °C).</span>",
+    "<b>II.</b> <span class=\"redactado\">Glúcido combustible metabólico: la glucosa. Lípido de reserva energética: un triacilglicérido (grasa del tejido adiposo o aceite). ARN con función estructural: el ARN ribosómico, que forma los ribosomas. Proteína de defensa: una inmunoglobulina o anticuerpo.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-a-158",
+    "pau2025-aragon-a-159"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 158 (recogida de la PAU de Madrid) + Bloque A · Las biomoléculas, pregunta 159 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-160+161",
+   "block": "Biomoléculas",
+   "topic": "Función y naturaleza química de las enzimas · Ejemplos: aldohexosa, lípido insaponificable, disacárido, proteína estructural y fosfolípido",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Explique cuál es la función de los enzimas en las reacciones biológicas e indique cuál es su naturaleza química. <i>(1 punto)</i><br><br><b>II.</b> Indique un ejemplo de cada una de las biomoléculas siguientes: aldohexosa, lípido no saponificable, disacárido, proteína estructural, fosfolípido de membrana. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Las enzimas son biocatalizadores: aceleran las reacciones químicas de los seres vivos disminuyendo su energía de activación, sin consumirse ni alterar el equilibrio, y de forma específica. Su naturaleza química es proteica (proteínas globulares); muchas necesitan además un cofactor (ion metálico o coenzima), y algunos ARN tienen también actividad catalítica (ribozimas).</span>",
+    "<b>II.</b> <span class=\"redactado\">Aldohexosa: glucosa (o galactosa). Lípido no saponificable: colesterol (u otro esteroide o terpeno). Disacárido: sacarosa (o lactosa o maltosa). Proteína estructural: colágeno (o queratina). Fosfolípido de membrana: fosfatidilcolina o lecitina (o esfingomielina).</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-a-160",
+    "pau2025-aragon-a-161"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 160 (recogida de la PAU de Madrid) + Bloque A · Las biomoléculas, pregunta 161 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-162+163",
+   "block": "Biomoléculas",
+   "topic": "Célula vegetal en medio hipertónico e hipotónico · Polisacárido animal y polisacárido vegetal y su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Con relación a las células vegetales, ¿qué ocurriría si introducimos una célula vegetal en una solución hipertónica? ¿Y en una hipotónica? <i>(1 punto)</i><br><br><b>II.</b> Con respecto a los componentes de las células, cite un ejemplo de polisacárido de origen animal y otro de origen vegetal e indique, en cada caso, su función en las células respectivas. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">En una solución hipertónica, la célula pierde agua por ósmosis, la vacuola se reduce y la membrana plasmática se separa de la pared celular: es la plasmólisis. En una solución hipotónica, el agua entra en la célula, la vacuola se hincha y la membrana presiona contra la pared, que impide que la célula estalle: la célula queda turgente (turgencia).</span>",
+    "<b>II.</b> <span class=\"redactado\">Origen animal: el glucógeno, reserva energética de glucosa, sobre todo en el hígado (mantiene la glucemia) y en los músculos (aporta energía para la contracción); también la quitina del exoesqueleto de los artrópodos, de función estructural. Origen vegetal: el almidón, reserva energética en los plastos, o la celulosa, componente estructural de la pared celular.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-a-162",
+    "pau2025-aragon-a-163"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 162 (recogida de la PAU de Madrid) + Bloque A · Las biomoléculas, pregunta 163 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-164+166",
+   "block": "Biomoléculas",
+   "topic": "Hemoglobina, actina y NADH: tipo de biomolécula y función · Anfipático, anfótero, anómero y enantiómero",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Indique a qué tipo de biomolécula corresponden las siguientes y asócielo con su función: hemoglobina, actina, NADH. <i>(1 punto)</i><br><br><b>II.</b> Defina brevemente los siguientes términos: anfipático, anfótero, anómero y enantiómero. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Hemoglobina: proteína (heteroproteína con grupo hemo, de estructura cuaternaria) que transporta el oxígeno en la sangre. Actina: proteína que forma los microfilamentos del citoesqueleto e interviene, con la miosina, en la contracción muscular y en los movimientos celulares. NADH: nucleótido (coenzima, dinucleótido de nicotinamida y adenina, en su forma reducida) que transporta electrones y protones en las reacciones redox del metabolismo, por ejemplo hasta la cadena respiratoria.</span>",
+    "<b>II.</b> <span class=\"redactado\">Anfipático: molécula con una parte polar (hidrófila) y otra apolar (hidrófoba), como un fosfolípido. Anfótero: sustancia que puede comportarse como ácido o como base según el pH del medio, como los aminoácidos. Anómeros: isómeros que aparecen al ciclarse un monosacárido y que se diferencian en la posición del –OH del carbono anomérico (α o β). Enantiómeros: estereoisómeros que son imágenes especulares no superponibles (formas D y L), como la D-glucosa y la L-glucosa.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-a-164",
+    "pau2025-aragon-a-166"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 164 (recogida de la PAU de Madrid) + Bloque A · Las biomoléculas, pregunta 166 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-169+172",
+   "block": "Biomoléculas",
+   "topic": "Asociar moléculas con su tipo · Asociar biomoléculas con una característica estructural",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Asocie cada molécula con el tipo al que pertenece.<br>a. Colesterol · b. Hemoglobina · c. Quitina · d. Esfingomielina · e. Insulina · f. ATP · g. Vitamina A · h. Queratina<br>A. Polisacárido · B. Lípido complejo saponificable · C. Heteroproteína · D. Lípido esteroide · E. Nucleótido · F. Proteína con función hormonal · G. Proteína fibrosa · H. Isoprenoide o terpeno <i>(1 punto)</i><br><br><b>II.</b> Asocie cada biomolécula con una característica estructural propia.<br>1. Colesterol · 2. Queratina · 3. ARN transferente · 4. Inmunoglobulina · 5. Glucógeno · 6. ADN · 7. Hemoglobina · 8. Galactosa<br>a. Heteroproteína con cuatro cadenas y grupo prostético porfirínico · b. Cadenas antiparalelas · c. Posee una estructura de ciclopentanoperhidrofenantreno · d. Epímero de la glucosa · e. Holoproteína fibrosa muy rica en azufre · f. Polímero ramificado · g. Glicoproteína globular · h. Tiene una estructura en 2D de trébol <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">a-D (colesterol: lípido esteroide); b-C (hemoglobina: heteroproteína); c-A (quitina: polisacárido); d-B (esfingomielina: lípido complejo saponificable); e-F (insulina: proteína con función hormonal); f-E (ATP: nucleótido); g-H (vitamina A: isoprenoide o terpeno); h-G (queratina: proteína fibrosa).</span>",
+    "<b>II.</b> <span class=\"redactado\">1-c (colesterol: ciclopentanoperhidrofenantreno); 2-e (queratina: holoproteína fibrosa rica en azufre); 3-h (ARN de transferencia: estructura en trébol); 4-g (inmunoglobulina: glucoproteína globular); 5-f (glucógeno: polímero ramificado); 6-b (ADN: cadenas antiparalelas); 7-a (hemoglobina: heteroproteína de cuatro cadenas con grupo prostético porfirínico); 8-d (galactosa: epímero de la glucosa).</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-a-169",
+    "pau2025-aragon-a-172"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 169 (recogida de la PAU de Madrid) + Bloque A · Las biomoléculas, pregunta 172 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-a-248+31a3",
+   "block": "Genética",
+   "topic": "Tipos de ARN en la traducción y su función · Funciones de orgánulos y tipos de transporte",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Nombre los tipos de ARN que intervienen en la traducción y explique la función de cada uno de ellos. <i>(1 punto)</i><br><br><b>II.</b> <b>Conteste a las siguientes cuestiones sobre la organización celular:</b><br>a) Cite una función de cada uno de los siguientes orgánulos: lisosomas, retículo endoplasmático liso, aparato de Golgi y nucléolo. (0,8) <span class=\"redactado\">[0,75]</span><br>b) Señale dos diferencias entre el transporte pasivo y el transporte activo, y cite un ejemplo para cada uno de ellos. (0,7) <span class=\"redactado\">[0,75]</span> <i>(1,5 puntos)</i> <i>(1,5 puntos)</i>",
+   "puntos": 2.5,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">ARN mensajero (ARNm): lleva la información copiada de un gen, en forma de codones, desde el núcleo hasta los ribosomas, donde se traduce. ARN de transferencia (ARNt): cada uno se une a un aminoácido concreto y, mediante su anticodón, lo coloca frente al codón complementario del ARNm. ARN ribosómico (ARNr): junto con proteínas forma las subunidades de los ribosomas, donde se une el ARNm y se forma el enlace peptídico (tiene actividad catalítica).</span>",
+    "<b>II.</b> <span class=\"redactado\">a) Lisosomas: digestión intracelular. REL: síntesis de lípidos y detoxificación. Aparato de Golgi: maduración, glucosilación y empaquetado de proteínas para su secreción. Nucléolo: síntesis del ARN ribosómico y formación de las subunidades de los ribosomas.</span>",
+    "<b>II.</b> <span class=\"redactado\">b) El transporte pasivo va a favor de gradiente y sin gasto de energía; el activo va en contra de gradiente y consume ATP. Ejemplos: difusión simple del O₂ o difusión facilitada de la glucosa (pasivo); bomba de Na⁺/K⁺ (activo).</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-a-248",
+    "pau2025-castilla-leon-31a3"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
+    "referencia": "Bloque A · Las biomoléculas, pregunta 248 (recogida de la PAU de La Rioja) + Castilla y León, convocatoria ordinaria, opción 3.1.A, pregunta 3",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
   },
   {
    "id": "pau2025-andalucia-modelo-1",

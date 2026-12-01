@@ -118,6 +118,8 @@ def construir(anios):
                 validar(f'{a} {ref_txt}', p)
                 clave = re.sub(r'[^a-z0-9-]', '', f"pau{a}-{ex_id}-{opcion}{p['n']}".lower())
                 puntos = p.get('puntos') or examen.get('puntos') or puntos_de(p, bloques)
+                # Sin puntuación oficial (p. ej. el banco de Aragón): la nota la propone BioCelia y va en morado
+                propia = bool(examen.get('puntos_propios'))
                 figura = p.get('figura')
                 comun = {
                     'id': clave,
@@ -146,7 +148,7 @@ def construir(anios):
 
                 entrenamiento.append({
                     **comun,
-                    'q': con_nota(comun['q'], puntos),
+                    'q': con_nota(comun['q'], puntos, propia),
                     'isNew': False,
                     'puntos': puntos,
                     'f': (f"{origen_texto} "
@@ -155,7 +157,7 @@ def construir(anios):
                                          'oficiales de corrección: son las que puntúan.')),
                 })
                 if puntos >= 2:
-                    simulacro.append({**comun, 'q': con_nota(comun['q'], puntos), 'isNew': comun['competencial']})
+                    simulacro.append({**comun, 'q': con_nota(comun['q'], puntos, propia), 'isNew': comun['competencial']})
                 else:
                     de_un_punto.setdefault(opcion, []).append(comun)
             for grupo in de_un_punto.values():
@@ -184,13 +186,17 @@ RE_NOTA = re.compile(r'\[\s*\d+(?:[.,]\d+)?\s*\]|\(\s*(?:Calificaci[oó]n\s+)?\d
 RE_APARTADO = re.compile(r'(?:(?<=^)|(?<=<br>)|(?<=\s))([a-h])\)\s')
 
 
-def con_nota(q, puntos):
+def con_nota(q, puntos, propia=False):
     """Si el enunciado no indica ninguna nota (exámenes que solo la dan por pregunta),
     se muestra al final la nota total oficial, para que el alumnado sepa cuánto vale,
-    y, si tiene apartados, un reparto entre ellos propuesto por BioCelia (en morado)."""
+    y, si tiene apartados, un reparto entre ellos propuesto por BioCelia (en morado).
+    Si tampoco hay nota total oficial (propia=True), el total también va en morado."""
     if RE_NOTA.search(q):
         return q
-    return f"{repartir(q, puntos)} <i>({texto_puntos(puntos)})</i>"
+    total = f"<i>({texto_puntos(puntos)})</i>"
+    if propia:
+        total = f'<span class="redactado">{total}</span>'
+    return f"{repartir(q, puntos)} {total}"
 
 
 def repartir(q, puntos):
