@@ -35433,6 +35433,300 @@
   },
   {
     "id": 1397,
+    "clave": "pau2025-aragon-d-1",
+    "bloque": "Metabolismo",
+    "tema": "Catabolismo, anabolismo y ATP",
+    "tipo": "simulacro",
+    "pregunta": "En relación con el esquema adjunto, conteste las siguientes cuestiones: a) ¿Qué nombre recibe el grupo de procesos A? ¿Y el grupo de procesos B? Definir ambos procesos. ¿Qué nombre recibe el conjunto de todos esos procesos? [0,7] b) ¿Qué es el ATP? ¿Qué papel desempeña en estos procesos? Cita un proceso biológico en el que se obtenga ATP y otro en el que se gaste [0,65] c) ¿Cuál es la composición de un nucleótido? [0,65] (2 puntos)",
+    "respuesta": [
+      "a) A: catabolismo, el conjunto de reacciones de degradación de moléculas complejas en otras más sencillas, que son de oxidación y liberan energía, parte de la cual se almacena en forma de ATP. B: anabolismo, el conjunto de reacciones de síntesis de moléculas complejas a partir de otras sencillas, que son de reducción y consumen energía (ATP). El conjunto de ambos es el metabolismo.",
+      "b) El ATP (adenosín trifosfato) es un nucleótido formado por adenina, ribosa y tres grupos fosfato. Es la molécula que transfiere la energía entre los dos grupos de procesos: se forma a partir de ADP + Pi con la energía del catabolismo y, al hidrolizarse, cede esa energía al anabolismo. Se obtiene, por ejemplo, en la respiración celular (o en la fase luminosa de la fotosíntesis) y se gasta, por ejemplo, en la síntesis de proteínas, en el ciclo de Calvin, en el transporte activo o en la contracción muscular.",
+      "c) Un nucleótido está formado por una base nitrogenada (púrica o pirimidínica), una pentosa (ribosa o desoxirribosa) y uno o varios grupos fosfato."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/4. Evau 2025_BLOQUE D_Metabolismo.pdf",
+    "criterios": null,
+    "dificultad": "media",
+    "imagen": "assets/figuras/historico/aragon/aragon-d-1.webp"
+  },
+  {
+    "id": 1398,
+    "clave": "pau2025-aragon-d-3",
+    "bloque": "Metabolismo",
+    "tema": "Destinos del ácido pirúvico: respiración y fermentación láctica",
+    "tipo": "simulacro",
+    "pregunta": "La figura representa una parte del metabolismo celular. a. ¿Son procesos anabólicos o catabólicos? ¿Por qué? b. ¿Cuál es el nombre y la función de cada uno de los procesos señalados con los números 1-2-3? c. ¿Está presente en organismos fotosintéticos? ¿En qué partes de la célula ocurren los procesos 1-2-3? d. ¿Cuál es el nombre del proceso número 4? e. ¿En qué condiciones se produce el proceso número 4? f. Describa la estructura del orgánulo donde se realiza parte de este proceso. (2 puntos)",
+    "respuesta": [
+      "a. Son procesos catabólicos, porque degradan la glucosa (una molécula compleja) a moléculas más sencillas (CO₂, H₂O, lactato), con liberación de energía, parte de la cual se recoge como ATP.",
+      "b. 1: glucólisis, degrada la glucosa a dos moléculas de ácido pirúvico y produce ATP y NADH. 2: descarboxilación oxidativa del piruvato, que lo transforma en acetil-CoA, con liberación de CO₂ y formación de NADH. 3: ciclo de Krebs y cadena respiratoria con fosforilación oxidativa, que oxidan por completo el acetil-CoA a CO₂ y H₂O y producen la mayor parte del ATP.",
+      "c. Sí: los organismos fotosintéticos también respiran, porque tienen mitocondrias. 1 ocurre en el citosol; 2 y el ciclo de Krebs en la matriz mitocondrial; la cadena respiratoria y la fosforilación oxidativa, en la membrana interna (crestas) de las mitocondrias.",
+      "d. Fermentación láctica.",
+      "e. En ausencia o escasez de oxígeno (anaerobiosis), por ejemplo, en el músculo durante un ejercicio intenso, o en las bacterias lácticas.",
+      "f. La mitocondria tiene dos membranas: una externa lisa y una interna con pliegues (crestas), donde están la cadena de transporte de electrones y la ATP sintasa; entre ellas, el espacio intermembrana; dentro, la matriz, con ADN circular, ribosomas y las enzimas del ciclo de Krebs y de la β-oxidación."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/4. Evau 2025_BLOQUE D_Metabolismo.pdf",
+    "criterios": null,
+    "dificultad": "media",
+    "imagen": "assets/figuras/historico/aragon/aragon-d-3.webp"
+  },
+  {
+    "id": 1399,
+    "clave": "pau2025-aragon-d-4",
+    "bloque": "Metabolismo",
+    "tema": "El cloroplasto: partes, función y localización de las fases de la fotosíntesis",
+    "tipo": "simulacro",
+    "pregunta": "Las células eucariotas poseen diversos orgánulos: a) Identifique el orgánulo cuyo esquema aparece en la figura adjunta, así como las distintas partes del mismo señaladas con números. [0,7] b) Indique el tipo de organismos en los que se encuentra este orgánulo y exprese, mediante la ecuación general del proceso, la función principal del mismo. [0,65] c) Indique los lugares concretos dentro del orgánulo en los que se llevan a cabo las distintas fases del proceso. [0,65] (2 puntos)",
+    "respuesta": [
+      "a) Es un cloroplasto. 1: membrana interna. 2: grana (pila de tilacoides). 3: espacio intermembrana. 4: estroma. 5: ADN del cloroplasto. 6: membrana externa. 7: ribosomas. 8: tilacoide del estroma.",
+      "b) En plantas y algas (organismos fotosintéticos eucariotas). Su función es la fotosíntesis: 6 CO₂ + 6 H₂O + energía luminosa → C₆H₁₂O₆ + 6 O₂.",
+      "c) La fase luminosa ocurre en la membrana de los tilacoides (grana, 2, y tilacoides del estroma, 8), donde están los fotosistemas y la cadena de transporte de electrones. El ciclo de Calvin (fase de fijación del carbono) ocurre en el estroma (4)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/4. Evau 2025_BLOQUE D_Metabolismo.pdf",
+    "criterios": null,
+    "dificultad": "media",
+    "imagen": "assets/figuras/historico/aragon/aragon-d-4.webp"
+  },
+  {
+    "id": 1400,
+    "clave": "pau2025-aragon-d-7",
+    "bloque": "Metabolismo",
+    "tema": "Glucólisis, respiración aerobia y fermentación láctica",
+    "tipo": "simulacro",
+    "pregunta": "El siguiente esquema representa procesos importantes en el metabolismo animal: a) Diga cómo se denomina el compuesto indicado con el número 1. Siendo el número 2 el compuesto ácido pirúvico (piruvato), indique los procesos señalados con las letras A, B y C. [0,7] b) ¿En qué compartimentos celulares se desarrollan dichos procesos? [0,65] c) Aparte de los productos finales, ¿en qué se diferencian los procesos B y C? [0,65] (2 puntos)",
+    "respuesta": [
+      "a) 1: glucosa. A: glucólisis. B: respiración celular aerobia (descarboxilación del piruvato, ciclo de Krebs, cadena respiratoria y fosforilación oxidativa), que oxida el piruvato hasta CO₂ y H₂O. C: fermentación láctica, que reduce el piruvato a ácido láctico.",
+      "b) A, en el citosol; B, en la mitocondria (matriz y membrana interna); C, en el citosol.",
+      "c) B necesita oxígeno, que es el aceptor final de electrones, y oxida por completo la glucosa, por lo que rinde mucha energía (unos 30-38 ATP por glucosa, contando la glucólisis). C ocurre sin oxígeno, el aceptor final de electrones es una molécula orgánica (el propio piruvato), la oxidación es incompleta y solo se obtienen los 2 ATP de la glucólisis; su función es regenerar el NAD⁺ para que siga la glucólisis."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/4. Evau 2025_BLOQUE D_Metabolismo.pdf",
+    "criterios": null,
+    "dificultad": "media",
+    "imagen": "assets/figuras/historico/aragon/aragon-d-7.webp"
+  },
+  {
+    "id": 1401,
+    "clave": "pau2025-aragon-d-10",
+    "bloque": "Metabolismo",
+    "tema": "Las fermentaciones: concepto, tipos y aplicaciones",
+    "tipo": "simulacro",
+    "pregunta": "Contesta las siguientes preguntas referentes a las fermentaciones. a) Concepto, tipos de células que la realizan y localización celular. [1] b) Explicar brevemente dos tipos de fermentaciones de la glucosa citando los productos resultantes en cada una de ellas e indicar un ejemplo de aplicación práctica para cada tipo. [1] (2 puntos)",
+    "respuesta": [
+      "a) Es un proceso catabólico anaerobio en el que la glucosa (u otra molécula orgánica) se oxida de forma incompleta y el aceptor final de electrones es una molécula orgánica; produce poca energía (2 ATP por glucosa, de la glucólisis). La realizan muchas bacterias y levaduras y, en ausencia de oxígeno, algunas células animales, como las musculares. Ocurre en el citosol.",
+      "b) Fermentación alcohólica: el piruvato se descarboxila y se reduce a etanol, con desprendimiento de CO₂; la realizan las levaduras (Saccharomyces) y se usa para fabricar pan (el CO₂ hace subir la masa), vino y cerveza. Fermentación láctica: el piruvato se reduce a ácido láctico; la realizan bacterias lácticas (Lactobacillus) y se usa para fabricar yogur y quesos (el ácido láctico coagula las proteínas de la leche); también ocurre en el músculo con poco oxígeno."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/4. Evau 2025_BLOQUE D_Metabolismo.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1402,
+    "clave": "pau2025-aragon-d-12",
+    "bloque": "Metabolismo",
+    "tema": "Fermentación en células eucariotas y en microorganismos",
+    "tipo": "simulacro",
+    "pregunta": "Describa un proceso de fermentación realizada en células eucariotas y otro en microorganismos, indicando su importancia en cada tipo de organismo y sus etapas fundamentales. (2 puntos)",
+    "respuesta": [
+      "En células eucariotas, por ejemplo la fermentación láctica de las células musculares: cuando falta oxígeno en un ejercicio intenso, el piruvato de la glucólisis se reduce a ácido láctico con el NADH, lo que regenera el NAD⁺ y permite seguir obteniendo ATP por glucólisis de forma rápida, aunque con poco rendimiento. Etapas: glucólisis (glucosa → 2 piruvato + 2 ATP + 2 NADH) y reducción del piruvato a lactato. En microorganismos, por ejemplo la fermentación alcohólica de las levaduras: glucólisis, descarboxilación del piruvato a acetaldehído (se libera CO₂) y reducción de este a etanol con el NADH. Les permite obtener energía en ausencia de oxígeno, y tiene importancia industrial (pan, vino, cerveza); también la fermentación láctica de las bacterias del yogur."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/4. Evau 2025_BLOQUE D_Metabolismo.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1403,
+    "clave": "pau2025-aragon-d-16",
+    "bloque": "Metabolismo",
+    "tema": "Oxígeno, clorofila y CO₂ en una célula vegetal",
+    "tipo": "simulacro",
+    "pregunta": "En una célula vegetal: a) ¿Dónde se desprende oxígeno y cuál es la razón por la que se desprende? [0,5] b) ¿Dónde se consume oxígeno y cuál es la razón de que se consuma? [0,5] c) ¿A qué molécula se debe el color verde de los vegetales? ¿Dónde se sitúa? ¿Qué papel desempeña esta molécula? [0,5] d) ¿Dónde se consume CO2? ¿Cuál es la razón por la que se consume? [0,5] (2 puntos)",
+    "respuesta": [
+      "a) En los cloroplastos, en los tilacoides: se desprende en la fase luminosa de la fotosíntesis por la fotólisis del agua, que aporta los electrones que repone el fotosistema II.",
+      "b) En las mitocondrias, en la membrana interna (crestas): el oxígeno es el aceptor final de electrones de la cadena respiratoria en la respiración celular, y se reduce a agua.",
+      "c) A la clorofila. Se sitúa en las membranas de los tilacoides de los cloroplastos, formando parte de los fotosistemas. Absorbe la energía de la luz y, en el centro de reacción, cede electrones excitados a la cadena de transporte, iniciando la fase luminosa.",
+      "d) En el estroma de los cloroplastos, en el ciclo de Calvin: la RuBisCo fija el CO₂ a la ribulosa-1,5-bisfosfato para sintetizar materia orgánica (glúcidos), usando el ATP y el NADPH de la fase luminosa."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/4. Evau 2025_BLOQUE D_Metabolismo.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1404,
+    "clave": "pau2025-aragon-d-59",
+    "bloque": "Metabolismo",
+    "tema": "El ciclo de Krebs: concepto, sustratos, intermediarios, productos y balance",
+    "tipo": "simulacro",
+    "pregunta": "En relación con el ciclo de Krebs, responda a las siguientes cuestiones: concepto, finalidad, sustratos que entran, cite tres intermediarios, productos que se obtienen, lugar de las células donde se lleva a cabo, tipo de células en las que se produce y balance final o ecuación general del proceso. (2 puntos)",
+    "respuesta": [
+      "Concepto: ruta metabólica cíclica en la que el grupo acetilo del acetil-CoA se oxida por completo hasta CO₂. Finalidad: obtener coenzimas reducidas (NADH y FADH₂), que llevan los electrones a la cadena respiratoria, algo de energía (GTP o ATP) y precursores para el anabolismo. Sustratos: acetil-CoA (que se une al oxalacetato), NAD⁺, FAD, GDP (o ADP) y Pi, y agua. Intermediarios: por ejemplo, citrato, α-cetoglutarato, succinato, fumarato, malato y oxalacetato. Productos: CO₂, NADH, FADH₂, GTP (ATP) y CoA, y se regenera el oxalacetato. Lugar: la matriz mitocondrial. Células: las eucariotas con metabolismo aerobio (animales, vegetales, hongos y protoctistas); en las bacterias aerobias, en el citoplasma. Balance por cada acetil-CoA: acetil-CoA + 3 NAD⁺ + FAD + GDP + Pi + 2 H₂O → 2 CO₂ + 3 NADH + 3 H⁺ + FADH₂ + GTP + CoA."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/4. Evau 2025_BLOQUE D_Metabolismo.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1405,
+    "clave": "pau2025-aragon-d-61",
+    "bloque": "Metabolismo",
+    "tema": "Productos de la fase luminosa: dónde se obtienen y para qué se usan",
+    "tipo": "simulacro",
+    "pregunta": "¿Qué productos se obtienen en la fase luminosa de la fotosíntesis? Especifique el lugar concreto dentro de la célula y del orgánulo en los que se obtienen estos productos. ¿En qué procesos se utilizan estos compuestos? ¿Para qué sirve la radiación solar en esta fase de la fotosíntesis? (2 puntos)",
+    "respuesta": [
+      "Se obtienen ATP, NADPH y O₂. Se forman en el cloroplasto, en la membrana de los tilacoides (el ATP y el NADPH quedan en el estroma, y el O₂ se libera al exterior). El ATP y el NADPH se utilizan en el ciclo de Calvin, en el estroma, para fijar el CO₂ y sintetizar glúcidos (también en la reducción de nitratos y sulfatos). La radiación solar la absorben los pigmentos de los fotosistemas: excita los electrones de la clorofila del centro de reacción, que pasan a la cadena de transporte; así se genera el gradiente de protones que permite sintetizar ATP (fotofosforilación) y se reduce el NADP⁺, y se provoca la fotólisis del agua."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/4. Evau 2025_BLOQUE D_Metabolismo.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1406,
+    "clave": "pau2025-aragon-d-67",
+    "bloque": "Metabolismo",
+    "tema": "La fase luminosa acíclica: esquema Z",
+    "tipo": "simulacro",
+    "pregunta": "En la figura adjunta se presenta un proceso celular concreto: a) Indica de qué proceso se trata. Razona tu respuesta [0,5] b) ¿En qué orgánulos o estructuras celulares se produce este proceso? Acompáñate de un esquema o dibujo explicativo de los mismas. [0,5] c) ¿En qué tipo de organismos o células tiene lugar y qué ventaja les reporta? [0,5] d) ¿Para qué se utiliza el NADPH que se obtiene al final del proceso? Razona tu respuesta. [0,5] (2 puntos)",
+    "respuesta": [
+      "a) La fase luminosa de la fotosíntesis, en su modalidad acíclica (transporte no cíclico de electrones o esquema Z): la luz excita los fotosistemas II (P680) y I (P700), los electrones que proceden del agua pasan por una cadena de transportadores hasta el NADP⁺, que se reduce a NADPH, y se desprende O₂.",
+      "b) En los cloroplastos, en la membrana de los tilacoides, donde están los fotosistemas, la cadena de transporte de electrones y la ATP sintasa. Esquema: cloroplasto con su doble membrana, estroma y tilacoides apilados en grana; en la membrana del tilacoide, PSII, citocromos, PSI y ATP sintasa, con los protones acumulados en el interior del tilacoide.",
+      "c) En los organismos fotosintéticos oxigénicos: plantas, algas y cianobacterias (en estas, en los tilacoides de su citoplasma). La ventaja es que obtienen ATP y NADPH a partir de la luz y del agua, que es abundante, sin depender de la materia orgánica: son autótrofos y pueden fabricar su propia materia orgánica.",
+      "d) Para el ciclo de Calvin: aporta el poder reductor para reducir el 3-fosfoglicerato a gliceraldehído-3-fosfato, a partir del cual se sintetizan glúcidos (con el ATP). También se usa para reducir nitratos y sulfatos y sintetizar otras biomoléculas."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/4. Evau 2025_BLOQUE D_Metabolismo.pdf",
+    "criterios": null,
+    "dificultad": "media",
+    "imagen": "assets/figuras/historico/aragon/aragon-d-67.webp"
+  },
+  {
+    "id": 1407,
+    "clave": "pau2025-aragon-d-69",
+    "bloque": "Metabolismo",
+    "tema": "Glucólisis y ciclo de Krebs en una mitocondria: metabolitos",
+    "tipo": "simulacro",
+    "pregunta": "En la siguiente figura se esquematiza un conjunto de reacciones metabólicas que transcurren en una célula. a) Identifica y denomina la ruta metabólica que se corresponde con las letras A y B. [0,5] b) Indica en qué orgánulos y lugares de la célula tienen lugar las reacciones de las rutas A y B. [0,5] c) Asigna los números 1 a 6 a los metabolitos siguientes: H2O, CO2, O2, ADP+Pi, NAD+ y ATP. [0,5] d) Indica si estas reacciones metabólicas pueden tener lugar, o no, en una célula vegetal. Razona tu respuesta. [0,5] (2 puntos)",
+    "respuesta": [
+      "a) A: glucólisis. B: ciclo de Krebs (ciclo del ácido cítrico).",
+      "b) A, en el citosol. B, en la matriz mitocondrial (la descarboxilación del piruvato a acetil-CoA, también en la matriz). La cadena respiratoria y la ATP sintasa del esquema, en la membrana interna (crestas).",
+      "c) 1: CO₂ (sale del ciclo de Krebs). 2: NAD⁺ (se reduce a NADH en el ciclo y se regenera en la cadena). 3: ADP + Pi. 4: ATP (en la ATP sintasa). 5: O₂ (aceptor final de electrones). 6: H₂O.",
+      "d) Sí: las células vegetales también tienen mitocondrias y respiran, de modo que estas reacciones se producen en ellas igual que en las animales (además de la fotosíntesis en los cloroplastos)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/4. Evau 2025_BLOQUE D_Metabolismo.pdf",
+    "criterios": null,
+    "dificultad": "media",
+    "imagen": "assets/figuras/historico/aragon/aragon-d-69.webp"
+  },
+  {
+    "id": 1408,
+    "clave": "pau2025-aragon-d-70",
+    "bloque": "Metabolismo",
+    "tema": "Oxidación completa de la glucosa: rutas, metabolitos y localización",
+    "tipo": "simulacro",
+    "pregunta": "Responda las siguientes preguntas sobre la oxidación completa de glucosa a CO2 y agua: a) Indica qué rutas y procesos metabólicos se necesitan para llevar a cabo la oxidación completa de glucosa en la célula. Razona tus respuestas [0,5] b) Indica qué papel desarrollan en estos procesos los siguientes metabolitos: H2O, CO2, O2, ADP+Pi, NAD+ y ATP. [0,5] c) Indica en qué orgánulos y lugares de la célula tienen lugar estas reacciones. [0,5] d) Indica si estas reacciones metabólicas pueden tener lugar, o no, en una célula vegetal. Razona tu respuesta. [0,5] (2 puntos)",
+    "respuesta": [
+      "a) Glucólisis (glucosa → 2 piruvato), descarboxilación oxidativa del piruvato (→ acetil-CoA), ciclo de Krebs (oxidación del acetilo a CO₂) y cadena respiratoria con fosforilación oxidativa (reoxidación del NADH y FADH₂ y síntesis de ATP). Son necesarias todas porque la glucosa se oxida por etapas y los electrones liberados solo se ceden al oxígeno en la cadena respiratoria.",
+      "b) H₂O: se forma al final de la cadena respiratoria al reducirse el O₂ (también se incorpora en algunas reacciones del ciclo de Krebs). CO₂: producto de desecho de las descarboxilaciones (piruvato y ciclo de Krebs). O₂: aceptor final de electrones de la cadena respiratoria. ADP + Pi: sustratos con los que se sintetiza el ATP. NAD⁺: coenzima que acepta electrones y H en las oxidaciones (pasa a NADH) y los lleva a la cadena. ATP: molécula en la que se almacena la energía obtenida.",
+      "c) La glucólisis, en el citosol; la descarboxilación del piruvato y el ciclo de Krebs, en la matriz mitocondrial; la cadena respiratoria y la fosforilación oxidativa, en la membrana interna de las mitocondrias (crestas).",
+      "d) Sí: las células vegetales tienen mitocondrias y realizan la respiración celular, como las animales, de día y de noche."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/4. Evau 2025_BLOQUE D_Metabolismo.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1409,
+    "clave": "pau2025-aragon-d-73",
+    "bloque": "Metabolismo",
+    "tema": "Células musculares de ratón con y sin oxígeno: respiración y fermentación",
+    "tipo": "simulacro",
+    "pregunta": "Un equipo de investigadores quiere estudiar la velocidad a la que las células musculares metabolizan la glucosa. Para hacerlo, introducen células de ratón en un tubo de ensayo en presencia de un medio de cultivo artificial que contiene una cantidad conocida de glucosa y lo cierran herméticamente. Cada 10 minutos miden la cantidad de glucosa que queda en el medio de cultivo y la cantidad de CO2 que hay en la atmósfera del tubo. Después de los primeros 30 minutos, eliminan completamente el oxígeno del tubo de ensayo y siguen tomando medidas de la concentración de glucosa y de CO2 durante 30 minutos más. Los investigadores elaboran dos gráficos con los resultados del experimento: a) Explique por qué cuando no hay oxígeno se estabiliza la concentración de CO2 en la atmósfera del tubo de ensayo y disminuye más rápidamente la concentración de glucosa en el medio de cultivo. ¿Por qué se estabiliza la concentración de CO2? ¿Por qué disminuye más rápidamente la concentración de glucosa? [0,7] b) Haga un esquema metabólico para explicar la vía que sigue la metabolización de la glucosa antes y después de eliminar completamente el oxígeno del tubo de ensayo. [0,65] c) ¿En qué orgánulo celular se genera la mayor parte de la energía durante los primeros 30 minutos del experimento? [0,65] (2 puntos)",
+    "respuesta": [
+      "a) Sin oxígeno, las células musculares hacen fermentación láctica, que no desprende CO₂ (el piruvato se reduce a lactato), por eso la concentración de CO₂ deja de aumentar y se estabiliza. Al mismo tiempo, la fermentación solo produce 2 ATP por glucosa, frente a unos 30-38 de la respiración, así que para obtener la misma energía las células tienen que degradar mucha más glucosa, que disminuye más rápidamente.",
+      "b) Con oxígeno: glucosa → (glucólisis, citosol) → 2 piruvato → (descarboxilación, matriz) → acetil-CoA + CO₂ → (ciclo de Krebs) → CO₂ + NADH y FADH₂ → (cadena respiratoria y fosforilación oxidativa) → H₂O + mucho ATP. Sin oxígeno: glucosa → (glucólisis) → 2 piruvato + 2 ATP + 2 NADH → (fermentación láctica, citosol) → 2 lactato, con regeneración del NAD⁺.",
+      "c) En las mitocondrias (en la membrana interna, por la fosforilación oxidativa)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/4. Evau 2025_BLOQUE D_Metabolismo.pdf",
+    "criterios": null,
+    "dificultad": "media",
+    "imagen": "assets/figuras/historico/aragon/aragon-d-73.webp"
+  },
+  {
+    "id": 1410,
+    "clave": "pau2025-aragon-d-11+21",
+    "bloque": "Metabolismo",
+    "tema": "La cadena respiratoria: finalidad y funcionamiento · Orden y localización de las vías de la respiración aerobia",
+    "tipo": "simulacro",
+    "pregunta": "I. ¿Cuál es la finalidad de la cadena respiratoria? Indicar su funcionamiento. (1 punto)  II. Ordene las siguientes vías metabólicas según ocurrirían en una célula en presencia de oxígeno: 1) cadena de transporte electrónico, 2) ciclo de Krebs, 3) fosforilación oxidativa y 4) glucolisis. Cite la localización subcelular de cada una de ellas e indique en cuál o cuáles se produce ATP. (1 punto)",
+    "respuesta": [
+      "I. Su finalidad es reoxidar las coenzimas reducidas (NADH y FADH₂), procedentes de la glucólisis, el ciclo de Krebs y la β-oxidación, y aprovechar la energía de sus electrones para sintetizar ATP. Funcionamiento: en la membrana interna mitocondrial hay una serie de complejos transportadores de electrones; los electrones pasan de unos a otros, de menor a mayor potencial redox, hasta el oxígeno, aceptor final, que se reduce a agua. La energía liberada se usa para bombear protones de la matriz al espacio intermembrana, creando un gradiente; los protones vuelven a la matriz por la ATP sintasa, que sintetiza ATP (fosforilación oxidativa, teoría quimiosmótica).",
+      "II. Orden: 4) glucólisis, en el citosol; 2) ciclo de Krebs, en la matriz mitocondrial; 1) cadena de transporte electrónico, en la membrana interna mitocondrial (crestas); 3) fosforilación oxidativa, en la membrana interna, en la ATP sintasa. Se produce ATP en la glucólisis y en el ciclo de Krebs (fosforilación a nivel de sustrato, pocas moléculas) y, sobre todo, en la fosforilación oxidativa, acoplada a la cadena de transporte electrónico."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/4. Evau 2025_BLOQUE D_Metabolismo.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1411,
+    "clave": "pau2025-aragon-d-22+23",
+    "bloque": "Metabolismo",
+    "tema": "Función del NADH en el metabolismo · La ribulosa-1,5-bisfosfato en el ciclo de Calvin",
+    "tipo": "simulacro",
+    "pregunta": "I. Explique brevemente qué función tiene el NADH en el metabolismo e indique una vía metabólica donde se sintetice. (1 punto)  II. Indique en qué proceso metabólico participa la ribulosa-1,5-bisfosfato y cuál es su papel en el mismo. (1 punto)",
+    "respuesta": [
+      "I. El NADH es una coenzima transportadora de electrones y protones (poder reductor): se forma cuando el NAD⁺ acepta electrones en las reacciones de oxidación del catabolismo y los cede después a otras reacciones; sobre todo, los lleva a la cadena respiratoria, donde su oxidación permite sintetizar ATP. Se sintetiza, por ejemplo, en la glucólisis, en la descarboxilación del piruvato, en el ciclo de Krebs o en la β-oxidación de los ácidos grasos.",
+      "II. Participa en el ciclo de Calvin, la fase de fijación del carbono de la fotosíntesis, en el estroma del cloroplasto. Es la molécula aceptora del CO₂: la enzima RuBisCo une una molécula de CO₂ a la ribulosa-1,5-bisfosfato (5 C), y el compuesto resultante se rompe en dos moléculas de 3-fosfoglicerato. Después, con ATP y NADPH, se forma gliceraldehído-3-fosfato, parte del cual sirve para sintetizar glúcidos y parte para regenerar la ribulosa-1,5-bisfosfato, con gasto de ATP, de modo que el ciclo continúe."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/4. Evau 2025_BLOQUE D_Metabolismo.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1412,
+    "clave": "pau2025-aragon-d-57+58",
+    "bloque": "Metabolismo",
+    "tema": "Oxidación completa de la glucosa a CO₂: esquema · El ciclo de Krebs: compartimento, tipo de proceso y sustrato",
+    "tipo": "simulacro",
+    "pregunta": "I. Una molécula de glucosa llega a una célula y todos sus carbonos son oxidados hasta CO2. Indique mediante un esquema cómo se ha producido esta oxidación. (Deberá citar ordenadamente los procesos que han tenido lugar y dónde se da cada uno de ellos). (1 punto)  II. Con referencia al ciclo de Krebs de una célula eucariota, indique el compartimento celular en el que tiene lugar, si se trata de un proceso anabólico o catabólico, cite el sustrato que se incorpora al ciclo y la procedencia del mismo. Justifique las respuestas. (1 punto)",
+    "respuesta": [
+      "I. Glucólisis, en el citosol: glucosa → 2 ácido pirúvico (+ 2 ATP y 2 NADH). Descarboxilación oxidativa del piruvato, en la matriz mitocondrial: 2 piruvato → 2 acetil-CoA + 2 CO₂ (+ 2 NADH). Ciclo de Krebs, en la matriz: 2 acetil-CoA → 4 CO₂ (+ 6 NADH, 2 FADH₂ y 2 GTP o ATP). Así se liberan los seis carbonos de la glucosa como CO₂. Finalmente, la cadena respiratoria y la fosforilación oxidativa, en la membrana interna (crestas), reoxidan el NADH y el FADH₂, ceden los electrones al O₂, que forma agua, y sintetizan la mayor parte del ATP.",
+      "II. Tiene lugar en la matriz mitocondrial, donde están sus enzimas. Es un proceso catabólico, porque en él se oxida el grupo acetilo hasta CO₂ y se obtienen coenzimas reducidas (NADH y FADH₂) y GTP o ATP (aunque es anfibólico, ya que algunos intermediarios se usan en el anabolismo). El sustrato que se incorpora es el acetil-CoA, que se une al oxalacetato para formar citrato. El acetil-CoA procede de la descarboxilación oxidativa del piruvato obtenido en la glucólisis, de la β-oxidación de los ácidos grasos y de la degradación de algunos aminoácidos."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/4. Evau 2025_BLOQUE D_Metabolismo.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1413,
+    "clave": "pau2025-aragon-d-62+63",
+    "bloque": "Metabolismo",
+    "tema": "Objetivo, lugar y destino de los productos de la fase luminosa · La glucólisis: qué es, en qué células y dónde",
+    "tipo": "simulacro",
+    "pregunta": "I. ¿Cuál es el principal objetivo de la fase luminosa de la fotosíntesis? ¿Dónde tiene lugar? ¿En qué reacciones se utilizan los productos generados? (1 punto)  II. El esquema siguiente está relacionado con un proceso fundamental en los seres vivos: Glucosa + 2 NAD⁺ + 2 ADP + 2 Pi → 2 Piruvato + 2 (NADH + H⁺) + 2 ATP a) ¿De qué proceso se trata? b) ¿De qué tipo de células es característico, de células vegetales o de animales? c) Localice el proceso a nivel celular. (1 punto)",
+    "respuesta": [
+      "I. Su objetivo es transformar la energía de la luz en energía química, en forma de ATP y poder reductor (NADPH), necesarios para la fase de fijación del carbono; además, rompe el agua y libera O₂. Tiene lugar en la membrana de los tilacoides de los cloroplastos. El ATP y el NADPH se utilizan en el ciclo de Calvin, en el estroma, para reducir el CO₂ fijado y sintetizar glúcidos, y para regenerar la ribulosa-1,5-bisfosfato.",
+      "II. a) La glucólisis: degradación de una molécula de glucosa en dos de ácido pirúvico, con obtención de 2 ATP y 2 NADH.",
+      "II. b) De ninguno en especial: ocurre en células vegetales y animales, y en casi todos los seres vivos, incluidas las bacterias; es una ruta universal.",
+      "II. c) En el citosol (hialoplasma)."
+    ],
+    "palabras_clave": [],
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/4. Evau 2025_BLOQUE D_Metabolismo.pdf",
+    "criterios": null,
+    "dificultad": "media"
+  },
+  {
+    "id": 1414,
     "clave": "pau2025-aragon-evau-2021-13",
     "bloque": "Célula",
     "tema": "Células del hipotálamo sensibles a la concentración de sales: ósmosis",
@@ -35464,7 +35758,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1398,
+    "id": 1415,
     "clave": "pau2025-aragon-evau-2021-14",
     "bloque": "Célula",
     "tema": "Célula vegetal y animal: estructuras, lisosomas y ADN",
@@ -35499,7 +35793,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-evau-14.webp"
   },
   {
-    "id": 1399,
+    "id": 1416,
     "clave": "pau2025-aragon-evau-2021-15",
     "bloque": "Célula",
     "tema": "Dónde ocurren diez procesos en una célula eucariota",
@@ -35524,7 +35818,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1400,
+    "id": 1417,
     "clave": "pau2025-aragon-evau-2022-8",
     "bloque": "Célula",
     "tema": "Difusión y ósmosis en un tubo en U",
@@ -35550,7 +35844,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-evau-8.webp"
   },
   {
-    "id": 1401,
+    "id": 1418,
     "clave": "pau2025-aragon-evau-2022-9",
     "bloque": "Célula",
     "tema": "Sistema de endomembranas, lisosomas, exocitosis y endocitosis",
@@ -35590,7 +35884,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-evau-9.webp"
   },
   {
-    "id": 1402,
+    "id": 1419,
     "clave": "pau2025-aragon-evau-2022-10",
     "bloque": "Célula",
     "tema": "Eritrocitos en tres disoluciones: ósmosis, crenación y hemólisis",
@@ -35625,7 +35919,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-evau-10.webp"
   },
   {
-    "id": 1403,
+    "id": 1420,
     "clave": "pau2025-aragon-evau-2022-11",
     "bloque": "Célula",
     "tema": "Mitocondria y retículo endoplasmático rugoso al microscopio electrónico",
@@ -35664,7 +35958,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-evau-11.webp"
   },
   {
-    "id": 1404,
+    "id": 1421,
     "clave": "pau2025-aragon-evau-2022-12",
     "bloque": "Célula",
     "tema": "Gametos de una célula AaBb, dotación cromosómica y recombinación",
@@ -35691,7 +35985,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-evau-12.webp"
   },
   {
-    "id": 1405,
+    "id": 1422,
     "clave": "pau2025-aragon-evau-2023-5",
     "bloque": "Célula",
     "tema": "Bicapa lipídica al microscopio electrónico: fosfolípidos",
@@ -35721,7 +36015,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1406,
+    "id": 1423,
     "clave": "pau2025-aragon-evau-2023-6",
     "bloque": "Célula",
     "tema": "Entrecruzamiento; metafase y anafase de la mitosis y de la meiosis I",
@@ -35757,7 +36051,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1407,
+    "id": 1424,
     "clave": "pau2025-aragon-evau-2023-7",
     "bloque": "Célula",
     "tema": "Difusión, ósmosis y transporte activo de una sustancia A",
@@ -35788,7 +36082,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1408,
+    "id": 1425,
     "clave": "pau2025-aragon-evau-2024-1",
     "bloque": "Célula",
     "tema": "Fragmento de una célula: identificar orgánulos y su función",
@@ -35830,7 +36124,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-evau-1.webp"
   },
   {
-    "id": 1409,
+    "id": 1426,
     "clave": "pau2025-aragon-evau-2024-2",
     "bloque": "Célula",
     "tema": "Mitosis y meiosis: diferencias, reproducción sexual y variabilidad",
@@ -35872,7 +36166,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1410,
+    "id": 1427,
     "clave": "pau2025-aragon-evau-2024-3",
     "bloque": "Célula",
     "tema": "Lisosomas: función, origen, síntesis de sus enzimas y tipos",
@@ -35902,7 +36196,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1411,
+    "id": 1428,
     "clave": "pau2025-aragon-evau-2024-4",
     "bloque": "Célula",
     "tema": "Componentes de la membrana plasmática, cara externa e interna",
@@ -35937,7 +36231,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-evau-4.webp"
   },
   {
-    "id": 1412,
+    "id": 1429,
     "clave": "pau2025-aragon-a-248+31a3",
     "bloque": "Genética",
     "tema": "Tipos de ARN en la traducción y su función · Funciones de orgánulos y tipos de transporte",
@@ -35954,7 +36248,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1413,
+    "id": 1430,
     "clave": "pau2025-andalucia-modelo-1",
     "bloque": "Biomoléculas",
     "tema": "Identificar glucosa, maltosa, sacarosa y almidón por sus propiedades",
@@ -35982,7 +36276,7 @@
     "imagen": "assets/figuras/historico/2025-otras/andalucia-modelo-1.webp"
   },
   {
-    "id": 1414,
+    "id": 1431,
     "clave": "pau2025-andalucia-modelo-12",
     "bloque": "Célula",
     "tema": "Un fármaco aumenta los dobles enlaces de los ácidos grasos de la membrana",
@@ -36020,7 +36314,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1415,
+    "id": 1432,
     "clave": "pau2025-andalucia-modelo-22",
     "bloque": "Célula",
     "tema": "Toxinas que atacan el nucléolo y significado de la mitosis",
@@ -36053,7 +36347,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1416,
+    "id": 1433,
     "clave": "pau2025-andalucia-modelo-13",
     "bloque": "Metabolismo",
     "tema": "β-oxidación en mitocondrias y peroxisomas",
@@ -36085,7 +36379,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1417,
+    "id": 1434,
     "clave": "pau2025-andalucia-modelo-23",
     "bloque": "Metabolismo",
     "tema": "Destinos del piruvato y estructura de la mitocondria",
@@ -36120,7 +36414,7 @@
     "imagen": "assets/figuras/historico/2025-otras/andalucia-modelo-3-2.webp"
   },
   {
-    "id": 1418,
+    "id": 1435,
     "clave": "pau2025-andalucia-modelo-14",
     "bloque": "Genética",
     "tema": "Completar codones, anticodones y ADN molde; código genético",
@@ -36143,7 +36437,7 @@
     "imagen": "assets/figuras/historico/2025-otras/andalucia-modelo-4-1.webp"
   },
   {
-    "id": 1419,
+    "id": 1436,
     "clave": "pau2025-andalucia-modelo-24",
     "bloque": "Biotecnología",
     "tema": "Aznalcóllar: biorremediación y OMG",
@@ -36175,7 +36469,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1420,
+    "id": 1437,
     "clave": "pau2025-andalucia-modelo-15",
     "bloque": "Inmunología",
     "tema": "Vacunas de la COVID-19: enzimas de restricción y anticuerpos anti-N y anti-S",
@@ -36201,7 +36495,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1421,
+    "id": 1438,
     "clave": "pau2025-andalucia-modelo-25",
     "bloque": "Inmunología",
     "tema": "Alergia y rechazo de un trasplante",
@@ -36233,7 +36527,7 @@
     "imagen": "assets/figuras/historico/2025-otras/andalucia-modelo-5-2.webp"
   },
   {
-    "id": 1422,
+    "id": 1439,
     "clave": "pau2025-madrid-modelo-1",
     "bloque": "Metabolismo",
     "tema": "Metabolismo aeróbico y anaeróbico en el ejercicio; diabetes e insulina",
@@ -36276,7 +36570,7 @@
     "imagen": "assets/figuras/historico/2025-otras/madrid-modelo-1.webp"
   },
   {
-    "id": 1423,
+    "id": 1440,
     "clave": "pau2025-madrid-modelo-a2",
     "bloque": "Biomoléculas",
     "tema": "Biomoléculas características de alimentos; glúcidos no energéticos",
@@ -36311,7 +36605,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1424,
+    "id": 1441,
     "clave": "pau2025-madrid-modelo-b2",
     "bloque": "Biomoléculas",
     "tema": "Nucleótidos del ADN, Chargaff y temperatura de desnaturalización",
@@ -36339,7 +36633,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1425,
+    "id": 1442,
     "clave": "pau2025-madrid-modelo-a3",
     "bloque": "Genética",
     "tema": "Transcripción, anticodones y terminación de la traducción",
@@ -36365,7 +36659,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1426,
+    "id": 1443,
     "clave": "pau2025-madrid-modelo-b3",
     "bloque": "Genética",
     "tema": "Relacionar conceptos de replicación, transcripción, traducción y mutación",
@@ -36388,7 +36682,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1427,
+    "id": 1444,
     "clave": "pau2025-madrid-modelo-a4",
     "bloque": "Célula",
     "tema": "Huso acromático, cromoplastos, peroxisomas y envoltura nuclear",
@@ -36417,7 +36711,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1428,
+    "id": 1445,
     "clave": "pau2025-madrid-modelo-b4",
     "bloque": "Célula",
     "tema": "Identificar orgánulos por su composición; variabilidad en la meiosis",
@@ -36442,7 +36736,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1429,
+    "id": 1446,
     "clave": "pau2025-madrid-modelo-a5",
     "bloque": "Inmunología",
     "tema": "Curso de la COVID-19: incubación, contagio sin síntomas, IgM e IgG",
@@ -36471,7 +36765,7 @@
     "imagen": "assets/figuras/historico/2025-otras/madrid-modelo-5a.webp"
   },
   {
-    "id": 1430,
+    "id": 1447,
     "clave": "pau2025-madrid-modelo-b5",
     "bloque": "Inmunología",
     "tema": "Vacunas atenuadas e inactivadas; dosis de recuerdo; inmunidad pasiva",
@@ -36501,7 +36795,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1431,
+    "id": 1448,
     "clave": "pau2025-aragon-modelo-1",
     "bloque": "Célula",
     "tema": "Tipos de células según su metabolismo; fermentación; fotólisis del agua; sistema de endomembranas",
@@ -36522,7 +36816,7 @@
     "imagen": "assets/figuras/historico/2025-otras/aragon-modelo-1.webp"
   },
   {
-    "id": 1432,
+    "id": 1449,
     "clave": "pau2025-aragon-modelo-a2",
     "bloque": "Genética",
     "tema": "Código genético; mutaciones génicas y sus consecuencias; evolución",
@@ -36541,7 +36835,7 @@
     "imagen": "assets/figuras/historico/2025-otras/aragon-modelo-2a.webp"
   },
   {
-    "id": 1433,
+    "id": 1450,
     "clave": "pau2025-aragon-modelo-b2",
     "bloque": "Genética",
     "tema": "Transcripción, maduración del ARNm y traducción en eucariotas",
@@ -36561,7 +36855,7 @@
     "imagen": "assets/figuras/historico/2025-otras/aragon-modelo-2b.webp"
   },
   {
-    "id": 1434,
+    "id": 1451,
     "clave": "pau2025-aragon-modelo-a3",
     "bloque": "Biomoléculas",
     "tema": "Bases nitrogenadas; complementariedad; tipos de ARN",
@@ -36578,7 +36872,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1435,
+    "id": 1452,
     "clave": "pau2025-aragon-modelo-b3",
     "bloque": "Biomoléculas",
     "tema": "Enzimas: temperatura óptima, desnaturalización e inhibición",
@@ -36596,7 +36890,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1436,
+    "id": 1453,
     "clave": "pau2025-aragon-modelo-a4",
     "bloque": "Biotecnología",
     "tema": "PCR: fases, Taq polimerasa y marcador de peso molecular",
@@ -36614,7 +36908,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1437,
+    "id": 1454,
     "clave": "pau2025-aragon-modelo-b4",
     "bloque": "Microbiología",
     "tema": "Fermentación láctica y alcohólica: yogur y pan; esterilización",
@@ -36630,7 +36924,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1438,
+    "id": 1455,
     "clave": "pau2025-aragon-modelo-a5",
     "bloque": "Inmunología",
     "tema": "Gripe: vacunación, respuesta primaria y secundaria, tipos de inmunidad",
@@ -36648,7 +36942,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1439,
+    "id": 1456,
     "clave": "pau2025-aragon-modelo-b5",
     "bloque": "Inmunología",
     "tema": "Anticuerpos monoclonales: estructura, puentes disulfuro, clases de inmunoglobulinas, fagocitosis",
@@ -36667,7 +36961,7 @@
     "imagen": "assets/figuras/historico/2025-otras/aragon-modelo-5b.webp"
   },
   {
-    "id": 1440,
+    "id": 1457,
     "clave": "pau2025-canarias-1+2",
     "bloque": "Biomoléculas",
     "tema": "Funciones del agua; sustancias hidrófobas e hidrófilas; disoluciones tampón · Lactosa y lactasa: monómeros, enlaces, aminoácidos y heterósidos",
@@ -36689,7 +36983,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1441,
+    "id": 1458,
     "clave": "pau2025-canarias-3+4",
     "bloque": "Biomoléculas",
     "tema": "Identificación de lípidos y glúcidos; almidón y glucógeno; heteropolisacáridos; pentosas de los ácidos nucleicos · Lípidos saponificables; anfipáticos; ácidos grasos insaturados; funciones de los lípidos",
@@ -36712,7 +37006,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-3.webp"
   },
   {
-    "id": 1442,
+    "id": 1459,
     "clave": "pau2025-canarias-5+6",
     "bloque": "Biomoléculas",
     "tema": "Niveles de estructura de las proteínas; holoproteínas, heteroproteínas y grupo prostético · Colesterol y esteroides; vitaminas; desnaturalización de proteínas",
@@ -36734,7 +37028,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1443,
+    "id": 1460,
     "clave": "pau2025-canarias-7+8",
     "bloque": "Biomoléculas",
     "tema": "ATP, NADP y FAD; enlaces ricos en energía; ARN de transferencia · Replicación, transcripción y traducción; localización en células animales y vegetales",
@@ -36756,7 +37050,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-7.webp"
   },
   {
-    "id": 1444,
+    "id": 1461,
     "clave": "pau2025-canarias-9+10",
     "bloque": "Genética",
     "tema": "Genoma; cariotipo humano; mutaciones génicas y genómicas · Traducción con la tabla del código genético; características del código",
@@ -36778,7 +37072,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-10.webp"
   },
   {
-    "id": 1445,
+    "id": 1462,
     "clave": "pau2025-canarias-11+12",
     "bloque": "Célula",
     "tema": "Membrana plasmática: componentes, funciones, mosaico fluido; pared celular · Mitosis y meiosis: fases, dotación cromosómica y tipos de células",
@@ -36801,7 +37095,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-11.webp"
   },
   {
-    "id": 1446,
+    "id": 1463,
     "clave": "pau2025-canarias-13+14",
     "bloque": "Célula",
     "tema": "Sistema de endomembranas: aparato de Golgi y lisosomas · Mitocondrias; fermentación láctica en células humanas",
@@ -36824,7 +37118,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-13.webp"
   },
   {
-    "id": 1447,
+    "id": 1464,
     "clave": "pau2025-canarias-15+16",
     "bloque": "Metabolismo",
     "tema": "Fase luminosa de la fotosíntesis: cloroplasto, transporte electrónico y NADPH · Ciclo de Krebs, cadena respiratoria y fosforilación oxidativa",
@@ -36847,7 +37141,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-15.webp"
   },
   {
-    "id": 1448,
+    "id": 1465,
     "clave": "pau2025-canarias-17+18",
     "bloque": "Biotecnología",
     "tema": "PCR: pasos, aplicaciones y Taq polimerasa · Secuenciación; electroforesis; biotecnología ambiental",
@@ -36867,7 +37161,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1449,
+    "id": 1466,
     "clave": "pau2025-canarias-19+20",
     "bloque": "Inmunología",
     "tema": "Alergia e hipersensibilidad; choque anafiláctico · Suero o vacuna: inmunidad pasiva y activa artificial",
@@ -36887,7 +37181,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1450,
+    "id": 1467,
     "clave": "pau2025-cantabria-modelo-1+2",
     "bloque": "Biomoléculas",
     "tema": "Enlaces O-glucosídico, éster y peptídico · Texto con conceptos: enzima, centro activo, velocidad máxima, desnaturalización",
@@ -36906,7 +37200,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1451,
+    "id": 1468,
     "clave": "pau2025-cantabria-modelo-3+4",
     "bloque": "Genética",
     "tema": "Traducción con la tabla del código genético; mutación de sustitución · Mutaciones: verdadero o falso",
@@ -36929,7 +37223,7 @@
     "imagen": "assets/figuras/historico/2025-otras/cantabria-modelo-3.webp"
   },
   {
-    "id": 1452,
+    "id": 1469,
     "clave": "pau2025-cantabria-modelo-5+6",
     "bloque": "Célula",
     "tema": "Meiosis de una célula 2n = 4; diferencias entre espermatogénesis y ovogénesis · El núcleo en microfotografía: estructuras y funciones",
@@ -36950,7 +37244,7 @@
     "imagen": "assets/figuras/historico/2025-otras/cantabria-modelo-6.webp"
   },
   {
-    "id": 1453,
+    "id": 1470,
     "clave": "pau2025-cantabria-modelo-7+8",
     "bloque": "Célula",
     "tema": "Modelo del mosaico fluido; funciones de la membrana · β-oxidación de los ácidos grasos: fases y localización",
@@ -36969,7 +37263,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1454,
+    "id": 1471,
     "clave": "pau2025-cantabria-modelo-9+10",
     "bloque": "Metabolismo",
     "tema": "Glucólisis; respiración y fermentación · Fase luminosa: espacios del cloroplasto, transporte electrónico y fotofosforilación",
@@ -36990,7 +37284,7 @@
     "imagen": "assets/figuras/historico/2025-otras/cantabria-modelo-10.webp"
   },
   {
-    "id": 1455,
+    "id": 1472,
     "clave": "pau2025-cantabria-modelo-11+12",
     "bloque": "Microbiología",
     "tema": "Fermentación alcohólica y láctica en la industria alimentaria · Ingeniería genética y biotecnología",
@@ -37010,7 +37304,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1456,
+    "id": 1473,
     "clave": "pau2025-murcia-modelo-3",
     "bloque": "Biomoléculas",
     "tema": "ARN: nucleótidos, enlaces y diferencias con el ADN",
@@ -37026,7 +37320,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1457,
+    "id": 1474,
     "clave": "pau2025-murcia-modelo-4",
     "bloque": "Célula",
     "tema": "Meiosis: metafase I, huso acromático, sobrecruzamiento y resultado",
@@ -37045,7 +37339,7 @@
     "imagen": "assets/figuras/historico/2025-otras/murcia-modelo-4.webp"
   },
   {
-    "id": 1458,
+    "id": 1475,
     "clave": "pau2025-murcia-modelo-5",
     "bloque": "Metabolismo",
     "tema": "Destinos del piruvato: respiración aerobia y fermentación",
@@ -37062,7 +37356,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1459,
+    "id": 1476,
     "clave": "pau2025-murcia-modelo-a1+a2",
     "bloque": "Metabolismo",
     "tema": "Intercambio de gases en una planta: fotosíntesis y respiración · Herencia ligada al cromosoma X: portadora y afectado",
@@ -37082,7 +37376,7 @@
     "imagen": "assets/figuras/historico/2025-otras/murcia-modelo-1-1.webp"
   },
   {
-    "id": 1460,
+    "id": 1477,
     "clave": "pau2025-murcia-modelo-b1+b2",
     "bloque": "Biomoléculas",
     "tema": "Grasas saturadas e insaturadas; fibra alimentaria · Herencia autosómica con dominancia: rabo corto y largo en perros",
@@ -37101,7 +37395,7 @@
     "imagen": "assets/figuras/historico/2025-otras/murcia-modelo-1-2.webp"
   },
   {
-    "id": 1461,
+    "id": 1478,
     "clave": "pau2025-murcia-modelo-6+7",
     "bloque": "Genética",
     "tema": "Gen, intrón, exón y factor epigenético · Técnicas de ingeniería genética y aplicaciones",
@@ -37121,7 +37415,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1462,
+    "id": 1479,
     "clave": "pau2025-galicia-modelo-1",
     "bloque": "Biotecnología",
     "tema": "Diabetes: avances biotecnológicos, insulina recombinante, sacarosa y sacarasa",
@@ -37141,7 +37435,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-1.webp"
   },
   {
-    "id": 1463,
+    "id": 1480,
     "clave": "pau2025-galicia-modelo-a2",
     "bloque": "Genética",
     "tema": "Complementariedad de bases; transcripción y α-amanitina",
@@ -37157,7 +37451,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1464,
+    "id": 1481,
     "clave": "pau2025-galicia-modelo-b2",
     "bloque": "Genética",
     "tema": "Complementariedad de bases; la traducción en el ribosoma",
@@ -37174,7 +37468,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-2b.webp"
   },
   {
-    "id": 1465,
+    "id": 1482,
     "clave": "pau2025-galicia-modelo-a3",
     "bloque": "Célula",
     "tema": "Célula vegetal; fermentación alcohólica en el pan",
@@ -37191,7 +37485,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-3.webp"
   },
   {
-    "id": 1466,
+    "id": 1483,
     "clave": "pau2025-galicia-modelo-b3",
     "bloque": "Célula",
     "tema": "Célula vegetal; mecanismo de acción enzimática",
@@ -37208,7 +37502,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-3-3b.webp"
   },
   {
-    "id": 1467,
+    "id": 1484,
     "clave": "pau2025-galicia-modelo-a4",
     "bloque": "Inmunología",
     "tema": "Respuesta inmunitaria frente a un virus; células del sistema inmunitario",
@@ -37225,7 +37519,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-4.webp"
   },
   {
-    "id": 1468,
+    "id": 1485,
     "clave": "pau2025-galicia-modelo-b4",
     "bloque": "Inmunología",
     "tema": "Respuesta inmunitaria frente a un virus; respuesta primaria y secundaria y vacunas",
@@ -37242,7 +37536,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-4-4b.webp"
   },
   {
-    "id": 1469,
+    "id": 1486,
     "clave": "pau2025-cantabria-modelo-13+8",
     "bloque": "Inmunología",
     "tema": "Respuesta primaria y secundaria: escenarios en gemelos univitelinos · Respuesta inmunitaria primaria y secundaria",
@@ -37262,7 +37556,7 @@
     "imagen": "assets/figuras/historico/2025-otras/murcia-modelo-8.webp"
   },
   {
-    "id": 1470,
+    "id": 1487,
     "clave": "pau2026-modelo-1",
     "bloque": "Genética",
     "tema": "Replicación en una célula procariota",
@@ -37298,7 +37592,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1471,
+    "id": 1488,
     "clave": "pau2026-modelo-2",
     "bloque": "Célula",
     "tema": "Tipos celulares, nutrición y teoría celular",
@@ -37331,7 +37625,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1472,
+    "id": 1489,
     "clave": "pau2026-modelo-13",
     "bloque": "Metabolismo",
     "tema": "Cadena respiratoria y fosforilación oxidativa",
@@ -37369,7 +37663,7 @@
     "imagen": "assets/figuras/historico/2026/ej3-op1.webp"
   },
   {
-    "id": 1473,
+    "id": 1490,
     "clave": "pau2026-modelo-23",
     "bloque": "Metabolismo",
     "tema": "Fase fotoquímica y lípidos de membrana",
@@ -37410,7 +37704,7 @@
     "imagen": "assets/figuras/historico/2026/ej3-op2.webp"
   },
   {
-    "id": 1474,
+    "id": 1491,
     "clave": "pau2026-modelo-14",
     "bloque": "Biotecnología",
     "tema": "La PCR paso a paso",
@@ -37443,7 +37737,7 @@
     "imagen": "assets/figuras/historico/2026/ej4-op1.webp"
   },
   {
-    "id": 1475,
+    "id": 1492,
     "clave": "pau2026-modelo-24",
     "bloque": "Microbiología",
     "tema": "El yogur y otros usos de los microorganismos",
@@ -37475,7 +37769,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1476,
+    "id": 1493,
     "clave": "pau2026-modelo-15",
     "bloque": "Inmunología",
     "tema": "Inmunoglobulinas y grupos sanguíneos",
@@ -37513,7 +37807,7 @@
     "imagen": "assets/figuras/historico/2026/ej5-op1.webp"
   },
   {
-    "id": 1477,
+    "id": 1494,
     "clave": "pau2026-modelo-25",
     "bloque": "Inmunología",
     "tema": "Curso de una infección: IgM e IgG",
@@ -37550,7 +37844,7 @@
     "imagen": "assets/figuras/historico/2026/ej5-op2.webp"
   },
   {
-    "id": 1478,
+    "id": 1495,
     "clave": "pau2026-ord-s1-1",
     "bloque": "Célula",
     "tema": "Citoesqueleto, citocinesis y biorremediación",
@@ -37585,7 +37879,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1479,
+    "id": 1496,
     "clave": "pau2026-ord-s1-2",
     "bloque": "Metabolismo",
     "tema": "Fotosíntesis y respiración en una misma célula",
@@ -37621,7 +37915,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej2.webp"
   },
   {
-    "id": 1480,
+    "id": 1497,
     "clave": "pau2026-ord-s1-13",
     "bloque": "Microbiología",
     "tema": "El vino: fermentación alcohólica y rechazo de trasplantes",
@@ -37653,7 +37947,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej3-op1.webp"
   },
   {
-    "id": 1481,
+    "id": 1498,
     "clave": "pau2026-ord-s1-23",
     "bloque": "Biotecnología",
     "tema": "La PCR y la replicación semiconservativa",
@@ -37688,7 +37982,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej3-op2.webp"
   },
   {
-    "id": 1482,
+    "id": 1499,
     "clave": "pau2026-ord-s1-14",
     "bloque": "Inmunología",
     "tema": "Vacuna de la gripe y tipos de inmunidad",
@@ -37721,7 +38015,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1483,
+    "id": 1500,
     "clave": "pau2026-ord-s1-24",
     "bloque": "Inmunología",
     "tema": "Clases de anticuerpos y su secreción",
@@ -37759,7 +38053,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej4-op2.webp"
   },
   {
-    "id": 1484,
+    "id": 1501,
     "clave": "pau2026-ord-s1-15",
     "bloque": "Biomoléculas",
     "tema": "Coenzimas, vitaminas y enfermedades carenciales",
@@ -37791,7 +38085,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej5-op1.webp"
   },
   {
-    "id": 1485,
+    "id": 1502,
     "clave": "pau2026-ord-s1-25",
     "bloque": "Biomoléculas",
     "tema": "Aspartamo: aminoácidos y enlace peptídico",
@@ -37825,7 +38119,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej5-op2.webp"
   },
   {
-    "id": 1486,
+    "id": 1503,
     "clave": "pau2026-ord-s2-1",
     "bloque": "Biomoléculas",
     "tema": "Fiebre y actividad de una enzima digestiva",
@@ -37857,7 +38151,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s2-ej1.webp"
   },
   {
-    "id": 1487,
+    "id": 1504,
     "clave": "pau2026-ord-s2-2",
     "bloque": "Genética",
     "tema": "Código genético, cadena molde y mutaciones",
@@ -37888,7 +38182,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1488,
+    "id": 1505,
     "clave": "pau2026-ord-s2-13",
     "bloque": "Biomoléculas",
     "tema": "Ósmosis en glóbulos rojos y hemoglobina",
@@ -37927,7 +38221,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s2-ej3-op1.webp"
   },
   {
-    "id": 1489,
+    "id": 1506,
     "clave": "pau2026-ord-s2-23",
     "bloque": "Célula",
     "tema": "Tipos celulares y operón lac",
@@ -37975,7 +38269,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s2-ej3-op2.webp"
   },
   {
-    "id": 1490,
+    "id": 1507,
     "clave": "pau2026-ord-s2-14",
     "bloque": "Metabolismo",
     "tema": "β-oxidación y ácidos grasos",
@@ -38004,7 +38298,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1491,
+    "id": 1508,
     "clave": "pau2026-ord-s2-24",
     "bloque": "Metabolismo",
     "tema": "Glucólisis y fermentación en una bacteria",
@@ -38034,7 +38328,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1492,
+    "id": 1509,
     "clave": "pau2026-ord-s2-15",
     "bloque": "Biotecnología",
     "tema": "Vacunas recombinantes: enzimas, PCR y vectores",
@@ -38069,7 +38363,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1493,
+    "id": 1510,
     "clave": "pau2026-ord-s2-25",
     "bloque": "Biotecnología",
     "tema": "Ámbitos de la biotecnología y anticuerpos",
@@ -38106,7 +38400,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s2-ej5-op2.webp"
   },
   {
-    "id": 1494,
+    "id": 1511,
     "clave": "pau2026-ext-t-1",
     "bloque": "Microbiología",
     "tema": "Pan, masa madre, cerveza y bacterias transformadas",
@@ -38138,7 +38432,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1495,
+    "id": 1512,
     "clave": "pau2026-ext-t-2",
     "bloque": "Inmunología",
     "tema": "Inflamación y fagocitosis a partir de un análisis",
@@ -38170,7 +38464,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej2.webp"
   },
   {
-    "id": 1496,
+    "id": 1513,
     "clave": "pau2026-ext-t-13",
     "bloque": "Biomoléculas",
     "tema": "Sacarosa, lactosa, amilosa y amilopectina",
@@ -38199,7 +38493,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej3-op1.webp"
   },
   {
-    "id": 1497,
+    "id": 1514,
     "clave": "pau2026-ext-t-23",
     "bloque": "Biomoléculas",
     "tema": "El ATP: estructura, funciones y síntesis",
@@ -38233,7 +38527,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej3-op2.webp"
   },
   {
-    "id": 1498,
+    "id": 1515,
     "clave": "pau2026-ext-t-14",
     "bloque": "Genética",
     "tema": "Transcripción y su ARN polimerasa",
@@ -38273,7 +38567,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej4-op1.webp"
   },
   {
-    "id": 1499,
+    "id": 1516,
     "clave": "pau2026-ext-t-24",
     "bloque": "Genética",
     "tema": "Traducción y universalidad del código",
@@ -38310,7 +38604,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej4-op2.webp"
   },
   {
-    "id": 1500,
+    "id": 1517,
     "clave": "pau2026-ext-t-15",
     "bloque": "Célula",
     "tema": "Orgánulos al microscopio electrónico",
@@ -38346,7 +38640,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej5-op1.webp"
   },
   {
-    "id": 1501,
+    "id": 1518,
     "clave": "pau2026-ext-t-25",
     "bloque": "Célula",
     "tema": "Ciclo celular y no disyunción en anafase",
@@ -38379,7 +38673,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej5-op2.webp"
   },
   {
-    "id": 1502,
+    "id": 1519,
     "clave": "pau2026-ext-s1-1",
     "bloque": "Genética",
     "tema": "Desnaturalización del ADN y tipos de ARN",
@@ -38415,7 +38709,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s1-ej1.webp"
   },
   {
-    "id": 1503,
+    "id": 1520,
     "clave": "pau2026-ext-s1-2",
     "bloque": "Inmunología",
     "tema": "IgM e IgG: respuesta primaria y secundaria; PCR",
@@ -38447,7 +38741,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1504,
+    "id": 1521,
     "clave": "pau2026-ext-s1-13",
     "bloque": "Genética",
     "tema": "Mutaciones y variabilidad en las lagartijas de Doñana",
@@ -38485,7 +38779,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1505,
+    "id": 1522,
     "clave": "pau2026-ext-s1-23",
     "bloque": "Genética",
     "tema": "Gen, alelo, meiosis y expresión génica",
@@ -38521,7 +38815,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1506,
+    "id": 1523,
     "clave": "pau2026-ext-s1-14",
     "bloque": "Metabolismo",
     "tema": "Glucólisis, destino del piruvato y fosforilación oxidativa",
@@ -38554,7 +38848,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1507,
+    "id": 1524,
     "clave": "pau2026-ext-s1-24",
     "bloque": "Metabolismo",
     "tema": "Respiración celular y fermentaciones",
@@ -38584,7 +38878,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1508,
+    "id": 1525,
     "clave": "pau2026-ext-s1-15",
     "bloque": "Microbiología",
     "tema": "Estructura bacteriana y horquilla de replicación",
@@ -38626,7 +38920,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s1-ej5-op1.webp"
   },
   {
-    "id": 1509,
+    "id": 1526,
     "clave": "pau2026-ext-s1-25",
     "bloque": "Célula",
     "tema": "Membrana plasmática: componentes y fluidez",
@@ -38667,7 +38961,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s1-ej5-op2.webp"
   },
   {
-    "id": 1510,
+    "id": 1527,
     "clave": "pau2026-ext-s2-1",
     "bloque": "Biotecnología",
     "tema": "Pasos para obtener una vacuna recombinante",
@@ -38687,7 +38981,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej1.webp"
   },
   {
-    "id": 1511,
+    "id": 1528,
     "clave": "pau2026-ext-s2-2",
     "bloque": "Metabolismo",
     "tema": "Catabolismo de los ácidos grasos y transporte de glucosa",
@@ -38706,7 +39000,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej2.webp"
   },
   {
-    "id": 1512,
+    "id": 1529,
     "clave": "pau2026-ext-s2-13",
     "bloque": "Inmunología",
     "tema": "Bacterias, virus, COVID-19 y antibióticos",
@@ -38724,7 +39018,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1513,
+    "id": 1530,
     "clave": "pau2026-ext-s2-23",
     "bloque": "Inmunología",
     "tema": "Barreras externas, histamina y microbiota",
@@ -38742,7 +39036,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1514,
+    "id": 1531,
     "clave": "pau2026-ext-s2-14",
     "bloque": "Célula",
     "tema": "Membrana plasmática, colesterol y fosfolípidos",
@@ -38760,7 +39054,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej4-op1.webp"
   },
   {
-    "id": 1515,
+    "id": 1532,
     "clave": "pau2026-ext-s2-24",
     "bloque": "Biomoléculas",
     "tema": "Funciones de las proteínas y su síntesis",
@@ -38778,7 +39072,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej4-op2.webp"
   },
   {
-    "id": 1516,
+    "id": 1533,
     "clave": "pau2026-ext-s2-15",
     "bloque": "Genética",
     "tema": "Tipos de mutaciones y agentes mutagénicos",
@@ -38797,7 +39091,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej5-op1.webp"
   },
   {
-    "id": 1517,
+    "id": 1534,
     "clave": "pau2026-ext-s2-25",
     "bloque": "Genética",
     "tema": "Del gen del maíz a la proteína: código genético",

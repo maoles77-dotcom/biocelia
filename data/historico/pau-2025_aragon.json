@@ -3786,6 +3786,281 @@
       ]
     },
     {
+      "id": "aragon-d",
+      "nombre": "Bloque D · Metabolismo",
+      "etiqueta": "Banco Aragón",
+      "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025)",
+      "origen_texto": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón",
+      "puntos": 2,
+      "puntos_propios": true,
+      "tip": "No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia.",
+      "enunciado": "4. Evau 2025_BLOQUE D_Metabolismo.pdf",
+      "criterios": null,
+      "preguntas": [
+        {
+          "n": 1,
+          "bloque": "Metabolismo",
+          "tema": "Catabolismo, anabolismo y ATP",
+          "q": "<b>En relación con el esquema adjunto, conteste las siguientes cuestiones:</b><br>a) ¿Qué nombre recibe el grupo de procesos A? ¿Y el grupo de procesos B? Definir ambos procesos. ¿Qué nombre recibe el conjunto de todos esos procesos?<br>b) ¿Qué es el ATP? ¿Qué papel desempeña en estos procesos? Cita un proceso biológico en el que se obtenga ATP y otro en el que se gaste<br>c) ¿Cuál es la composición de un nucleótido?",
+          "ref": "Bloque D · Metabolismo, pregunta 1",
+          "figura": "assets/figuras/historico/aragon/aragon-d-1.webp",
+          "figuraDesc": "Esquema: arriba (procesos A), moléculas complejas que pasan a sencillas formando ATP a partir de ADP + Pi; abajo (procesos B), moléculas sencillas que pasan a complejas consumiendo ATP.",
+          "c": [
+            "a) ((A: catabolismo, el conjunto de reacciones de degradación de moléculas complejas en otras más sencillas, que son de oxidación y liberan energía, parte de la cual se almacena en forma de ATP. B: anabolismo, el conjunto de reacciones de síntesis de moléculas complejas a partir de otras sencillas, que son de reducción y consumen energía (ATP). El conjunto de ambos es el metabolismo.))",
+            "b) ((El ATP (adenosín trifosfato) es un nucleótido formado por adenina, ribosa y tres grupos fosfato. Es la molécula que transfiere la energía entre los dos grupos de procesos: se forma a partir de ADP + Pi con la energía del catabolismo y, al hidrolizarse, cede esa energía al anabolismo. Se obtiene, por ejemplo, en la respiración celular (o en la fase luminosa de la fotosíntesis) y se gasta, por ejemplo, en la síntesis de proteínas, en el ciclo de Calvin, en el transporte activo o en la contracción muscular.))",
+            "c) ((Un nucleótido está formado por una base nitrogenada (púrica o pirimidínica), una pentosa (ribosa o desoxirribosa) y uno o varios grupos fosfato.))"
+          ]
+        },
+        {
+          "n": 3,
+          "bloque": "Metabolismo",
+          "tema": "Destinos del ácido pirúvico: respiración y fermentación láctica",
+          "q": "La figura representa una parte del metabolismo celular. a. ¿Son procesos anabólicos o catabólicos? ¿Por qué? b. ¿Cuál es el nombre y la función de cada uno de los procesos señalados con los números 1-2-3? c. ¿Está presente en organismos fotosintéticos? ¿En qué partes de la célula ocurren los procesos 1-2-3? d. ¿Cuál es el nombre del proceso número 4? e. ¿En qué condiciones se produce el proceso número 4? f. Describa la estructura del orgánulo donde se realiza parte de este proceso.",
+          "ref": "Bloque D · Metabolismo, pregunta 3",
+          "figura": "assets/figuras/historico/aragon/aragon-d-3.webp",
+          "figuraDesc": "Glucosa → (1) ácido pirúvico, que pasa a acetil-CoA (2) y luego a CO2 + H2O + ATP (3), o a lactato (4).",
+          "c": [
+            "((a. Son procesos catabólicos, porque degradan la glucosa (una molécula compleja) a moléculas más sencillas (CO₂, H₂O, lactato), con liberación de energía, parte de la cual se recoge como ATP.))",
+            "((b. 1: glucólisis, degrada la glucosa a dos moléculas de ácido pirúvico y produce ATP y NADH. 2: descarboxilación oxidativa del piruvato, que lo transforma en acetil-CoA, con liberación de CO₂ y formación de NADH. 3: ciclo de Krebs y cadena respiratoria con fosforilación oxidativa, que oxidan por completo el acetil-CoA a CO₂ y H₂O y producen la mayor parte del ATP.))",
+            "((c. Sí: los organismos fotosintéticos también respiran, porque tienen mitocondrias. 1 ocurre en el citosol; 2 y el ciclo de Krebs en la matriz mitocondrial; la cadena respiratoria y la fosforilación oxidativa, en la membrana interna (crestas) de las mitocondrias.))",
+            "((d. Fermentación láctica.))",
+            "((e. En ausencia o escasez de oxígeno (anaerobiosis), por ejemplo, en el músculo durante un ejercicio intenso, o en las bacterias lácticas.))",
+            "((f. La mitocondria tiene dos membranas: una externa lisa y una interna con pliegues (crestas), donde están la cadena de transporte de electrones y la ATP sintasa; entre ellas, el espacio intermembrana; dentro, la matriz, con ADN circular, ribosomas y las enzimas del ciclo de Krebs y de la β-oxidación.))"
+          ]
+        },
+        {
+          "n": 4,
+          "bloque": "Metabolismo",
+          "tema": "El cloroplasto: partes, función y localización de las fases de la fotosíntesis",
+          "q": "<b>Las células eucariotas poseen diversos orgánulos:</b><br>a) Identifique el orgánulo cuyo esquema aparece en la figura adjunta, así como las distintas partes del mismo señaladas con números.<br>b) Indique el tipo de organismos en los que se encuentra este orgánulo y exprese, mediante la ecuación general del proceso, la función principal del mismo.<br>c) Indique los lugares concretos dentro del orgánulo en los que se llevan a cabo las distintas fases del proceso.",
+          "ref": "Bloque D · Metabolismo, pregunta 4",
+          "figura": "assets/figuras/historico/aragon/aragon-d-4.webp",
+          "figuraDesc": "Cloroplasto cortado: 6 y 1, las dos membranas de la envoltura; 2, un granum enmarcado; 8, un tilacoide que une grana; 4 y 3, el interior; 5, ADN en rojo; 7, gránulos (ribosomas).",
+          "c": [
+            "a) ((Es un cloroplasto. 1: membrana interna. 2: grana (pila de tilacoides). 3: espacio intermembrana. 4: estroma. 5: ADN del cloroplasto. 6: membrana externa. 7: ribosomas. 8: tilacoide del estroma.))",
+            "b) ((En plantas y algas (organismos fotosintéticos eucariotas). Su función es la fotosíntesis: 6 CO₂ + 6 H₂O + energía luminosa → C₆H₁₂O₆ + 6 O₂.))",
+            "c) ((La fase luminosa ocurre en la membrana de los tilacoides (grana, 2, y tilacoides del estroma, 8), donde están los fotosistemas y la cadena de transporte de electrones. El ciclo de Calvin (fase de fijación del carbono) ocurre en el estroma (4).))"
+          ]
+        },
+        {
+          "n": 7,
+          "bloque": "Metabolismo",
+          "tema": "Glucólisis, respiración aerobia y fermentación láctica",
+          "q": "<b>El siguiente esquema representa procesos importantes en el metabolismo animal:</b><br>a) Diga cómo se denomina el compuesto indicado con el número 1. Siendo el número 2 el compuesto ácido pirúvico (piruvato), indique los procesos señalados con las letras A, B y C.<br>b) ¿En qué compartimentos celulares se desarrollan dichos procesos?<br>c) Aparte de los productos finales, ¿en qué se diferencian los procesos B y C?",
+          "ref": "Bloque D · Metabolismo, pregunta 7",
+          "figura": "assets/figuras/historico/aragon/aragon-d-7.webp",
+          "figuraDesc": "Glucosa (1) → A → ácido pirúvico (2), que por B da CO2 + H2O o por C da ácido láctico.",
+          "c": [
+            "a) ((1: glucosa. A: glucólisis. B: respiración celular aerobia (descarboxilación del piruvato, ciclo de Krebs, cadena respiratoria y fosforilación oxidativa), que oxida el piruvato hasta CO₂ y H₂O. C: fermentación láctica, que reduce el piruvato a ácido láctico.))",
+            "b) ((A, en el citosol; B, en la mitocondria (matriz y membrana interna); C, en el citosol.))",
+            "c) ((B necesita oxígeno, que es el aceptor final de electrones, y oxida por completo la glucosa, por lo que rinde mucha energía (unos 30-38 ATP por glucosa, contando la glucólisis). C ocurre sin oxígeno, el aceptor final de electrones es una molécula orgánica (el propio piruvato), la oxidación es incompleta y solo se obtienen los 2 ATP de la glucólisis; su función es regenerar el NAD⁺ para que siga la glucólisis.))"
+          ]
+        },
+        {
+          "n": 10,
+          "bloque": "Metabolismo",
+          "tema": "Las fermentaciones: concepto, tipos y aplicaciones",
+          "q": "<b>Contesta las siguientes preguntas referentes a las fermentaciones.</b><br>a) Concepto, tipos de células que la realizan y localización celular.<br>b) Explicar brevemente dos tipos de fermentaciones de la glucosa citando los productos resultantes en cada una de ellas e indicar un ejemplo de aplicación práctica para cada tipo.",
+          "ref": "Bloque D · Metabolismo, pregunta 10",
+          "c": [
+            "a) ((Es un proceso catabólico anaerobio en el que la glucosa (u otra molécula orgánica) se oxida de forma incompleta y el aceptor final de electrones es una molécula orgánica; produce poca energía (2 ATP por glucosa, de la glucólisis). La realizan muchas bacterias y levaduras y, en ausencia de oxígeno, algunas células animales, como las musculares. Ocurre en el citosol.))",
+            "b) ((Fermentación alcohólica: el piruvato se descarboxila y se reduce a etanol, con desprendimiento de CO₂; la realizan las levaduras (Saccharomyces) y se usa para fabricar pan (el CO₂ hace subir la masa), vino y cerveza. Fermentación láctica: el piruvato se reduce a ácido láctico; la realizan bacterias lácticas (Lactobacillus) y se usa para fabricar yogur y quesos (el ácido láctico coagula las proteínas de la leche); también ocurre en el músculo con poco oxígeno.))"
+          ]
+        },
+        {
+          "n": 11,
+          "bloque": "Metabolismo",
+          "tema": "La cadena respiratoria: finalidad y funcionamiento",
+          "q": "¿Cuál es la finalidad de la cadena respiratoria? Indicar su funcionamiento.",
+          "puntos": 1,
+          "ref": "Bloque D · Metabolismo, pregunta 11",
+          "c": [
+            "((Su finalidad es reoxidar las coenzimas reducidas (NADH y FADH₂), procedentes de la glucólisis, el ciclo de Krebs y la β-oxidación, y aprovechar la energía de sus electrones para sintetizar ATP. Funcionamiento: en la membrana interna mitocondrial hay una serie de complejos transportadores de electrones; los electrones pasan de unos a otros, de menor a mayor potencial redox, hasta el oxígeno, aceptor final, que se reduce a agua. La energía liberada se usa para bombear protones de la matriz al espacio intermembrana, creando un gradiente; los protones vuelven a la matriz por la ATP sintasa, que sintetiza ATP (fosforilación oxidativa, teoría quimiosmótica).))"
+          ]
+        },
+        {
+          "n": 12,
+          "bloque": "Metabolismo",
+          "tema": "Fermentación en células eucariotas y en microorganismos",
+          "q": "Describa un proceso de fermentación realizada en células eucariotas y otro en microorganismos, indicando su importancia en cada tipo de organismo y sus etapas fundamentales.",
+          "ref": "Bloque D · Metabolismo, pregunta 12",
+          "c": [
+            "((En células eucariotas, por ejemplo la fermentación láctica de las células musculares: cuando falta oxígeno en un ejercicio intenso, el piruvato de la glucólisis se reduce a ácido láctico con el NADH, lo que regenera el NAD⁺ y permite seguir obteniendo ATP por glucólisis de forma rápida, aunque con poco rendimiento. Etapas: glucólisis (glucosa → 2 piruvato + 2 ATP + 2 NADH) y reducción del piruvato a lactato. En microorganismos, por ejemplo la fermentación alcohólica de las levaduras: glucólisis, descarboxilación del piruvato a acetaldehído (se libera CO₂) y reducción de este a etanol con el NADH. Les permite obtener energía en ausencia de oxígeno, y tiene importancia industrial (pan, vino, cerveza); también la fermentación láctica de las bacterias del yogur.))"
+          ]
+        },
+        {
+          "n": 16,
+          "bloque": "Metabolismo",
+          "tema": "Oxígeno, clorofila y CO₂ en una célula vegetal",
+          "q": "<b>En una célula vegetal:</b><br>a) ¿Dónde se desprende oxígeno y cuál es la razón por la que se desprende?<br>b) ¿Dónde se consume oxígeno y cuál es la razón de que se consuma?<br>c) ¿A qué molécula se debe el color verde de los vegetales? ¿Dónde se sitúa? ¿Qué papel desempeña esta molécula?<br>d) ¿Dónde se consume CO2? ¿Cuál es la razón por la que se consume?",
+          "ref": "Bloque D · Metabolismo, pregunta 16",
+          "c": [
+            "a) ((En los cloroplastos, en los tilacoides: se desprende en la fase luminosa de la fotosíntesis por la fotólisis del agua, que aporta los electrones que repone el fotosistema II.))",
+            "b) ((En las mitocondrias, en la membrana interna (crestas): el oxígeno es el aceptor final de electrones de la cadena respiratoria en la respiración celular, y se reduce a agua.))",
+            "c) ((A la clorofila. Se sitúa en las membranas de los tilacoides de los cloroplastos, formando parte de los fotosistemas. Absorbe la energía de la luz y, en el centro de reacción, cede electrones excitados a la cadena de transporte, iniciando la fase luminosa.))",
+            "d) ((En el estroma de los cloroplastos, en el ciclo de Calvin: la RuBisCo fija el CO₂ a la ribulosa-1,5-bisfosfato para sintetizar materia orgánica (glúcidos), usando el ATP y el NADPH de la fase luminosa.))"
+          ]
+        },
+        {
+          "n": 21,
+          "bloque": "Metabolismo",
+          "tema": "Orden y localización de las vías de la respiración aerobia",
+          "q": "Ordene las siguientes vías metabólicas según ocurrirían en una célula en presencia de oxígeno: 1) cadena de transporte electrónico, 2) ciclo de Krebs, 3) fosforilación oxidativa y 4) glucolisis. Cite la localización subcelular de cada una de ellas e indique en cuál o cuáles se produce ATP.",
+          "puntos": 1,
+          "ref": "Bloque D · Metabolismo, pregunta 21",
+          "c": [
+            "((Orden: 4) glucólisis, en el citosol; 2) ciclo de Krebs, en la matriz mitocondrial; 1) cadena de transporte electrónico, en la membrana interna mitocondrial (crestas); 3) fosforilación oxidativa, en la membrana interna, en la ATP sintasa. Se produce ATP en la glucólisis y en el ciclo de Krebs (fosforilación a nivel de sustrato, pocas moléculas) y, sobre todo, en la fosforilación oxidativa, acoplada a la cadena de transporte electrónico.))"
+          ]
+        },
+        {
+          "n": 22,
+          "bloque": "Metabolismo",
+          "tema": "Función del NADH en el metabolismo",
+          "q": "Explique brevemente qué función tiene el NADH en el metabolismo e indique una vía metabólica donde se sintetice.",
+          "puntos": 1,
+          "ref": "Bloque D · Metabolismo, pregunta 22",
+          "c": [
+            "((El NADH es una coenzima transportadora de electrones y protones (poder reductor): se forma cuando el NAD⁺ acepta electrones en las reacciones de oxidación del catabolismo y los cede después a otras reacciones; sobre todo, los lleva a la cadena respiratoria, donde su oxidación permite sintetizar ATP. Se sintetiza, por ejemplo, en la glucólisis, en la descarboxilación del piruvato, en el ciclo de Krebs o en la β-oxidación de los ácidos grasos.))"
+          ]
+        },
+        {
+          "n": 23,
+          "bloque": "Metabolismo",
+          "tema": "La ribulosa-1,5-bisfosfato en el ciclo de Calvin",
+          "q": "Indique en qué proceso metabólico participa la ribulosa-1,5-bisfosfato y cuál es su papel en el mismo.",
+          "puntos": 1,
+          "ref": "Bloque D · Metabolismo, pregunta 23",
+          "c": [
+            "((Participa en el ciclo de Calvin, la fase de fijación del carbono de la fotosíntesis, en el estroma del cloroplasto. Es la molécula aceptora del CO₂: la enzima RuBisCo une una molécula de CO₂ a la ribulosa-1,5-bisfosfato (5 C), y el compuesto resultante se rompe en dos moléculas de 3-fosfoglicerato. Después, con ATP y NADPH, se forma gliceraldehído-3-fosfato, parte del cual sirve para sintetizar glúcidos y parte para regenerar la ribulosa-1,5-bisfosfato, con gasto de ATP, de modo que el ciclo continúe.))"
+          ]
+        },
+        {
+          "n": 57,
+          "bloque": "Metabolismo",
+          "tema": "Oxidación completa de la glucosa a CO₂: esquema",
+          "q": "Una molécula de glucosa llega a una célula y todos sus carbonos son oxidados hasta CO2. Indique mediante un esquema cómo se ha producido esta oxidación. (Deberá citar ordenadamente los procesos que han tenido lugar y dónde se da cada uno de ellos).",
+          "puntos": 1,
+          "ref": "Bloque D · Metabolismo, pregunta 57 (recogida de la PAU de Andalucía)",
+          "c": [
+            "((Glucólisis, en el citosol: glucosa → 2 ácido pirúvico (+ 2 ATP y 2 NADH). Descarboxilación oxidativa del piruvato, en la matriz mitocondrial: 2 piruvato → 2 acetil-CoA + 2 CO₂ (+ 2 NADH). Ciclo de Krebs, en la matriz: 2 acetil-CoA → 4 CO₂ (+ 6 NADH, 2 FADH₂ y 2 GTP o ATP). Así se liberan los seis carbonos de la glucosa como CO₂. Finalmente, la cadena respiratoria y la fosforilación oxidativa, en la membrana interna (crestas), reoxidan el NADH y el FADH₂, ceden los electrones al O₂, que forma agua, y sintetizan la mayor parte del ATP.))"
+          ]
+        },
+        {
+          "n": 58,
+          "bloque": "Metabolismo",
+          "tema": "El ciclo de Krebs: compartimento, tipo de proceso y sustrato",
+          "q": "Con referencia al ciclo de Krebs de una célula eucariota, indique el compartimento celular en el que tiene lugar, si se trata de un proceso anabólico o catabólico, cite el sustrato que se incorpora al ciclo y la procedencia del mismo. Justifique las respuestas.",
+          "puntos": 1,
+          "ref": "Bloque D · Metabolismo, pregunta 58 (recogida de la PAU de Andalucía)",
+          "c": [
+            "((Tiene lugar en la matriz mitocondrial, donde están sus enzimas. Es un proceso catabólico, porque en él se oxida el grupo acetilo hasta CO₂ y se obtienen coenzimas reducidas (NADH y FADH₂) y GTP o ATP (aunque es anfibólico, ya que algunos intermediarios se usan en el anabolismo). El sustrato que se incorpora es el acetil-CoA, que se une al oxalacetato para formar citrato. El acetil-CoA procede de la descarboxilación oxidativa del piruvato obtenido en la glucólisis, de la β-oxidación de los ácidos grasos y de la degradación de algunos aminoácidos.))"
+          ]
+        },
+        {
+          "n": 59,
+          "bloque": "Metabolismo",
+          "tema": "El ciclo de Krebs: concepto, sustratos, intermediarios, productos y balance",
+          "q": "En relación con el ciclo de Krebs, responda a las siguientes cuestiones: concepto, finalidad, sustratos que entran, cite tres intermediarios, productos que se obtienen, lugar de las células donde se lleva a cabo, tipo de células en las que se produce y balance final o ecuación general del proceso.",
+          "ref": "Bloque D · Metabolismo, pregunta 59 (recogida de la PAU de La Rioja)",
+          "c": [
+            "((Concepto: ruta metabólica cíclica en la que el grupo acetilo del acetil-CoA se oxida por completo hasta CO₂. Finalidad: obtener coenzimas reducidas (NADH y FADH₂), que llevan los electrones a la cadena respiratoria, algo de energía (GTP o ATP) y precursores para el anabolismo. Sustratos: acetil-CoA (que se une al oxalacetato), NAD⁺, FAD, GDP (o ADP) y Pi, y agua. Intermediarios: por ejemplo, citrato, α-cetoglutarato, succinato, fumarato, malato y oxalacetato. Productos: CO₂, NADH, FADH₂, GTP (ATP) y CoA, y se regenera el oxalacetato. Lugar: la matriz mitocondrial. Células: las eucariotas con metabolismo aerobio (animales, vegetales, hongos y protoctistas); en las bacterias aerobias, en el citoplasma. Balance por cada acetil-CoA: acetil-CoA + 3 NAD⁺ + FAD + GDP + Pi + 2 H₂O → 2 CO₂ + 3 NADH + 3 H⁺ + FADH₂ + GTP + CoA.))"
+          ]
+        },
+        {
+          "n": 61,
+          "bloque": "Metabolismo",
+          "tema": "Productos de la fase luminosa: dónde se obtienen y para qué se usan",
+          "q": "¿Qué productos se obtienen en la fase luminosa de la fotosíntesis? Especifique el lugar concreto dentro de la célula y del orgánulo en los que se obtienen estos productos. ¿En qué procesos se utilizan estos compuestos? ¿Para qué sirve la radiación solar en esta fase de la fotosíntesis?",
+          "ref": "Bloque D · Metabolismo, pregunta 61 (recogida de la PAU de La Rioja)",
+          "c": [
+            "((Se obtienen ATP, NADPH y O₂. Se forman en el cloroplasto, en la membrana de los tilacoides (el ATP y el NADPH quedan en el estroma, y el O₂ se libera al exterior). El ATP y el NADPH se utilizan en el ciclo de Calvin, en el estroma, para fijar el CO₂ y sintetizar glúcidos (también en la reducción de nitratos y sulfatos). La radiación solar la absorben los pigmentos de los fotosistemas: excita los electrones de la clorofila del centro de reacción, que pasan a la cadena de transporte; así se genera el gradiente de protones que permite sintetizar ATP (fotofosforilación) y se reduce el NADP⁺, y se provoca la fotólisis del agua.))"
+          ]
+        },
+        {
+          "n": 62,
+          "bloque": "Metabolismo",
+          "tema": "Objetivo, lugar y destino de los productos de la fase luminosa",
+          "q": "¿Cuál es el principal objetivo de la fase luminosa de la fotosíntesis? ¿Dónde tiene lugar? ¿En qué reacciones se utilizan los productos generados?",
+          "puntos": 1,
+          "ref": "Bloque D · Metabolismo, pregunta 62 (recogida de la PAU de La Rioja)",
+          "c": [
+            "((Su objetivo es transformar la energía de la luz en energía química, en forma de ATP y poder reductor (NADPH), necesarios para la fase de fijación del carbono; además, rompe el agua y libera O₂. Tiene lugar en la membrana de los tilacoides de los cloroplastos. El ATP y el NADPH se utilizan en el ciclo de Calvin, en el estroma, para reducir el CO₂ fijado y sintetizar glúcidos, y para regenerar la ribulosa-1,5-bisfosfato.))"
+          ]
+        },
+        {
+          "n": 63,
+          "bloque": "Metabolismo",
+          "tema": "La glucólisis: qué es, en qué células y dónde",
+          "q": "El esquema siguiente está relacionado con un proceso fundamental en los seres vivos: Glucosa + 2 NAD⁺ + 2 ADP + 2 Pi → 2 Piruvato + 2 (NADH + H⁺) + 2 ATP<br>a) ¿De qué proceso se trata?<br>b) ¿De qué tipo de células es característico, de células vegetales o de animales?<br>c) Localice el proceso a nivel celular.",
+          "puntos": 1,
+          "ref": "Bloque D · Metabolismo, pregunta 63 (recogida de la PAU de La Rioja)",
+          "c": [
+            "a) ((La glucólisis: degradación de una molécula de glucosa en dos de ácido pirúvico, con obtención de 2 ATP y 2 NADH.))",
+            "b) ((De ninguno en especial: ocurre en células vegetales y animales, y en casi todos los seres vivos, incluidas las bacterias; es una ruta universal.))",
+            "c) ((En el citosol (hialoplasma).))"
+          ]
+        },
+        {
+          "n": 67,
+          "bloque": "Metabolismo",
+          "tema": "La fase luminosa acíclica: esquema Z",
+          "q": "<b>En la figura adjunta se presenta un proceso celular concreto:</b><br>a) Indica de qué proceso se trata. Razona tu respuesta<br>b) ¿En qué orgánulos o estructuras celulares se produce este proceso? Acompáñate de un esquema o dibujo explicativo de los mismas.<br>c) ¿En qué tipo de organismos o células tiene lugar y qué ventaja les reporta?<br>d) ¿Para qué se utiliza el NADPH que se obtiene al final del proceso? Razona tu respuesta.",
+          "ref": "Bloque D · Metabolismo, pregunta 67 (recogida de la PAU de País Vasco)",
+          "figura": "assets/figuras/historico/aragon/aragon-d-67.webp",
+          "figuraDesc": "Esquema Z: el agua cede electrones (se libera O2) a P680; la luz lo excita a P680*; los electrones pasan a P700, que la luz excita a P700*, y luego a la ferredoxina, la FNR y el NADP+, que pasa a NADPH.",
+          "c": [
+            "a) ((La fase luminosa de la fotosíntesis, en su modalidad acíclica (transporte no cíclico de electrones o esquema Z): la luz excita los fotosistemas II (P680) y I (P700), los electrones que proceden del agua pasan por una cadena de transportadores hasta el NADP⁺, que se reduce a NADPH, y se desprende O₂.))",
+            "b) ((En los cloroplastos, en la membrana de los tilacoides, donde están los fotosistemas, la cadena de transporte de electrones y la ATP sintasa. Esquema: cloroplasto con su doble membrana, estroma y tilacoides apilados en grana; en la membrana del tilacoide, PSII, citocromos, PSI y ATP sintasa, con los protones acumulados en el interior del tilacoide.))",
+            "c) ((En los organismos fotosintéticos oxigénicos: plantas, algas y cianobacterias (en estas, en los tilacoides de su citoplasma). La ventaja es que obtienen ATP y NADPH a partir de la luz y del agua, que es abundante, sin depender de la materia orgánica: son autótrofos y pueden fabricar su propia materia orgánica.))",
+            "d) ((Para el ciclo de Calvin: aporta el poder reductor para reducir el 3-fosfoglicerato a gliceraldehído-3-fosfato, a partir del cual se sintetizan glúcidos (con el ATP). También se usa para reducir nitratos y sulfatos y sintetizar otras biomoléculas.))"
+          ]
+        },
+        {
+          "n": 69,
+          "bloque": "Metabolismo",
+          "tema": "Glucólisis y ciclo de Krebs en una mitocondria: metabolitos",
+          "q": "<b>En la siguiente figura se esquematiza un conjunto de reacciones metabólicas que transcurren en una célula.</b><br>a) Identifica y denomina la ruta metabólica que se corresponde con las letras A y B.<br>b) Indica en qué orgánulos y lugares de la célula tienen lugar las reacciones de las rutas A y B.<br>c) Asigna los números 1 a 6 a los metabolitos siguientes: H2O, CO2, O2, ADP+Pi, NAD+ y ATP.<br>d) Indica si estas reacciones metabólicas pueden tener lugar, o no, en una célula vegetal. Razona tu respuesta.",
+          "ref": "Bloque D · Metabolismo, pregunta 69 (recogida de la PAU de País Vasco)",
+          "figura": "assets/figuras/historico/aragon/aragon-d-69.webp",
+          "figuraDesc": "Mitocondria: la glucosa pasa a ácido pirúvico (A) fuera de ella; dentro, acetil-CoA entra en el ciclo B, que libera 1 y forma NADH a partir de 2; en la membrana interna, 5 pasa a 6 y, en la ATP sintasa, 3 pasa a 4.",
+          "c": [
+            "a) ((A: glucólisis. B: ciclo de Krebs (ciclo del ácido cítrico).))",
+            "b) ((A, en el citosol. B, en la matriz mitocondrial (la descarboxilación del piruvato a acetil-CoA, también en la matriz). La cadena respiratoria y la ATP sintasa del esquema, en la membrana interna (crestas).))",
+            "c) ((1: CO₂ (sale del ciclo de Krebs). 2: NAD⁺ (se reduce a NADH en el ciclo y se regenera en la cadena). 3: ADP + Pi. 4: ATP (en la ATP sintasa). 5: O₂ (aceptor final de electrones). 6: H₂O.))",
+            "d) ((Sí: las células vegetales también tienen mitocondrias y respiran, de modo que estas reacciones se producen en ellas igual que en las animales (además de la fotosíntesis en los cloroplastos).))"
+          ]
+        },
+        {
+          "n": 70,
+          "bloque": "Metabolismo",
+          "tema": "Oxidación completa de la glucosa: rutas, metabolitos y localización",
+          "q": "<b>Responda las siguientes preguntas sobre la oxidación completa de glucosa a CO2 y agua:</b><br>a) Indica qué rutas y procesos metabólicos se necesitan para llevar a cabo la oxidación completa de glucosa en la célula. Razona tus respuestas<br>b) Indica qué papel desarrollan en estos procesos los siguientes metabolitos: H2O, CO2, O2, ADP+Pi, NAD+ y ATP.<br>c) Indica en qué orgánulos y lugares de la célula tienen lugar estas reacciones.<br>d) Indica si estas reacciones metabólicas pueden tener lugar, o no, en una célula vegetal. Razona tu respuesta.",
+          "ref": "Bloque D · Metabolismo, pregunta 70 (recogida de la PAU de País Vasco)",
+          "c": [
+            "a) ((Glucólisis (glucosa → 2 piruvato), descarboxilación oxidativa del piruvato (→ acetil-CoA), ciclo de Krebs (oxidación del acetilo a CO₂) y cadena respiratoria con fosforilación oxidativa (reoxidación del NADH y FADH₂ y síntesis de ATP). Son necesarias todas porque la glucosa se oxida por etapas y los electrones liberados solo se ceden al oxígeno en la cadena respiratoria.))",
+            "b) ((H₂O: se forma al final de la cadena respiratoria al reducirse el O₂ (también se incorpora en algunas reacciones del ciclo de Krebs). CO₂: producto de desecho de las descarboxilaciones (piruvato y ciclo de Krebs). O₂: aceptor final de electrones de la cadena respiratoria. ADP + Pi: sustratos con los que se sintetiza el ATP. NAD⁺: coenzima que acepta electrones y H en las oxidaciones (pasa a NADH) y los lleva a la cadena. ATP: molécula en la que se almacena la energía obtenida.))",
+            "c) ((La glucólisis, en el citosol; la descarboxilación del piruvato y el ciclo de Krebs, en la matriz mitocondrial; la cadena respiratoria y la fosforilación oxidativa, en la membrana interna de las mitocondrias (crestas).))",
+            "d) ((Sí: las células vegetales tienen mitocondrias y realizan la respiración celular, como las animales, de día y de noche.))"
+          ]
+        },
+        {
+          "n": 73,
+          "bloque": "Metabolismo",
+          "tema": "Células musculares de ratón con y sin oxígeno: respiración y fermentación",
+          "competencial": true,
+          "q": "<b>Un equipo de investigadores quiere estudiar la velocidad a la que las células musculares metabolizan la glucosa. Para hacerlo, introducen células de ratón en un tubo de ensayo en presencia de un medio de cultivo artificial que contiene una cantidad conocida de glucosa y lo cierran herméticamente. Cada 10 minutos miden la cantidad de glucosa que queda en el medio de cultivo y la cantidad de CO2 que hay en la atmósfera del tubo. Después de los primeros 30 minutos, eliminan completamente el oxígeno del tubo de ensayo y siguen tomando medidas de la concentración de glucosa y de CO2 durante 30 minutos más. Los investigadores elaboran dos gráficos con los resultados del experimento:</b><br>a) Explique por qué cuando no hay oxígeno se estabiliza la concentración de CO2 en la atmósfera del tubo de ensayo y disminuye más rápidamente la concentración de glucosa en el medio de cultivo. ¿Por qué se estabiliza la concentración de CO2? ¿Por qué disminuye más rápidamente la concentración de glucosa?<br>b) Haga un esquema metabólico para explicar la vía que sigue la metabolización de la glucosa antes y después de eliminar completamente el oxígeno del tubo de ensayo.<br>c) ¿En qué orgánulo celular se genera la mayor parte de la energía durante los primeros 30 minutos del experimento?",
+          "ref": "Bloque D · Metabolismo, pregunta 73 (recogida de la PAU de Cataluña)",
+          "figura": "assets/figuras/historico/aragon/aragon-d-73.webp",
+          "figuraDesc": "Dos gráficas frente al tiempo (0-60 min, con oxígeno hasta 30 y sin oxígeno después): el CO2 sube hasta los 30 minutos y luego se mantiene; la glucosa baja poco a poco y después de los 30 minutos más deprisa.",
+          "c": [
+            "a) ((Sin oxígeno, las células musculares hacen fermentación láctica, que no desprende CO₂ (el piruvato se reduce a lactato), por eso la concentración de CO₂ deja de aumentar y se estabiliza. Al mismo tiempo, la fermentación solo produce 2 ATP por glucosa, frente a unos 30-38 de la respiración, así que para obtener la misma energía las células tienen que degradar mucha más glucosa, que disminuye más rápidamente.))",
+            "b) ((Con oxígeno: glucosa → (glucólisis, citosol) → 2 piruvato → (descarboxilación, matriz) → acetil-CoA + CO₂ → (ciclo de Krebs) → CO₂ + NADH y FADH₂ → (cadena respiratoria y fosforilación oxidativa) → H₂O + mucho ATP. Sin oxígeno: glucosa → (glucólisis) → 2 piruvato + 2 ATP + 2 NADH → (fermentación láctica, citosol) → 2 lactato, con regeneración del NAD⁺.))",
+            "c) ((En las mitocondrias (en la membrana interna, por la fosforilación oxidativa).))"
+          ]
+        }
+      ]
+    },
+    {
       "id": "aragon-evau-2021",
       "nombre": "EvAU de Aragón 2021",
       "etiqueta": "EvAU Aragón 2021",
