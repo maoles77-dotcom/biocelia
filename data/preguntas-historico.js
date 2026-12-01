@@ -1,7 +1,7 @@
 /* ══════════════════════════════════════════════════════════════
    Generado por tools/generar_banco_historico.py el 2026-12-01.
    NO editar a mano: se regenera desde data/historico/pau-*.json.
-   1675 preguntas para Entrenamiento y 1305 para Simulacro,
+   1784 preguntas para Entrenamiento y 1399 para Simulacro,
    de exámenes PAU oficiales con sus criterios de corrección.
    ══════════════════════════════════════════════════════════════ */
 window.BIOCELIA_HISTORICO = {
@@ -36729,33 +36729,6 @@ window.BIOCELIA_HISTORICO = {
    "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 23, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
   },
   {
-   "id": "pau2025-aragon-a-24",
-   "block": "Biomoléculas",
-   "topic": "Difusión, ósmosis y transporte activo de una sustancia A",
-   "anio": 2025,
-   "etiqueta": "Banco Aragón",
-   "hasImg": false,
-   "puntos": 2,
-   "competencial": true,
-   "q": "<b>La concentración extracelular de una sustancia A es de 0,09 mol/L, mientras que su concentración intracelular es de 0,01 mol/L:</b><br>a) Si esta sustancia A puede difundir a través de la membrana, ¿en qué sentido será su difusión neta y hasta qué momento se difundirá? <span class=\"redactado\">[0,5]</span><br>b) Imagine ahora que esta célula es impermeable a la sustancia A y solo difunde el solvente, ¿cómo se denomina este fenómeno? ¿Hacia dónde se moverá el solvente y hasta qué momento? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué ocurrirá con el volumen celular y cómo se llama el fenómeno en las células eucariotas? <span class=\"redactado\">[0,5]</span><br>d) Ante las mismas concentraciones del enunciado, otra célula es capaz de expulsar la sustancia A al exterior. Indique qué tipo de transporte se estará utilizando en este caso y cuáles son las características principales en este tipo de transporte. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
-   "c": [
-    "a) <span class=\"redactado\">La difusión neta será desde el exterior (0,09 mol/L) hacia el interior (0,01 mol/L), a favor de gradiente, hasta que se igualen las concentraciones a ambos lados de la membrana (equilibrio dinámico).</span>",
-    "b) <span class=\"redactado\">Es la ósmosis. El disolvente (agua) se moverá desde el medio hipotónico (el interior celular) hacia el hipertónico (el exterior) hasta que las concentraciones se igualen.</span>",
-    "c) <span class=\"redactado\">La célula pierde agua y su volumen disminuye: en las células animales se llama crenación (y, si tienen pared, como las vegetales, plasmólisis).</span>",
-    "d) <span class=\"redactado\">Transporte activo, ya que la sustancia sale en contra de su gradiente de concentración. Necesita energía (normalmente ATP), está mediado por proteínas transportadoras específicas (bombas), que pueden saturarse, y permite mantener concentraciones distintas dentro y fuera de la célula.</span>"
-   ],
-   "origen": {
-    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
-    "referencia": "Bloque A · Las biomoléculas, pregunta 24",
-    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
-    "criterios": null,
-    "examen_anio": 2025,
-    "verificado": true
-   },
-   "isNew": false,
-   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 24, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
-  },
-  {
    "id": "pau2025-aragon-a-25",
    "block": "Biomoléculas",
    "topic": "Cuatro funciones de las proteínas con un ejemplo",
@@ -41697,6 +41670,2908 @@ window.BIOCELIA_HISTORICO = {
    },
    "isNew": false,
    "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 75, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-2",
+   "block": "Célula",
+   "topic": "Relacionar orgánulos, procesos y localizaciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Célula y fisiología celular: relacionar la información de la columna de la izquierda con el correspondiente término de la columna de la derecha.<br>1. Las enzimas hidrolíticas se encuentran en · 2. El dictiosoma forma parte de · 3. La síntesis de ATP se produce mayoritariamente en · 4. La fase lumínica de la fotosíntesis se produce en · 5. Se encuentra solo en células animales · 6. La glucólisis acontece en · 7. La fase oscura de la fotosíntesis acontece en · 8. El ciclo de Krebs se produce en · 9. El orgánulo donde se sintetizan los lípidos es · 10. Los cromosomas contienen<br>a. Aparato de Golgi · b. Matriz mitocondrial · c. Citosol · d. Estroma · e. Tilacoides · f. Retículo endoplasmático liso · g. Centriolo · h. Crestas mitocondriales · i. Lisosomas · j. ADN <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">1-i (enzimas hidrolíticas: lisosomas); 2-a (dictiosoma: aparato de Golgi); 3-h (síntesis de ATP: crestas mitocondriales); 4-e (fase luminosa: tilacoides); 5-g (solo en células animales: centriolo); 6-c (glucólisis: citosol); 7-d (fase oscura: estroma); 8-b (ciclo de Krebs: matriz mitocondrial); 9-f (síntesis de lípidos: retículo endoplasmático liso); 10-j (los cromosomas contienen ADN).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 2",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 2, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-3",
+   "block": "Célula",
+   "topic": "Tres diferencias: procariota/eucariota, animal/vegetal, mitosis/meiosis, respiración/fotosíntesis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Diferencias:</b><br>a) Indicar tres diferencias entre célula procariota y célula eucariota. <span class=\"redactado\">[0,5]</span><br>b) Indicar tres diferencias entre célula animal y célula vegetal. <span class=\"redactado\">[0,5]</span><br>c) Indicar tres diferencias entre mitosis y meiosis. <span class=\"redactado\">[0,5]</span><br>d) Indicar tres diferencias entre respiración celular y fotosíntesis. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La célula procariota no tiene núcleo (su ADN está libre en el citoplasma, en el nucleoide) y la eucariota sí; la procariota no tiene orgánulos membranosos (mitocondrias, retículo, Golgi…) y la eucariota sí; los ribosomas procariotas son 70S y los eucariotas citoplasmáticos 80S (también: ADN circular sin histonas frente a ADN lineal con histonas; tamaño mucho menor).</span>",
+    "b) <span class=\"redactado\">La vegetal tiene pared celular de celulosa, cloroplastos y grandes vacuolas; la animal no tiene pared ni cloroplastos, sus vacuolas son pequeñas y tiene centriolos (la vegetal no).</span>",
+    "c) <span class=\"redactado\">La mitosis da 2 células hijas y la meiosis 4; la mitosis mantiene el número de cromosomas (2n → 2n) y la meiosis lo reduce a la mitad (2n → n); en la mitosis las células hijas son idénticas y en la meiosis distintas, por la recombinación y la segregación al azar de los homólogos (también: una división frente a dos; células somáticas frente a germinales).</span>",
+    "d) <span class=\"redactado\">La respiración es catabólica (degrada materia orgánica) y la fotosíntesis anabólica (la sintetiza); la respiración consume O₂ y desprende CO₂, y la fotosíntesis al revés; la respiración ocurre en las mitocondrias de casi todas las células eucariotas y la fotosíntesis en los cloroplastos de las células fotosintéticas, y usa la energía de la luz.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 3",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 3, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-4",
+   "block": "Célula",
+   "topic": "Identificar el cloroplasto y sus partes",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Las células eucariotas poseen diversos orgánulos:</b><br>a) Identifique el orgánulo cuyo esquema aparece en la figura adjunta, así como las distintas partes del mismo señaladas con números. <span class=\"redactado\">[1]</span><br>b) Indique el tipo de organismos en los que se encuentra este orgánulo <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un cloroplasto. 1: membrana interna. 2: grana (pila de tilacoides). 3: espacio intermembrana. 4: estroma. 5: ADN del cloroplasto (plastidial). 6: membrana externa. 7: ribosomas (plastorribosomas, 70S). 8: tilacoide del estroma (lámina intergranal).</span>",
+    "b) <span class=\"redactado\">En organismos fotosintéticos eucariotas: plantas y algas (en las células de las partes verdes de las plantas, como las del parénquima de las hojas).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 4",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-4.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-4.thumb.webp",
+   "imageDesc": "Cloroplasto cortado: 6 y 1, las dos membranas de la envoltura; 2, un granum enmarcado; 8, un tilacoide que une grana; 4 y 3, el interior; 5, ADN en rojo; 7, gránulos (ribosomas).",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 4, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-6",
+   "block": "Célula",
+   "topic": "Esquema de la meiosis: sinapsis, sobrecruzamiento y etapas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Explique brevemente, basándose en el siguiente esquema:</b><br>a) ¿Qué representa este esquema? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué ha ocurrido en las etapas 2 y 3? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué significado biológico y repercusiones tienen los sucesos ocurridos entre esas etapas? <span class=\"redactado\">[0,5]</span><br>d) Explique brevemente la parte del proceso que falta. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La meiosis: una célula diploide con dos pares de cromosomas homólogos que, tras dos divisiones, da cuatro células haploides.</span>",
+    "b) <span class=\"redactado\">En la profase I, los cromosomas homólogos se aparean (sinapsis), formando bivalentes o tétradas, y entre cromátidas no hermanas de los homólogos se produce el sobrecruzamiento (entrecruzamiento o crossing-over): intercambian fragmentos, como se ve en el cambio de color de los cromosomas.</span>",
+    "c) <span class=\"redactado\">El sobrecruzamiento produce recombinación genética: las cromátidas llevan nuevas combinaciones de alelos de origen paterno y materno. Junto con la segregación al azar de los homólogos en la anafase I, hace que los gametos sean genéticamente distintos entre sí y de la célula madre, lo que aumenta la variabilidad genética de la descendencia.</span>",
+    "d) <span class=\"redactado\">Faltan la telofase I y la citocinesis, que separan las dos primeras células, y la profase II (entre 4 y 5); y, antes de todo el proceso, la interfase, en cuya fase S se replicó el ADN. En la telofase I los cromosomas, con dos cromátidas, llegan a los polos y se forman dos células haploides; en la profase II se forma de nuevo el huso, y en la metafase y anafase II (5 y 6) se separan las cromátidas hermanas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 6",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-6.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-6.thumb.webp",
+   "imageDesc": "Meiosis en siete pasos: 1-3, cromosomas homólogos que se aparean e intercambian fragmentos; 4, separación de homólogos; 5-6, dos células en segunda división; 7, cuatro células hijas.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 6, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-8",
+   "block": "Célula",
+   "topic": "Ciclo celular; diferencias entre mitosis y meiosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "En cuanto al ciclo celular:<br>a) Definir ciclo celular. <span class=\"redactado\">[1]</span><br>b) Indicar las diferencias entre mitosis y meiosis en cuanto a: i. Tipo de células en las que se producen. ii. Número y características de los cromosomas de las células hijas formadas en cada caso y en relación con las células de las que proceden. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es el conjunto de etapas por las que pasa una célula desde que se forma, por división de otra, hasta que se divide a su vez. Comprende la interfase (G1, S y G2), en la que la célula crece y replica su ADN, y la división (mitosis y citocinesis).</span>",
+    "b) <span class=\"redactado\">i. La mitosis se produce en las células somáticas (y en organismos unicelulares eucariotas); la meiosis, en las células germinales que van a formar gametos (o esporas, en plantas). ii. La mitosis da dos células con el mismo número de cromosomas que la madre (2n → 2n) e idénticos a ellos (cada cromosoma hijo es una de las dos cromátidas hermanas). La meiosis da cuatro células con la mitad de cromosomas (2n → n), un cromosoma de cada par de homólogos, y genéticamente distintas entre sí y de la madre, por la recombinación y la segregación al azar.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 8",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 8, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-9",
+   "block": "Célula",
+   "topic": "Sobrecruzamiento en la profase I; dotación cromosómica; esquema de la mitocondria",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Explique brevemente, basándose en el siguiente esquema:</b><br>a) ¿Qué representa este esquema? <span class=\"redactado\">[0,4]</span><br>b) ¿Qué ha ocurrido en las etapas 4 y 5? <span class=\"redactado\">[0,4]</span><br>c) ¿Qué significado biológico y repercusiones tienen los sucesos de las etapas 4 y 5? <span class=\"redactado\">[0,4]</span><br>d) Compare la dotación cromosómica de la célula inicial, con la de las células que se generan después de todo el proceso. <span class=\"redactado\">[0,4]</span><br>e) Represente un esquema del orgánulo, que participa en el consumo de oxígeno en la célula, indicando sus partes. <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La profase I de la meiosis: los cromosomas homólogos (cada uno con dos cromátidas) se aparean y se produce el sobrecruzamiento.</span>",
+    "b) <span class=\"redactado\">En 4 se produce el sobrecruzamiento: dos cromátidas no hermanas de los homólogos se rompen y se intercambian fragmentos; en 5 se ven los quiasmas, los puntos donde ha ocurrido el intercambio, al empezar a separarse los homólogos.</span>",
+    "c) <span class=\"redactado\">Es la recombinación genética: las cromátidas resultantes combinan alelos de origen paterno y materno, de modo que los gametos son distintos entre sí, lo que aumenta la variabilidad genética de la descendencia, base para la selección natural.</span>",
+    "d) <span class=\"redactado\">La célula inicial es diploide (2n, con los dos cromosomas de cada par); al final de la meiosis se generan cuatro células haploides (n), con un solo cromosoma de cada par y la mitad de ADN.</span>",
+    "e) <span class=\"redactado\">Esquema: orgánulo alargado con una membrana externa lisa y una membrana interna con pliegues (crestas) hacia el interior; entre ellas, el espacio intermembrana; dentro, la matriz, con ADN circular, ribosomas y enzimas; en la membrana interna, la cadena de transporte de electrones y la ATP sintasa.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 9",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-9.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-9.thumb.webp",
+   "imageDesc": "Seis círculos: 1, dos cromosomas homólogos; 2, se acercan; 3, emparejados; 4, cruzamiento entre cromátidas (flecha); 5 y 6, los homólogos se separan con fragmentos intercambiados.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 9, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-10",
+   "block": "Célula",
+   "topic": "La meiosis: etapas, significado y diferencias con la mitosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Contesta las siguientes preguntas referentes a la meiosis:</b><br>a) Concepto y breve descripción de las etapas. <span class=\"redactado\">[0,7]</span><br>b) Significado biológico. <span class=\"redactado\">[0,65]</span><br>c) Diferencias entre meiosis y mitosis. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un tipo de división celular en la que una célula diploide da cuatro células haploides, mediante dos divisiones sucesivas precedidas de una sola replicación del ADN. Meiosis I (reduccional): profase I (condensación, apareamiento de homólogos y sobrecruzamiento), metafase I (los bivalentes se sitúan en el plano ecuatorial), anafase I (se separan los cromosomas homólogos, cada uno con sus dos cromátidas) y telofase I. Meiosis II (como una mitosis): profase II, metafase II, anafase II (se separan las cromátidas hermanas) y telofase II.</span>",
+    "b) <span class=\"redactado\">Permite formar gametos haploides, de modo que al unirse en la fecundación se recupera el número de cromosomas de la especie, que así se mantiene constante; y genera variabilidad genética por el sobrecruzamiento y la segregación al azar de los homólogos.</span>",
+    "c) <span class=\"redactado\">La mitosis tiene una división y la meiosis dos; la mitosis da 2 células diploides idénticas y la meiosis 4 haploides distintas; en la meiosis hay apareamiento de homólogos y sobrecruzamiento y en la mitosis no; la mitosis ocurre en células somáticas (crecimiento, reparación, reproducción asexual) y la meiosis en las germinales (formación de gametos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 10",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 10, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-11",
+   "block": "Célula",
+   "topic": "Sobrecruzamiento entre cromátidas no hermanas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Observe el siguiente esquema y responda:</b><br>a) Describa lo que trata de expresar la imagen y a qué proceso pertenece. Razone su respuesta. <span class=\"redactado\">[0,5]</span><br>b) ¿En qué momento del ciclo celular ocurre? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué repercusiones tiene? Razone su respuesta. <span class=\"redactado\">[0,5]</span><br>d) ¿En qué tipo de células ocurre? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Representa el sobrecruzamiento (crossing-over) entre dos cromosomas homólogos: dos cromátidas no hermanas intercambian fragmentos, de modo que los alelos e y f cambian de cromátida. Pertenece a la meiosis, porque solo en ella se aparean los homólogos.</span>",
+    "b) <span class=\"redactado\">En la profase I de la meiosis.</span>",
+    "c) <span class=\"redactado\">Produce recombinación genética: se forman cromátidas con nuevas combinaciones de alelos (por ejemplo, a c f y b d e), de modo que los gametos son genéticamente distintos, lo que aumenta la variabilidad de la descendencia.</span>",
+    "d) <span class=\"redactado\">En las células germinales (precursoras de los gametos) de los organismos con reproducción sexual.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 11",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-11.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-11.thumb.webp",
+   "imageDesc": "Dos cromosomas homólogos (claro: alelos a, c, e; oscuro: b, d, f) se emparejan, intercambian el extremo entre dos cromátidas y dan cuatro cromátidas, dos de ellas con los alelos e y f intercambiados.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 11, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-17",
+   "block": "Célula",
+   "topic": "Célula animal: identificar orgánulos y su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El esquema representa una célula:</b><br>a) ¿Se trata de una célula procariota o eucariota, animal o vegetal ? Razone la respuesta. <span class=\"redactado\">[0,7]</span><br>b) Identifique las estructuras indicadas por los números del 1 al 7: <span class=\"redactado\">[0,65]</span><br>c) Indique brevemente las funciones de las estructuras anteriormente identificadas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es una célula eucariota, porque tiene núcleo y orgánulos membranosos, y animal, porque tiene centriolos y no tiene pared celular, cloroplastos ni una gran vacuola.</span>",
+    "b) <span class=\"redactado\">1: mitocondria. 2: núcleo (nucleoplasma). 3: nucléolo. 4: envoltura nuclear. 5: centriolos (centrosoma). 6: retículo endoplasmático rugoso. 7: aparato de Golgi.</span>",
+    "c) <span class=\"redactado\">Mitocondria: respiración celular, obtención de ATP. Núcleo: contiene el ADN y controla la actividad celular; en él se replica y se transcribe el ADN. Nucléolo: síntesis del ARN ribosómico y ensamblaje de las subunidades de los ribosomas. Envoltura nuclear: separa el núcleo del citoplasma y regula el intercambio a través de los poros. Centriolos: organizan los microtúbulos (huso acromático en la división, cilios y flagelos). RER: síntesis de proteínas de secreción y de membrana, en sus ribosomas. Aparato de Golgi: modifica, clasifica y empaqueta proteínas y lípidos, forma vesículas de secreción y lisosomas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 17",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-17.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-17.thumb.webp",
+   "imageDesc": "Célula redondeada con núcleo y nucléolo (2, 3), envoltura nuclear (4), retículo con ribosomas (6), aparato de Golgi (7), mitocondrias (1) y un par de centriolos (5).",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 17, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-18",
+   "block": "Célula",
+   "topic": "Cuatro diferencias entre células eucariotas y procariotas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Describa brevemente cuatro diferencias entre células eucariotas y células procariotas. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Las eucariotas tienen núcleo rodeado de envoltura nuclear, y las procariotas no: su ADN está en el citoplasma (nucleoide). Las eucariotas tienen orgánulos membranosos (mitocondrias, retículo endoplasmático, Golgi, lisosomas, cloroplastos) y las procariotas no. El ADN eucariota es lineal, está asociado a histonas y forma varios cromosomas; el procariota es una molécula circular, sin histonas (con plásmidos). Los ribosomas eucariotas (citoplasmáticos) son 80S y los procariotas 70S. También: las eucariotas son mucho mayores, tienen citoesqueleto y se dividen por mitosis; las procariotas, por bipartición.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 18",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 18, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-19",
+   "block": "Célula",
+   "topic": "Relacionar estructuras celulares con su característica",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Relacionar el nombre de la columna de la izquierda con el correspondiente término de la columna de la derecha.<br>1. Microtúbulos · 2. Ribosomas · 3. Pared celular de celulosa · 4. Cromatina · 5. Poros · 6. Aparato de Golgi · 7. Orgánulo transductor de energía · 8. Lisosomas · 9. Flagelo · 10. Membrana plasmática<br>a. Retículo endoplasmático rugoso · b. Movimiento · c. Transporte de iones · d. Citoesqueleto · e. Célula vegetal · f. Núcleo · g. Membrana nuclear · h. Almacenamiento de lípidos · i. Proteolisis · j. Mitocondria <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">1-d (microtúbulos: citoesqueleto); 2-a (ribosomas: retículo endoplasmático rugoso); 3-e (pared de celulosa: célula vegetal); 4-f (cromatina: núcleo); 5-g (poros: membrana nuclear); 6-h (aparato de Golgi: almacenamiento, es la opción que queda; acumula y modifica lípidos y proteínas); 7-j (orgánulo transductor de energía: mitocondria); 8-i (lisosomas: proteolisis); 9-b (flagelo: movimiento); 10-c (membrana plasmática: transporte de iones).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 19",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 19, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-20",
+   "block": "Célula",
+   "topic": "Relacionar orgánulos con su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Relacionar un número de la columna de la izquierda con una letra de la derecha.<br>1. Retículo endoplasmático liso · 2. Ribosomas · 3. Flagelos · 4. Cloroplastos · 5. Cromatina · 6. Orgánulo transductor de energía · 7. Separa la célula del exterior · 8. Síntesis de ARNr · 9. Modifica y transporta moléculas a vesículas · 10. Contiene enzimas hidrolíticas<br>a. Movimiento · b. Fotosíntesis · c. Síntesis de lípidos · d. Retículo endoplasmático rugoso · e. Lisosomas · f. Núcleo · g. Mitocondrias · h. Membrana plasmática · i. Aparato de Golgi · j. Nucléolo <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">1-c (REL: síntesis de lípidos); 2-d (ribosomas: retículo endoplasmático rugoso); 3-a (flagelos: movimiento); 4-b (cloroplastos: fotosíntesis); 5-f (cromatina: núcleo); 6-g (orgánulo transductor de energía: mitocondrias); 7-h (separa la célula del exterior: membrana plasmática); 8-j (síntesis de ARNr: nucléolo); 9-i (modifica y transporta moléculas a vesículas: aparato de Golgi); 10-e (contiene enzimas hidrolíticas: lisosomas).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 20",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 20, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-21",
+   "block": "Célula",
+   "topic": "Una función de diez orgánulos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Cite una función con la que esté relacionado cada uno de los siguientes orgánulos:</b><br>a) Lisosomas. <span class=\"redactado\">[0,25]</span><br>b) Retículo endoplasmático rugoso (RER). <span class=\"redactado\">[0,25]</span><br>c) Aparato de Golgi. <span class=\"redactado\">[0,25]</span><br>d) Centriolos. <span class=\"redactado\">[0,25]</span><br>e) Mitocondrias. <span class=\"redactado\">[0,25]</span><br>f) Nucleolo. <span class=\"redactado\">[0,25]</span><br>g) Retículo endoplasmático liso (REL). <span class=\"redactado\">[0,25]</span><br>h) Membrana plasmática. i) Vacuolas. j) Núcleo. <span class=\"redactado\">[0,25]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Lisosomas: digestión intracelular, mediante enzimas hidrolíticas.</span>",
+    "b) <span class=\"redactado\">RER: síntesis de proteínas de secreción, de membrana y de los lisosomas, y su glucosilación inicial.</span>",
+    "c) <span class=\"redactado\">Aparato de Golgi: modificación (glucosilación), clasificación y empaquetado de proteínas y lípidos; secreción; formación de lisosomas.</span>",
+    "d) <span class=\"redactado\">Centriolos: organizan los microtúbulos del huso acromático y forman los cuerpos basales de cilios y flagelos.</span>",
+    "e) <span class=\"redactado\">Mitocondrias: respiración celular aerobia y obtención de ATP.</span>",
+    "f) <span class=\"redactado\">Nucléolo: síntesis del ARN ribosómico y formación de las subunidades ribosómicas.</span>",
+    "g) <span class=\"redactado\">REL: síntesis de lípidos (fosfolípidos, colesterol, hormonas esteroideas) y detoxificación.</span>",
+    "h) <span class=\"redactado\">Membrana plasmática: separa la célula del medio y regula el intercambio de sustancias (permeabilidad selectiva); reconocimiento celular.</span>",
+    "i) <span class=\"redactado\">Vacuolas: almacenan agua y sustancias, y en las células vegetales mantienen la turgencia.</span>",
+    "<span class=\"redactado\">j) Núcleo: contiene el ADN y controla la actividad celular (replicación y transcripción).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 21",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 21, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-24",
+   "block": "Célula",
+   "topic": "Transporte activo y pasivo a través de la membrana",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas sobre el transporte de membrana:</b><br>a) Explique brevemente el transporte activo. <span class=\"redactado\">[1]</span><br>b) Explique brevemente el transporte pasivo. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El transporte activo mueve sustancias en contra de su gradiente de concentración (o electroquímico), por lo que consume energía, normalmente ATP. Lo realizan proteínas transportadoras específicas (bombas), como la bomba de Na⁺/K⁺, que expulsa 3 Na⁺ y introduce 2 K⁺ por cada ATP.</span>",
+    "b) <span class=\"redactado\">El transporte pasivo mueve sustancias a favor de su gradiente, sin gasto de energía. Puede ser difusión simple, a través de la bicapa (moléculas pequeñas y apolares, como O₂ y CO₂, y el agua), o difusión facilitada, mediante proteínas de membrana: proteínas canal (iones, agua por las acuaporinas) o proteínas transportadoras o permeasas (glucosa, aminoácidos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 24",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 24, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-25",
+   "block": "Célula",
+   "topic": "Orgánulos y funciones en animales, vegetales y procariotas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Indique con las letras A (animales), V (vegetales) y P (procariotas) cuál de los orgánulos y las funciones con ellos relacionados, citados a continuación, están presentes en esos tipos de organismos:<br>a. Pared celular: exoesqueleto. Permite a las células vivir en un medio hipotónico. · b. Membrana plasmática: controla el intercambio de sustancias. · c. Retículo endoplásmico liso: sintetizar lípidos. · d. Cilios: desplazamiento del líquido extracelular. · e. Mitocondrias: respiración celular. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Pared celular (exoesqueleto que permite vivir en un medio hipotónico): V y P. b) Membrana plasmática: A, V y P. c) Retículo endoplasmático liso: A y V. d) Cilios (desplazamiento del líquido extracelular): A (no los hay en las plantas ni en las procariotas, que tienen flagelos de otro tipo). e) Mitocondrias: A y V.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 25",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 25, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-26",
+   "block": "Célula",
+   "topic": "Función de ribosomas, lisosomas, cilios y retículo endoplasmático",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique brevemente la función que desempeñan los siguientes orgánulos:</b><br>a) Los ribosomas. <span class=\"redactado\">[0,5]</span><br>b) Los lisosomas. <span class=\"redactado\">[0,5]</span><br>c) Los cilios. <span class=\"redactado\">[0,5]</span><br>d) El retículo endoplasmático. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Ribosomas: síntesis de proteínas (traducción del ARNm).</span>",
+    "b) <span class=\"redactado\">Lisosomas: digestión intracelular de sustancias captadas por endocitosis (heterofagia) y de orgánulos propios (autofagia), mediante enzimas hidrolíticas.</span>",
+    "c) <span class=\"redactado\">Cilios: movimiento de la célula o desplazamiento del líquido que la rodea (por ejemplo, el moco en la tráquea).</span>",
+    "d) <span class=\"redactado\">Retículo endoplasmático: el rugoso sintetiza proteínas de secreción, de membrana y lisosómicas; el liso sintetiza lípidos y participa en la detoxificación; ambos transportan sustancias por el interior de la célula.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 26",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 26, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-27",
+   "block": "Célula",
+   "topic": "Tres orgánulos membranosos y su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Enumere 3 orgánulos citoplasmáticos membranosos y cite una función para cada uno de ellos. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Por ejemplo: mitocondria (respiración celular, síntesis de ATP); retículo endoplasmático rugoso (síntesis de proteínas de secreción y de membrana); aparato de Golgi (modificación, empaquetado y secreción de proteínas; formación de lisosomas). También valen el REL (síntesis de lípidos), los lisosomas (digestión intracelular), los peroxisomas (oxidaciones, degradación del H₂O₂), las vacuolas (almacenamiento, turgencia) o los cloroplastos (fotosíntesis).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 27",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 27, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-28",
+   "block": "Célula",
+   "topic": "El citoesqueleto: qué es y su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Explique qué es el citoesqueleto y qué función cumple. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Es una red de filamentos proteicos que recorre el citoplasma de las células eucariotas: microfilamentos (de actina), filamentos intermedios y microtúbulos (de tubulina). Funciones: mantiene la forma de la célula y le da resistencia; organiza y fija los orgánulos; permite el movimiento celular (pseudópodos, cilios y flagelos) y la contracción muscular; interviene en el transporte de vesículas y orgánulos; y forma el huso acromático, que reparte los cromosomas en la división, y el anillo contráctil de la citocinesis.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 28",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 28, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-29",
+   "block": "Célula",
+   "topic": "Cloroplasto al microscopio electrónico: envoltura, estroma y grana",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Observe atentamente la imagen de microscopía electrónica y conteste:</b><br>a) ¿De qué orgánulo se trata? ¿En qué se ha basado para la identificación? <span class=\"redactado\">[1]</span><br>b) ¿Qué son las estructuras señaladas con los números 1, 2 y 3? ¿Qué función fundamental cumple cada una de estas estructuras? <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un cloroplasto. Se reconoce por su forma ovalada, la doble membrana que lo rodea y, sobre todo, por los sistemas de membranas internas, los tilacoides, apilados en grana (las zonas oscuras).</span>",
+    "b) <span class=\"redactado\">1: envoltura (membranas externa e interna): separa el orgánulo del citosol y regula el intercambio de sustancias. 2: estroma: en él se realiza el ciclo de Calvin (fijación del CO₂) y contiene ADN, ribosomas y enzimas. 3: grana (tilacoides apilados): en su membrana están los fotosistemas y la cadena de transporte de electrones, donde ocurre la fase luminosa de la fotosíntesis (captación de la luz, fotólisis del agua y síntesis de ATP y NADPH).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 29",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-29.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-29.thumb.webp",
+   "imageDesc": "Micrografía electrónica de un cloroplasto: 1, su borde (envoltura); 2, la zona clara interior (estroma); 3, pilas oscuras de membranas (grana).",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 29, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-31",
+   "block": "Célula",
+   "topic": "Una función de diez orgánulos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Cite una función con la que esté relacionado cada uno de los siguientes orgánulos: lisosomas, retículo endoplasmático liso, ribosomas, aparato de Golgi, centrosoma, mitocondrias, nucléolo, retículo endoplasmático rugoso, cilios, membrana plasmática. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Lisosomas: digestión intracelular. Retículo endoplasmático liso: síntesis de lípidos y detoxificación. Ribosomas: síntesis de proteínas. Aparato de Golgi: modificación, empaquetado y secreción de proteínas y lípidos; formación de lisosomas. Centrosoma: organiza los microtúbulos (huso acromático en la división celular). Mitocondrias: respiración celular y síntesis de ATP. Nucléolo: síntesis del ARN ribosómico y ensamblaje de los ribosomas. Retículo endoplasmático rugoso: síntesis de proteínas de secreción y de membrana. Cilios: movimiento celular o del líquido que rodea la célula. Membrana plasmática: regula el intercambio de sustancias (permeabilidad selectiva) y el reconocimiento celular.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 31",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 31, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-32",
+   "block": "Metabolismo",
+   "topic": "ATP sintasa en las crestas mitocondriales",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Observe el esquema y explique lo que representa, relacionándolo con el proceso global que ocurre en la cresta. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">El esquema representa una mitocondria y, ampliados, una cresta de la membrana interna con sus partículas y la ATP sintasa. En la membrana interna se encuentra la cadena de transporte de electrones, que recibe los electrones del NADH y el FADH₂ (procedentes del ciclo de Krebs y otras rutas) y los cede al O₂, que se reduce a agua. La energía liberada se usa para bombear protones (H⁺) desde la matriz al espacio intermembrana, creando un gradiente electroquímico. Los protones vuelven a la matriz a través de la ATP sintasa, que aprovecha ese flujo para sintetizar ATP a partir de ADP y Pi (como muestra el esquema). Es la fosforilación oxidativa (teoría quimiosmótica), la etapa de la respiración celular que produce la mayor parte del ATP.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 32",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-32.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-32.thumb.webp",
+   "imageDesc": "Mitocondria cortada con sus crestas; ampliaciones de una cresta con partículas y de la ATP sintasa, por la que pasan H+ y que forma ATP a partir de ADP y Pi.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 32, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-33",
+   "block": "Célula",
+   "topic": "Lisosomas: origen, composición, función y tipos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Referente a los lisosomas, responda breve y concisamente:</b><br>a) ¿Cuál es su origen? <span class=\"redactado\">[0,5]</span><br>b) ¿Cuál es su composición? <span class=\"redactado\">[0,5]</span><br>c) ¿Cuál es su función? <span class=\"redactado\">[0,5]</span><br>d) Diferencie lisosoma primario y lisosoma secundario <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Se forman a partir del aparato de Golgi (de su cara trans), como vesículas que contienen enzimas sintetizadas en el retículo endoplasmático rugoso.</span>",
+    "b) <span class=\"redactado\">Una membrana sencilla que rodea un interior ácido (pH ≈ 5) con enzimas hidrolíticas (hidrolasas ácidas: proteasas, lipasas, nucleasas, glucosidasas, fosfatasas). La membrana tiene bombas de protones y proteínas glucosiladas que la protegen de las enzimas.</span>",
+    "c) <span class=\"redactado\">La digestión intracelular: degradan sustancias captadas por endocitosis o fagocitosis (heterofagia) y orgánulos o componentes propios dañados (autofagia).</span>",
+    "d) <span class=\"redactado\">El lisosoma primario está recién formado y solo contiene las enzimas, sin haber digerido nada. El secundario resulta de la fusión de un primario con una vesícula que contiene el material que se va a digerir (fagosoma, endosoma o autofagosoma), y en él se produce la digestión.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 33",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 33, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-34",
+   "block": "Célula",
+   "topic": "Comparación entre mitocondrias y cloroplastos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Compare la mitocondria y el cloroplasto, indicando dos diferencias estructurales y dos diferencias funcionales; dos semejanzas estructurales y dos semejanzas funcionales. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Diferencias estructurales: la membrana interna de la mitocondria forma crestas, mientras que el cloroplasto tiene un tercer sistema de membranas, los tilacoides, separado de la membrana interna; el cloroplasto tiene pigmentos fotosintéticos (clorofila) en los tilacoides. Diferencias funcionales: la mitocondria realiza la respiración celular (catabolismo, consume O₂ y materia orgánica) y el cloroplasto la fotosíntesis (anabolismo, produce O₂ y materia orgánica a partir de CO₂ y agua usando la luz). Semejanzas estructurales: ambos tienen doble membrana; ambos tienen ADN circular propio y ribosomas 70S (similares a los bacterianos). Semejanzas funcionales: ambos producen ATP mediante una cadena de transporte de electrones y una ATP sintasa (quimiosmosis); ambos transforman energía y pueden sintetizar algunas de sus propias proteínas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 34",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 34, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-35",
+   "block": "Célula",
+   "topic": "Tres diferencias entre células eucariotas y procariotas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Indica tres diferencias entre las células eucariotas y las células procariotas <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Las eucariotas tienen un núcleo verdadero, delimitado por la envoltura nuclear; las procariotas no lo tienen y su ADN está en el citoplasma. Las eucariotas tienen orgánulos membranosos (mitocondrias, retículo, Golgi…), ausentes en las procariotas. El ADN eucariota es lineal y asociado a histonas; el procariota, circular y sin histonas (también: ribosomas 80S frente a 70S, o mayor tamaño de las eucariotas).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 35",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 35, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-36",
+   "block": "Célula",
+   "topic": "Cuadro comparativo entre células procariotas y eucariotas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Realice un cuadro comparativo entre las células procariotas y eucariotas <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Núcleo: procariota, no (ADN en el nucleoide); eucariota, sí, con envoltura nuclear. ADN: circular, sin histonas, con plásmidos / lineal, asociado a histonas, en varios cromosomas. Orgánulos membranosos: no / sí (mitocondrias, cloroplastos, retículo, Golgi, lisosomas…). Ribosomas: 70S / 80S en el citoplasma (70S en mitocondrias y cloroplastos). Citoesqueleto: no desarrollado / sí. Pared celular: casi siempre, de peptidoglucano (mureína) / solo en vegetales (celulosa) y hongos (quitina). Tamaño: 1-10 µm / 10-100 µm. División: bipartición / mitosis y meiosis. Organismos: bacterias y arqueas / protoctistas, hongos, plantas y animales.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 36",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 36, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-37",
+   "block": "Microbiología",
+   "topic": "Por qué los virus no son células",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "¿Por qué los virus no son considerados células? Razone la respuesta. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Porque no cumplen la teoría celular: no tienen estructura celular (no tienen membrana plasmática, citoplasma ni ribosomas), solo un ácido nucleico (ADN o ARN, nunca los dos) rodeado de una cápsida de proteínas. No tienen metabolismo propio ni pueden reproducirse por sí mismos: son parásitos obligados que necesitan la maquinaria de una célula hospedadora para replicarse. Fuera de ella son partículas inertes (viriones).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 37",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 37, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-38",
+   "block": "Célula",
+   "topic": "Características de células procariotas y eucariotas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "<b>De las características que se proponen, indique las que son propias de las células procariotas y las que pertenecen a las células eucariotas:</b><br>a) carecen de lisosomas <span class=\"redactado\">[0,15]</span><br>b) poseen mesosomas <span class=\"redactado\">[0,15]</span><br>c) presentan vacuolas <span class=\"redactado\">[0,15]</span><br>d) ADN de doble cadena circular <span class=\"redactado\">[0,15]</span><br>e) ausencia de retículo endoplasmático <span class=\"redactado\">[0,1]</span><br>f) poseen ribosomas <span class=\"redactado\">[0,1]</span><br>g) carecen de nucléolo <span class=\"redactado\">[0,1]</span><br>h) presentan membrana nuclear. <span class=\"redactado\">[0,1]</span> <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Procariotas: a (carecen de lisosomas), b (poseen mesosomas, invaginaciones de la membrana), d (ADN de doble cadena circular), e (ausencia de retículo endoplasmático) y g (carecen de nucléolo). Eucariotas: c (presentan vacuolas) y h (presentan membrana nuclear). La f (poseen ribosomas) es común a ambas: 70S en las procariotas y 80S en el citoplasma de las eucariotas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 38",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 38, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-39",
+   "block": "Célula",
+   "topic": "Ribosomas: estructura, composición, función y localización",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Respecto a los ribosomas:</b><br>a) ¿qué estructura poseen? <span class=\"redactado\">[0,5]</span><br>b) ¿qué composición química poseen? <span class=\"redactado\">[0,5]</span><br>c) ¿qué función realizan? <span class=\"redactado\">[0,5]</span><br>d) indique dónde podemos localizarlos tanto en células procariotas como en células eucariotas. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son orgánulos sin membrana formados por dos subunidades, una mayor y otra menor, que se unen durante la traducción (80S, con subunidades de 60S y 40S, en el citoplasma eucariota; 70S, de 50S y 30S, en procariotas).</span>",
+    "b) <span class=\"redactado\">ARN ribosómico y proteínas.</span>",
+    "c) <span class=\"redactado\">La síntesis de proteínas (traducción): leen el ARNm y forman los enlaces peptídicos entre los aminoácidos que aportan los ARNt.</span>",
+    "d) <span class=\"redactado\">En procariotas, libres en el citoplasma (a menudo en polisomas). En eucariotas, libres en el citosol, unidos a la cara externa del retículo endoplasmático rugoso y de la envoltura nuclear, y en el interior de mitocondrias y cloroplastos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 39",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 39, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-40",
+   "block": "Célula",
+   "topic": "Eucariotas y procariotas: citoesqueleto, envoltura nuclear, ribosomas y ADN",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Diferencias entre célula eucariota y procariota en relación con la presencia/ausencia de citoesqueleto, envoltura nuclear, ribosomas y ADN <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Citoesqueleto: las eucariotas tienen un citoesqueleto desarrollado (microtúbulos, microfilamentos y filamentos intermedios); las procariotas no lo tienen como tal (solo proteínas parecidas). Envoltura nuclear: presente en las eucariotas, que tienen núcleo; ausente en las procariotas, cuyo ADN está en el citoplasma (nucleoide). Ribosomas: ambas los tienen; 80S en el citoplasma eucariota y 70S en las procariotas (y en mitocondrias y cloroplastos). ADN: en las eucariotas, lineal, asociado a histonas y repartido en varios cromosomas; en las procariotas, una molécula circular sin histonas, más plásmidos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 40",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 40, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-41",
+   "block": "Célula",
+   "topic": "Asociar funciones con orgánulos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Asocie las funciones siguientes con el orgánulo celular correspondiente:</b><br>a) separa la célula del exterior <span class=\"redactado\">[0,25]</span><br>b) almacena y modifica proteínas sintetizadas a los ribosomas que tiene adosados <span class=\"redactado\">[0,25]</span><br>c) separa las proteínas y los lípidos que recibe del retículo endoplasmático, en función de su destino <span class=\"redactado\">[0,25]</span><br>d) contiene la cromatina <span class=\"redactado\">[0,25]</span><br>e) permite un transporte selectivo al exterior o al interior de la célula <span class=\"redactado\">[0,25]</span><br>f) contiene las enzimas necesarias para llevar a cabo el ciclo de Krebs <span class=\"redactado\">[0,25]</span><br>g) es el centro del control celular <span class=\"redactado\">[0,25]</span><br>h) es el orgánulo donde se sintetizan la mayoría de lípidos de membrana i) produce el proceso de síntesis de ATP por la ATPsintetasa j) modifica algunas moléculas y las transporta dentro de vesículas, a otras partes de la célula o al exterior celular. <span class=\"redactado\">[0,25]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Membrana plasmática. b) Retículo endoplasmático rugoso. c) Aparato de Golgi. d) Núcleo. e) Membrana plasmática. f) Mitocondria (su matriz). g) Núcleo. h) Retículo endoplasmático liso. i) Mitocondria (membrana interna de las crestas); también los tilacoides del cloroplasto. j) Aparato de Golgi.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 41",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 41, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-42",
+   "block": "Célula",
+   "topic": "Muchos ribosomas en las células pancreáticas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": true,
+   "q": "Las células pancreáticas, muy activas en la síntesis de enzimas digestivas, tienen un número muy elevado de ribosomas. ¿A qué cree que es debido? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Porque los ribosomas son los orgánulos donde se sintetizan las proteínas, y las enzimas digestivas son proteínas. Como estas células producen y secretan grandes cantidades de enzimas, necesitan muchos ribosomas, sobre todo unidos al retículo endoplasmático rugoso, que es donde se sintetizan las proteínas de secreción; después pasan al aparato de Golgi y se secretan por exocitosis.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 42",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 42, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-45",
+   "block": "Célula",
+   "topic": "Orgánulos implicados en secreción, cilios, receptores y forma celular",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Indique qué elementos u orgánulos de la célula están implicados en las siguientes funciones:</b><br>a) Transporte, maduración y secreción de proteínas. <span class=\"redactado\">[0,5]</span><br>b) Desplazamiento del líquido extracelular. <span class=\"redactado\">[0,5]</span><br>c) Receptor de estímulos externos. <span class=\"redactado\">[0,5]</span><br>d) Dar forma a la célula. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Retículo endoplasmático rugoso (síntesis), aparato de Golgi (maduración y empaquetado) y vesículas de secreción, que se fusionan con la membrana plasmática (exocitosis).</span>",
+    "b) <span class=\"redactado\">Los cilios (y flagelos).</span>",
+    "c) <span class=\"redactado\">Las glucoproteínas y glucolípidos de la membrana plasmática (receptores del glucocáliz).</span>",
+    "d) <span class=\"redactado\">El citoesqueleto (y, en las células vegetales, también la pared celular).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 45",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 45, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-46",
+   "block": "Célula",
+   "topic": "Fármacos anticancerígenos que bloquean los microtúbulos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": true,
+   "q": "Muchos anticancerígenos son drogas que impiden la organización (polimerización y despolimerización) de los microtúbulos. Justifique razonadamente esta afirmación. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Los microtúbulos forman el huso acromático, que separa los cromosomas durante la mitosis, y para ello tienen que polimerizarse (formar el huso) y despolimerizarse (acortarse para llevar los cromosomas a los polos). Si un fármaco lo impide, la célula no puede completar la división y se detiene en metafase. Como las células cancerosas se dividen de forma descontrolada y mucho más a menudo que las normales, son las más afectadas, de modo que estos fármacos frenan el crecimiento del tumor (también afectan a las células normales que se dividen mucho, lo que explica algunos efectos secundarios).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 46",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 46, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-47",
+   "block": "Célula",
+   "topic": "Relacionar estructuras con su término",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Relacionar el nombre de la columna de la izquierda con el correspondiente término de la columna de la derecha.<br>1. Microtúbulos · 2. Ribosomas · 3. Pared celular de celulosa · 4. Cloroplasto · 5. Célula vegetal · 6. Cromatina · 7. Orgánulo transductor de energía · 8. Hialoplasma · 9. Célula animal<br>a. Retículo endoplasmático rugoso · b. Fotosíntesis · c. Plasto · d. Citoesqueleto · e. Célula vegetal · f. Núcleo · g. Citosol · h. Matriz extracelular · i. Mitocondria <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">1-d (microtúbulos: citoesqueleto); 2-a (ribosomas: retículo endoplasmático rugoso); 3-e (pared de celulosa: célula vegetal); 4-b (cloroplasto: fotosíntesis); 5-c (célula vegetal: plasto); 6-f (cromatina: núcleo); 7-i (orgánulo transductor de energía: mitocondria); 8-g (hialoplasma: citosol); 9-h (célula animal: matriz extracelular).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 47",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 47, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-48",
+   "block": "Célula",
+   "topic": "Corregir enunciados erróneos sobre la célula",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>De los siguientes enunciados hay algunos con errores, identifíquelos y explique por qué razón no los considera acertados:</b><br>a) La difusión a través de la membrana es un mecanismo de transporte activo. <span class=\"redactado\">[0,4]</span><br>b) A través del mecanismo de endocitosis, las células incorporan material del medio extracelular. <span class=\"redactado\">[0,4]</span><br>c) Los centriolos son orgánulos formados por microtúbulos, propios de las células animales y vegetales. <span class=\"redactado\">[0,4]</span><br>d) Los cromosomas son estructuras nucleares que se pueden observar a lo largo de todo el ciclo celular. <span class=\"redactado\">[0,4]</span><br>e) Las células vegetales disponen de cloroplastos para realizar la fotosíntesis, pero no de mitocondrias, que son propias de las células animales. <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Falso: la difusión es un transporte pasivo, a favor de gradiente y sin gasto de energía.</span>",
+    "b) <span class=\"redactado\">Correcto: en la endocitosis la membrana engloba material del exterior y forma una vesícula.</span>",
+    "c) <span class=\"redactado\">Falso: los centriolos están formados por microtúbulos, pero son propios de las células animales; las células vegetales (plantas superiores) no tienen centriolos.</span>",
+    "d) <span class=\"redactado\">Falso: los cromosomas, como estructuras condensadas, solo se observan durante la división celular; en la interfase el ADN está como cromatina, descondensada.</span>",
+    "e) <span class=\"redactado\">Falso: las células vegetales tienen cloroplastos y también mitocondrias, que necesitan para la respiración celular (por ejemplo, de noche o en las raíces).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 48",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 48, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-50",
+   "block": "Célula",
+   "topic": "Orgánulos implicados en secreción, síntesis de proteínas, fase luminosa y síntesis de ATP",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Indique cuál o cuáles orgánulos o elementos, de los citados a continuación, están implicados en las siguientes funciones:<br>Orgánulos: cloroplastos, aparato de Golgi, ribosomas, tilacoides, mitocondrias, retículo endoplásmico, grana.<br>Funciones: i. Formación de vesículas de secreción. ii. Síntesis de proteínas. iii. Fase lumínica de la fotosíntesis. iv. Síntesis de ATP. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">i. Formación de vesículas de secreción: aparato de Golgi (y retículo endoplasmático). ii. Síntesis de proteínas: ribosomas (libres o del retículo endoplasmático rugoso). iii. Fase luminosa de la fotosíntesis: cloroplastos, en concreto en los tilacoides, que se apilan formando grana. iv. Síntesis de ATP: mitocondrias y cloroplastos (en sus tilacoides y grana).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 50",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 50, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-51",
+   "block": "Célula",
+   "topic": "Cinco orgánulos comunes a células animales y vegetales",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Nombre cinco orgánulos comunes a células eucariotas animales y vegetales e indique su función. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Núcleo: contiene el ADN y controla la célula. Mitocondrias: respiración celular, síntesis de ATP. Retículo endoplasmático: el rugoso sintetiza proteínas y el liso, lípidos. Aparato de Golgi: modifica, empaqueta y secreta proteínas y lípidos. Ribosomas: síntesis de proteínas. También: lisosomas (digestión intracelular), peroxisomas (oxidaciones, degradación del H₂O₂) o vacuolas (almacenamiento).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 51",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 51, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-52",
+   "block": "Célula",
+   "topic": "Retículo endoplasmático, dictiosoma, ribosomas y polirribosomas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Acerca de algunos orgánulos o estructuras celulares:</b><br>a) Enumere las funciones del retículo endoplasmático; <span class=\"redactado\">[0,5]</span><br>b) ¿Qué es un dictiosoma?; <span class=\"redactado\">[0,5]</span><br>c) ¿El retículo endoplasmático y el aparato de Golgi son independientes entre sí? Razone la respuesta; <span class=\"redactado\">[0,5]</span><br>d) ¿Están los ribosomas presentes en todo tipo de células? Razone la respuesta; ¿Qué es un polirribosoma? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">RER: síntesis de proteínas de secreción, de membrana y lisosómicas, su plegamiento y glucosilación inicial. REL: síntesis de lípidos (fosfolípidos, colesterol, hormonas esteroideas), detoxificación y almacenamiento de Ca²⁺. Ambos almacenan y transportan sustancias en vesículas.</span>",
+    "b) <span class=\"redactado\">Cada una de las pilas de cisternas o sáculos aplanados que forman el aparato de Golgi, con una cara cis (de entrada) y otra trans (de salida).</span>",
+    "c) <span class=\"redactado\">No: forman parte del sistema de endomembranas. Del retículo salen vesículas de transición que llevan proteínas y lípidos a la cara cis del Golgi, donde se modifican y desde cuya cara trans salen vesículas hacia la membrana, los lisosomas u otros destinos.</span>",
+    "d) <span class=\"redactado\">Sí: están en todas las células, procariotas y eucariotas, porque todas necesitan sintetizar proteínas (70S en procariotas y 80S en el citoplasma eucariota). Un polirribosoma o polisoma es un conjunto de ribosomas que traducen a la vez una misma molécula de ARNm.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 52",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 52, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-53",
+   "block": "Célula",
+   "topic": "Estructura del cloroplasto con un dibujo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Describa la estructura de un cloroplasto y realice un dibujo aclaratorio indicando sobre el mismo cada componente. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">El cloroplasto es un orgánulo de forma lenticular rodeado por una envoltura de dos membranas (externa e interna) separadas por el espacio intermembrana. En el interior está el estroma, que contiene ADN circular, ribosomas 70S, enzimas (como la RuBisCo) y gránulos de almidón. En el estroma hay un tercer sistema de membranas, los tilacoides, sacos aplanados que se apilan formando grana, unidos entre sí por tilacoides del estroma (láminas intergranales); en su membrana están los pigmentos fotosintéticos, los fotosistemas, la cadena de transporte de electrones y la ATP sintasa, y en su interior está el espacio tilacoidal (lumen). Dibujo: óvalo con doble línea exterior, pilas de discos (grana) unidas por láminas, y en el estroma ADN y ribosomas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 53",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 53, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-55",
+   "block": "Célula",
+   "topic": "La mitocondria: componentes y procesos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Dibuje una mitocondria e identifique siete de sus componentes. Cite cuatro procesos que tienen lugar en ella e indique dónde se localizan. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Dibujo: orgánulo alargado con membrana externa, espacio intermembrana, membrana interna con crestas y matriz. Siete componentes: membrana externa, membrana interna, espacio intermembrana, crestas, matriz, ADN mitocondrial (circular), ribosomas 70S (también ATP sintasa y gránulos). Procesos: el ciclo de Krebs y la β-oxidación de los ácidos grasos, en la matriz; la descarboxilación oxidativa del piruvato, en la matriz; la cadena de transporte de electrones y la fosforilación oxidativa, en la membrana interna (crestas). Además, en la matriz se replica el ADN mitocondrial y se sintetizan algunas proteínas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 55",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 55, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-58",
+   "block": "Célula",
+   "topic": "Retículo endoplasmático rugoso y mitocondria al microscopio electrónico",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Observe la imagen de microscopia electrónica y responda a las cuestiones planteadas:</b><br>a) ¿Qué dos orgánulos son fácilmente reconocibles en la imagen? <span class=\"redactado\">[0,4]</span><br>b) Cite dos funciones del señalado con el número 1. <span class=\"redactado\">[0,4]</span><br>c) ¿Qué estructuras están señaladas con los números 2, 3 y 4? <span class=\"redactado\">[0,4]</span><br>d) Cite una función para cada uno de las estructuras 2, 3 y 4. <span class=\"redactado\">[0,4]</span><br>e) Cite 3 moléculas que puede encontrar en 3. <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El retículo endoplasmático rugoso y una mitocondria.</span>",
+    "b) <span class=\"redactado\">El 1 es el RER: síntesis de proteínas de secreción, de membrana y de los lisosomas en sus ribosomas, y glucosilación inicial de esas proteínas (también, transporte de sustancias).</span>",
+    "c) <span class=\"redactado\">2: crestas mitocondriales (pliegues de la membrana interna). 3: matriz mitocondrial. 4: membrana externa (envoltura mitocondrial).</span>",
+    "d) <span class=\"redactado\">Crestas: cadena de transporte de electrones y fosforilación oxidativa (síntesis de ATP por la ATP sintasa). Matriz: ciclo de Krebs, β-oxidación de los ácidos grasos y descarboxilación del piruvato. Membrana externa: separa el orgánulo del citosol y permite el paso de moléculas pequeñas por sus porinas.</span>",
+    "e) <span class=\"redactado\">Por ejemplo: ADN mitocondrial, ribosomas (ARNr y proteínas), enzimas del ciclo de Krebs, acetil-CoA, NAD⁺ y NADH, ATP o iones Ca²⁺.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 58",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-58.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-58.thumb.webp",
+   "imageDesc": "Micrografía electrónica: arriba, cisternas paralelas con gránulos (1); abajo, una mitocondria con crestas (2), matriz (3) y membrana externa (4).",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 58, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-60",
+   "block": "Célula",
+   "topic": "Acontecimientos de la mitosis, la meiosis y la interfase",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "De los siguientes acontecimientos: a. apareamiento de cromosomas homólogos, b. separación de cromátidas, c. crecimiento celular, d. separación de cromosomas, e. recombinación génica, f. descondensación de cromosomas, g. duplicación del ADN, indique:<br>1. Los que tienen lugar en la mitosis.<br>2. Los que no tienen lugar ni en la mitosis ni en la meiosis.<br>3. Ordene cronológicamente los que suceden en la meiosis. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">1. En la mitosis: b (separación de cromátidas, en la anafase) y f (descondensación de cromosomas, en la telofase). 2. Ni en la mitosis ni en la meiosis: c (crecimiento celular) y g (duplicación del ADN), que ocurren en la interfase (G1 y fase S). 3. En la meiosis, por orden: a (apareamiento de homólogos, profase I) → e (recombinación génica, profase I) → d (separación de cromosomas homólogos, anafase I) → b (separación de cromátidas, anafase II) → f (descondensación, telofase II).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 60",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 60, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-63",
+   "block": "Célula",
+   "topic": "Qué ocurre en la fase S del ciclo celular",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "¿Qué ocurre en la fase S del ciclo celular? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">En la fase S (de síntesis) de la interfase se replica el ADN: cada molécula se duplica de forma semiconservativa, de modo que cada cromosoma pasa a tener dos cromátidas hermanas idénticas, unidas por el centrómero, y la cantidad de ADN se duplica (de 2c a 4c). También se sintetizan las histonas necesarias para empaquetar el nuevo ADN y, en las células animales, empieza la duplicación de los centriolos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 63",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 63, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-64",
+   "block": "Célula",
+   "topic": "Constancia del número de cromosomas y cromátidas idénticas tras la mitosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique por qué tras la mitosis:</b><br>a) las células hijas mantienen la constancia numérica (2n) de la célula madre <span class=\"redactado\">[1]</span><br>b) cada cromátida tiene idéntico material genético que la cromátida hermana <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Porque antes de la mitosis cada cromosoma se ha duplicado (fase S) y tiene dos cromátidas; en la anafase se separan las cromátidas hermanas de cada cromosoma y va una a cada polo, de modo que cada célula hija recibe un juego completo de cromosomas, el mismo número (2n) que la célula madre.</span>",
+    "b) <span class=\"redactado\">Porque las dos cromátidas hermanas proceden de la replicación de una misma molécula de ADN, que es semiconservativa y muy fiel (con mecanismos de corrección de errores), y en la mitosis no hay sobrecruzamiento entre ellas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 64",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 64, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-66",
+   "block": "Célula",
+   "topic": "La cromátida: qué es, cuándo aparece y qué proceso sufre",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Conteste las siguientes cuestiones:</b><br>a) ¿Qué es una cromátida? <span class=\"redactado\">[0,7]</span><br>b) ¿En qué etapa o etapas de la mitosis y/o meiosis aparecen? <span class=\"redactado\">[0,65]</span><br>c) ¿Qué proceso sufren durante el ciclo celular? ¿Cuándo? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Cada una de las dos mitades longitudinales de un cromosoma duplicado; contiene una molécula de ADN, y las dos cromátidas hermanas son idénticas y están unidas por el centrómero.</span>",
+    "b) <span class=\"redactado\">Se ven como cromátidas hermanas desde la profase hasta la metafase de la mitosis, y desde la profase I hasta la metafase II de la meiosis; se separan en la anafase de la mitosis y en la anafase II de la meiosis (a partir de entonces cada una es un cromosoma hijo).</span>",
+    "c) <span class=\"redactado\">Se forman al replicarse el ADN en la fase S de la interfase; se condensan al inicio de la división; en la meiosis pueden intercambiar fragmentos con cromátidas del homólogo (sobrecruzamiento, profase I); y se separan en la anafase (de la mitosis o la anafase II), tras lo cual se descondensan en la telofase.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 66",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 66, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-67",
+   "block": "Célula",
+   "topic": "Sobrecruzamiento en la profase I y sus repercusiones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responde a las siguientes preguntas:</b><br>a) ¿En qué consiste el sobrecruzamiento (también llamado entrecruzamiento o crossing‐over) que puede ocurrir en la profase I de la meiosis? <span class=\"redactado\">[1]</span><br>b) ¿Qué repercusiones tiene? <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es el intercambio de fragmentos entre cromátidas no hermanas de dos cromosomas homólogos apareados (bivalente). Las cromátidas se rompen y se unen de nuevo intercambiando segmentos con sus genes; los puntos de unión se ven como quiasmas.</span>",
+    "b) <span class=\"redactado\">Produce recombinación genética: aparecen cromátidas con nuevas combinaciones de alelos de origen paterno y materno, de modo que los gametos son genéticamente distintos. Aumenta la variabilidad genética de la descendencia, sobre la que actúa la selección natural; además, los quiasmas mantienen unidos los homólogos hasta la anafase I, lo que ayuda a su correcta separación.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 67",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 67, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-69",
+   "block": "Célula",
+   "topic": "La fase S y la mitosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responde brevemente: Durante la fase S del ciclo celular:</b><br>a) ¿Cuál es el proceso fundamental que ocurre? <span class=\"redactado\">[0,4]</span><br>b) ¿Por qué una mitosis requiere siempre una fase S previa? <span class=\"redactado\">[0,4]</span><br>c) ¿En qué fase del ciclo celular ocurre la duplicación o replicación del DNA (ADN)? <span class=\"redactado\">[0,4]</span><br>d) ¿Puede una célula entrar en mitosis sin haber pasado por la replicación? ¿Por qué? <span class=\"redactado\">[0,4]</span><br>e) ¿Cuál es la razón por la que las células hijas resultantes de una mitosis son totalmente idénticas? <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La replicación (duplicación) del ADN.</span>",
+    "b) <span class=\"redactado\">Porque en la mitosis cada célula hija recibe una de las dos cromátidas de cada cromosoma; para que ambas reciban un juego completo de información genética, el ADN tiene que haberse duplicado antes.</span>",
+    "c) <span class=\"redactado\">En la fase S de la interfase.</span>",
+    "d) <span class=\"redactado\">No: la célula tiene puntos de control del ciclo (como el de G2) que impiden la entrada en mitosis si el ADN no se ha replicado por completo; si se dividiera, las células hijas recibirían información genética incompleta.</span>",
+    "e) <span class=\"redactado\">Porque las dos cromátidas hermanas de cada cromosoma son copias idénticas obtenidas por replicación semiconservativa, y en la anafase cada célula hija recibe una cromátida de cada cromosoma; en la mitosis no hay sobrecruzamiento.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 69",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 69, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-74",
+   "block": "Célula",
+   "topic": "Metafase de la mitosis y anafase",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El dibujo siguiente representa una fase de la mitosis:</b><br>a) ¿cuál? <span class=\"redactado\">[0,5]</span><br>b) Explique lo que sucede en ella. <span class=\"redactado\">[0,5]</span><br>c) Dibuje un esquema de la fase que sigue a la representada, <span class=\"redactado\">[0,5]</span><br>d) explique lo que sucede en la fase que ha dibujado. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Metafase.</span>",
+    "b) <span class=\"redactado\">Los cromosomas, muy condensados y con dos cromátidas, se sitúan en el plano ecuatorial formando la placa metafásica. Cada cromosoma se une por los cinetocoros de su centrómero a los microtúbulos cinetocóricos que llegan desde los dos polos del huso acromático.</span>",
+    "c) <span class=\"redactado\">Esquema de la anafase: el huso con los dos polos; las cromátidas hermanas ya separadas, cada una convertida en un cromosoma hijo, desplazándose hacia polos opuestos con forma de V (el centrómero por delante).</span>",
+    "d) <span class=\"redactado\">En la anafase se separan las cromátidas hermanas de cada cromosoma al dividirse el centrómero, y los microtúbulos cinetocóricos se acortan, arrastrándolas hacia polos opuestos; los microtúbulos polares se alargan y separan los polos. Así cada polo recibe un juego completo e idéntico de cromosomas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 74",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-74.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-74.thumb.webp",
+   "imageDesc": "Célula en división con el huso acromático; los cromosomas, de dos cromátidas, alineados en el centro y unidos a los microtúbulos cinetocóricos.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 74, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-76",
+   "block": "Célula",
+   "topic": "Anafases de la mitosis y de la meiosis en una célula 2n = 6",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Haga los esquemas de las siguientes fases de una célula con un número de cromosomas 2n=6:</b><br>a) Anafase de la mitosis <span class=\"redactado\">[0,5]</span><br>b) Anafase I de la división meiotica <span class=\"redactado\">[0,5]</span><br>c) Anafase II de la división meiotica <span class=\"redactado\">[0,5]</span><br>d) Telofase II de la división meiótica <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Anafase de la mitosis: hacia cada polo migran 6 cromosomas de una cromátida (las cromátidas hermanas separadas), es decir, tres pares de homólogos completos en cada polo.</span>",
+    "b) <span class=\"redactado\">Anafase I: hacia cada polo migran 3 cromosomas, cada uno con dos cromátidas: uno de cada par de homólogos (los homólogos se separan, las cromátidas siguen unidas).</span>",
+    "c) <span class=\"redactado\">Anafase II: en cada una de las dos células, hacia cada polo migran 3 cromosomas de una cromátida (se separan las cromátidas hermanas).</span>",
+    "d) <span class=\"redactado\">Telofase II: se forman cuatro núcleos (cuatro células) con 3 cromosomas de una cromátida cada uno (n = 3), que se descondensan, y se reconstruye la envoltura nuclear.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 76",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 76, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-77",
+   "block": "Célula",
+   "topic": "El ciclo celular: G1, S y G2",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Identifique el proceso del esquema y describa los procesos que ocurren durante las fases G1, S y G <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Es el ciclo celular, con la interfase (G1, S y G2) y la división (mitosis). G1: la célula crece, sintetiza proteínas y ARN y aumenta el número de orgánulos; hay un punto de control que decide si la célula se divide (o pasa a G0). S: se replica el ADN (cada cromosoma pasa a tener dos cromátidas) y se sintetizan histonas; se duplican los centriolos. G2: la célula sigue creciendo y sintetiza las proteínas necesarias para la división (como la tubulina del huso); se comprueba que el ADN se ha replicado correctamente antes de entrar en mitosis.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 77",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-77.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-77.thumb.webp",
+   "imageDesc": "Círculo dividido en G1, S, G2 y mitosis, del que salen dos células hijas.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 77, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-78",
+   "block": "Célula",
+   "topic": "Fases de la mitosis en microfotografías",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En la siguiente fotografía de una célula en mitosis:</b><br>a) identifica los procesos y explica con una frase qué está ocurriendo (utiliza las letras de las imágenes como referencia) <span class=\"redactado\">[1]</span><br>b) ordena en una secuencia temporal los sucesos señalados (de menos a más avanzado) <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">A: anafase; las cromátidas hermanas, ya separadas, migran hacia polos opuestos. B: metafase; los cromosomas están alineados en el plano ecuatorial (placa metafásica). C: telofase; los cromosomas han llegado a los polos y empiezan a descondensarse, mientras se separan los dos núcleos. D: profase; la cromatina se condensa en cromosomas dentro del núcleo.</span>",
+    "b) <span class=\"redactado\">D (profase) → B (metafase) → A (anafase) → C (telofase).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 78",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-78.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-78.thumb.webp",
+   "imageDesc": "Cuatro microfotografías: A, dos grupos de cromosomas que se separan; B, cromosomas en una banda central; C, dos masas en los polos unidas por fibras; D, núcleo con cromatina condensándose.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 78, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-80",
+   "block": "Célula",
+   "topic": "Etapas de la mitosis en una célula animal",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Con relación a la división celular por mitosis:</b><br>a) Cite de forma secuencial las diferentes etapas del proceso. Para ello escriba en orden adecuado las letras asignadas a los diferentes dibujos <span class=\"redactado\">[0,7]</span><br>b) Describa cuatro acontecimientos que están ocurriendo en la fase representada en el dibujo C <span class=\"redactado\">[0,65]</span><br>c) Razone si se trata de una célula animal o vegetal <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">B (profase) → D (metafase) → A (anafase tardía o telofase inicial) → C (telofase y citocinesis).</span>",
+    "b) <span class=\"redactado\">En C se completa la envoltura nuclear alrededor de cada juego de cromosomas; los cromosomas se descondensan; reaparecen los nucléolos; y el anillo contráctil de actina y miosina estrangula el citoplasma, formando el surco de segmentación que separa las dos células hijas (citocinesis).</span>",
+    "c) <span class=\"redactado\">Es una célula animal: tiene centrosomas con centriolos y la citocinesis se produce por estrangulamiento (anillo contráctil y surco de segmentación), no por un tabique o fragmoplasto como en las células vegetales, que además tienen pared.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 80",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-80.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-80.thumb.webp",
+   "imageDesc": "Cuatro dibujos: A, cromosomas en los polos con membrana nuclear en formación y anillo contráctil; B, cromosomas condensándose y huso en formación; C, dos núcleos completos y surco de segmentación; D, cromosomas alineados en el ecuador.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 80, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-81",
+   "block": "Célula",
+   "topic": "Metafase I de la meiosis en una célula 2n = 4",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La figura representa una célula cuyo número de cromosomas es 2n = 4. Las letras A, a, B, representan alelos de los genes situados en dichos cromosomas.</b><br>a) ¿A qué tipo de división celular pertenece la figura? <span class=\"redactado\">[0,35]</span><br>b) ¿Qué etapa representa? <span class=\"redactado\">[0,35]</span><br>c) Nombre los componentes celulares señalados con números <span class=\"redactado\">[0,35]</span><br>d) Comente los sucesos que acontecen en esta etapa <span class=\"redactado\">[0,35]</span><br>e) Dibuje la etapa siguiente de este proceso <span class=\"redactado\">[0,3]</span><br>f) Indique el resultado final de esta división en cuanto al número de células resultantes y el número de cromosomas en cada célula <span class=\"redactado\">[0,3]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">A la meiosis.</span>",
+    "b) <span class=\"redactado\">Metafase I: los cromosomas homólogos están apareados (bivalentes) en el plano ecuatorial. Cada homólogo tiene una cromátida con A y otra con a (y con B y b), porque ha habido sobrecruzamiento.</span>",
+    "c) <span class=\"redactado\">1: cromosoma (cromátida). 2: centrosoma (centriolos con el áster). 3: huso acromático (microtúbulos).</span>",
+    "d) <span class=\"redactado\">Los bivalentes se disponen en el plano ecuatorial, de forma que cada homólogo de un par queda orientado hacia un polo, al azar e independientemente de los demás pares; los cinetocoros de cada homólogo se unen a microtúbulos de un solo polo.</span>",
+    "e) <span class=\"redactado\">Anafase I: los cromosomas homólogos se separan y cada uno, con sus dos cromátidas (A y a), migra a un polo; a cada polo van dos cromosomas, uno de cada par.</span>",
+    "f) <span class=\"redactado\">Al final de la meiosis se obtienen cuatro células haploides, cada una con 2 cromosomas (n = 2) de una cromátida.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 81",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-81.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-81.thumb.webp",
+   "imageDesc": "Célula con dos pares de cromosomas apareados en el centro (alelos A y a, B y b), con el huso (3), centrosomas en los polos (2) y una cromátida señalada (1).",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 81, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-83",
+   "block": "Célula",
+   "topic": "Mitosis y meiosis: esquema, diferencias y función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique esquemáticamente los siguientes procesos:</b><br>a) mitosis <span class=\"redactado\">[0,7]</span><br>b) meiosis. <span class=\"redactado\">[0,65]</span><br>c) Comente las diferencias entre ellas y la función biológica de ambas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Mitosis: profase (condensación de los cromosomas, desaparición de la envoltura nuclear, formación del huso) → metafase (cromosomas en el plano ecuatorial) → anafase (separación de las cromátidas hermanas hacia los polos) → telofase (descondensación y nuevas envolturas nucleares), seguida de la citocinesis. Resultado: 2 células iguales (2n).</span>",
+    "b) <span class=\"redactado\">Meiosis: meiosis I (profase I con apareamiento y sobrecruzamiento; metafase I con bivalentes; anafase I con separación de homólogos; telofase I) y meiosis II (como una mitosis: separación de cromátidas). Resultado: 4 células haploides (n), distintas.</span>",
+    "c) <span class=\"redactado\">Diferencias: una división frente a dos; 2 células 2n idénticas frente a 4 células n distintas; sin apareamiento ni recombinación frente a con ellos. Función: la mitosis permite el crecimiento, la renovación de tejidos y la reproducción asexual, conservando la información genética; la meiosis forma gametos haploides para la reproducción sexual y genera variabilidad.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 83",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 83, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-84",
+   "block": "Célula",
+   "topic": "La meiosis: concepto, etapas, acontecimientos y significado",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>La Meiosis:</b><br>a) Concepto <span class=\"redactado\">[0,5]</span><br>b) Enumeración de las etapas <span class=\"redactado\">[0,5]</span><br>c) Acontecimientos más importantes de cada etapa <span class=\"redactado\">[0,5]</span><br>d) Significado biológico <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">División celular en la que, tras una replicación del ADN, se producen dos divisiones sucesivas, y una célula diploide (2n) da cuatro células haploides (n) genéticamente distintas.</span>",
+    "b) <span class=\"redactado\">Meiosis I: profase I, metafase I, anafase I y telofase I. Meiosis II: profase II, metafase II, anafase II y telofase II.</span>",
+    "c) <span class=\"redactado\">Profase I: los cromosomas se condensan, los homólogos se aparean (sinapsis) y se produce el sobrecruzamiento; desaparece la envoltura nuclear. Metafase I: los bivalentes se colocan en el ecuador, orientados al azar. Anafase I: se separan los homólogos, cada uno con sus dos cromátidas, hacia polos opuestos. Telofase I: se forman dos células haploides. Profase II y metafase II: los cromosomas se colocan en el ecuador. Anafase II: se separan las cromátidas hermanas. Telofase II: se forman cuatro núcleos haploides y, tras la citocinesis, cuatro células.</span>",
+    "d) <span class=\"redactado\">Permite la formación de gametos con la mitad de cromosomas, manteniendo constante el número de cromosomas de la especie en la reproducción sexual, y genera variabilidad genética (recombinación y segregación al azar).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 84",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 84, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-86",
+   "block": "Célula",
+   "topic": "Mitosis y meiosis: etapas, resultados y función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Compare los procesos de división celular: Mitosis y meiosis en cuanto a:</b><br>a) Sus etapas <span class=\"redactado\">[0,7]</span><br>b) Resultados de los mismos y células que se ven afectadas <span class=\"redactado\">[0,65]</span><br>c) Función biológica de ambas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La mitosis tiene una sola división (profase, metafase, anafase y telofase); la meiosis tiene dos (meiosis I y meiosis II, cada una con las cuatro fases), con una profase I larga en la que se aparean los homólogos y hay sobrecruzamiento.</span>",
+    "b) <span class=\"redactado\">La mitosis da 2 células diploides genéticamente idénticas a la madre y se produce en las células somáticas (y en eucariotas unicelulares); la meiosis da 4 células haploides genéticamente distintas y se produce en las células germinales de las gónadas (o en los esporangios de las plantas).</span>",
+    "c) <span class=\"redactado\">Mitosis: crecimiento, renovación y reparación de tejidos y reproducción asexual. Meiosis: formación de gametos para la reproducción sexual, manteniendo el número de cromosomas de la especie, y aumento de la variabilidad genética.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 86",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 86, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-87",
+   "block": "Célula",
+   "topic": "Cantidad de ADN a lo largo de una división: la meiosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 1,
+   "competencial": true,
+   "q": "En la siguiente gráfica se representa la cantidad de ADN en un tipo de división celular. Razone de qué tipo de división se trata: <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Es una meiosis. La cantidad de ADN (2) se duplica en la fase S (4), y después se reduce dos veces seguidas a la mitad: primero a 2, en la primera división (separación de los homólogos), y luego a 1, en la segunda (separación de las cromátidas), sin que haya replicación entre ambas. El resultado son células con la mitad del ADN de la célula inicial (haploides). En una mitosis, tras duplicarse, el ADN solo bajaría una vez, de 4 a 2.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 87",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-87.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-87.thumb.webp",
+   "imageDesc": "Cantidad de ADN por célula frente al tiempo: 2, sube a 4, baja a 2 y después a 1.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 87, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-94",
+   "block": "Célula",
+   "topic": "Sales minerales y cambios de volumen de una célula por ósmosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En relación con la base fisicoquímica de la vida:</b><br>a) Indique una función en los seres vivos de las sales minerales disueltas fosfato y carbonato y cite un ejemplo de función biológica de dos sales minerales sólidas. <span class=\"redactado\">[1]</span><br>b) En la gráfica se reflejan las variaciones de volumen que ha sufrido una célula cuando se añaden dos soluciones, A y B, de forma sucesiva al medio donde se encuentra. Explique razonadamente el cambio de volumen de la célula, indicando el nombre que recibe este fenómeno y cómo se denomina al medio en relación con este proceso, antes de añadir las soluciones y después de añadir la solución A y la solución B. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Fosfato y carbonato (bicarbonato) disueltos forman sistemas tampón que mantienen constante el pH. Sales sólidas: el fosfato cálcico forma los huesos y dientes, y el carbonato cálcico las conchas de moluscos y los caparazones.</span>",
+    "b) <span class=\"redactado\">El fenómeno es la ósmosis. Al principio el volumen es constante: el medio es isotónico. Al añadir A, el volumen aumenta: el medio pasa a ser hipotónico, entra agua en la célula y esta se hincha (turgencia). Al añadir B, el volumen disminuye mucho: el medio pasa a ser hipertónico, sale agua y la célula se encoge (plasmólisis en una célula vegetal o crenación en una animal).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 94",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-94.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-94.thumb.webp",
+   "imageDesc": "Volumen celular frente al tiempo: constante hasta A (5), sube hasta un máximo en B (10) y baja luego hasta un valor muy bajo.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 94, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-95",
+   "block": "Célula",
+   "topic": "Legumbres en remojo: entrada de agua",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": true,
+   "q": "Para cocinar ciertas legumbres, como los garbanzos o las judías, es necesario sumergirlas en agua la noche anterior. Al día siguiente las legumbres aparecerán hinchadas. Explique este fenómeno. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Las células de la semilla seca tienen una concentración de solutos mucho mayor que el agua en que se sumergen, de modo que el agua es un medio hipotónico y entra en las células por ósmosis (además, las macromoléculas de la semilla, como el almidón y las proteínas, absorben agua por imbibición). Las células ganan agua, aumentan su volumen y la legumbre se hincha (turgencia).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 95",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 95, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-96",
+   "block": "Célula",
+   "topic": "Plasmólisis y turgencia en células vegetales",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Explique las diferencias entre los términos de plasmólisis y turgencia en células vegetales. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La plasmólisis ocurre cuando una célula vegetal está en un medio hipertónico: pierde agua por ósmosis, la vacuola se reduce y la membrana plasmática se separa de la pared celular. La turgencia ocurre en un medio hipotónico: la célula gana agua, la vacuola se hincha y el contenido celular presiona contra la pared, que impide que la célula estalle; mantiene erguidas las partes no leñosas de la planta.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 96",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 96, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-97",
+   "block": "Célula",
+   "topic": "Transporte sin gasto de energía y bomba de Na⁺/K⁺",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La membrana celular aísla el contenido de la célula del resto del medio interno de los organismos. En ella se producen procesos en los que salen hacia el exterior, o entran en la célula, sustancias como iones minerales, moléculas de pequeño tamaño o agua. Algunos de estos intercambios de sustancias entre la célula y el medio interno, ocurren sin consumo de energía. Otros requieren de la participación de las denominadas “bombas”, en especial del sistema Na+/K+.</b><br>a) Identifique y describa dos procesos de transporte de sustancias sin consumo de energía a través de la membrana celular. <span class=\"redactado\">[1]</span><br>b) Describa el funcionamiento de la bomba Na+/K+, relacionándola con el equilibrio electrolítico a ambos lados de las membranas celulares. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Difusión simple: paso de moléculas pequeñas y apolares (O₂, CO₂, sustancias liposolubles) y del agua directamente a través de la bicapa, a favor de gradiente. Difusión facilitada: paso a favor de gradiente de sustancias polares o con carga mediante proteínas de membrana, ya sean canales (iones, agua por las acuaporinas) o transportadores o permeasas (glucosa, aminoácidos), que son específicos y saturables. Ninguna gasta energía.</span>",
+    "b) <span class=\"redactado\">La bomba de Na⁺/K⁺ es una proteína transmembrana con actividad ATPasa que transporta iones en contra de su gradiente: por cada ATP que hidroliza, saca 3 Na⁺ de la célula e introduce 2 K⁺. Así mantiene una concentración de Na⁺ mayor fuera y de K⁺ mayor dentro, y una diferencia de carga (potencial de membrana, interior negativo), necesaria para el impulso nervioso, el equilibrio osmótico (control del volumen celular) y el transporte acoplado de otras sustancias, como la glucosa.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 97",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 97, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-98",
+   "block": "Célula",
+   "topic": "Eucromatina y heterocromatina",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Respecto al núcleo celular: Indique las diferencias estructurales y funcionales entre la eucromatina y la heterocromatina. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Estructurales: la eucromatina está poco condensada (descondensada) y se tiñe débilmente; la heterocromatina está muy condensada, se tiñe intensamente y suele situarse junto a la envoltura nuclear y en zonas como los centrómeros y telómeros. Funcionales: la eucromatina es accesible a la ARN polimerasa y contiene los genes que se están transcribiendo (activos); la heterocromatina no se transcribe (genes inactivos). El grado de condensación es uno de los mecanismos de regulación de la expresión génica que permiten la diferenciación celular.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 98 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 98 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-100",
+   "block": "Metabolismo",
+   "topic": "Función del ATP en el metabolismo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Indique la función de la molécula de ATP en el metabolismo de la célula. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">El ATP es la molécula que almacena y transfiere energía en la célula: en los procesos catabólicos (respiración, fermentación) y en la fotosíntesis se sintetiza a partir de ADP y Pi, almacenando energía en sus enlaces fosfato, y al hidrolizarse a ADP + Pi libera esa energía para los procesos que la consumen: biosíntesis (anabolismo), transporte activo, contracción muscular o movimiento celular. Acopla así las reacciones que liberan energía con las que la necesitan.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 100 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 100 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-101",
+   "block": "Célula",
+   "topic": "Cuatro acontecimientos de la primera división meiótica",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Indique cuatro de los principales acontecimientos que tienen lugar durante la primera división meiótica. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Apareamiento de los cromosomas homólogos (sinapsis), formando bivalentes, en la profase I. Sobrecruzamiento entre cromátidas no hermanas de los homólogos, con intercambio de fragmentos (recombinación), en la profase I. Colocación de los bivalentes en el plano ecuatorial, con orientación al azar, en la metafase I. Separación de los cromosomas homólogos, cada uno con sus dos cromátidas, hacia polos opuestos en la anafase I, lo que reduce a la mitad el número de cromosomas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 101 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 101 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-102",
+   "block": "Célula",
+   "topic": "Función del nucléolo, RER, lisosomas y aparato de Golgi",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Indique una función del nucléolo, del retículo endoplasmático rugoso, de los lisosomas y del aparato de Golgi. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Nucléolo: síntesis del ARN ribosómico y ensamblaje de las subunidades de los ribosomas. Retículo endoplasmático rugoso: síntesis de proteínas de secreción, de membrana y lisosómicas. Lisosomas: digestión intracelular mediante enzimas hidrolíticas. Aparato de Golgi: modificación (glucosilación), clasificación y empaquetado de proteínas y lípidos, secreción y formación de lisosomas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 102 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 102 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-103",
+   "block": "Célula",
+   "topic": "Cuatro funciones de la membrana plasmática",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Indique cuatro funciones de la membrana celular. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Separa la célula del medio y mantiene su medio interno (barrera). Regula el intercambio de sustancias con el exterior (permeabilidad selectiva, transporte pasivo y activo, endocitosis y exocitosis). Permite el reconocimiento celular y la recepción de señales (glucocáliz, receptores de hormonas y neurotransmisores). Mantiene diferencias de concentración de iones y el potencial de membrana, necesario para el impulso nervioso; también interviene en la adhesión entre células.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 103 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 103 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-104",
+   "block": "Célula",
+   "topic": "Componentes del citoesqueleto y sus proteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Cite los tres elementos que configuran el citoesqueleto y las proteínas fundamentales que los forman. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Microfilamentos, formados por actina. Filamentos intermedios, formados por diversas proteínas fibrosas según el tipo de célula (como la queratina o la vimentina). Microtúbulos, formados por tubulina (dímeros de α- y β-tubulina).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 104 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 104 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-105",
+   "block": "Célula",
+   "topic": "Funciones del retículo endoplasmático rugoso y liso",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Cite las diferencias en cuanto a su función entre el retículo endoplasmático rugoso y retículo endoplasmático liso. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">El retículo endoplasmático rugoso, con ribosomas en su cara externa, sintetiza proteínas de secreción, de membrana y de los lisosomas, las introduce en su luz, donde se pliegan, y comienza su glucosilación. El retículo liso, sin ribosomas, sintetiza lípidos (fosfolípidos, colesterol, hormonas esteroideas), detoxifica sustancias (fármacos, alcohol), almacena Ca²⁺ (en el músculo) e interviene en la liberación de glucosa a partir del glucógeno en el hígado.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 105 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 105 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-106",
+   "block": "Célula",
+   "topic": "Tres orgánulos con doble membrana",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Cite tres orgánulos que posean doble membrana. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">El núcleo (envoltura nuclear), las mitocondrias y los cloroplastos (plastos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 106 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 106 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-107",
+   "block": "Metabolismo",
+   "topic": "El ATP y su síntesis por fosforilación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Identifique la molécula formada por adenina, ribosa y tres moléculas de ácido fosfórico. Indicar cómo se denomina la reacción en la que se sintetiza dicha molécula. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Es el ATP (adenosín trifosfato). Se sintetiza por fosforilación del ADP (ADP + Pi → ATP): fosforilación a nivel de sustrato, fosforilación oxidativa (en las mitocondrias) o fotofosforilación (en los cloroplastos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 107 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 107 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-108",
+   "block": "Metabolismo",
+   "topic": "Importancia ecológica de la fotosíntesis oxigénica",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Explique la importancia ecológica del proceso de fotosíntesis oxigénica. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La fotosíntesis oxigénica (de plantas, algas y cianobacterias) transforma la energía de la luz en energía química y produce materia orgánica a partir de CO₂ y agua: es la base de casi todas las cadenas tróficas, porque los organismos fotosintéticos son los productores. Además, libera O₂ al romper el agua, que mantiene el oxígeno de la atmósfera, necesario para la respiración aerobia, y forma la capa de ozono que filtra la radiación ultravioleta. También retira CO₂ de la atmósfera, lo que contribuye a regular el efecto invernadero.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 108 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 108 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-109",
+   "block": "Célula",
+   "topic": "Ribosomas eucarióticos, endocitosis y lisosomas, centrosoma",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Con respecto a algunas estructuras celulares:</b><br>a) Indique la estructura, composición molecular, función y localización de los ribosomas eucarióticos. <span class=\"redactado\">[0,7]</span><br>b) Indique la relación funcional entre el proceso de endocitosis y los lisosomas. <span class=\"redactado\">[0,65]</span><br>c) Indique cuál es la estructura del centrosoma eucariótico y su función. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Estructura: dos subunidades (mayor, 60S, y menor, 40S), que forman ribosomas de 80S, sin membrana. Composición: ARN ribosómico y proteínas. Función: síntesis de proteínas (traducción). Localización: libres en el citosol, unidos al retículo endoplasmático rugoso y a la envoltura nuclear; en mitocondrias y cloroplastos hay ribosomas más pequeños, parecidos a los bacterianos.</span>",
+    "b) <span class=\"redactado\">El material captado por endocitosis queda en una vesícula (endosoma o fagosoma) que se fusiona con un lisosoma primario, formando un lisosoma secundario; en él, las enzimas hidrolíticas digieren ese material (heterofagia), y las moléculas útiles pasan al citoplasma.</span>",
+    "c) <span class=\"redactado\">El centrosoma es el centro organizador de microtúbulos; en las células animales contiene un par de centriolos perpendiculares (cilindros de nueve tripletes de microtúbulos) rodeados de material pericentriolar, del que parten microtúbulos (áster). Organiza el citoesqueleto de microtúbulos y forma el huso acromático en la división celular; los centriolos también originan los cuerpos basales de cilios y flagelos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 109 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 109 (recogida de la PAU de Madrid), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-110",
+   "block": "Célula",
+   "topic": "Citosol, lisosomas y peroxisomas, ADN extranuclear y microfilamentos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación con diversas estructuras que podemos encontrar en las células eucariotas:</b><br>a) Cite dos funciones desarrolladas en el citosol o hialoplasma de las células animales. <span class=\"redactado\">[0,5]</span><br>b) Cite la diferencia fundamental en cuanto a su función entre un lisosoma y un peroxisoma. <span class=\"redactado\">[0,5]</span><br>c) Cite dos lugares donde podemos encontrar ADN fuera del núcleo y ribosomas no asociados a membrana ni al citosol. <span class=\"redactado\">[0,5]</span><br>d) Cite la proteína constituyente de los microfilamentos y una función que desarrollan los mismos en la célula. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Por ejemplo, la glucólisis y la síntesis de proteínas en los ribosomas libres (también la fermentación, la síntesis de ácidos grasos o el almacenamiento de glucógeno).</span>",
+    "b) <span class=\"redactado\">Los lisosomas realizan la digestión intracelular mediante enzimas hidrolíticas; los peroxisomas realizan reacciones de oxidación (por ejemplo, de ácidos grasos) con oxidasas que producen H₂O₂, y lo eliminan con la catalasa (función de detoxificación).</span>",
+    "c) <span class=\"redactado\">En las mitocondrias y en los cloroplastos, que tienen su propio ADN y sus propios ribosomas, en la matriz y en el estroma respectivamente.</span>",
+    "d) <span class=\"redactado\">La actina. Intervienen en la contracción muscular (con la miosina), en los movimientos celulares (pseudópodos), en el anillo contráctil de la citocinesis y en el mantenimiento de la forma celular (microvellosidades).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 110 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 110 (recogida de la PAU de Madrid), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-111",
+   "block": "Célula",
+   "topic": "Citocinesis animal y vegetal; fases de la división",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación con los procesos de división celular:</b><br>a) Describa el proceso de citocinesis en células animales e indique las diferencias con este proceso en células vegetales. <span class=\"redactado\">[1]</span><br>b) Indique en qué fase concreta se encontrarían las células en las que ocurren los procesos siguientes: 1) Desintegración de la envoltura nuclear y desaparición de los nucleolos; 2) Descondensación de los cromosomas y ensamblaje de la envoltura nuclear; 3) Replicación del ADN nuclear; 4) Escisión de los centrómeros. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">En las células animales, la citocinesis se produce por estrangulamiento: un anillo contráctil de actina y miosina, bajo la membrana en el plano ecuatorial, se contrae y forma un surco de segmentación que divide el citoplasma. En las vegetales, la pared rígida impide el estrangulamiento: vesículas del aparato de Golgi con material de la pared se acumulan en el ecuador, guiadas por los microtúbulos (fragmoplasto), y se fusionan formando un tabique o placa celular que crece hacia los lados y separa las dos células.</span>",
+    "b) <span class=\"redactado\">1) Profase (al final, prometafase). 2) Telofase. 3) Fase S de la interfase. 4) Anafase.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 111 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 111 (recogida de la PAU de Madrid), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-113",
+   "block": "Célula",
+   "topic": "Qué moléculas pasan libremente la membrana y cuáles necesitan transportadores",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "En relación con las membranas celulares: Indique qué característica tienen que tener las biomoléculas para poder pasar libremente por la membrana y cuáles necesitan transportadores, explicando por qué. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Pasan libremente por difusión simple las moléculas pequeñas y apolares (liposolubles), como el O₂, el CO₂, el N₂ o las hormonas esteroideas, y el agua y otras moléculas polares pequeñas sin carga, en pequeña cantidad, porque pueden atravesar el interior hidrófobo de la bicapa lipídica. Necesitan proteínas transportadoras o canales los iones (Na⁺, K⁺, Ca²⁺, Cl⁻) y las moléculas polares grandes (glucosa, aminoácidos, nucleótidos), porque su carga o su polaridad les impiden atravesar las colas hidrófobas de los fosfolípidos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 113 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 113 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-114",
+   "block": "Célula",
+   "topic": "El glucocáliz: definición, localización y función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Defina glicocálix, su localización y función. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">El glucocáliz es la capa de glúcidos (oligosacáridos) unidos a proteínas (glucoproteínas) y lípidos (glucolípidos) de la membrana plasmática. Se localiza en la cara externa de la membrana de las células animales. Funciones: reconocimiento celular (marcadores de identidad, como los antígenos de los grupos sanguíneos), recepción de señales (hormonas, virus), adhesión entre células y protección mecánica y química de la superficie celular.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 114 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 114 (recogida de la PAU de Madrid), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-117",
+   "block": "Célula",
+   "topic": "Fases de la mitosis en una célula animal",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En relación con los procesos de división celular:</b><br>a) Identifique el proceso representado en el esquema adjunto. Indique cuál es la función biológica de este proceso. <span class=\"redactado\">[0,7]</span><br>b) b) Identifique los elementos señalados con los números 1, 2 y 3 y razone en qué tipo de células eucarióticas tiene lugar el proceso del esquema. <span class=\"redactado\">[0,65]</span><br>c) Nombre y describa brevemente los procesos que tienen lugar en las fases A y C. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La mitosis (con la citocinesis). Su función es repartir de forma idéntica el material genético entre dos células hijas, lo que permite el crecimiento, la renovación de tejidos y la reproducción asexual.</span>",
+    "b) <span class=\"redactado\">1: envoltura nuclear (desintegrándose en la profase). 2: centrosoma con los centriolos (polo del huso). 3: surco de segmentación (anillo contráctil). Es una célula animal, porque tiene centriolos y la citocinesis ocurre por estrangulamiento (surco de segmentación).</span>",
+    "c) <span class=\"redactado\">A, profase: la cromatina se condensa en cromosomas de dos cromátidas, desaparecen el nucléolo y la envoltura nuclear, y los centrosomas se separan formando el huso acromático. C, anafase: se separan las cromátidas hermanas de cada cromosoma y migran hacia polos opuestos arrastradas por los microtúbulos cinetocóricos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 117 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-117.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-117.thumb.webp",
+   "imageDesc": "Cinco dibujos de una célula en división: A, profase (1, en el borde del núcleo); B, metafase (2, en un polo); C, anafase; D, telofase; E, dos células separándose (3, en el surco).",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 117 (recogida de la PAU de Madrid), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-119",
+   "block": "Célula",
+   "topic": "Identificar estructuras de una célula animal y su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Respecto a la morfología y fisiología celular:</b><br>a) Nombre las estructuras señaladas del 1 al 6 en el esquema adjunto. <span class=\"redactado\">[0,7]</span><br>b) Indique cuáles, de las estructuras señaladas en el esquema, están implicadas en: (a) organización del huso mitótico, (b) formación del fragmoplasto, (c) síntesis de ARNr, (d) endocitosis, (e) formación de lisosomas primarios, (f) fosforilación oxidativa. <span class=\"redactado\">[0,65]</span><br>c) Razone qué tipo de célula eucariota está representada en el esquema. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">1: aparato de Golgi. 2: retículo endoplasmático rugoso. 3: nucléolo. 4: mitocondria. 5: centrosoma (centriolos). 6: membrana plasmática.</span>",
+    "b) <span class=\"redactado\">(a) Organización del huso mitótico: 5. (b) Formación del fragmoplasto: el aparato de Golgi (1), aunque solo ocurre en células vegetales. (c) Síntesis de ARNr: 3. (d) Endocitosis: 6. (e) Formación de lisosomas primarios: 1 (a partir de enzimas sintetizadas en 2). (f) Fosforilación oxidativa: 4.</span>",
+    "c) <span class=\"redactado\">Es una célula animal: tiene centriolos y no tiene pared celular, cloroplastos ni una gran vacuola central.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 119 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-119.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-119.thumb.webp",
+   "imageDesc": "Célula con aparato de Golgi (1), retículo rugoso (2), núcleo con nucléolo (3), mitocondria (4), un par de centriolos (5) y membrana (6).",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 119 (recogida de la PAU de Madrid), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-120",
+   "block": "Célula",
+   "topic": "Cromosomas y cromátidas en las fases del ciclo de una célula 2n = 10",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "En relación con los procesos de división celular:<br>a) Para un organismo diploide con 2n = 10 cromosomas, indique el número de cromosomas y cromátidas que habría en cada una de las siguientes fases: (1) fase G1; (2) fase G2; (3) telofase; (4) telofase I; (5) telofase II; (6) metafase I. <span class=\"redactado\">[1]</span><br>b) Cite dos diferencias entre la división de una célula animal y la de una célula vegetal. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">(1) G1: 10 cromosomas y 10 cromátidas. (2) G2: 10 cromosomas y 20 cromátidas. (3) Telofase de la mitosis: 10 cromosomas y 10 cromátidas en cada núcleo hijo. (4) Telofase I: 5 cromosomas y 10 cromátidas en cada núcleo. (5) Telofase II: 5 cromosomas y 5 cromátidas en cada núcleo. (6) Metafase I: 10 cromosomas (5 bivalentes) y 20 cromátidas.</span>",
+    "b) <span class=\"redactado\">La citocinesis: en la animal, por estrangulamiento con un anillo contráctil (surco de segmentación); en la vegetal, por formación de un tabique (fragmoplasto) con vesículas del aparato de Golgi. Además, la célula animal forma el huso a partir de los centriolos (huso astral), y la vegetal sin centriolos (huso anastral).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 120 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 120 (recogida de la PAU de Madrid), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-121",
+   "block": "Célula",
+   "topic": "Consecuencias de la mitosis y la meiosis; fases de la mitosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes cuestiones:</b><br>a) Exponga las consecuencias biológicas de la mitosis y de la meiosis. <span class=\"redactado\">[1]</span><br>b) Explique las distintas fases de la mitosis. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Mitosis: produce dos células genéticamente idénticas a la madre, con el mismo número de cromosomas; permite el crecimiento y desarrollo de los pluricelulares, la renovación y reparación de tejidos y la reproducción asexual. Meiosis: produce células haploides genéticamente distintas, que son los gametos (o esporas); permite mantener constante el número de cromosomas de la especie en la reproducción sexual y aumenta la variabilidad genética por la recombinación y la segregación al azar.</span>",
+    "b) <span class=\"redactado\">Profase: la cromatina se condensa en cromosomas de dos cromátidas, desaparecen el nucléolo y la envoltura nuclear y se forma el huso acromático. Metafase: los cromosomas se colocan en el plano ecuatorial, unidos por sus cinetocoros a los microtúbulos. Anafase: se separan las cromátidas hermanas y migran a polos opuestos. Telofase: los cromosomas se descondensan, se forman las envolturas nucleares y reaparecen los nucléolos; a continuación, la citocinesis divide el citoplasma.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 121 (recogida de la PAU de Andalucía)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 121 (recogida de la PAU de Andalucía), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-176",
+   "block": "Célula",
+   "topic": "Diferencias y semejanzas entre mitocondrias y cloroplastos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "En forma de tabla, ponga cinco diferencias y 3 similitudes entre mitocondrias y cloroplastos. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Diferencias (mitocondria / cloroplasto): función, respiración celular / fotosíntesis; tipo de proceso, catabólico, consume materia orgánica y O₂ / anabólico, produce materia orgánica y O₂; membrana interna, con crestas / sin crestas, con un sistema de tilacoides aparte; pigmentos, no tiene / clorofilas y carotenoides; presencia, en casi todas las células eucariotas / solo en las fotosintéticas (plantas y algas); también: origen de los electrones, materia orgánica / agua. Semejanzas: ambos tienen doble membrana; ambos tienen ADN circular y ribosomas 70S propios; ambos sintetizan ATP mediante una cadena de transporte de electrones y una ATP sintasa (quimiosmosis); ambos tienen un origen endosimbiótico.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 176 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 176 (recogida de la PAU de La Rioja), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-177",
+   "block": "Célula",
+   "topic": "El cloroplasto: dibujo y procesos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Dibuje un cloroplasto y señale claramente sus componentes. Indique tres procesos fisiológicos importantes que se producen en estos orgánulos, señalando en qué parte de ellos se producen. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Dibujo: orgánulo lenticular con envoltura de dos membranas (externa e interna) y espacio intermembrana; estroma con ADN, ribosomas y granos de almidón; tilacoides apilados en grana unidos por tilacoides del estroma. Procesos: la fase luminosa de la fotosíntesis (captación de la luz, fotólisis del agua, transporte de electrones y síntesis de ATP y NADPH), en la membrana de los tilacoides; el ciclo de Calvin (fijación del CO₂ y síntesis de glúcidos), en el estroma; y la síntesis de algunas de sus proteínas y la replicación de su ADN, en el estroma (también la síntesis de almidón).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 177 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 177 (recogida de la PAU de La Rioja), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-178",
+   "block": "Célula",
+   "topic": "La vinblastina y los microtúbulos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "La vinblastina es un compuesto antitumoral que se obtiene de la hinca mayor (hierba doncella). Su actividad se basa en que interfiere en el ensamblaje de los microtúbulos. Justifique por qué tendrá utilidad para tratar distintos tipos de cáncer, y si afectará también a células no tumorales. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Al impedir el ensamblaje de los microtúbulos, la vinblastina impide que se forme el huso acromático, de modo que los cromosomas no pueden separarse y la célula queda detenida en metafase sin dividirse. Las células cancerosas se dividen de forma descontrolada y muy a menudo, así que son las más afectadas y el tumor deja de crecer. Sí afectará también a células no tumorales, sobre todo a las que se dividen mucho (médula ósea, epitelio intestinal, folículos pilosos), lo que explica efectos secundarios como la bajada de defensas o la caída del pelo; además, los microtúbulos tienen otras funciones (transporte en las neuronas, forma celular).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 178 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 178 (recogida de la PAU de La Rioja), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-179",
+   "block": "Célula",
+   "topic": "Fases de la mitosis en la raíz de cebolla y número de cromosomas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Identifique las fases de la mitosis en que se encuentran las células de cada una de las micrografías del dibujo adjunto:</b><br>a) ¿En qué orden las colocaría para que se correspondiesen con el orden temporal de la mitosis? Utilice los números asignados a cada imagen para indicar la secuencia. Justifique la respuesta <span class=\"redactado\">[0,7]</span><br>b) Si el número haploide de la cebolla es 24, ¿cuántos cromosomas tiene una célula del tallo de la cebolla? Justifique la respuesta <span class=\"redactado\">[0,65]</span><br>c) ¿Y un grano de polen de la misma planta? Justifique la respuesta <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">1: anafase (las cromátidas se separan hacia los polos). 2: profase (cromosomas condensándose dentro del núcleo). 3: interfase (núcleo con la cromatina descondensada). 4: metafase (cromosomas en el plano ecuatorial). 5: telofase y citocinesis (dos núcleos separados por la nueva pared). Orden: 3 → 2 → 4 → 1 → 5.</span>",
+    "b) <span class=\"redactado\">48 cromosomas: las células del tallo son somáticas, diploides (2n = 2 × 24).</span>",
+    "c) <span class=\"redactado\">24 cromosomas: el grano de polen se forma a partir de una espora producida por meiosis, de modo que sus células son haploides (n = 24).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 179 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-179.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-179.thumb.webp",
+   "imageDesc": "Cinco microfotografías de células de raíz: 1, cromosomas separándose en dos grupos; 2, núcleo con cromosomas condensándose; 3, núcleo en reposo; 4, cromosomas en el centro; 5, dos núcleos separados por un tabique.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 179 (recogida de la PAU de La Rioja), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-180",
+   "block": "Célula",
+   "topic": "Estructuras de la mitocondria y vías metabólicas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El esquema representa una mitocondria con diferentes detalles de su estructura.</b><br>a) Identifique las estructuras numeradas 1 a 8. <span class=\"redactado\">[1]</span><br>b) Indique dos vías metabólicas de las células eucariotas que tengan lugar exclusivamente en las mitocondrias y, para cada una de ellas, establezca una relación con al menos una de las estructuras indicadas en el esquema. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">1: matriz mitocondrial. 2: cresta mitocondrial. 3: ribosomas mitocondriales. 4: espacio intermembrana. 5: membrana externa. 6: membrana interna. 7: ATP sintasa. 8: complejos de la cadena de transporte de electrones (cadena respiratoria).</span>",
+    "b) <span class=\"redactado\">El ciclo de Krebs, que ocurre en la matriz (1), donde están sus enzimas; y la cadena respiratoria con la fosforilación oxidativa, que ocurre en la membrana interna (6), en los complejos de transporte de electrones (8) y la ATP sintasa (7), gracias al gradiente de protones creado con el espacio intermembrana (4). También la β-oxidación de los ácidos grasos, en la matriz.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 180 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-180.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-180.thumb.webp",
+   "imageDesc": "Mitocondria con ADN circular, matriz (1) y crestas (2); ampliación de una cresta con ribosomas (3), espacio intermembrana (4), membranas externa (5) e interna (6); ampliación de la membrana con la ATP sintasa (7) y los complejos de la cadena (8).",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 180 (recogida de la PAU de Asturias), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-181",
+   "block": "Célula",
+   "topic": "Mitosis y meiosis: células que intervienen y células resultantes",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "<b>Indique las diferencias más significativas entre mitosis y meiosis en relación a:</b><br>a) Los tipos de células que intervienen en los procesos. <span class=\"redactado\">[0,5]</span><br>b) El número de células resultantes. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La mitosis ocurre en las células somáticas (y en eucariotas unicelulares); la meiosis, en las células germinales que forman los gametos (en las gónadas) o las esporas.</span>",
+    "b) <span class=\"redactado\">La mitosis da 2 células hijas diploides, idénticas a la madre; la meiosis da 4 células hijas haploides, genéticamente distintas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 181 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 181 (recogida de la PAU de Asturias), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-182",
+   "block": "Célula",
+   "topic": "Cromosomas y cromátidas de las células hijas de una meiosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 1,
+   "competencial": true,
+   "q": "En el esquema adjunto, describa el número de cromosomas y cromátidas de las células hijas.¿Son idénticos los cromosomas de las células hijas respecto a la célula madre? Justifique la respuesta. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">El esquema es una meiosis de una célula con 2n = 4. Cada una de las cuatro células hijas tiene 2 cromosomas (n = 2), uno de cada par de homólogos, y cada cromosoma tiene una sola cromátida. No son idénticos a los de la célula madre: tienen la mitad de cromosomas y, además, por el sobrecruzamiento de la profase I, algunas cromátidas llevan fragmentos intercambiados con el homólogo (mezcla de colores), y por la segregación al azar cada célula recibe una combinación distinta de cromosomas de origen paterno y materno.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 182 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-182.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-182.thumb.webp",
+   "imageDesc": "Una célula con dos pares de cromosomas (rojos y verdes) pasa por la meiosis I y la II y da cuatro células con dos cromosomas cada una, algunos con fragmentos de los dos colores.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 182 (recogida de la PAU de Asturias), 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-183",
+   "block": "Célula",
+   "topic": "Cantidad de ADN de una célula humana: la meiosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En la gráfica se representa la variación a lo largo del tiempo de la cantidad de ADN de una célula del organismo humano.</b><br>a) ¿Qué proceso tiene lugar en la célula? Justifica tu respuesta <span class=\"redactado\">[0,5]</span><br>b) ¿Qué fases del proceso representan las letras A, B, C, D, E, F y G? <span class=\"redactado\">[0,5]</span><br>c) ¿En qué células del organismo tiene lugar este proceso? <span class=\"redactado\">[0,5]</span><br>d) Según los datos de la gráfica, ¿cuál es la cantidad de ADN (en pg) que hay en la inmensa mayoría de las células de ese organismo cuando no se dividen? Justifica tu respuesta. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La meiosis: tras duplicarse, la cantidad de ADN se reduce dos veces a la mitad y la célula final tiene la mitad del ADN que la inicial (de 6 a 3 pg).</span>",
+    "b) <span class=\"redactado\">A: fase G1 (6 pg). B: fase S, replicación del ADN (de 6 a 12 pg). C: fase G2 (12 pg). D: meiosis I hasta la telofase I (12 pg). E: final de la primera división, que reparte el ADN en dos células (6 pg). F: meiosis II (6 pg). G: final de la segunda división, células haploides (3 pg).</span>",
+    "c) <span class=\"redactado\">En las células germinales de las gónadas (testículos y ovarios), que dan lugar a los gametos.</span>",
+    "d) <span class=\"redactado\">6 pg: es la cantidad de las células somáticas diploides en G1 (o G0), antes de replicar su ADN.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 183 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-183.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-183.thumb.webp",
+   "imageDesc": "Cantidad de ADN (pg) frente al tiempo (horas): A, 6; B, sube a 12; C y D, 12; E, baja a 6; F, 6; G, baja a 3.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 183 (recogida de la PAU de Asturias), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-184",
+   "block": "Célula",
+   "topic": "El aparato de Golgi: descripción y funciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Conteste las siguientes cuestiones:</b><br>a) Identifique y describa este orgánulo. ¿En qué tipo de células está presente? <span class=\"redactado\">[1]</span><br>b) Identifique dos funciones que realice este orgánulo en las células y señale la importancia que tienen ambas para la vida de la célula. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es el aparato de Golgi: un conjunto de dictiosomas, pilas de 4-8 cisternas o sáculos aplanados de membrana, con una cara cis (convexa, de entrada, junto al retículo) y otra trans (cóncava, de salida), rodeados de vesículas. Está presente en las células eucariotas, animales y vegetales.</span>",
+    "b) <span class=\"redactado\">Modifica y madura las proteínas y lípidos procedentes del retículo endoplasmático (por ejemplo, completa su glucosilación) y los clasifica y empaqueta en vesículas, que se dirigen a la membrana (secreción por exocitosis, renovación de la membrana) o forman los lisosomas. Es importante porque permite a la célula exportar sustancias (hormonas, enzimas digestivas) y digerir material (lisosomas). En las células vegetales sintetiza además polisacáridos de la pared y forma el fragmoplasto en la citocinesis.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 184 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-184.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-184.thumb.webp",
+   "imageDesc": "Dibujo de un dictiosoma: varias cisternas curvas apiladas con vesículas a su alrededor.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 184 (recogida de la PAU de Asturias), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-185",
+   "block": "Célula",
+   "topic": "Componentes de la membrana plasmática (mosaico fluido)",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La imagen reproduce el modelo de una estructura de gran importancia en las células.</b><br>a) Indique el nombre de las estructuras u orgánulos celulares señaladas en el gráfico adjunto por líneas y representados por números. <span class=\"redactado\">[1]</span><br>b) Indique una de las funciones de cinco de estas estructuras (utilice un máximo de 10 palabras en cada caso). <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">1: proteína integral (transmembrana). 2: glucolípido. 3: glucoproteína. 4: colesterol. 5: oligosacárido (glúcido del glucocáliz). 6: proteína periférica (de la cara interna). 7: proteína transmembrana (en hélice α). 8: filamentos del citoesqueleto. 9: proteína canal (transmembrana). 10: fosfolípido.</span>",
+    "b) <span class=\"redactado\">Fosfolípidos: forman la bicapa, barrera semipermeable. Colesterol: regula la fluidez y estabiliza la membrana. Glucoproteínas y glucolípidos: reconocimiento celular. Proteína canal: transporte de iones y agua. Citoesqueleto: da forma y sostén a la membrana.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 185 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-185.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-185.thumb.webp",
+   "imageDesc": "Bicapa de fosfolípidos con proteínas integrales (1, 7, 9), una periférica (6), glucolípidos (2), glucoproteínas (3), colesterol (4), un oligosacárido (5), filamentos del citoesqueleto (8) y un fosfolípido (10).",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 185 (recogida de la PAU de Asturias), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-186",
+   "block": "Célula",
+   "topic": "Anafase I de la meiosis y sobrecruzamiento",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) Identifique el tipo de división celular representada en la imagen, así como la fase del mismo. Indique el nombre de las estructuras señaladas (1, 2, 3 y 4). <span class=\"redactado\">[0,7]</span><br>b) Explique en qué consiste el fenómeno de sobrecruzamiento, en qué fase de la división celular ocurre y que repercusión tiene. <span class=\"redactado\">[0,65]</span><br>c) La célula representada en la imagen, ¿es animal o vegetal? Razone la respuesta. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es una meiosis, en la anafase I: los cromosomas homólogos (cada uno con sus dos cromátidas) se separan hacia polos opuestos. 1: microtúbulos del huso acromático (cinetocóricos). 2: cromosomas homólogos (de dos cromátidas). 3: centriolos (centrosoma). 4: áster (microtúbulos astrales).</span>",
+    "b) <span class=\"redactado\">El sobrecruzamiento es el intercambio de fragmentos entre cromátidas no hermanas de dos cromosomas homólogos apareados. Ocurre en la profase I de la meiosis. Su repercusión es la recombinación genética: se forman nuevas combinaciones de alelos, lo que aumenta la variabilidad genética de los gametos y de la descendencia.</span>",
+    "c) <span class=\"redactado\">Animal: tiene centriolos y ásteres en los polos del huso (las células vegetales no los tienen).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 186 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-186.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-186.thumb.webp",
+   "imageDesc": "Célula en división: dos grupos de cromosomas (rojos y verdes) que se separan hacia los polos, con los microtúbulos (1), los cromosomas (2), los centriolos (3) y el áster (4).",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 186 (recogida de la PAU de Asturias), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-187",
+   "block": "Célula",
+   "topic": "Célula animal: estructuras, membrana plasmática y transporte activo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Responda las siguientes preguntas:<br>a) La figura adjunta representa de forma esquemática una célula. Indique el tipo celular, el nombre y un máximo de 10 palabras sobre una de las funciones de cada una de las estructuras numeradas del 1 al 10. <span class=\"redactado\">[0,7]</span><br>b) Describa cuáles son los componentes básicos de la membrana plasmática de esta célula. ¿Podría indicar cuál de estos elementos es el más asimétrico? <span class=\"redactado\">[0,65]</span><br>c) Explique las características del transporte activo, citando un ejemplo. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Célula eucariota animal. 1: aparato de Golgi (modifica, empaqueta y secreta proteínas). 2: centrosoma con centriolos (organiza los microtúbulos y el huso). 3: envoltura nuclear (separa el núcleo y regula el paso por sus poros). 4: retículo endoplasmático liso (síntesis de lípidos). 5: nucléolo (síntesis del ARN ribosómico). 6: núcleo (contiene el ADN y controla la célula). 7: citoesqueleto (forma y movimiento celular). 8: retículo endoplasmático rugoso (síntesis de proteínas). 9: mitocondria (respiración celular, ATP). 10: lisosoma (digestión intracelular).</span>",
+    "b) <span class=\"redactado\">Fosfolípidos (bicapa), colesterol, proteínas (integrales y periféricas) y glúcidos unidos a proteínas y lípidos (glucoproteínas y glucolípidos). El componente más asimétrico son los glúcidos: solo están en la cara externa, formando el glucocáliz (las proteínas también se disponen de forma asimétrica).</span>",
+    "c) <span class=\"redactado\">Transporta sustancias en contra de su gradiente de concentración, con gasto de energía (normalmente ATP), mediante proteínas transportadoras específicas (bombas), que pueden saturarse. Ejemplo: la bomba de Na⁺/K⁺, que saca 3 Na⁺ e introduce 2 K⁺ por cada ATP.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 187 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-187.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-187.thumb.webp",
+   "imageDesc": "Célula animal con aparato de Golgi (1), centrosoma (2), envoltura nuclear (3), retículo liso (4), nucléolo (5), núcleo (6), citoesqueleto (7), retículo rugoso (8), mitocondria (9) y lisosoma (10).",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 187 (recogida de la PAU de Asturias), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-188",
+   "block": "Célula",
+   "topic": "La mitocondria: identificación, función y partes",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La microfotografía (A) es de un corte del interior de una célula animal, en la que se observa un típico orgánulo celular cuya estructura también se detalla en (B).</b><br>a) Identifica de qué orgánulo celular se trata, e indica en qué tipos de células están presentes. Razona tus respuestas. <span class=\"redactado\">[0,7]</span><br>b) ¿Qué función celular tiene este orgánulo y qué papel desempeña el oxígeno en esa función? Explica brevemente qué tipo de reacciones bioquímicas tienen lugar en su interior. Razona tus respuestas. <span class=\"redactado\">[0,65]</span><br>c) Identifica las partes del esquema (B) numeradas de (1) a (4). <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es una mitocondria: se reconoce por su doble membrana y las crestas de la membrana interna. Está presente en casi todas las células eucariotas (animales, vegetales, hongos y protoctistas).</span>",
+    "b) <span class=\"redactado\">Su función es la respiración celular aerobia: oxida la materia orgánica para obtener energía en forma de ATP. El oxígeno es el aceptor final de los electrones de la cadena respiratoria y se reduce a agua; sin él la cadena se detiene. En su interior ocurren reacciones catabólicas de oxidación: la descarboxilación del piruvato, la β-oxidación de los ácidos grasos y el ciclo de Krebs, en la matriz, y el transporte de electrones y la fosforilación oxidativa (síntesis de ATP), en la membrana interna.</span>",
+    "c) <span class=\"redactado\">1: membrana interna. 2: membrana externa. 3: ADN mitocondrial. 4: matriz mitocondrial.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 188 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-188.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-188.thumb.webp",
+   "imageDesc": "A, micrografía electrónica de una mitocondria con crestas; B, esquema de una mitocondria cortada: 1, membrana interna; 2, membrana externa; 3, una molécula circular en la matriz; 4, matriz.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 188 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-190",
+   "block": "Célula",
+   "topic": "Célula animal: tipo, estructuras y funciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En la imagen inferior se muestra esquemáticamente la estructura de una célula.</b><br>a) Identifica de qué tipo de célula se trata y si es de tipo procariótico o eucariótico. Razona tus respuestas. <span class=\"redactado\">[0,7]</span><br>b) Identifica qué tipos de estructuras/orgánulos se señalan con los números de 1 a 8. <span class=\"redactado\">[0,65]</span><br>c) Explica brevemente las funciones que realizan en la célula las estructuras/orgánulos señaladas con los números 2, 3, 4 y 8. Razona tus respuestas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es una célula eucariota, porque tiene núcleo rodeado de envoltura y orgánulos membranosos; animal, porque tiene centriolos y no tiene pared celular, cloroplastos ni vacuola central.</span>",
+    "b) <span class=\"redactado\">1: ribosomas libres (polirribosomas). 2: aparato de Golgi. 3: mitocondria. 4: retículo endoplasmático rugoso. 5: núcleo. 6: nucléolo. 7: membrana plasmática. 8: centriolos (centrosoma).</span>",
+    "c) <span class=\"redactado\">2, aparato de Golgi: modifica, clasifica y empaqueta proteínas y lípidos para su secreción y forma los lisosomas. 3, mitocondria: respiración celular y síntesis de ATP. 4, RER: síntesis de proteínas de secreción y de membrana en sus ribosomas. 8, centriolos: organizan los microtúbulos del huso acromático en la división y originan cilios y flagelos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 190 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-190.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-190.thumb.webp",
+   "imageDesc": "Célula animal con ribosomas libres (1), aparato de Golgi (2), mitocondrias (3), retículo rugoso (4), núcleo (5), nucléolo (6), membrana plasmática (7) y centriolos (8).",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 190 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-c-191",
+   "block": "Célula",
+   "topic": "El cloroplasto: estructuras y metabolismo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En la imagen (A) se muestra el detalle de una estructura de un orgánulo celular que se esquematiza en (B).</b><br>a) Identifica de qué orgánulo celular se trata, e indica en qué tipos de células están presentes. Razona tus respuestas. <span class=\"redactado\">[0,7]</span><br>b) Identifica las estructuras que se señalan con los números de la viñeta (B), e indica la función que desempeñan. <span class=\"redactado\">[0,65]</span><br>c) ¿Qué papel desempeñan estos orgánulos en el metabolismo celular? Explica brevemente qué tipo de reacciones bioquímicas tienen lugar en su interior, qué tipo de compuestos se sintetizan y a partir de qué precursores. Razona tus respuestas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un cloroplasto: en la micrografía (A) se ven los tilacoides apilados en grana. Está en las células fotosintéticas de plantas y algas (por ejemplo, en el parénquima de las hojas).</span>",
+    "b) <span class=\"redactado\">1: membrana interna; 2: membrana externa (ambas forman la envoltura, que regula el intercambio con el citosol). 3: estroma (contiene ADN, ribosomas y enzimas; en él se realiza el ciclo de Calvin). 4: grana (pilas de tilacoides, con los pigmentos y la cadena de transporte de electrones de la fase luminosa). 5: tilacoide (del estroma; también interviene en la fase luminosa).</span>",
+    "c) <span class=\"redactado\">Realizan la fotosíntesis: transforman la energía luminosa en química. En la fase luminosa, en los tilacoides, se capta la luz, se rompe el agua (liberando O₂) y se sintetizan ATP y NADPH. En el ciclo de Calvin, en el estroma, se fija el CO₂ con esos ATP y NADPH y se sintetizan glúcidos (glucosa, almidón, sacarosa); también se sintetizan aminoácidos y ácidos grasos. Los precursores son compuestos inorgánicos: CO₂, H₂O, nitratos y sulfatos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 191 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-191.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-191.thumb.webp",
+   "imageDesc": "A, micrografía de grana apilados; B, esquema de un cloroplasto cortado: 2, membrana externa; 1, membrana interna; 3, estroma; 4, granum; 5, tilacoide.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque C · Biología celular, pregunta 191 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-evau-2021-13",
+   "block": "Célula",
+   "topic": "Células del hipotálamo sensibles a la concentración de sales: ósmosis",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2021",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En el hipotálamo, una parte de nuestro sistema nervioso, poseemos unas células que son sensibles a la concentración de sales del medio extracelular, de manera que actúan como «medidores» de dicha concentración. Dependiendo del medio, estas células modifican su volumen.</b><br>a) Defina el fenómeno físico que sufren estas células. Explique el comportamiento de estas células en función de la concentración del medio (utilice la terminología adecuada) [1,1].<br>b) ¿Cómo se llama el fenómeno por el que aumentan su volumen? ¿Y por el que disminuye? [0,4]<br>c) ¿Cuál es la diferencia de este fenómeno entre las células animales y vegetales? Razónelo [0,5].",
+   "c": [
+    "a) <mark class=\"clave-criterio\">Ósmosis</mark> (0,1): <mark class=\"clave-criterio\">flujo de agua</mark> entre dos soluciones de distinta concentración, separadas por una <mark class=\"clave-criterio\">membrana semipermeable</mark>, <mark class=\"clave-criterio\">desde la más diluida a la más concentrada</mark> hasta alcanzar igual presión osmótica (<mark class=\"clave-criterio\">equilibrio osmótico</mark>) (0,4). Por el carácter semipermeable de la membrana, el volumen cambia con la concentración del medio (0,6): en un medio <mark class=\"clave-criterio\">isotónico</mark> el movimiento de agua está equilibrado y el volumen no cambia; en un medio <mark class=\"clave-criterio\">hipertónico</mark> el agua sale y el <mark class=\"clave-criterio\">volumen disminuye</mark>; en un medio <mark class=\"clave-criterio\">hipotónico</mark> el agua entra y el <mark class=\"clave-criterio\">volumen aumenta</mark>.",
+    "b) Aumento de volumen: <mark class=\"clave-criterio\">turgencia o lisis</mark> (0,2). Disminución: <mark class=\"clave-criterio\">plasmólisis o crenasis</mark> (0,2).",
+    "c) La célula animal en un medio hipotónico <mark class=\"clave-criterio\">se hincha y se lisa</mark>, mientras que la vegetal está <mark class=\"clave-criterio\">protegida por su pared celular</mark>, que le permite seguir manteniendo su forma."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2021",
+    "referencia": "EvAU de Aragón, convocatoria extraordinaria 2021 (pregunta 13 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta de la EvAU de Aragón con sus criterios oficiales de corrección, recogida en el banco de la comisión (EvAU de Aragón, convocatoria extraordinaria 2021 (pregunta 13 de las recogidas en el bloque C del banco), 2 puntos). Resaltadas, las palabras clave de los criterios oficiales de corrección: son las que puntúan."
+  },
+  {
+   "id": "pau2025-aragon-evau-2021-14",
+   "block": "Célula",
+   "topic": "Célula vegetal y animal: estructuras, lisosomas y ADN",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2021",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) ¿A qué tipo de célula corresponden los dibujos A y B? [0,2]<br>b) Cite el nombre y la función de las estructuras numeradas (1 a 9) [0,9].<br>c) ¿Qué son los lisosomas? Indique su función, señalando dos procesos en los que intervengan [0,6].<br>d) ¿En qué estructuras de las células representadas podemos encontrar ADN? [0,3]",
+   "c": [
+    "a) A: <mark class=\"clave-criterio\">célula eucariota vegetal</mark>. B: <mark class=\"clave-criterio\">célula eucariota animal</mark>.",
+    "b) 1. <mark class=\"clave-criterio\">Núcleo</mark>: contiene el ADN; en él se produce la duplicación del ADN. 2. <mark class=\"clave-criterio\">Membrana plasmática</mark>: separa el medio intracelular y el extracelular. 3. <mark class=\"clave-criterio\">Mitocondria</mark>: respiración celular, producir ATP. 4. <mark class=\"clave-criterio\">Retículo endoplasmático rugoso</mark>: almacenamiento de las proteínas sintetizadas por los ribosomas para su glicosilación. 5. <mark class=\"clave-criterio\">Aparato de Golgi</mark>: secreción proteica, formación de la pared celular y de lisosomas. 6. <mark class=\"clave-criterio\">Centriolos</mark>: división celular y formación de cilios y flagelos. 7. <mark class=\"clave-criterio\">Vacuola</mark>: control osmótico, almacén de sustancias y digestión celular. 8. <mark class=\"clave-criterio\">Cloroplasto</mark>: fotosíntesis. 9. <mark class=\"clave-criterio\">Pared celular</mark>: protección mecánica y forma de la célula. (0,1 por respuesta correcta; basta una función por estructura.)",
+    "c) Son pequeñas <mark class=\"clave-criterio\">vesículas que contienen enzimas hidrolíticas</mark> que rompen macromoléculas (0,4). Intervienen en la <mark class=\"clave-criterio\">digestión del material que penetra por endocitosis o fagocitosis</mark> y en la digestión de <mark class=\"clave-criterio\">estructuras celulares</mark> que ya no son útiles (autofagia) (0,2).",
+    "d) <mark class=\"clave-criterio\">Núcleo, mitocondrias y cloroplastos</mark> (0,1 cada uno)."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2021",
+    "referencia": "EvAU de Aragón, convocatoria extraordinaria 2021 (pregunta 14 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-evau-14.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-evau-14.thumb.webp",
+   "imageDesc": "Dos células: A, vegetal, con pared (9), cloroplastos (8) y vacuola (7); B, animal, con centriolos (6); en ambas, núcleo (1), membrana (2), mitocondrias (3), retículo rugoso (4), Golgi (5) y lisosomas.",
+   "isNew": false,
+   "f": "Pregunta de la EvAU de Aragón con sus criterios oficiales de corrección, recogida en el banco de la comisión (EvAU de Aragón, convocatoria extraordinaria 2021 (pregunta 14 de las recogidas en el bloque C del banco), 2 puntos). Resaltadas, las palabras clave de los criterios oficiales de corrección: son las que puntúan."
+  },
+  {
+   "id": "pau2025-aragon-evau-2021-15",
+   "block": "Célula",
+   "topic": "Dónde ocurren diez procesos en una célula eucariota",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2021",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Indique en qué parte de la célula se llevarían a cabo los siguientes procesos en una célula eucariota (indicar el/los orgánulo/s y parte concreta del mismo/s, cuando sea posible):</b><br>a) fase luminosa de la fotosíntesis; <span class=\"redactado\">[0,25]</span> b) glucolisis; <span class=\"redactado\">[0,25]</span> c) fermentación láctica; <span class=\"redactado\">[0,25]</span> d) fosforilación oxidativa; <span class=\"redactado\">[0,25]</span> e) replicación del ADN; <span class=\"redactado\">[0,25]</span> f) ciclo de Krebs; <span class=\"redactado\">[0,25]</span> g) ciclo de Calvin; <span class=\"redactado\">[0,25]</span> h) pinocitosis; i) traducción; j) transcripción. [0,2 cada uno] <span class=\"redactado\">[0,25]</span> <i>(2 puntos)</i>",
+   "c": [
+    "a) <mark class=\"clave-criterio\">Tilacoides</mark> de los cloroplastos. b) <mark class=\"clave-criterio\">Citosol</mark>. c) <mark class=\"clave-criterio\">Citosol</mark>. d) <mark class=\"clave-criterio\">Crestas mitocondriales</mark>. e) <mark class=\"clave-criterio\">Núcleo</mark>. f) <mark class=\"clave-criterio\">Matriz mitocondrial</mark>. g) <mark class=\"clave-criterio\">Estroma</mark> del cloroplasto. h) <mark class=\"clave-criterio\">Membrana plasmática</mark>. i) <mark class=\"clave-criterio\">Ribosomas</mark>. j) <mark class=\"clave-criterio\">Nucléolo</mark>. <span class=\"redactado\">Así figura en el criterio oficial; en realidad el nucléolo solo transcribe el ARN ribosómico, y el resto de los genes se transcriben en todo el núcleo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2021",
+    "referencia": "EvAU de Aragón, convocatoria extraordinaria 2021 (pregunta 15 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta de la EvAU de Aragón con sus criterios oficiales de corrección, recogida en el banco de la comisión (EvAU de Aragón, convocatoria extraordinaria 2021 (pregunta 15 de las recogidas en el bloque C del banco), 2 puntos). Resaltadas, las palabras clave de los criterios oficiales de corrección: son las que puntúan."
+  },
+  {
+   "id": "pau2025-aragon-evau-2022-8",
+   "block": "Célula",
+   "topic": "Difusión y ósmosis en un tubo en U",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2022",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En el laboratorio se colocan dos soluciones con diferente concentración de soluto, separadas por una membrana permeable al agua y al soluto, tal y como muestra la figura. Transcurrido un tiempo, ambos compartimentos han igualado la concentración de soluto, pero no han variado el volumen.</b><br>a) ¿Qué fenómeno representa la figura? [0,5]<br>b) Si repitiésemos el experimento, pero con una membrana impermeable al soluto y permeable al agua, ¿cómo se llamaría el fenómeno que observaríamos? [0,5]<br>c) En este último caso, ¿cómo sería la concentración de soluto y el volumen al término de la prueba a un lado y otro de la membrana? Explíquelo [1].",
+   "c": [
+    "a) <mark class=\"clave-criterio\">Difusión simple</mark> a través de membrana.",
+    "b) <mark class=\"clave-criterio\">Ósmosis</mark>.",
+    "c) El agua podría atravesar la membrana, pero el soluto no. El agua pasaría <mark class=\"clave-criterio\">desde donde hay menos concentración de soluto hacia el lado donde es mayor</mark>, es decir, del lado izquierdo al derecho. Al final, el <mark class=\"clave-criterio\">volumen</mark> (la altura de la columna) del <mark class=\"clave-criterio\">lado derecho sería mayor</mark> y la <mark class=\"clave-criterio\">concentración</mark> de soluto se <mark class=\"clave-criterio\">igualaría</mark> a ambos lados de la membrana."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2022",
+    "referencia": "EvAU de Aragón, convocatoria extraordinaria 2022 (pregunta 8 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-evau-8.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-evau-8.thumb.webp",
+   "imageDesc": "Tubo en U con una membrana en el centro: el compartimento 1 tiene baja concentración de soluto y el 2 alta; al final, ambos tienen la misma concentración y el mismo volumen.",
+   "isNew": false,
+   "f": "Pregunta de la EvAU de Aragón con sus criterios oficiales de corrección, recogida en el banco de la comisión (EvAU de Aragón, convocatoria extraordinaria 2022 (pregunta 8 de las recogidas en el bloque C del banco), 2 puntos). Resaltadas, las palabras clave de los criterios oficiales de corrección: son las que puntúan."
+  },
+  {
+   "id": "pau2025-aragon-evau-2022-9",
+   "block": "Célula",
+   "topic": "Sistema de endomembranas, lisosomas, exocitosis y endocitosis",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2022",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En relación con la figura adjunta, conteste las siguientes cuestiones:</b><br>a) Indique el nombre de los orgánulos o estructuras señalados con los números 1, 2, 3, 4a y 4b [0,5].<br>b) Describa cómo es la estructura del orgánulo 2 y explique brevemente una de sus funciones. Lo mismo para el orgánulo 3 [0,6].<br>c) Identifique los procesos señalados como A y B [0,4].<br>d) Nombre dos procesos metabólicos que tengan lugar en el orgánulo señalado como 1 [0,5].",
+   "c": [
+    "a) 1. <mark class=\"clave-criterio\">Mitocondria</mark>. 2. <mark class=\"clave-criterio\">Retículo endoplásmico rugoso</mark> (RER). 3. <mark class=\"clave-criterio\">Aparato de Golgi</mark>. 4a. <mark class=\"clave-criterio\">Lisosoma primario</mark>. 4b. <mark class=\"clave-criterio\">Lisosoma secundario</mark>.",
+    "b) Orgánulo 2, RER: sistema membranoso de <mark class=\"clave-criterio\">sáculos aplanados comunicados</mark> entre sí, con <mark class=\"clave-criterio\">ribosomas</mark> fijados en el exterior de su membrana; se encarga de la <mark class=\"clave-criterio\">síntesis y almacenamiento de proteínas</mark>. Orgánulo 3, aparato de Golgi: formado por uno o varios <mark class=\"clave-criterio\">dictiosomas</mark> (de cuatro a ocho <mark class=\"clave-criterio\">sáculos discoidales</mark>) con vesículas, con una <mark class=\"clave-criterio\">cara cis</mark>, próxima al RER, y una <mark class=\"clave-criterio\">cara trans</mark>; se encarga del <mark class=\"clave-criterio\">transporte, maduración, acumulación y secreción de proteínas</mark> procedentes del RER, de la <mark class=\"clave-criterio\">glucosilación</mark> de lípidos y proteínas, de formar los <mark class=\"clave-criterio\">lisosomas</mark> y de sintetizar polisacáridos de la matriz extracelular o de la pared vegetal.",
+    "c) A: <mark class=\"clave-criterio\">Exocitosis</mark>. B: <mark class=\"clave-criterio\">Endocitosis</mark> o fagocitosis.",
+    "d) <mark class=\"clave-criterio\">Ciclo de Krebs</mark>; <mark class=\"clave-criterio\">β-oxidación</mark>; cadena respiratoria (<mark class=\"clave-criterio\">fosforilación oxidativa</mark>)."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2022",
+    "referencia": "EvAU de Aragón, convocatoria extraordinaria 2022 (pregunta 9 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-evau-9.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-evau-9.thumb.webp",
+   "imageDesc": "Esquema: mitocondria (1) que es digerida; retículo rugoso (2) y aparato de Golgi (3) del que salen lisosomas primarios (4a) que forman lisosomas secundarios (4b); vesículas que salen (A) y entran (B) por la membrana (5).",
+   "isNew": false,
+   "f": "Pregunta de la EvAU de Aragón con sus criterios oficiales de corrección, recogida en el banco de la comisión (EvAU de Aragón, convocatoria extraordinaria 2022 (pregunta 9 de las recogidas en el bloque C del banco), 2 puntos). Resaltadas, las palabras clave de los criterios oficiales de corrección: son las que puntúan."
+  },
+  {
+   "id": "pau2025-aragon-evau-2022-10",
+   "block": "Célula",
+   "topic": "Eritrocitos en tres disoluciones: ósmosis, crenación y hemólisis",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2022",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La imagen adjunta representa una suspensión de eritrocitos introducidos en tres disoluciones de NaCl de diferente concentración.</b><br>a) ¿Cuál es el nombre del proceso representado? [0,2]<br>b) Dada la reacción de estas células, explique cómo debe de ser la concentración salina de la disolución en cada caso (A, B y C), razonando el motivo por el que cambian de forma las células [0,9].<br>c) ¿Cómo se llama el fenómeno que están sufriendo las células en el caso A? ¿Y en el caso C? [0,6]<br>d) En base a los tipos de transporte que pueden darse en la membrana, si estas células se quedaran sin ATP en su interior, ¿este proceso seguiría ocurriendo? Razone su respuesta [0,3].",
+   "c": [
+    "a) <mark class=\"clave-criterio\">Ósmosis</mark>.",
+    "b) El agua tiende a moverse, a través de la <mark class=\"clave-criterio\">membrana semipermeable</mark>, del compartimento <mark class=\"clave-criterio\">más diluido al de mayor concentración</mark> de solutos, hasta igualarlas. A: medio <mark class=\"clave-criterio\">hipertónico</mark> (hiperosmótico): el exterior tiene más solutos y las células <mark class=\"clave-criterio\">han perdido agua</mark>. B: medio <mark class=\"clave-criterio\">isotónico</mark>: no hay pérdida ni ganancia neta de agua y conservan su volumen. C: medio <mark class=\"clave-criterio\">hipotónico</mark>: el agua <mark class=\"clave-criterio\">entra</mark> en las células, que se hinchan y llegan a romperse.",
+    "c) A: <mark class=\"clave-criterio\">crenación</mark> (crenasis). C: <mark class=\"clave-criterio\">turgencia</mark> (o <mark class=\"clave-criterio\">lisis</mark> celular, <mark class=\"clave-criterio\">hemólisis</mark> por tratarse de eritrocitos); en el dibujo se muestran ambos casos.",
+    "d) <mark class=\"clave-criterio\">Sí</mark>, porque es un <mark class=\"clave-criterio\">transporte pasivo</mark>: el agua se mueve <mark class=\"clave-criterio\">a favor de gradiente</mark>, sin coste de energía (ATP) para la célula."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2022",
+    "referencia": "EvAU de Aragón, convocatoria ordinaria 2022 (pregunta 10 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-evau-10.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-evau-10.thumb.webp",
+   "imageDesc": "Eritrocitos en tres disoluciones: A, arrugados; B, con su forma normal; C, hinchados y uno roto.",
+   "isNew": false,
+   "f": "Pregunta de la EvAU de Aragón con sus criterios oficiales de corrección, recogida en el banco de la comisión (EvAU de Aragón, convocatoria ordinaria 2022 (pregunta 10 de las recogidas en el bloque C del banco), 2 puntos). Resaltadas, las palabras clave de los criterios oficiales de corrección: son las que puntúan."
+  },
+  {
+   "id": "pau2025-aragon-evau-2022-11",
+   "block": "Célula",
+   "topic": "Mitocondria y retículo endoplasmático rugoso al microscopio electrónico",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2022",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda las siguientes cuestiones:</b><br>a) Indique qué orgánulos son los marcados con los números 1 y 2 [0,2].<br>b) Explique en un par de líneas la función principal de ambos orgánulos [0,6].<br>c) La fotografía, ¿podría pertenecer a una célula procariota? ¿Y vegetal? ¿Y animal? Razónelo [0,6].<br>d) La imagen de la derecha corresponde a una región ampliada del orgánulo 1. Indique los nombres de las estructuras numeradas del 3 al 6 [0,4].<br>e) Indique una ruta metabólica que se lleve a cabo en la región numerada como 6 [0,2].",
+   "c": [
+    "a) 1. <mark class=\"clave-criterio\">Mitocondria</mark>. 2. <mark class=\"clave-criterio\">Retículo endoplásmico rugoso</mark>.",
+    "b) RER: <mark class=\"clave-criterio\">síntesis y almacenamiento de proteínas</mark>, que se sintetizan en los ribosomas de su membrana citosólica. Mitocondria: interviene en la mayor parte de las <mark class=\"clave-criterio\">reacciones oxidativas</mark> celulares y obtiene energía que almacena en forma de <mark class=\"clave-criterio\">ATP</mark> (<mark class=\"clave-criterio\">respiración celular</mark>).",
+    "c) <mark class=\"clave-criterio\">No</mark> podría ser <mark class=\"clave-criterio\">procariota</mark>, porque estas <mark class=\"clave-criterio\">no tienen orgánulos membranosos</mark>. <mark class=\"clave-criterio\">Sí</mark> podría ser <mark class=\"clave-criterio\">vegetal</mark> y <mark class=\"clave-criterio\">sí</mark> podría ser <mark class=\"clave-criterio\">animal</mark>, porque ambas tienen orgánulos membranosos, entre ellos <mark class=\"clave-criterio\">mitocondrias y RER</mark>.",
+    "d) 3. <mark class=\"clave-criterio\">Membrana mitocondrial externa</mark>. 4. <mark class=\"clave-criterio\">Membrana mitocondrial interna</mark> (o espacio intermembrana). 5. <mark class=\"clave-criterio\">Cresta mitocondrial</mark> (o membrana interna). 6. <mark class=\"clave-criterio\">Matriz mitocondrial</mark>.",
+    "e) <span class=\"redactado\">El criterio no indica la respuesta; por ejemplo, el ciclo de Krebs o la β-oxidación de los ácidos grasos, que ocurren en la matriz.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2022",
+    "referencia": "EvAU de Aragón, convocatoria ordinaria 2022 (pregunta 11 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-evau-11.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-evau-11.thumb.webp",
+   "imageDesc": "Micrografía electrónica de una mitocondria (1) junto a retículo rugoso (2), con una ampliación de su borde: 3 y 4, membranas; 5, cresta; 6, matriz.",
+   "isNew": false,
+   "f": "Pregunta de la EvAU de Aragón con sus criterios oficiales de corrección, recogida en el banco de la comisión (EvAU de Aragón, convocatoria ordinaria 2022 (pregunta 11 de las recogidas en el bloque C del banco), 2 puntos). Resaltadas, las palabras clave de los criterios oficiales de corrección: son las que puntúan."
+  },
+  {
+   "id": "pau2025-aragon-evau-2022-12",
+   "block": "Célula",
+   "topic": "Gametos de una célula AaBb, dotación cromosómica y recombinación",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2022",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>A la derecha se representan los dos pares de cromosomas de una célula somática de un animal. Las letras indican los alelos que posee para un par de genes.</b><br>a) Conociendo la dotación cromosómica de este animal y con ayuda de las letras, represente los posibles gametos que podrá generar [0,4].<br>b) ¿Cuál es la dotación cromosómica de las células resultantes de dicha división? ¿Cuál es el significado biológico de este resultado? Razónelo [0,6].<br>c) ¿En qué consiste la recombinación genética? ¿En qué fase se produce? ¿Qué significado biológico tiene? [1]",
+   "c": [
+    "a) <mark class=\"clave-criterio\">AB; Ab; aB; ab</mark>.",
+    "b) Las células hijas tendrán <mark class=\"clave-criterio\">n=2</mark>. Se ha <mark class=\"clave-criterio\">reducido a la mitad el número de cromosomas</mark> (de 2n=4 a n=2), para que, al unirse dos gametos en la reproducción sexual, <mark class=\"clave-criterio\">se mantenga constante el número de cromosomas</mark> en la descendencia.",
+    "c) Es el proceso por el que los <mark class=\"clave-criterio\">cromosomas homólogos intercambian fragmentos</mark> de ADN de sus brazos mediante el <mark class=\"clave-criterio\">sobrecruzamiento</mark> (entrecruzamiento o crossing over). Se produce en la <mark class=\"clave-criterio\">profase I</mark> de la meiosis. Consigue <mark class=\"clave-criterio\">aumentar la variabilidad genética</mark> de los futuros gametos."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2022",
+    "referencia": "EvAU de Aragón, convocatoria ordinaria 2022 (pregunta 12 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-evau-12.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-evau-12.thumb.webp",
+   "imageDesc": "Dos pares de cromosomas homólogos: uno con los alelos A y a, otro con B y b.",
+   "isNew": false,
+   "f": "Pregunta de la EvAU de Aragón con sus criterios oficiales de corrección, recogida en el banco de la comisión (EvAU de Aragón, convocatoria ordinaria 2022 (pregunta 12 de las recogidas en el bloque C del banco), 2 puntos). Resaltadas, las palabras clave de los criterios oficiales de corrección: son las que puntúan."
+  },
+  {
+   "id": "pau2025-aragon-evau-2023-5",
+   "block": "Célula",
+   "topic": "Bicapa lipídica al microscopio electrónico: fosfolípidos",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2023",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Las membranas plasmáticas aparecen al microscopio electrónico como dos líneas oscuras separadas por una banda clara de unos 7-8 nm de espesor:</b><br>a) ¿Cómo se llaman las moléculas que forman parte de la membrana plasmática y que le dan este aspecto? [0,2]<br>b) Cite los componentes que forman parte de estas moléculas y el nombre de los enlaces que los unen entre sí [0,8].<br>c) ¿Cómo se llama la disposición descrita en el enunciado que se ve en la fotografía? ¿A qué componentes se corresponden las líneas oscuras? ¿Y la banda clara? ¿A qué se debe esta disposición? [1]",
+   "c": [
+    "a) <mark class=\"clave-criterio\">Fosfolípidos</mark>.",
+    "b) <mark class=\"clave-criterio\">Glicerina</mark> o glicerol, unida mediante <mark class=\"clave-criterio\">enlaces éster</mark> a los <mark class=\"clave-criterio\">ácidos grasos</mark> (normalmente dos); y un <mark class=\"clave-criterio\">grupo fosfato</mark> (ácido fosfórico), unido mediante <mark class=\"clave-criterio\">enlace fosfodiéster</mark> a la glicerina. Muchas veces al fosfato se une un <mark class=\"clave-criterio\">aminoalcohol</mark> mediante un enlace fosfodiéster. (0,2 puntos por componente y 0,1 por enlace, hasta 0,8.)",
+    "c) La disposición se llama <mark class=\"clave-criterio\">bicapa lipídica</mark> (0,2). Las <mark class=\"clave-criterio\">líneas oscuras</mark> corresponden al <mark class=\"clave-criterio\">grupo fosfato</mark> (y aminoalcoholes) (0,2), y la <mark class=\"clave-criterio\">banda clara</mark> a la glicerina y los <mark class=\"clave-criterio\">ácidos grasos</mark> (0,2). Se debe a que los componentes de las bandas oscuras son <mark class=\"clave-criterio\">hidrófilos (polares)</mark> y los de la banda clara <mark class=\"clave-criterio\">hidrófobos (apolares)</mark>: como la membrana está expuesta a un medio acuoso a ambos lados, los componentes polares interactúan con el agua y los hidrófobos quedan en el interior de la bicapa (0,4)."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2023",
+    "referencia": "EvAU de Aragón, convocatoria extraordinaria 2023 (pregunta 5 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta de la EvAU de Aragón con sus criterios oficiales de corrección, recogida en el banco de la comisión (EvAU de Aragón, convocatoria extraordinaria 2023 (pregunta 5 de las recogidas en el bloque C del banco), 2 puntos). Resaltadas, las palabras clave de los criterios oficiales de corrección: son las que puntúan."
+  },
+  {
+   "id": "pau2025-aragon-evau-2023-6",
+   "block": "Célula",
+   "topic": "Entrecruzamiento; metafase y anafase de la mitosis y de la meiosis I",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2023",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda a las siguientes preguntas:</b><br>a) ¿En qué consiste el entrecruzamiento (sobrecruzamiento o crossing over)? ¿En qué fase de la meiosis ocurre? [0,5]<br>b) ¿Qué repercusiones tiene el entrecruzamiento? ¿Por qué es importante la meiosis en la reproducción sexual? [0,5]<br>c) Indique la diferencia entre la metafase de la mitosis y la metafase de la primera división meiótica [0,5].<br>d) Señale las diferencias entre la anafase de la mitosis y la anafase de la primera división meiótica [0,5].",
+   "c": [
+    "a) Es un fenómeno de <mark class=\"clave-criterio\">intercambio de segmentos de ADN</mark> (genes) <mark class=\"clave-criterio\">entre cromátidas no hermanas y homólogas</mark> (0,3). Se produce durante la <mark class=\"clave-criterio\">profase I</mark> de la meiosis (0,2).",
+    "b) Al intercambiarse material genético, <mark class=\"clave-criterio\">aumenta la variación genética</mark> de la descendencia (0,25). La meiosis se lleva a cabo en la síntesis de los <mark class=\"clave-criterio\">gametos</mark>, que tienen la <mark class=\"clave-criterio\">mitad de la dotación cromosómica (n)</mark>; al unirse dos gametos, el individuo tiene la misma dotación que sus padres, propia de la especie (2n): gracias a la meiosis, el <mark class=\"clave-criterio\">número de cromosomas se mantiene constante</mark> a lo largo de las generaciones (0,25).",
+    "c) <mark class=\"clave-criterio\">Mitosis</mark>: desaparecida la membrana nuclear, los <mark class=\"clave-criterio\">cromosomas</mark> se unen en el <mark class=\"clave-criterio\">plano ecuatorial</mark> al huso (0,25). <mark class=\"clave-criterio\">Meiosis</mark>: son los <mark class=\"clave-criterio\">bivalentes</mark> (pares de cromosomas homólogos) los que se unen al huso (0,25).",
+    "d) <mark class=\"clave-criterio\">Mitosis</mark>: en la anafase <mark class=\"clave-criterio\">las cromátidas hermanas</mark> de cada cromosoma <mark class=\"clave-criterio\">se separan</mark> por sus centrómeros y un juego de cromosomas va a cada polo (0,25). <mark class=\"clave-criterio\">Meiosis I</mark>: las dos cromátidas de cada cromosoma del bivalente <mark class=\"clave-criterio\">se desplazan juntas</mark> (0,25). En resumen, en la meiosis se separan y migran los <mark class=\"clave-criterio\">cromosomas</mark> y en la mitosis las <mark class=\"clave-criterio\">cromátidas</mark>."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2023",
+    "referencia": "EvAU de Aragón, convocatoria extraordinaria 2023 (pregunta 6 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta de la EvAU de Aragón con sus criterios oficiales de corrección, recogida en el banco de la comisión (EvAU de Aragón, convocatoria extraordinaria 2023 (pregunta 6 de las recogidas en el bloque C del banco), 2 puntos). Resaltadas, las palabras clave de los criterios oficiales de corrección: son las que puntúan."
+  },
+  {
+   "id": "pau2025-aragon-evau-2023-7",
+   "block": "Célula",
+   "topic": "Difusión, ósmosis y transporte activo de una sustancia A",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2023",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La concentración extracelular de una sustancia A es de 0,09 mol/L, mientras que su concentración intracelular es de 0,01 mol/L:</b><br>a) Si esta sustancia A puede difundir a través de la membrana, ¿en qué sentido será su difusión neta y hasta qué momento difundirá? [0,4]<br>b) Imagine ahora que esta célula es impermeable a la sustancia A y solo difunde el solvente, ¿cómo se denomina este fenómeno? ¿Hacia dónde se moverá el solvente y hasta qué momento? [0,4]<br>c) ¿Qué ocurrirá con el volumen celular y cómo se llama el fenómeno en las células eucariotas? [0,6]<br>d) Ante las mismas concentraciones del enunciado, otra célula es capaz de expulsar la sustancia A al exterior. Indique qué tipo de transporte se estará utilizando en este caso y cuáles son las características principales en este tipo de transporte [0,6].",
+   "c": [
+    "a) La difusión neta será <mark class=\"clave-criterio\">desde el medio extracelular al intracelular</mark> y continuará <mark class=\"clave-criterio\">hasta que se alcance un equilibrio de concentración</mark> entre ambos lados de la membrana.",
+    "b) Se denomina <mark class=\"clave-criterio\">ósmosis</mark>. El agua se moverá <mark class=\"clave-criterio\">del medio más diluido al más concentrado</mark>, en este caso <mark class=\"clave-criterio\">del interior al exterior</mark> de la célula, <mark class=\"clave-criterio\">hasta que se igualen las concentraciones</mark>.",
+    "c) Al salir agua, la célula <mark class=\"clave-criterio\">perderá volumen</mark>. En las células vegetales se llama <mark class=\"clave-criterio\">plasmólisis</mark> y en las animales <mark class=\"clave-criterio\">crenación</mark>.",
+    "d) Un <mark class=\"clave-criterio\">transporte activo</mark>: el soluto se mueve <mark class=\"clave-criterio\">contra gradiente</mark> y supone un <mark class=\"clave-criterio\">gasto de energía</mark> para la célula."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2023",
+    "referencia": "EvAU de Aragón, convocatoria ordinaria 2023 (pregunta 7 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta de la EvAU de Aragón con sus criterios oficiales de corrección, recogida en el banco de la comisión (EvAU de Aragón, convocatoria ordinaria 2023 (pregunta 7 de las recogidas en el bloque C del banco), 2 puntos). Resaltadas, las palabras clave de los criterios oficiales de corrección: son las que puntúan."
+  },
+  {
+   "id": "pau2025-aragon-evau-2024-1",
+   "block": "Célula",
+   "topic": "Fragmento de una célula: identificar orgánulos y su función",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2024",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En el esquema adjunto se representa parte de una célula. Responda las siguientes preguntas:</b><br>a) Identifique las estructuras numeradas de 1 al 7 [0,7].<br>b) Indique una función de cada una de las estructuras numeradas [0,7].<br>c) ¿En qué otro orgánulo de la célula puede encontrarse la estructura 7? [0,2]<br>d) Teniendo en cuenta que el dibujo representa un fragmento de una célula, ¿podría decir de qué tipo de célula se trata? Razone su respuesta [0,4].",
+   "c": [
+    "a) 1. <mark class=\"clave-criterio\">Aparato de Golgi</mark>; 2. <mark class=\"clave-criterio\">Retículo endoplásmico liso</mark>; 3. <mark class=\"clave-criterio\">Retículo endoplásmico rugoso</mark>; 4. <mark class=\"clave-criterio\">Núcleo</mark>; 5. <mark class=\"clave-criterio\">Envoltura nuclear</mark>; 6. <mark class=\"clave-criterio\">Membrana plasmática</mark>; 7. <mark class=\"clave-criterio\">Ribosoma</mark>.",
+    "b) Son válidas estas u otras igualmente correctas. 1. Aparato de Golgi: <mark class=\"clave-criterio\">modificación, clasificación y empaquetamiento de proteínas y lípidos</mark> para su secreción o entrega a otras partes de la célula; síntesis de algunos polisacáridos; <mark class=\"clave-criterio\">producción de lisosomas</mark>. 2. REL: <mark class=\"clave-criterio\">síntesis de lípidos</mark>, incluidos fosfolípidos y esteroides; metabolismo de los carbohidratos; <mark class=\"clave-criterio\">desintoxicación</mark> de drogas y venenos. 3. RER: <mark class=\"clave-criterio\">síntesis de proteínas</mark> destinadas a la secreción, a la membrana o a los lisosomas; modificación y plegamiento de proteínas. 4. Núcleo: alberga la mayor parte del <mark class=\"clave-criterio\">material genético</mark> de la célula. 5. Envoltura nuclear: doble membrana que <mark class=\"clave-criterio\">separa el contenido nuclear del citoplasma</mark>, con <mark class=\"clave-criterio\">poros nucleares</mark> que permiten el transporte selectivo de moléculas (ARN, proteínas). 6. Membrana plasmática: <mark class=\"clave-criterio\">barrera selectiva</mark> que regula el paso de sustancias; comunicación celular mediante receptores; mantiene el equilibrio osmótico y el potencial eléctrico. 7. Ribosoma: complejos de ARN y proteínas responsables de la <mark class=\"clave-criterio\">síntesis de proteínas</mark> a partir del ARNm.",
+    "c) En las <mark class=\"clave-criterio\">mitocondrias</mark> o en los <mark class=\"clave-criterio\">cloroplastos</mark>.",
+    "d) Se trata de una <mark class=\"clave-criterio\">célula eucariota</mark>, por la presencia de <mark class=\"clave-criterio\">orgánulos membranosos</mark> como el núcleo, el RER o el Golgi. El alumno tendrá que justificar si puede ser vegetal o animal, argumentando que podría ser una <mark class=\"clave-criterio\">célula animal</mark> por <mark class=\"clave-criterio\">carecer de pared celular</mark>."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2024",
+    "referencia": "EvAU de Aragón, convocatoria extraordinaria 2024 (pregunta 1 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-evau-1.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-evau-1.thumb.webp",
+   "imageDesc": "Fragmento de célula: aparato de Golgi (1), retículo liso (2) y rugoso (3), núcleo (4), envoltura nuclear (5), membrana plasmática (6) y ribosomas (7).",
+   "isNew": false,
+   "f": "Pregunta de la EvAU de Aragón con sus criterios oficiales de corrección, recogida en el banco de la comisión (EvAU de Aragón, convocatoria extraordinaria 2024 (pregunta 1 de las recogidas en el bloque C del banco), 2 puntos). Resaltadas, las palabras clave de los criterios oficiales de corrección: son las que puntúan."
+  },
+  {
+   "id": "pau2025-aragon-evau-2024-2",
+   "block": "Célula",
+   "topic": "Mitosis y meiosis: diferencias, reproducción sexual y variabilidad",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2024",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas relacionadas con la mitosis y la meiosis:</b><br>a) Explique dos diferencias importantes que existen entre la mitosis y la meiosis. Para ello puede servirse de un ejemplo en el que se parta de una célula con una dotación cromosómica 2n=10 [0,8].<br>b) ¿Por qué la meiosis es importante en la reproducción sexual? Puede explicarlo apoyándose en el mismo ejemplo del apartado anterior [0,4].<br>c) ¿Por qué la meiosis es importante para la variabilidad de las especies? [0,4]<br>d) ¿Cuál es la diferencia fundamental entre la anafase I y la anafase II de la meiosis? [0,4]",
+   "c": [
+    "a) Por ejemplo: <mark class=\"clave-criterio\">número de divisiones</mark>: la mitosis tiene <mark class=\"clave-criterio\">una única división</mark> y da <mark class=\"clave-criterio\">dos células hijas</mark>; la meiosis comprende <mark class=\"clave-criterio\">dos divisiones</mark> sucesivas y da <mark class=\"clave-criterio\">cuatro células hijas</mark>. <mark class=\"clave-criterio\">Resultados genéticos</mark>: la mitosis produce células <mark class=\"clave-criterio\">genéticamente idénticas</mark> a la madre, con la misma dotación (<mark class=\"clave-criterio\">2n=10</mark>); la meiosis da células <mark class=\"clave-criterio\">haploides (n=5)</mark>, cada una <mark class=\"clave-criterio\">genéticamente única</mark>. También: la mitosis sirve para el <mark class=\"clave-criterio\">crecimiento, la reparación de tejidos</mark> y la reproducción asexual, y la meiosis para la <mark class=\"clave-criterio\">formación de gametos</mark>.",
+    "b) Porque <mark class=\"clave-criterio\">reduce a la mitad la dotación cromosómica</mark> de los gametos (de 2n a n): una célula 2n=10 da gametos n=5, y al unirse dos gametos en la <mark class=\"clave-criterio\">fecundación</mark> el zigoto recupera la dotación diploide (2n=10). Así se <mark class=\"clave-criterio\">mantiene constante el número de cromosomas</mark> de una generación a la siguiente.",
+    "c) Introduce variabilidad genética mediante el <mark class=\"clave-criterio\">entrecruzamiento</mark> (crossing over) en la profase I, en el que se intercambian segmentos de <mark class=\"clave-criterio\">cromosomas homólogos</mark>, y la <mark class=\"clave-criterio\">segregación independiente de los cromosomas homólogos</mark> en la anafase I. Así se forman gametos con <mark class=\"clave-criterio\">combinaciones genéticas únicas</mark>, base de la adaptación y la evolución.",
+    "d) En la <mark class=\"clave-criterio\">anafase I</mark> se separan los <mark class=\"clave-criterio\">cromosomas homólogos</mark>, cada uno todavía con <mark class=\"clave-criterio\">dos cromátidas</mark> unidas por el centrómero; en la <mark class=\"clave-criterio\">anafase II</mark> se separan las <mark class=\"clave-criterio\">cromátidas</mark> de cada cromosoma."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2024",
+    "referencia": "EvAU de Aragón, convocatoria extraordinaria 2024 (pregunta 2 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta de la EvAU de Aragón con sus criterios oficiales de corrección, recogida en el banco de la comisión (EvAU de Aragón, convocatoria extraordinaria 2024 (pregunta 2 de las recogidas en el bloque C del banco), 2 puntos). Resaltadas, las palabras clave de los criterios oficiales de corrección: son las que puntúan."
+  },
+  {
+   "id": "pau2025-aragon-evau-2024-3",
+   "block": "Célula",
+   "topic": "Lisosomas: función, origen, síntesis de sus enzimas y tipos",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2024",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) ¿Cuál es la función principal de los lisosomas y qué contienen principalmente en su interior? [0,6]<br>b) ¿A partir de qué orgánulo se originan los lisosomas? Explíquelo brevemente [0,4].<br>c) ¿Dónde se sintetizan los componentes mayoritarios que los lisosomas contienen en su interior? Explíquelo brevemente [0,4].<br>d) ¿Qué diferencia existe entre un lisosoma primario y uno secundario? [0,6]",
+   "c": [
+    "a) Se encargan de la <mark class=\"clave-criterio\">degradación de materiales biológicos</mark>: son el <mark class=\"clave-criterio\">sistema de digestión de la célula</mark>. Contienen principalmente <mark class=\"clave-criterio\">enzimas hidrolíticas</mark> o digestivas, capaces de romper todo tipo de biomoléculas.",
+    "b) Del <mark class=\"clave-criterio\">aparato de Golgi</mark>, un complejo de cisternas y vesículas que transitan desde la <mark class=\"clave-criterio\">cara cis</mark> (próxima al RER) hasta la <mark class=\"clave-criterio\">cara trans</mark>, con distintos destinos, entre ellos el lisosoma.",
+    "c) Las enzimas hidrolíticas se sintetizan en el <mark class=\"clave-criterio\">retículo endoplasmático rugoso</mark>; después son transportadas al <mark class=\"clave-criterio\">aparato de Golgi</mark>, donde se modifican y se dirigen a los lisosomas.",
+    "d) El <mark class=\"clave-criterio\">lisosoma primario</mark> aún <mark class=\"clave-criterio\">no ha entrado en contacto con el material a digerir</mark>. El <mark class=\"clave-criterio\">lisosoma secundario</mark> se forma cuando un primario <mark class=\"clave-criterio\">se fusiona con una vesícula</mark> que contiene material para ser digerido."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2024",
+    "referencia": "EvAU de Aragón, convocatoria ordinaria 2024 (pregunta 3 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta de la EvAU de Aragón con sus criterios oficiales de corrección, recogida en el banco de la comisión (EvAU de Aragón, convocatoria ordinaria 2024 (pregunta 3 de las recogidas en el bloque C del banco), 2 puntos). Resaltadas, las palabras clave de los criterios oficiales de corrección: son las que puntúan."
+  },
+  {
+   "id": "pau2025-aragon-evau-2024-4",
+   "block": "Célula",
+   "topic": "Componentes de la membrana plasmática, cara externa e interna",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2024",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La figura adjunta representa la membrana plasmática de una célula. Responda las siguientes preguntas:</b><br>a) Identifique cada uno de los componentes bioquímicos señalados (1-5). Sea lo más concreto posible [0,5].<br>b) ¿Cuál de los dos lados de la membrana representada es el intracelular y cuál el extracelular (A/B)? Razónelo [0,6].<br>c) ¿Cuál de los componentes de membrana tiene función de reconocimiento celular? [0,4]<br>d) Explique brevemente la función que podría tener la molécula señalada con el número 5 [0,5].",
+   "c": [
+    "a) 1) <mark class=\"clave-criterio\">Glucolípidos</mark>. 2) <mark class=\"clave-criterio\">Glucoproteína</mark>. 3) <mark class=\"clave-criterio\">Colesterol</mark>. 4) <mark class=\"clave-criterio\">Fosfolípido</mark>. 5) <mark class=\"clave-criterio\">Proteína transmembrana</mark> o proteína de canal (proteína intrínseca).",
+    "b) El lado <mark class=\"clave-criterio\">B es el intracelular</mark>: lo indica la presencia del <mark class=\"clave-criterio\">citoesqueleto</mark> y de las proteínas periféricas asociadas a él (también vale decir que en este lado <mark class=\"clave-criterio\">no hay glúcidos</mark>). El lado <mark class=\"clave-criterio\">A es el exterior</mark>, porque la mayor parte de los <mark class=\"clave-criterio\">hidratos de carbono</mark> unidos a proteínas y lípidos (<mark class=\"clave-criterio\">glucocálix</mark>) está en el lado extracelular.",
+    "c) Los <mark class=\"clave-criterio\">glúcidos unidos a las proteínas o lípidos</mark>; la capa de glucoproteínas y glucolípidos de la superficie externa es el <mark class=\"clave-criterio\">glucocálix</mark>.",
+    "d) Es una <mark class=\"clave-criterio\">proteína de canal o transportadora</mark>: su función es <mark class=\"clave-criterio\">facilitar el transporte de sustancias</mark> a través de la membrana; pueden ser <mark class=\"clave-criterio\">canales iónicos</mark> que dejan pasar iones o moléculas específicas que de otro modo no podrían atravesarla."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2024",
+    "referencia": "EvAU de Aragón, convocatoria ordinaria 2024 (pregunta 4 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-evau-4.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-evau-4.thumb.webp",
+   "imageDesc": "Membrana plasmática: cara A arriba con glúcidos, cara B abajo con filamentos; 1, glucolípido; 2, glucoproteína; 3, colesterol; 4, fosfolípido; 5, proteína transmembrana.",
+   "isNew": false,
+   "f": "Pregunta de la EvAU de Aragón con sus criterios oficiales de corrección, recogida en el banco de la comisión (EvAU de Aragón, convocatoria ordinaria 2024 (pregunta 4 de las recogidas en el bloque C del banco), 2 puntos). Resaltadas, las palabras clave de los criterios oficiales de corrección: son las que puntúan."
   },
   {
    "id": "pau2025-andalucia-modelo-1",
@@ -74402,32 +77277,6 @@ window.BIOCELIA_HISTORICO = {
    "isNew": true
   },
   {
-   "id": "pau2025-aragon-a-24",
-   "block": "Biomoléculas",
-   "topic": "Difusión, ósmosis y transporte activo de una sustancia A",
-   "anio": 2025,
-   "etiqueta": "Banco Aragón",
-   "hasImg": false,
-   "puntos": 2,
-   "competencial": true,
-   "q": "<b>La concentración extracelular de una sustancia A es de 0,09 mol/L, mientras que su concentración intracelular es de 0,01 mol/L:</b><br>a) Si esta sustancia A puede difundir a través de la membrana, ¿en qué sentido será su difusión neta y hasta qué momento se difundirá? <span class=\"redactado\">[0,5]</span><br>b) Imagine ahora que esta célula es impermeable a la sustancia A y solo difunde el solvente, ¿cómo se denomina este fenómeno? ¿Hacia dónde se moverá el solvente y hasta qué momento? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué ocurrirá con el volumen celular y cómo se llama el fenómeno en las células eucariotas? <span class=\"redactado\">[0,5]</span><br>d) Ante las mismas concentraciones del enunciado, otra célula es capaz de expulsar la sustancia A al exterior. Indique qué tipo de transporte se estará utilizando en este caso y cuáles son las características principales en este tipo de transporte. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
-   "c": [
-    "a) <span class=\"redactado\">La difusión neta será desde el exterior (0,09 mol/L) hacia el interior (0,01 mol/L), a favor de gradiente, hasta que se igualen las concentraciones a ambos lados de la membrana (equilibrio dinámico).</span>",
-    "b) <span class=\"redactado\">Es la ósmosis. El disolvente (agua) se moverá desde el medio hipotónico (el interior celular) hacia el hipertónico (el exterior) hasta que las concentraciones se igualen.</span>",
-    "c) <span class=\"redactado\">La célula pierde agua y su volumen disminuye: en las células animales se llama crenación (y, si tienen pared, como las vegetales, plasmólisis).</span>",
-    "d) <span class=\"redactado\">Transporte activo, ya que la sustancia sale en contra de su gradiente de concentración. Necesita energía (normalmente ATP), está mediado por proteínas transportadoras específicas (bombas), que pueden saturarse, y permite mantener concentraciones distintas dentro y fuera de la célula.</span>"
-   ],
-   "origen": {
-    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
-    "referencia": "Bloque A · Las biomoléculas, pregunta 24",
-    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
-    "criterios": null,
-    "examen_anio": 2025,
-    "verificado": true
-   },
-   "isNew": true
-  },
-  {
    "id": "pau2025-aragon-a-25",
    "block": "Biomoléculas",
    "topic": "Cuatro funciones de las proteínas con un ejemplo",
@@ -78808,6 +81657,2528 @@ window.BIOCELIA_HISTORICO = {
     "examen_anio": 2025,
     "verificado": true
    }
+  },
+  {
+   "id": "pau2025-aragon-c-2",
+   "block": "Célula",
+   "topic": "Relacionar orgánulos, procesos y localizaciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Célula y fisiología celular: relacionar la información de la columna de la izquierda con el correspondiente término de la columna de la derecha.<br>1. Las enzimas hidrolíticas se encuentran en · 2. El dictiosoma forma parte de · 3. La síntesis de ATP se produce mayoritariamente en · 4. La fase lumínica de la fotosíntesis se produce en · 5. Se encuentra solo en células animales · 6. La glucólisis acontece en · 7. La fase oscura de la fotosíntesis acontece en · 8. El ciclo de Krebs se produce en · 9. El orgánulo donde se sintetizan los lípidos es · 10. Los cromosomas contienen<br>a. Aparato de Golgi · b. Matriz mitocondrial · c. Citosol · d. Estroma · e. Tilacoides · f. Retículo endoplasmático liso · g. Centriolo · h. Crestas mitocondriales · i. Lisosomas · j. ADN <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">1-i (enzimas hidrolíticas: lisosomas); 2-a (dictiosoma: aparato de Golgi); 3-h (síntesis de ATP: crestas mitocondriales); 4-e (fase luminosa: tilacoides); 5-g (solo en células animales: centriolo); 6-c (glucólisis: citosol); 7-d (fase oscura: estroma); 8-b (ciclo de Krebs: matriz mitocondrial); 9-f (síntesis de lípidos: retículo endoplasmático liso); 10-j (los cromosomas contienen ADN).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 2",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-3",
+   "block": "Célula",
+   "topic": "Tres diferencias: procariota/eucariota, animal/vegetal, mitosis/meiosis, respiración/fotosíntesis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Diferencias:</b><br>a) Indicar tres diferencias entre célula procariota y célula eucariota. <span class=\"redactado\">[0,5]</span><br>b) Indicar tres diferencias entre célula animal y célula vegetal. <span class=\"redactado\">[0,5]</span><br>c) Indicar tres diferencias entre mitosis y meiosis. <span class=\"redactado\">[0,5]</span><br>d) Indicar tres diferencias entre respiración celular y fotosíntesis. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La célula procariota no tiene núcleo (su ADN está libre en el citoplasma, en el nucleoide) y la eucariota sí; la procariota no tiene orgánulos membranosos (mitocondrias, retículo, Golgi…) y la eucariota sí; los ribosomas procariotas son 70S y los eucariotas citoplasmáticos 80S (también: ADN circular sin histonas frente a ADN lineal con histonas; tamaño mucho menor).</span>",
+    "b) <span class=\"redactado\">La vegetal tiene pared celular de celulosa, cloroplastos y grandes vacuolas; la animal no tiene pared ni cloroplastos, sus vacuolas son pequeñas y tiene centriolos (la vegetal no).</span>",
+    "c) <span class=\"redactado\">La mitosis da 2 células hijas y la meiosis 4; la mitosis mantiene el número de cromosomas (2n → 2n) y la meiosis lo reduce a la mitad (2n → n); en la mitosis las células hijas son idénticas y en la meiosis distintas, por la recombinación y la segregación al azar de los homólogos (también: una división frente a dos; células somáticas frente a germinales).</span>",
+    "d) <span class=\"redactado\">La respiración es catabólica (degrada materia orgánica) y la fotosíntesis anabólica (la sintetiza); la respiración consume O₂ y desprende CO₂, y la fotosíntesis al revés; la respiración ocurre en las mitocondrias de casi todas las células eucariotas y la fotosíntesis en los cloroplastos de las células fotosintéticas, y usa la energía de la luz.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 3",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-4",
+   "block": "Célula",
+   "topic": "Identificar el cloroplasto y sus partes",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Las células eucariotas poseen diversos orgánulos:</b><br>a) Identifique el orgánulo cuyo esquema aparece en la figura adjunta, así como las distintas partes del mismo señaladas con números. <span class=\"redactado\">[1]</span><br>b) Indique el tipo de organismos en los que se encuentra este orgánulo <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un cloroplasto. 1: membrana interna. 2: grana (pila de tilacoides). 3: espacio intermembrana. 4: estroma. 5: ADN del cloroplasto (plastidial). 6: membrana externa. 7: ribosomas (plastorribosomas, 70S). 8: tilacoide del estroma (lámina intergranal).</span>",
+    "b) <span class=\"redactado\">En organismos fotosintéticos eucariotas: plantas y algas (en las células de las partes verdes de las plantas, como las del parénquima de las hojas).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 4",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-4.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-4.thumb.webp",
+   "imageDesc": "Cloroplasto cortado: 6 y 1, las dos membranas de la envoltura; 2, un granum enmarcado; 8, un tilacoide que une grana; 4 y 3, el interior; 5, ADN en rojo; 7, gránulos (ribosomas).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-6",
+   "block": "Célula",
+   "topic": "Esquema de la meiosis: sinapsis, sobrecruzamiento y etapas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Explique brevemente, basándose en el siguiente esquema:</b><br>a) ¿Qué representa este esquema? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué ha ocurrido en las etapas 2 y 3? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué significado biológico y repercusiones tienen los sucesos ocurridos entre esas etapas? <span class=\"redactado\">[0,5]</span><br>d) Explique brevemente la parte del proceso que falta. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La meiosis: una célula diploide con dos pares de cromosomas homólogos que, tras dos divisiones, da cuatro células haploides.</span>",
+    "b) <span class=\"redactado\">En la profase I, los cromosomas homólogos se aparean (sinapsis), formando bivalentes o tétradas, y entre cromátidas no hermanas de los homólogos se produce el sobrecruzamiento (entrecruzamiento o crossing-over): intercambian fragmentos, como se ve en el cambio de color de los cromosomas.</span>",
+    "c) <span class=\"redactado\">El sobrecruzamiento produce recombinación genética: las cromátidas llevan nuevas combinaciones de alelos de origen paterno y materno. Junto con la segregación al azar de los homólogos en la anafase I, hace que los gametos sean genéticamente distintos entre sí y de la célula madre, lo que aumenta la variabilidad genética de la descendencia.</span>",
+    "d) <span class=\"redactado\">Faltan la telofase I y la citocinesis, que separan las dos primeras células, y la profase II (entre 4 y 5); y, antes de todo el proceso, la interfase, en cuya fase S se replicó el ADN. En la telofase I los cromosomas, con dos cromátidas, llegan a los polos y se forman dos células haploides; en la profase II se forma de nuevo el huso, y en la metafase y anafase II (5 y 6) se separan las cromátidas hermanas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 6",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-6.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-6.thumb.webp",
+   "imageDesc": "Meiosis en siete pasos: 1-3, cromosomas homólogos que se aparean e intercambian fragmentos; 4, separación de homólogos; 5-6, dos células en segunda división; 7, cuatro células hijas.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-8",
+   "block": "Célula",
+   "topic": "Ciclo celular; diferencias entre mitosis y meiosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "En cuanto al ciclo celular:<br>a) Definir ciclo celular. <span class=\"redactado\">[1]</span><br>b) Indicar las diferencias entre mitosis y meiosis en cuanto a: i. Tipo de células en las que se producen. ii. Número y características de los cromosomas de las células hijas formadas en cada caso y en relación con las células de las que proceden. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es el conjunto de etapas por las que pasa una célula desde que se forma, por división de otra, hasta que se divide a su vez. Comprende la interfase (G1, S y G2), en la que la célula crece y replica su ADN, y la división (mitosis y citocinesis).</span>",
+    "b) <span class=\"redactado\">i. La mitosis se produce en las células somáticas (y en organismos unicelulares eucariotas); la meiosis, en las células germinales que van a formar gametos (o esporas, en plantas). ii. La mitosis da dos células con el mismo número de cromosomas que la madre (2n → 2n) e idénticos a ellos (cada cromosoma hijo es una de las dos cromátidas hermanas). La meiosis da cuatro células con la mitad de cromosomas (2n → n), un cromosoma de cada par de homólogos, y genéticamente distintas entre sí y de la madre, por la recombinación y la segregación al azar.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 8",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-9",
+   "block": "Célula",
+   "topic": "Sobrecruzamiento en la profase I; dotación cromosómica; esquema de la mitocondria",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Explique brevemente, basándose en el siguiente esquema:</b><br>a) ¿Qué representa este esquema? <span class=\"redactado\">[0,4]</span><br>b) ¿Qué ha ocurrido en las etapas 4 y 5? <span class=\"redactado\">[0,4]</span><br>c) ¿Qué significado biológico y repercusiones tienen los sucesos de las etapas 4 y 5? <span class=\"redactado\">[0,4]</span><br>d) Compare la dotación cromosómica de la célula inicial, con la de las células que se generan después de todo el proceso. <span class=\"redactado\">[0,4]</span><br>e) Represente un esquema del orgánulo, que participa en el consumo de oxígeno en la célula, indicando sus partes. <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La profase I de la meiosis: los cromosomas homólogos (cada uno con dos cromátidas) se aparean y se produce el sobrecruzamiento.</span>",
+    "b) <span class=\"redactado\">En 4 se produce el sobrecruzamiento: dos cromátidas no hermanas de los homólogos se rompen y se intercambian fragmentos; en 5 se ven los quiasmas, los puntos donde ha ocurrido el intercambio, al empezar a separarse los homólogos.</span>",
+    "c) <span class=\"redactado\">Es la recombinación genética: las cromátidas resultantes combinan alelos de origen paterno y materno, de modo que los gametos son distintos entre sí, lo que aumenta la variabilidad genética de la descendencia, base para la selección natural.</span>",
+    "d) <span class=\"redactado\">La célula inicial es diploide (2n, con los dos cromosomas de cada par); al final de la meiosis se generan cuatro células haploides (n), con un solo cromosoma de cada par y la mitad de ADN.</span>",
+    "e) <span class=\"redactado\">Esquema: orgánulo alargado con una membrana externa lisa y una membrana interna con pliegues (crestas) hacia el interior; entre ellas, el espacio intermembrana; dentro, la matriz, con ADN circular, ribosomas y enzimas; en la membrana interna, la cadena de transporte de electrones y la ATP sintasa.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 9",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-9.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-9.thumb.webp",
+   "imageDesc": "Seis círculos: 1, dos cromosomas homólogos; 2, se acercan; 3, emparejados; 4, cruzamiento entre cromátidas (flecha); 5 y 6, los homólogos se separan con fragmentos intercambiados.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-10",
+   "block": "Célula",
+   "topic": "La meiosis: etapas, significado y diferencias con la mitosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Contesta las siguientes preguntas referentes a la meiosis:</b><br>a) Concepto y breve descripción de las etapas. <span class=\"redactado\">[0,7]</span><br>b) Significado biológico. <span class=\"redactado\">[0,65]</span><br>c) Diferencias entre meiosis y mitosis. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un tipo de división celular en la que una célula diploide da cuatro células haploides, mediante dos divisiones sucesivas precedidas de una sola replicación del ADN. Meiosis I (reduccional): profase I (condensación, apareamiento de homólogos y sobrecruzamiento), metafase I (los bivalentes se sitúan en el plano ecuatorial), anafase I (se separan los cromosomas homólogos, cada uno con sus dos cromátidas) y telofase I. Meiosis II (como una mitosis): profase II, metafase II, anafase II (se separan las cromátidas hermanas) y telofase II.</span>",
+    "b) <span class=\"redactado\">Permite formar gametos haploides, de modo que al unirse en la fecundación se recupera el número de cromosomas de la especie, que así se mantiene constante; y genera variabilidad genética por el sobrecruzamiento y la segregación al azar de los homólogos.</span>",
+    "c) <span class=\"redactado\">La mitosis tiene una división y la meiosis dos; la mitosis da 2 células diploides idénticas y la meiosis 4 haploides distintas; en la meiosis hay apareamiento de homólogos y sobrecruzamiento y en la mitosis no; la mitosis ocurre en células somáticas (crecimiento, reparación, reproducción asexual) y la meiosis en las germinales (formación de gametos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 10",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-11",
+   "block": "Célula",
+   "topic": "Sobrecruzamiento entre cromátidas no hermanas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Observe el siguiente esquema y responda:</b><br>a) Describa lo que trata de expresar la imagen y a qué proceso pertenece. Razone su respuesta. <span class=\"redactado\">[0,5]</span><br>b) ¿En qué momento del ciclo celular ocurre? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué repercusiones tiene? Razone su respuesta. <span class=\"redactado\">[0,5]</span><br>d) ¿En qué tipo de células ocurre? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Representa el sobrecruzamiento (crossing-over) entre dos cromosomas homólogos: dos cromátidas no hermanas intercambian fragmentos, de modo que los alelos e y f cambian de cromátida. Pertenece a la meiosis, porque solo en ella se aparean los homólogos.</span>",
+    "b) <span class=\"redactado\">En la profase I de la meiosis.</span>",
+    "c) <span class=\"redactado\">Produce recombinación genética: se forman cromátidas con nuevas combinaciones de alelos (por ejemplo, a c f y b d e), de modo que los gametos son genéticamente distintos, lo que aumenta la variabilidad de la descendencia.</span>",
+    "d) <span class=\"redactado\">En las células germinales (precursoras de los gametos) de los organismos con reproducción sexual.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 11",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-11.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-11.thumb.webp",
+   "imageDesc": "Dos cromosomas homólogos (claro: alelos a, c, e; oscuro: b, d, f) se emparejan, intercambian el extremo entre dos cromátidas y dan cuatro cromátidas, dos de ellas con los alelos e y f intercambiados.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-17",
+   "block": "Célula",
+   "topic": "Célula animal: identificar orgánulos y su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El esquema representa una célula:</b><br>a) ¿Se trata de una célula procariota o eucariota, animal o vegetal ? Razone la respuesta. <span class=\"redactado\">[0,7]</span><br>b) Identifique las estructuras indicadas por los números del 1 al 7: <span class=\"redactado\">[0,65]</span><br>c) Indique brevemente las funciones de las estructuras anteriormente identificadas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es una célula eucariota, porque tiene núcleo y orgánulos membranosos, y animal, porque tiene centriolos y no tiene pared celular, cloroplastos ni una gran vacuola.</span>",
+    "b) <span class=\"redactado\">1: mitocondria. 2: núcleo (nucleoplasma). 3: nucléolo. 4: envoltura nuclear. 5: centriolos (centrosoma). 6: retículo endoplasmático rugoso. 7: aparato de Golgi.</span>",
+    "c) <span class=\"redactado\">Mitocondria: respiración celular, obtención de ATP. Núcleo: contiene el ADN y controla la actividad celular; en él se replica y se transcribe el ADN. Nucléolo: síntesis del ARN ribosómico y ensamblaje de las subunidades de los ribosomas. Envoltura nuclear: separa el núcleo del citoplasma y regula el intercambio a través de los poros. Centriolos: organizan los microtúbulos (huso acromático en la división, cilios y flagelos). RER: síntesis de proteínas de secreción y de membrana, en sus ribosomas. Aparato de Golgi: modifica, clasifica y empaqueta proteínas y lípidos, forma vesículas de secreción y lisosomas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 17",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-17.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-17.thumb.webp",
+   "imageDesc": "Célula redondeada con núcleo y nucléolo (2, 3), envoltura nuclear (4), retículo con ribosomas (6), aparato de Golgi (7), mitocondrias (1) y un par de centriolos (5).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-21",
+   "block": "Célula",
+   "topic": "Una función de diez orgánulos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Cite una función con la que esté relacionado cada uno de los siguientes orgánulos:</b><br>a) Lisosomas. <span class=\"redactado\">[0,25]</span><br>b) Retículo endoplasmático rugoso (RER). <span class=\"redactado\">[0,25]</span><br>c) Aparato de Golgi. <span class=\"redactado\">[0,25]</span><br>d) Centriolos. <span class=\"redactado\">[0,25]</span><br>e) Mitocondrias. <span class=\"redactado\">[0,25]</span><br>f) Nucleolo. <span class=\"redactado\">[0,25]</span><br>g) Retículo endoplasmático liso (REL). <span class=\"redactado\">[0,25]</span><br>h) Membrana plasmática. i) Vacuolas. j) Núcleo. <span class=\"redactado\">[0,25]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Lisosomas: digestión intracelular, mediante enzimas hidrolíticas.</span>",
+    "b) <span class=\"redactado\">RER: síntesis de proteínas de secreción, de membrana y de los lisosomas, y su glucosilación inicial.</span>",
+    "c) <span class=\"redactado\">Aparato de Golgi: modificación (glucosilación), clasificación y empaquetado de proteínas y lípidos; secreción; formación de lisosomas.</span>",
+    "d) <span class=\"redactado\">Centriolos: organizan los microtúbulos del huso acromático y forman los cuerpos basales de cilios y flagelos.</span>",
+    "e) <span class=\"redactado\">Mitocondrias: respiración celular aerobia y obtención de ATP.</span>",
+    "f) <span class=\"redactado\">Nucléolo: síntesis del ARN ribosómico y formación de las subunidades ribosómicas.</span>",
+    "g) <span class=\"redactado\">REL: síntesis de lípidos (fosfolípidos, colesterol, hormonas esteroideas) y detoxificación.</span>",
+    "h) <span class=\"redactado\">Membrana plasmática: separa la célula del medio y regula el intercambio de sustancias (permeabilidad selectiva); reconocimiento celular.</span>",
+    "i) <span class=\"redactado\">Vacuolas: almacenan agua y sustancias, y en las células vegetales mantienen la turgencia.</span>",
+    "<span class=\"redactado\">j) Núcleo: contiene el ADN y controla la actividad celular (replicación y transcripción).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 21",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-24",
+   "block": "Célula",
+   "topic": "Transporte activo y pasivo a través de la membrana",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas sobre el transporte de membrana:</b><br>a) Explique brevemente el transporte activo. <span class=\"redactado\">[1]</span><br>b) Explique brevemente el transporte pasivo. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El transporte activo mueve sustancias en contra de su gradiente de concentración (o electroquímico), por lo que consume energía, normalmente ATP. Lo realizan proteínas transportadoras específicas (bombas), como la bomba de Na⁺/K⁺, que expulsa 3 Na⁺ y introduce 2 K⁺ por cada ATP.</span>",
+    "b) <span class=\"redactado\">El transporte pasivo mueve sustancias a favor de su gradiente, sin gasto de energía. Puede ser difusión simple, a través de la bicapa (moléculas pequeñas y apolares, como O₂ y CO₂, y el agua), o difusión facilitada, mediante proteínas de membrana: proteínas canal (iones, agua por las acuaporinas) o proteínas transportadoras o permeasas (glucosa, aminoácidos).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 24",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-25",
+   "block": "Célula",
+   "topic": "Orgánulos y funciones en animales, vegetales y procariotas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Indique con las letras A (animales), V (vegetales) y P (procariotas) cuál de los orgánulos y las funciones con ellos relacionados, citados a continuación, están presentes en esos tipos de organismos:<br>a. Pared celular: exoesqueleto. Permite a las células vivir en un medio hipotónico. · b. Membrana plasmática: controla el intercambio de sustancias. · c. Retículo endoplásmico liso: sintetizar lípidos. · d. Cilios: desplazamiento del líquido extracelular. · e. Mitocondrias: respiración celular. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Pared celular (exoesqueleto que permite vivir en un medio hipotónico): V y P. b) Membrana plasmática: A, V y P. c) Retículo endoplasmático liso: A y V. d) Cilios (desplazamiento del líquido extracelular): A (no los hay en las plantas ni en las procariotas, que tienen flagelos de otro tipo). e) Mitocondrias: A y V.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 25",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-26",
+   "block": "Célula",
+   "topic": "Función de ribosomas, lisosomas, cilios y retículo endoplasmático",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique brevemente la función que desempeñan los siguientes orgánulos:</b><br>a) Los ribosomas. <span class=\"redactado\">[0,5]</span><br>b) Los lisosomas. <span class=\"redactado\">[0,5]</span><br>c) Los cilios. <span class=\"redactado\">[0,5]</span><br>d) El retículo endoplasmático. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Ribosomas: síntesis de proteínas (traducción del ARNm).</span>",
+    "b) <span class=\"redactado\">Lisosomas: digestión intracelular de sustancias captadas por endocitosis (heterofagia) y de orgánulos propios (autofagia), mediante enzimas hidrolíticas.</span>",
+    "c) <span class=\"redactado\">Cilios: movimiento de la célula o desplazamiento del líquido que la rodea (por ejemplo, el moco en la tráquea).</span>",
+    "d) <span class=\"redactado\">Retículo endoplasmático: el rugoso sintetiza proteínas de secreción, de membrana y lisosómicas; el liso sintetiza lípidos y participa en la detoxificación; ambos transportan sustancias por el interior de la célula.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 26",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-29",
+   "block": "Célula",
+   "topic": "Cloroplasto al microscopio electrónico: envoltura, estroma y grana",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Observe atentamente la imagen de microscopía electrónica y conteste:</b><br>a) ¿De qué orgánulo se trata? ¿En qué se ha basado para la identificación? <span class=\"redactado\">[1]</span><br>b) ¿Qué son las estructuras señaladas con los números 1, 2 y 3? ¿Qué función fundamental cumple cada una de estas estructuras? <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un cloroplasto. Se reconoce por su forma ovalada, la doble membrana que lo rodea y, sobre todo, por los sistemas de membranas internas, los tilacoides, apilados en grana (las zonas oscuras).</span>",
+    "b) <span class=\"redactado\">1: envoltura (membranas externa e interna): separa el orgánulo del citosol y regula el intercambio de sustancias. 2: estroma: en él se realiza el ciclo de Calvin (fijación del CO₂) y contiene ADN, ribosomas y enzimas. 3: grana (tilacoides apilados): en su membrana están los fotosistemas y la cadena de transporte de electrones, donde ocurre la fase luminosa de la fotosíntesis (captación de la luz, fotólisis del agua y síntesis de ATP y NADPH).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 29",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-29.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-29.thumb.webp",
+   "imageDesc": "Micrografía electrónica de un cloroplasto: 1, su borde (envoltura); 2, la zona clara interior (estroma); 3, pilas oscuras de membranas (grana).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-31",
+   "block": "Célula",
+   "topic": "Una función de diez orgánulos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Cite una función con la que esté relacionado cada uno de los siguientes orgánulos: lisosomas, retículo endoplasmático liso, ribosomas, aparato de Golgi, centrosoma, mitocondrias, nucléolo, retículo endoplasmático rugoso, cilios, membrana plasmática. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Lisosomas: digestión intracelular. Retículo endoplasmático liso: síntesis de lípidos y detoxificación. Ribosomas: síntesis de proteínas. Aparato de Golgi: modificación, empaquetado y secreción de proteínas y lípidos; formación de lisosomas. Centrosoma: organiza los microtúbulos (huso acromático en la división celular). Mitocondrias: respiración celular y síntesis de ATP. Nucléolo: síntesis del ARN ribosómico y ensamblaje de los ribosomas. Retículo endoplasmático rugoso: síntesis de proteínas de secreción y de membrana. Cilios: movimiento celular o del líquido que rodea la célula. Membrana plasmática: regula el intercambio de sustancias (permeabilidad selectiva) y el reconocimiento celular.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 31",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-32",
+   "block": "Metabolismo",
+   "topic": "ATP sintasa en las crestas mitocondriales",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Observe el esquema y explique lo que representa, relacionándolo con el proceso global que ocurre en la cresta. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">El esquema representa una mitocondria y, ampliados, una cresta de la membrana interna con sus partículas y la ATP sintasa. En la membrana interna se encuentra la cadena de transporte de electrones, que recibe los electrones del NADH y el FADH₂ (procedentes del ciclo de Krebs y otras rutas) y los cede al O₂, que se reduce a agua. La energía liberada se usa para bombear protones (H⁺) desde la matriz al espacio intermembrana, creando un gradiente electroquímico. Los protones vuelven a la matriz a través de la ATP sintasa, que aprovecha ese flujo para sintetizar ATP a partir de ADP y Pi (como muestra el esquema). Es la fosforilación oxidativa (teoría quimiosmótica), la etapa de la respiración celular que produce la mayor parte del ATP.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 32",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-32.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-32.thumb.webp",
+   "imageDesc": "Mitocondria cortada con sus crestas; ampliaciones de una cresta con partículas y de la ATP sintasa, por la que pasan H+ y que forma ATP a partir de ADP y Pi.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-33",
+   "block": "Célula",
+   "topic": "Lisosomas: origen, composición, función y tipos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Referente a los lisosomas, responda breve y concisamente:</b><br>a) ¿Cuál es su origen? <span class=\"redactado\">[0,5]</span><br>b) ¿Cuál es su composición? <span class=\"redactado\">[0,5]</span><br>c) ¿Cuál es su función? <span class=\"redactado\">[0,5]</span><br>d) Diferencie lisosoma primario y lisosoma secundario <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Se forman a partir del aparato de Golgi (de su cara trans), como vesículas que contienen enzimas sintetizadas en el retículo endoplasmático rugoso.</span>",
+    "b) <span class=\"redactado\">Una membrana sencilla que rodea un interior ácido (pH ≈ 5) con enzimas hidrolíticas (hidrolasas ácidas: proteasas, lipasas, nucleasas, glucosidasas, fosfatasas). La membrana tiene bombas de protones y proteínas glucosiladas que la protegen de las enzimas.</span>",
+    "c) <span class=\"redactado\">La digestión intracelular: degradan sustancias captadas por endocitosis o fagocitosis (heterofagia) y orgánulos o componentes propios dañados (autofagia).</span>",
+    "d) <span class=\"redactado\">El lisosoma primario está recién formado y solo contiene las enzimas, sin haber digerido nada. El secundario resulta de la fusión de un primario con una vesícula que contiene el material que se va a digerir (fagosoma, endosoma o autofagosoma), y en él se produce la digestión.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 33",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-34",
+   "block": "Célula",
+   "topic": "Comparación entre mitocondrias y cloroplastos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Compare la mitocondria y el cloroplasto, indicando dos diferencias estructurales y dos diferencias funcionales; dos semejanzas estructurales y dos semejanzas funcionales. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Diferencias estructurales: la membrana interna de la mitocondria forma crestas, mientras que el cloroplasto tiene un tercer sistema de membranas, los tilacoides, separado de la membrana interna; el cloroplasto tiene pigmentos fotosintéticos (clorofila) en los tilacoides. Diferencias funcionales: la mitocondria realiza la respiración celular (catabolismo, consume O₂ y materia orgánica) y el cloroplasto la fotosíntesis (anabolismo, produce O₂ y materia orgánica a partir de CO₂ y agua usando la luz). Semejanzas estructurales: ambos tienen doble membrana; ambos tienen ADN circular propio y ribosomas 70S (similares a los bacterianos). Semejanzas funcionales: ambos producen ATP mediante una cadena de transporte de electrones y una ATP sintasa (quimiosmosis); ambos transforman energía y pueden sintetizar algunas de sus propias proteínas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 34",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-36",
+   "block": "Célula",
+   "topic": "Cuadro comparativo entre células procariotas y eucariotas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Realice un cuadro comparativo entre las células procariotas y eucariotas <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Núcleo: procariota, no (ADN en el nucleoide); eucariota, sí, con envoltura nuclear. ADN: circular, sin histonas, con plásmidos / lineal, asociado a histonas, en varios cromosomas. Orgánulos membranosos: no / sí (mitocondrias, cloroplastos, retículo, Golgi, lisosomas…). Ribosomas: 70S / 80S en el citoplasma (70S en mitocondrias y cloroplastos). Citoesqueleto: no desarrollado / sí. Pared celular: casi siempre, de peptidoglucano (mureína) / solo en vegetales (celulosa) y hongos (quitina). Tamaño: 1-10 µm / 10-100 µm. División: bipartición / mitosis y meiosis. Organismos: bacterias y arqueas / protoctistas, hongos, plantas y animales.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 36",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-39",
+   "block": "Célula",
+   "topic": "Ribosomas: estructura, composición, función y localización",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Respecto a los ribosomas:</b><br>a) ¿qué estructura poseen? <span class=\"redactado\">[0,5]</span><br>b) ¿qué composición química poseen? <span class=\"redactado\">[0,5]</span><br>c) ¿qué función realizan? <span class=\"redactado\">[0,5]</span><br>d) indique dónde podemos localizarlos tanto en células procariotas como en células eucariotas. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Son orgánulos sin membrana formados por dos subunidades, una mayor y otra menor, que se unen durante la traducción (80S, con subunidades de 60S y 40S, en el citoplasma eucariota; 70S, de 50S y 30S, en procariotas).</span>",
+    "b) <span class=\"redactado\">ARN ribosómico y proteínas.</span>",
+    "c) <span class=\"redactado\">La síntesis de proteínas (traducción): leen el ARNm y forman los enlaces peptídicos entre los aminoácidos que aportan los ARNt.</span>",
+    "d) <span class=\"redactado\">En procariotas, libres en el citoplasma (a menudo en polisomas). En eucariotas, libres en el citosol, unidos a la cara externa del retículo endoplasmático rugoso y de la envoltura nuclear, y en el interior de mitocondrias y cloroplastos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 39",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-41",
+   "block": "Célula",
+   "topic": "Asociar funciones con orgánulos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Asocie las funciones siguientes con el orgánulo celular correspondiente:</b><br>a) separa la célula del exterior <span class=\"redactado\">[0,25]</span><br>b) almacena y modifica proteínas sintetizadas a los ribosomas que tiene adosados <span class=\"redactado\">[0,25]</span><br>c) separa las proteínas y los lípidos que recibe del retículo endoplasmático, en función de su destino <span class=\"redactado\">[0,25]</span><br>d) contiene la cromatina <span class=\"redactado\">[0,25]</span><br>e) permite un transporte selectivo al exterior o al interior de la célula <span class=\"redactado\">[0,25]</span><br>f) contiene las enzimas necesarias para llevar a cabo el ciclo de Krebs <span class=\"redactado\">[0,25]</span><br>g) es el centro del control celular <span class=\"redactado\">[0,25]</span><br>h) es el orgánulo donde se sintetizan la mayoría de lípidos de membrana i) produce el proceso de síntesis de ATP por la ATPsintetasa j) modifica algunas moléculas y las transporta dentro de vesículas, a otras partes de la célula o al exterior celular. <span class=\"redactado\">[0,25]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Membrana plasmática. b) Retículo endoplasmático rugoso. c) Aparato de Golgi. d) Núcleo. e) Membrana plasmática. f) Mitocondria (su matriz). g) Núcleo. h) Retículo endoplasmático liso. i) Mitocondria (membrana interna de las crestas); también los tilacoides del cloroplasto. j) Aparato de Golgi.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 41",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-45",
+   "block": "Célula",
+   "topic": "Orgánulos implicados en secreción, cilios, receptores y forma celular",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Indique qué elementos u orgánulos de la célula están implicados en las siguientes funciones:</b><br>a) Transporte, maduración y secreción de proteínas. <span class=\"redactado\">[0,5]</span><br>b) Desplazamiento del líquido extracelular. <span class=\"redactado\">[0,5]</span><br>c) Receptor de estímulos externos. <span class=\"redactado\">[0,5]</span><br>d) Dar forma a la célula. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Retículo endoplasmático rugoso (síntesis), aparato de Golgi (maduración y empaquetado) y vesículas de secreción, que se fusionan con la membrana plasmática (exocitosis).</span>",
+    "b) <span class=\"redactado\">Los cilios (y flagelos).</span>",
+    "c) <span class=\"redactado\">Las glucoproteínas y glucolípidos de la membrana plasmática (receptores del glucocáliz).</span>",
+    "d) <span class=\"redactado\">El citoesqueleto (y, en las células vegetales, también la pared celular).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 45",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-48",
+   "block": "Célula",
+   "topic": "Corregir enunciados erróneos sobre la célula",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>De los siguientes enunciados hay algunos con errores, identifíquelos y explique por qué razón no los considera acertados:</b><br>a) La difusión a través de la membrana es un mecanismo de transporte activo. <span class=\"redactado\">[0,4]</span><br>b) A través del mecanismo de endocitosis, las células incorporan material del medio extracelular. <span class=\"redactado\">[0,4]</span><br>c) Los centriolos son orgánulos formados por microtúbulos, propios de las células animales y vegetales. <span class=\"redactado\">[0,4]</span><br>d) Los cromosomas son estructuras nucleares que se pueden observar a lo largo de todo el ciclo celular. <span class=\"redactado\">[0,4]</span><br>e) Las células vegetales disponen de cloroplastos para realizar la fotosíntesis, pero no de mitocondrias, que son propias de las células animales. <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Falso: la difusión es un transporte pasivo, a favor de gradiente y sin gasto de energía.</span>",
+    "b) <span class=\"redactado\">Correcto: en la endocitosis la membrana engloba material del exterior y forma una vesícula.</span>",
+    "c) <span class=\"redactado\">Falso: los centriolos están formados por microtúbulos, pero son propios de las células animales; las células vegetales (plantas superiores) no tienen centriolos.</span>",
+    "d) <span class=\"redactado\">Falso: los cromosomas, como estructuras condensadas, solo se observan durante la división celular; en la interfase el ADN está como cromatina, descondensada.</span>",
+    "e) <span class=\"redactado\">Falso: las células vegetales tienen cloroplastos y también mitocondrias, que necesitan para la respiración celular (por ejemplo, de noche o en las raíces).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 48",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-50",
+   "block": "Célula",
+   "topic": "Orgánulos implicados en secreción, síntesis de proteínas, fase luminosa y síntesis de ATP",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Indique cuál o cuáles orgánulos o elementos, de los citados a continuación, están implicados en las siguientes funciones:<br>Orgánulos: cloroplastos, aparato de Golgi, ribosomas, tilacoides, mitocondrias, retículo endoplásmico, grana.<br>Funciones: i. Formación de vesículas de secreción. ii. Síntesis de proteínas. iii. Fase lumínica de la fotosíntesis. iv. Síntesis de ATP. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">i. Formación de vesículas de secreción: aparato de Golgi (y retículo endoplasmático). ii. Síntesis de proteínas: ribosomas (libres o del retículo endoplasmático rugoso). iii. Fase luminosa de la fotosíntesis: cloroplastos, en concreto en los tilacoides, que se apilan formando grana. iv. Síntesis de ATP: mitocondrias y cloroplastos (en sus tilacoides y grana).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 50",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-51",
+   "block": "Célula",
+   "topic": "Cinco orgánulos comunes a células animales y vegetales",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Nombre cinco orgánulos comunes a células eucariotas animales y vegetales e indique su función. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Núcleo: contiene el ADN y controla la célula. Mitocondrias: respiración celular, síntesis de ATP. Retículo endoplasmático: el rugoso sintetiza proteínas y el liso, lípidos. Aparato de Golgi: modifica, empaqueta y secreta proteínas y lípidos. Ribosomas: síntesis de proteínas. También: lisosomas (digestión intracelular), peroxisomas (oxidaciones, degradación del H₂O₂) o vacuolas (almacenamiento).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 51",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-52",
+   "block": "Célula",
+   "topic": "Retículo endoplasmático, dictiosoma, ribosomas y polirribosomas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Acerca de algunos orgánulos o estructuras celulares:</b><br>a) Enumere las funciones del retículo endoplasmático; <span class=\"redactado\">[0,5]</span><br>b) ¿Qué es un dictiosoma?; <span class=\"redactado\">[0,5]</span><br>c) ¿El retículo endoplasmático y el aparato de Golgi son independientes entre sí? Razone la respuesta; <span class=\"redactado\">[0,5]</span><br>d) ¿Están los ribosomas presentes en todo tipo de células? Razone la respuesta; ¿Qué es un polirribosoma? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">RER: síntesis de proteínas de secreción, de membrana y lisosómicas, su plegamiento y glucosilación inicial. REL: síntesis de lípidos (fosfolípidos, colesterol, hormonas esteroideas), detoxificación y almacenamiento de Ca²⁺. Ambos almacenan y transportan sustancias en vesículas.</span>",
+    "b) <span class=\"redactado\">Cada una de las pilas de cisternas o sáculos aplanados que forman el aparato de Golgi, con una cara cis (de entrada) y otra trans (de salida).</span>",
+    "c) <span class=\"redactado\">No: forman parte del sistema de endomembranas. Del retículo salen vesículas de transición que llevan proteínas y lípidos a la cara cis del Golgi, donde se modifican y desde cuya cara trans salen vesículas hacia la membrana, los lisosomas u otros destinos.</span>",
+    "d) <span class=\"redactado\">Sí: están en todas las células, procariotas y eucariotas, porque todas necesitan sintetizar proteínas (70S en procariotas y 80S en el citoplasma eucariota). Un polirribosoma o polisoma es un conjunto de ribosomas que traducen a la vez una misma molécula de ARNm.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 52",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-53",
+   "block": "Célula",
+   "topic": "Estructura del cloroplasto con un dibujo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Describa la estructura de un cloroplasto y realice un dibujo aclaratorio indicando sobre el mismo cada componente. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">El cloroplasto es un orgánulo de forma lenticular rodeado por una envoltura de dos membranas (externa e interna) separadas por el espacio intermembrana. En el interior está el estroma, que contiene ADN circular, ribosomas 70S, enzimas (como la RuBisCo) y gránulos de almidón. En el estroma hay un tercer sistema de membranas, los tilacoides, sacos aplanados que se apilan formando grana, unidos entre sí por tilacoides del estroma (láminas intergranales); en su membrana están los pigmentos fotosintéticos, los fotosistemas, la cadena de transporte de electrones y la ATP sintasa, y en su interior está el espacio tilacoidal (lumen). Dibujo: óvalo con doble línea exterior, pilas de discos (grana) unidas por láminas, y en el estroma ADN y ribosomas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 53",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-55",
+   "block": "Célula",
+   "topic": "La mitocondria: componentes y procesos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Dibuje una mitocondria e identifique siete de sus componentes. Cite cuatro procesos que tienen lugar en ella e indique dónde se localizan. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Dibujo: orgánulo alargado con membrana externa, espacio intermembrana, membrana interna con crestas y matriz. Siete componentes: membrana externa, membrana interna, espacio intermembrana, crestas, matriz, ADN mitocondrial (circular), ribosomas 70S (también ATP sintasa y gránulos). Procesos: el ciclo de Krebs y la β-oxidación de los ácidos grasos, en la matriz; la descarboxilación oxidativa del piruvato, en la matriz; la cadena de transporte de electrones y la fosforilación oxidativa, en la membrana interna (crestas). Además, en la matriz se replica el ADN mitocondrial y se sintetizan algunas proteínas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 55",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-58",
+   "block": "Célula",
+   "topic": "Retículo endoplasmático rugoso y mitocondria al microscopio electrónico",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Observe la imagen de microscopia electrónica y responda a las cuestiones planteadas:</b><br>a) ¿Qué dos orgánulos son fácilmente reconocibles en la imagen? <span class=\"redactado\">[0,4]</span><br>b) Cite dos funciones del señalado con el número 1. <span class=\"redactado\">[0,4]</span><br>c) ¿Qué estructuras están señaladas con los números 2, 3 y 4? <span class=\"redactado\">[0,4]</span><br>d) Cite una función para cada uno de las estructuras 2, 3 y 4. <span class=\"redactado\">[0,4]</span><br>e) Cite 3 moléculas que puede encontrar en 3. <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El retículo endoplasmático rugoso y una mitocondria.</span>",
+    "b) <span class=\"redactado\">El 1 es el RER: síntesis de proteínas de secreción, de membrana y de los lisosomas en sus ribosomas, y glucosilación inicial de esas proteínas (también, transporte de sustancias).</span>",
+    "c) <span class=\"redactado\">2: crestas mitocondriales (pliegues de la membrana interna). 3: matriz mitocondrial. 4: membrana externa (envoltura mitocondrial).</span>",
+    "d) <span class=\"redactado\">Crestas: cadena de transporte de electrones y fosforilación oxidativa (síntesis de ATP por la ATP sintasa). Matriz: ciclo de Krebs, β-oxidación de los ácidos grasos y descarboxilación del piruvato. Membrana externa: separa el orgánulo del citosol y permite el paso de moléculas pequeñas por sus porinas.</span>",
+    "e) <span class=\"redactado\">Por ejemplo: ADN mitocondrial, ribosomas (ARNr y proteínas), enzimas del ciclo de Krebs, acetil-CoA, NAD⁺ y NADH, ATP o iones Ca²⁺.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 58",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-58.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-58.thumb.webp",
+   "imageDesc": "Micrografía electrónica: arriba, cisternas paralelas con gránulos (1); abajo, una mitocondria con crestas (2), matriz (3) y membrana externa (4).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-60",
+   "block": "Célula",
+   "topic": "Acontecimientos de la mitosis, la meiosis y la interfase",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "De los siguientes acontecimientos: a. apareamiento de cromosomas homólogos, b. separación de cromátidas, c. crecimiento celular, d. separación de cromosomas, e. recombinación génica, f. descondensación de cromosomas, g. duplicación del ADN, indique:<br>1. Los que tienen lugar en la mitosis.<br>2. Los que no tienen lugar ni en la mitosis ni en la meiosis.<br>3. Ordene cronológicamente los que suceden en la meiosis. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">1. En la mitosis: b (separación de cromátidas, en la anafase) y f (descondensación de cromosomas, en la telofase). 2. Ni en la mitosis ni en la meiosis: c (crecimiento celular) y g (duplicación del ADN), que ocurren en la interfase (G1 y fase S). 3. En la meiosis, por orden: a (apareamiento de homólogos, profase I) → e (recombinación génica, profase I) → d (separación de cromosomas homólogos, anafase I) → b (separación de cromátidas, anafase II) → f (descondensación, telofase II).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 60",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-64",
+   "block": "Célula",
+   "topic": "Constancia del número de cromosomas y cromátidas idénticas tras la mitosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique por qué tras la mitosis:</b><br>a) las células hijas mantienen la constancia numérica (2n) de la célula madre <span class=\"redactado\">[1]</span><br>b) cada cromátida tiene idéntico material genético que la cromátida hermana <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Porque antes de la mitosis cada cromosoma se ha duplicado (fase S) y tiene dos cromátidas; en la anafase se separan las cromátidas hermanas de cada cromosoma y va una a cada polo, de modo que cada célula hija recibe un juego completo de cromosomas, el mismo número (2n) que la célula madre.</span>",
+    "b) <span class=\"redactado\">Porque las dos cromátidas hermanas proceden de la replicación de una misma molécula de ADN, que es semiconservativa y muy fiel (con mecanismos de corrección de errores), y en la mitosis no hay sobrecruzamiento entre ellas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 64",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-66",
+   "block": "Célula",
+   "topic": "La cromátida: qué es, cuándo aparece y qué proceso sufre",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Conteste las siguientes cuestiones:</b><br>a) ¿Qué es una cromátida? <span class=\"redactado\">[0,7]</span><br>b) ¿En qué etapa o etapas de la mitosis y/o meiosis aparecen? <span class=\"redactado\">[0,65]</span><br>c) ¿Qué proceso sufren durante el ciclo celular? ¿Cuándo? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Cada una de las dos mitades longitudinales de un cromosoma duplicado; contiene una molécula de ADN, y las dos cromátidas hermanas son idénticas y están unidas por el centrómero.</span>",
+    "b) <span class=\"redactado\">Se ven como cromátidas hermanas desde la profase hasta la metafase de la mitosis, y desde la profase I hasta la metafase II de la meiosis; se separan en la anafase de la mitosis y en la anafase II de la meiosis (a partir de entonces cada una es un cromosoma hijo).</span>",
+    "c) <span class=\"redactado\">Se forman al replicarse el ADN en la fase S de la interfase; se condensan al inicio de la división; en la meiosis pueden intercambiar fragmentos con cromátidas del homólogo (sobrecruzamiento, profase I); y se separan en la anafase (de la mitosis o la anafase II), tras lo cual se descondensan en la telofase.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 66",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-67",
+   "block": "Célula",
+   "topic": "Sobrecruzamiento en la profase I y sus repercusiones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responde a las siguientes preguntas:</b><br>a) ¿En qué consiste el sobrecruzamiento (también llamado entrecruzamiento o crossing‐over) que puede ocurrir en la profase I de la meiosis? <span class=\"redactado\">[1]</span><br>b) ¿Qué repercusiones tiene? <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es el intercambio de fragmentos entre cromátidas no hermanas de dos cromosomas homólogos apareados (bivalente). Las cromátidas se rompen y se unen de nuevo intercambiando segmentos con sus genes; los puntos de unión se ven como quiasmas.</span>",
+    "b) <span class=\"redactado\">Produce recombinación genética: aparecen cromátidas con nuevas combinaciones de alelos de origen paterno y materno, de modo que los gametos son genéticamente distintos. Aumenta la variabilidad genética de la descendencia, sobre la que actúa la selección natural; además, los quiasmas mantienen unidos los homólogos hasta la anafase I, lo que ayuda a su correcta separación.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 67",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-69",
+   "block": "Célula",
+   "topic": "La fase S y la mitosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responde brevemente: Durante la fase S del ciclo celular:</b><br>a) ¿Cuál es el proceso fundamental que ocurre? <span class=\"redactado\">[0,4]</span><br>b) ¿Por qué una mitosis requiere siempre una fase S previa? <span class=\"redactado\">[0,4]</span><br>c) ¿En qué fase del ciclo celular ocurre la duplicación o replicación del DNA (ADN)? <span class=\"redactado\">[0,4]</span><br>d) ¿Puede una célula entrar en mitosis sin haber pasado por la replicación? ¿Por qué? <span class=\"redactado\">[0,4]</span><br>e) ¿Cuál es la razón por la que las células hijas resultantes de una mitosis son totalmente idénticas? <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La replicación (duplicación) del ADN.</span>",
+    "b) <span class=\"redactado\">Porque en la mitosis cada célula hija recibe una de las dos cromátidas de cada cromosoma; para que ambas reciban un juego completo de información genética, el ADN tiene que haberse duplicado antes.</span>",
+    "c) <span class=\"redactado\">En la fase S de la interfase.</span>",
+    "d) <span class=\"redactado\">No: la célula tiene puntos de control del ciclo (como el de G2) que impiden la entrada en mitosis si el ADN no se ha replicado por completo; si se dividiera, las células hijas recibirían información genética incompleta.</span>",
+    "e) <span class=\"redactado\">Porque las dos cromátidas hermanas de cada cromosoma son copias idénticas obtenidas por replicación semiconservativa, y en la anafase cada célula hija recibe una cromátida de cada cromosoma; en la mitosis no hay sobrecruzamiento.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 69",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-74",
+   "block": "Célula",
+   "topic": "Metafase de la mitosis y anafase",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El dibujo siguiente representa una fase de la mitosis:</b><br>a) ¿cuál? <span class=\"redactado\">[0,5]</span><br>b) Explique lo que sucede en ella. <span class=\"redactado\">[0,5]</span><br>c) Dibuje un esquema de la fase que sigue a la representada, <span class=\"redactado\">[0,5]</span><br>d) explique lo que sucede en la fase que ha dibujado. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Metafase.</span>",
+    "b) <span class=\"redactado\">Los cromosomas, muy condensados y con dos cromátidas, se sitúan en el plano ecuatorial formando la placa metafásica. Cada cromosoma se une por los cinetocoros de su centrómero a los microtúbulos cinetocóricos que llegan desde los dos polos del huso acromático.</span>",
+    "c) <span class=\"redactado\">Esquema de la anafase: el huso con los dos polos; las cromátidas hermanas ya separadas, cada una convertida en un cromosoma hijo, desplazándose hacia polos opuestos con forma de V (el centrómero por delante).</span>",
+    "d) <span class=\"redactado\">En la anafase se separan las cromátidas hermanas de cada cromosoma al dividirse el centrómero, y los microtúbulos cinetocóricos se acortan, arrastrándolas hacia polos opuestos; los microtúbulos polares se alargan y separan los polos. Así cada polo recibe un juego completo e idéntico de cromosomas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 74",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-74.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-74.thumb.webp",
+   "imageDesc": "Célula en división con el huso acromático; los cromosomas, de dos cromátidas, alineados en el centro y unidos a los microtúbulos cinetocóricos.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-76",
+   "block": "Célula",
+   "topic": "Anafases de la mitosis y de la meiosis en una célula 2n = 6",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Haga los esquemas de las siguientes fases de una célula con un número de cromosomas 2n=6:</b><br>a) Anafase de la mitosis <span class=\"redactado\">[0,5]</span><br>b) Anafase I de la división meiotica <span class=\"redactado\">[0,5]</span><br>c) Anafase II de la división meiotica <span class=\"redactado\">[0,5]</span><br>d) Telofase II de la división meiótica <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Anafase de la mitosis: hacia cada polo migran 6 cromosomas de una cromátida (las cromátidas hermanas separadas), es decir, tres pares de homólogos completos en cada polo.</span>",
+    "b) <span class=\"redactado\">Anafase I: hacia cada polo migran 3 cromosomas, cada uno con dos cromátidas: uno de cada par de homólogos (los homólogos se separan, las cromátidas siguen unidas).</span>",
+    "c) <span class=\"redactado\">Anafase II: en cada una de las dos células, hacia cada polo migran 3 cromosomas de una cromátida (se separan las cromátidas hermanas).</span>",
+    "d) <span class=\"redactado\">Telofase II: se forman cuatro núcleos (cuatro células) con 3 cromosomas de una cromátida cada uno (n = 3), que se descondensan, y se reconstruye la envoltura nuclear.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 76",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-77",
+   "block": "Célula",
+   "topic": "El ciclo celular: G1, S y G2",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Identifique el proceso del esquema y describa los procesos que ocurren durante las fases G1, S y G <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Es el ciclo celular, con la interfase (G1, S y G2) y la división (mitosis). G1: la célula crece, sintetiza proteínas y ARN y aumenta el número de orgánulos; hay un punto de control que decide si la célula se divide (o pasa a G0). S: se replica el ADN (cada cromosoma pasa a tener dos cromátidas) y se sintetizan histonas; se duplican los centriolos. G2: la célula sigue creciendo y sintetiza las proteínas necesarias para la división (como la tubulina del huso); se comprueba que el ADN se ha replicado correctamente antes de entrar en mitosis.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 77",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-77.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-77.thumb.webp",
+   "imageDesc": "Círculo dividido en G1, S, G2 y mitosis, del que salen dos células hijas.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-78",
+   "block": "Célula",
+   "topic": "Fases de la mitosis en microfotografías",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En la siguiente fotografía de una célula en mitosis:</b><br>a) identifica los procesos y explica con una frase qué está ocurriendo (utiliza las letras de las imágenes como referencia) <span class=\"redactado\">[1]</span><br>b) ordena en una secuencia temporal los sucesos señalados (de menos a más avanzado) <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">A: anafase; las cromátidas hermanas, ya separadas, migran hacia polos opuestos. B: metafase; los cromosomas están alineados en el plano ecuatorial (placa metafásica). C: telofase; los cromosomas han llegado a los polos y empiezan a descondensarse, mientras se separan los dos núcleos. D: profase; la cromatina se condensa en cromosomas dentro del núcleo.</span>",
+    "b) <span class=\"redactado\">D (profase) → B (metafase) → A (anafase) → C (telofase).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 78",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-78.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-78.thumb.webp",
+   "imageDesc": "Cuatro microfotografías: A, dos grupos de cromosomas que se separan; B, cromosomas en una banda central; C, dos masas en los polos unidas por fibras; D, núcleo con cromatina condensándose.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-80",
+   "block": "Célula",
+   "topic": "Etapas de la mitosis en una célula animal",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Con relación a la división celular por mitosis:</b><br>a) Cite de forma secuencial las diferentes etapas del proceso. Para ello escriba en orden adecuado las letras asignadas a los diferentes dibujos <span class=\"redactado\">[0,7]</span><br>b) Describa cuatro acontecimientos que están ocurriendo en la fase representada en el dibujo C <span class=\"redactado\">[0,65]</span><br>c) Razone si se trata de una célula animal o vegetal <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">B (profase) → D (metafase) → A (anafase tardía o telofase inicial) → C (telofase y citocinesis).</span>",
+    "b) <span class=\"redactado\">En C se completa la envoltura nuclear alrededor de cada juego de cromosomas; los cromosomas se descondensan; reaparecen los nucléolos; y el anillo contráctil de actina y miosina estrangula el citoplasma, formando el surco de segmentación que separa las dos células hijas (citocinesis).</span>",
+    "c) <span class=\"redactado\">Es una célula animal: tiene centrosomas con centriolos y la citocinesis se produce por estrangulamiento (anillo contráctil y surco de segmentación), no por un tabique o fragmoplasto como en las células vegetales, que además tienen pared.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 80",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-80.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-80.thumb.webp",
+   "imageDesc": "Cuatro dibujos: A, cromosomas en los polos con membrana nuclear en formación y anillo contráctil; B, cromosomas condensándose y huso en formación; C, dos núcleos completos y surco de segmentación; D, cromosomas alineados en el ecuador.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-81",
+   "block": "Célula",
+   "topic": "Metafase I de la meiosis en una célula 2n = 4",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La figura representa una célula cuyo número de cromosomas es 2n = 4. Las letras A, a, B, representan alelos de los genes situados en dichos cromosomas.</b><br>a) ¿A qué tipo de división celular pertenece la figura? <span class=\"redactado\">[0,35]</span><br>b) ¿Qué etapa representa? <span class=\"redactado\">[0,35]</span><br>c) Nombre los componentes celulares señalados con números <span class=\"redactado\">[0,35]</span><br>d) Comente los sucesos que acontecen en esta etapa <span class=\"redactado\">[0,35]</span><br>e) Dibuje la etapa siguiente de este proceso <span class=\"redactado\">[0,3]</span><br>f) Indique el resultado final de esta división en cuanto al número de células resultantes y el número de cromosomas en cada célula <span class=\"redactado\">[0,3]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">A la meiosis.</span>",
+    "b) <span class=\"redactado\">Metafase I: los cromosomas homólogos están apareados (bivalentes) en el plano ecuatorial. Cada homólogo tiene una cromátida con A y otra con a (y con B y b), porque ha habido sobrecruzamiento.</span>",
+    "c) <span class=\"redactado\">1: cromosoma (cromátida). 2: centrosoma (centriolos con el áster). 3: huso acromático (microtúbulos).</span>",
+    "d) <span class=\"redactado\">Los bivalentes se disponen en el plano ecuatorial, de forma que cada homólogo de un par queda orientado hacia un polo, al azar e independientemente de los demás pares; los cinetocoros de cada homólogo se unen a microtúbulos de un solo polo.</span>",
+    "e) <span class=\"redactado\">Anafase I: los cromosomas homólogos se separan y cada uno, con sus dos cromátidas (A y a), migra a un polo; a cada polo van dos cromosomas, uno de cada par.</span>",
+    "f) <span class=\"redactado\">Al final de la meiosis se obtienen cuatro células haploides, cada una con 2 cromosomas (n = 2) de una cromátida.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 81",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-81.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-81.thumb.webp",
+   "imageDesc": "Célula con dos pares de cromosomas apareados en el centro (alelos A y a, B y b), con el huso (3), centrosomas en los polos (2) y una cromátida señalada (1).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-83",
+   "block": "Célula",
+   "topic": "Mitosis y meiosis: esquema, diferencias y función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique esquemáticamente los siguientes procesos:</b><br>a) mitosis <span class=\"redactado\">[0,7]</span><br>b) meiosis. <span class=\"redactado\">[0,65]</span><br>c) Comente las diferencias entre ellas y la función biológica de ambas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Mitosis: profase (condensación de los cromosomas, desaparición de la envoltura nuclear, formación del huso) → metafase (cromosomas en el plano ecuatorial) → anafase (separación de las cromátidas hermanas hacia los polos) → telofase (descondensación y nuevas envolturas nucleares), seguida de la citocinesis. Resultado: 2 células iguales (2n).</span>",
+    "b) <span class=\"redactado\">Meiosis: meiosis I (profase I con apareamiento y sobrecruzamiento; metafase I con bivalentes; anafase I con separación de homólogos; telofase I) y meiosis II (como una mitosis: separación de cromátidas). Resultado: 4 células haploides (n), distintas.</span>",
+    "c) <span class=\"redactado\">Diferencias: una división frente a dos; 2 células 2n idénticas frente a 4 células n distintas; sin apareamiento ni recombinación frente a con ellos. Función: la mitosis permite el crecimiento, la renovación de tejidos y la reproducción asexual, conservando la información genética; la meiosis forma gametos haploides para la reproducción sexual y genera variabilidad.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 83",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-84",
+   "block": "Célula",
+   "topic": "La meiosis: concepto, etapas, acontecimientos y significado",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>La Meiosis:</b><br>a) Concepto <span class=\"redactado\">[0,5]</span><br>b) Enumeración de las etapas <span class=\"redactado\">[0,5]</span><br>c) Acontecimientos más importantes de cada etapa <span class=\"redactado\">[0,5]</span><br>d) Significado biológico <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">División celular en la que, tras una replicación del ADN, se producen dos divisiones sucesivas, y una célula diploide (2n) da cuatro células haploides (n) genéticamente distintas.</span>",
+    "b) <span class=\"redactado\">Meiosis I: profase I, metafase I, anafase I y telofase I. Meiosis II: profase II, metafase II, anafase II y telofase II.</span>",
+    "c) <span class=\"redactado\">Profase I: los cromosomas se condensan, los homólogos se aparean (sinapsis) y se produce el sobrecruzamiento; desaparece la envoltura nuclear. Metafase I: los bivalentes se colocan en el ecuador, orientados al azar. Anafase I: se separan los homólogos, cada uno con sus dos cromátidas, hacia polos opuestos. Telofase I: se forman dos células haploides. Profase II y metafase II: los cromosomas se colocan en el ecuador. Anafase II: se separan las cromátidas hermanas. Telofase II: se forman cuatro núcleos haploides y, tras la citocinesis, cuatro células.</span>",
+    "d) <span class=\"redactado\">Permite la formación de gametos con la mitad de cromosomas, manteniendo constante el número de cromosomas de la especie en la reproducción sexual, y genera variabilidad genética (recombinación y segregación al azar).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 84",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-86",
+   "block": "Célula",
+   "topic": "Mitosis y meiosis: etapas, resultados y función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Compare los procesos de división celular: Mitosis y meiosis en cuanto a:</b><br>a) Sus etapas <span class=\"redactado\">[0,7]</span><br>b) Resultados de los mismos y células que se ven afectadas <span class=\"redactado\">[0,65]</span><br>c) Función biológica de ambas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La mitosis tiene una sola división (profase, metafase, anafase y telofase); la meiosis tiene dos (meiosis I y meiosis II, cada una con las cuatro fases), con una profase I larga en la que se aparean los homólogos y hay sobrecruzamiento.</span>",
+    "b) <span class=\"redactado\">La mitosis da 2 células diploides genéticamente idénticas a la madre y se produce en las células somáticas (y en eucariotas unicelulares); la meiosis da 4 células haploides genéticamente distintas y se produce en las células germinales de las gónadas (o en los esporangios de las plantas).</span>",
+    "c) <span class=\"redactado\">Mitosis: crecimiento, renovación y reparación de tejidos y reproducción asexual. Meiosis: formación de gametos para la reproducción sexual, manteniendo el número de cromosomas de la especie, y aumento de la variabilidad genética.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 86",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-94",
+   "block": "Célula",
+   "topic": "Sales minerales y cambios de volumen de una célula por ósmosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En relación con la base fisicoquímica de la vida:</b><br>a) Indique una función en los seres vivos de las sales minerales disueltas fosfato y carbonato y cite un ejemplo de función biológica de dos sales minerales sólidas. <span class=\"redactado\">[1]</span><br>b) En la gráfica se reflejan las variaciones de volumen que ha sufrido una célula cuando se añaden dos soluciones, A y B, de forma sucesiva al medio donde se encuentra. Explique razonadamente el cambio de volumen de la célula, indicando el nombre que recibe este fenómeno y cómo se denomina al medio en relación con este proceso, antes de añadir las soluciones y después de añadir la solución A y la solución B. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Fosfato y carbonato (bicarbonato) disueltos forman sistemas tampón que mantienen constante el pH. Sales sólidas: el fosfato cálcico forma los huesos y dientes, y el carbonato cálcico las conchas de moluscos y los caparazones.</span>",
+    "b) <span class=\"redactado\">El fenómeno es la ósmosis. Al principio el volumen es constante: el medio es isotónico. Al añadir A, el volumen aumenta: el medio pasa a ser hipotónico, entra agua en la célula y esta se hincha (turgencia). Al añadir B, el volumen disminuye mucho: el medio pasa a ser hipertónico, sale agua y la célula se encoge (plasmólisis en una célula vegetal o crenación en una animal).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 94",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-94.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-94.thumb.webp",
+   "imageDesc": "Volumen celular frente al tiempo: constante hasta A (5), sube hasta un máximo en B (10) y baja luego hasta un valor muy bajo.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-97",
+   "block": "Célula",
+   "topic": "Transporte sin gasto de energía y bomba de Na⁺/K⁺",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La membrana celular aísla el contenido de la célula del resto del medio interno de los organismos. En ella se producen procesos en los que salen hacia el exterior, o entran en la célula, sustancias como iones minerales, moléculas de pequeño tamaño o agua. Algunos de estos intercambios de sustancias entre la célula y el medio interno, ocurren sin consumo de energía. Otros requieren de la participación de las denominadas “bombas”, en especial del sistema Na+/K+.</b><br>a) Identifique y describa dos procesos de transporte de sustancias sin consumo de energía a través de la membrana celular. <span class=\"redactado\">[1]</span><br>b) Describa el funcionamiento de la bomba Na+/K+, relacionándola con el equilibrio electrolítico a ambos lados de las membranas celulares. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Difusión simple: paso de moléculas pequeñas y apolares (O₂, CO₂, sustancias liposolubles) y del agua directamente a través de la bicapa, a favor de gradiente. Difusión facilitada: paso a favor de gradiente de sustancias polares o con carga mediante proteínas de membrana, ya sean canales (iones, agua por las acuaporinas) o transportadores o permeasas (glucosa, aminoácidos), que son específicos y saturables. Ninguna gasta energía.</span>",
+    "b) <span class=\"redactado\">La bomba de Na⁺/K⁺ es una proteína transmembrana con actividad ATPasa que transporta iones en contra de su gradiente: por cada ATP que hidroliza, saca 3 Na⁺ de la célula e introduce 2 K⁺. Así mantiene una concentración de Na⁺ mayor fuera y de K⁺ mayor dentro, y una diferencia de carga (potencial de membrana, interior negativo), necesaria para el impulso nervioso, el equilibrio osmótico (control del volumen celular) y el transporte acoplado de otras sustancias, como la glucosa.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 97",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-109",
+   "block": "Célula",
+   "topic": "Ribosomas eucarióticos, endocitosis y lisosomas, centrosoma",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Con respecto a algunas estructuras celulares:</b><br>a) Indique la estructura, composición molecular, función y localización de los ribosomas eucarióticos. <span class=\"redactado\">[0,7]</span><br>b) Indique la relación funcional entre el proceso de endocitosis y los lisosomas. <span class=\"redactado\">[0,65]</span><br>c) Indique cuál es la estructura del centrosoma eucariótico y su función. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Estructura: dos subunidades (mayor, 60S, y menor, 40S), que forman ribosomas de 80S, sin membrana. Composición: ARN ribosómico y proteínas. Función: síntesis de proteínas (traducción). Localización: libres en el citosol, unidos al retículo endoplasmático rugoso y a la envoltura nuclear; en mitocondrias y cloroplastos hay ribosomas más pequeños, parecidos a los bacterianos.</span>",
+    "b) <span class=\"redactado\">El material captado por endocitosis queda en una vesícula (endosoma o fagosoma) que se fusiona con un lisosoma primario, formando un lisosoma secundario; en él, las enzimas hidrolíticas digieren ese material (heterofagia), y las moléculas útiles pasan al citoplasma.</span>",
+    "c) <span class=\"redactado\">El centrosoma es el centro organizador de microtúbulos; en las células animales contiene un par de centriolos perpendiculares (cilindros de nueve tripletes de microtúbulos) rodeados de material pericentriolar, del que parten microtúbulos (áster). Organiza el citoesqueleto de microtúbulos y forma el huso acromático en la división celular; los centriolos también originan los cuerpos basales de cilios y flagelos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 109 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-110",
+   "block": "Célula",
+   "topic": "Citosol, lisosomas y peroxisomas, ADN extranuclear y microfilamentos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación con diversas estructuras que podemos encontrar en las células eucariotas:</b><br>a) Cite dos funciones desarrolladas en el citosol o hialoplasma de las células animales. <span class=\"redactado\">[0,5]</span><br>b) Cite la diferencia fundamental en cuanto a su función entre un lisosoma y un peroxisoma. <span class=\"redactado\">[0,5]</span><br>c) Cite dos lugares donde podemos encontrar ADN fuera del núcleo y ribosomas no asociados a membrana ni al citosol. <span class=\"redactado\">[0,5]</span><br>d) Cite la proteína constituyente de los microfilamentos y una función que desarrollan los mismos en la célula. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Por ejemplo, la glucólisis y la síntesis de proteínas en los ribosomas libres (también la fermentación, la síntesis de ácidos grasos o el almacenamiento de glucógeno).</span>",
+    "b) <span class=\"redactado\">Los lisosomas realizan la digestión intracelular mediante enzimas hidrolíticas; los peroxisomas realizan reacciones de oxidación (por ejemplo, de ácidos grasos) con oxidasas que producen H₂O₂, y lo eliminan con la catalasa (función de detoxificación).</span>",
+    "c) <span class=\"redactado\">En las mitocondrias y en los cloroplastos, que tienen su propio ADN y sus propios ribosomas, en la matriz y en el estroma respectivamente.</span>",
+    "d) <span class=\"redactado\">La actina. Intervienen en la contracción muscular (con la miosina), en los movimientos celulares (pseudópodos), en el anillo contráctil de la citocinesis y en el mantenimiento de la forma celular (microvellosidades).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 110 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-111",
+   "block": "Célula",
+   "topic": "Citocinesis animal y vegetal; fases de la división",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación con los procesos de división celular:</b><br>a) Describa el proceso de citocinesis en células animales e indique las diferencias con este proceso en células vegetales. <span class=\"redactado\">[1]</span><br>b) Indique en qué fase concreta se encontrarían las células en las que ocurren los procesos siguientes: 1) Desintegración de la envoltura nuclear y desaparición de los nucleolos; 2) Descondensación de los cromosomas y ensamblaje de la envoltura nuclear; 3) Replicación del ADN nuclear; 4) Escisión de los centrómeros. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">En las células animales, la citocinesis se produce por estrangulamiento: un anillo contráctil de actina y miosina, bajo la membrana en el plano ecuatorial, se contrae y forma un surco de segmentación que divide el citoplasma. En las vegetales, la pared rígida impide el estrangulamiento: vesículas del aparato de Golgi con material de la pared se acumulan en el ecuador, guiadas por los microtúbulos (fragmoplasto), y se fusionan formando un tabique o placa celular que crece hacia los lados y separa las dos células.</span>",
+    "b) <span class=\"redactado\">1) Profase (al final, prometafase). 2) Telofase. 3) Fase S de la interfase. 4) Anafase.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 111 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-117",
+   "block": "Célula",
+   "topic": "Fases de la mitosis en una célula animal",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En relación con los procesos de división celular:</b><br>a) Identifique el proceso representado en el esquema adjunto. Indique cuál es la función biológica de este proceso. <span class=\"redactado\">[0,7]</span><br>b) b) Identifique los elementos señalados con los números 1, 2 y 3 y razone en qué tipo de células eucarióticas tiene lugar el proceso del esquema. <span class=\"redactado\">[0,65]</span><br>c) Nombre y describa brevemente los procesos que tienen lugar en las fases A y C. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La mitosis (con la citocinesis). Su función es repartir de forma idéntica el material genético entre dos células hijas, lo que permite el crecimiento, la renovación de tejidos y la reproducción asexual.</span>",
+    "b) <span class=\"redactado\">1: envoltura nuclear (desintegrándose en la profase). 2: centrosoma con los centriolos (polo del huso). 3: surco de segmentación (anillo contráctil). Es una célula animal, porque tiene centriolos y la citocinesis ocurre por estrangulamiento (surco de segmentación).</span>",
+    "c) <span class=\"redactado\">A, profase: la cromatina se condensa en cromosomas de dos cromátidas, desaparecen el nucléolo y la envoltura nuclear, y los centrosomas se separan formando el huso acromático. C, anafase: se separan las cromátidas hermanas de cada cromosoma y migran hacia polos opuestos arrastradas por los microtúbulos cinetocóricos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 117 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-117.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-117.thumb.webp",
+   "imageDesc": "Cinco dibujos de una célula en división: A, profase (1, en el borde del núcleo); B, metafase (2, en un polo); C, anafase; D, telofase; E, dos células separándose (3, en el surco).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-119",
+   "block": "Célula",
+   "topic": "Identificar estructuras de una célula animal y su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Respecto a la morfología y fisiología celular:</b><br>a) Nombre las estructuras señaladas del 1 al 6 en el esquema adjunto. <span class=\"redactado\">[0,7]</span><br>b) Indique cuáles, de las estructuras señaladas en el esquema, están implicadas en: (a) organización del huso mitótico, (b) formación del fragmoplasto, (c) síntesis de ARNr, (d) endocitosis, (e) formación de lisosomas primarios, (f) fosforilación oxidativa. <span class=\"redactado\">[0,65]</span><br>c) Razone qué tipo de célula eucariota está representada en el esquema. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">1: aparato de Golgi. 2: retículo endoplasmático rugoso. 3: nucléolo. 4: mitocondria. 5: centrosoma (centriolos). 6: membrana plasmática.</span>",
+    "b) <span class=\"redactado\">(a) Organización del huso mitótico: 5. (b) Formación del fragmoplasto: el aparato de Golgi (1), aunque solo ocurre en células vegetales. (c) Síntesis de ARNr: 3. (d) Endocitosis: 6. (e) Formación de lisosomas primarios: 1 (a partir de enzimas sintetizadas en 2). (f) Fosforilación oxidativa: 4.</span>",
+    "c) <span class=\"redactado\">Es una célula animal: tiene centriolos y no tiene pared celular, cloroplastos ni una gran vacuola central.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 119 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-119.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-119.thumb.webp",
+   "imageDesc": "Célula con aparato de Golgi (1), retículo rugoso (2), núcleo con nucléolo (3), mitocondria (4), un par de centriolos (5) y membrana (6).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-120",
+   "block": "Célula",
+   "topic": "Cromosomas y cromátidas en las fases del ciclo de una célula 2n = 10",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "En relación con los procesos de división celular:<br>a) Para un organismo diploide con 2n = 10 cromosomas, indique el número de cromosomas y cromátidas que habría en cada una de las siguientes fases: (1) fase G1; (2) fase G2; (3) telofase; (4) telofase I; (5) telofase II; (6) metafase I. <span class=\"redactado\">[1]</span><br>b) Cite dos diferencias entre la división de una célula animal y la de una célula vegetal. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">(1) G1: 10 cromosomas y 10 cromátidas. (2) G2: 10 cromosomas y 20 cromátidas. (3) Telofase de la mitosis: 10 cromosomas y 10 cromátidas en cada núcleo hijo. (4) Telofase I: 5 cromosomas y 10 cromátidas en cada núcleo. (5) Telofase II: 5 cromosomas y 5 cromátidas en cada núcleo. (6) Metafase I: 10 cromosomas (5 bivalentes) y 20 cromátidas.</span>",
+    "b) <span class=\"redactado\">La citocinesis: en la animal, por estrangulamiento con un anillo contráctil (surco de segmentación); en la vegetal, por formación de un tabique (fragmoplasto) con vesículas del aparato de Golgi. Además, la célula animal forma el huso a partir de los centriolos (huso astral), y la vegetal sin centriolos (huso anastral).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 120 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-121",
+   "block": "Célula",
+   "topic": "Consecuencias de la mitosis y la meiosis; fases de la mitosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes cuestiones:</b><br>a) Exponga las consecuencias biológicas de la mitosis y de la meiosis. <span class=\"redactado\">[1]</span><br>b) Explique las distintas fases de la mitosis. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Mitosis: produce dos células genéticamente idénticas a la madre, con el mismo número de cromosomas; permite el crecimiento y desarrollo de los pluricelulares, la renovación y reparación de tejidos y la reproducción asexual. Meiosis: produce células haploides genéticamente distintas, que son los gametos (o esporas); permite mantener constante el número de cromosomas de la especie en la reproducción sexual y aumenta la variabilidad genética por la recombinación y la segregación al azar.</span>",
+    "b) <span class=\"redactado\">Profase: la cromatina se condensa en cromosomas de dos cromátidas, desaparecen el nucléolo y la envoltura nuclear y se forma el huso acromático. Metafase: los cromosomas se colocan en el plano ecuatorial, unidos por sus cinetocoros a los microtúbulos. Anafase: se separan las cromátidas hermanas y migran a polos opuestos. Telofase: los cromosomas se descondensan, se forman las envolturas nucleares y reaparecen los nucléolos; a continuación, la citocinesis divide el citoplasma.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 121 (recogida de la PAU de Andalucía)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-176",
+   "block": "Célula",
+   "topic": "Diferencias y semejanzas entre mitocondrias y cloroplastos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "En forma de tabla, ponga cinco diferencias y 3 similitudes entre mitocondrias y cloroplastos. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Diferencias (mitocondria / cloroplasto): función, respiración celular / fotosíntesis; tipo de proceso, catabólico, consume materia orgánica y O₂ / anabólico, produce materia orgánica y O₂; membrana interna, con crestas / sin crestas, con un sistema de tilacoides aparte; pigmentos, no tiene / clorofilas y carotenoides; presencia, en casi todas las células eucariotas / solo en las fotosintéticas (plantas y algas); también: origen de los electrones, materia orgánica / agua. Semejanzas: ambos tienen doble membrana; ambos tienen ADN circular y ribosomas 70S propios; ambos sintetizan ATP mediante una cadena de transporte de electrones y una ATP sintasa (quimiosmosis); ambos tienen un origen endosimbiótico.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 176 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-177",
+   "block": "Célula",
+   "topic": "El cloroplasto: dibujo y procesos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Dibuje un cloroplasto y señale claramente sus componentes. Indique tres procesos fisiológicos importantes que se producen en estos orgánulos, señalando en qué parte de ellos se producen. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Dibujo: orgánulo lenticular con envoltura de dos membranas (externa e interna) y espacio intermembrana; estroma con ADN, ribosomas y granos de almidón; tilacoides apilados en grana unidos por tilacoides del estroma. Procesos: la fase luminosa de la fotosíntesis (captación de la luz, fotólisis del agua, transporte de electrones y síntesis de ATP y NADPH), en la membrana de los tilacoides; el ciclo de Calvin (fijación del CO₂ y síntesis de glúcidos), en el estroma; y la síntesis de algunas de sus proteínas y la replicación de su ADN, en el estroma (también la síntesis de almidón).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 177 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-c-178",
+   "block": "Célula",
+   "topic": "La vinblastina y los microtúbulos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "La vinblastina es un compuesto antitumoral que se obtiene de la hinca mayor (hierba doncella). Su actividad se basa en que interfiere en el ensamblaje de los microtúbulos. Justifique por qué tendrá utilidad para tratar distintos tipos de cáncer, y si afectará también a células no tumorales. <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Al impedir el ensamblaje de los microtúbulos, la vinblastina impide que se forme el huso acromático, de modo que los cromosomas no pueden separarse y la célula queda detenida en metafase sin dividirse. Las células cancerosas se dividen de forma descontrolada y muy a menudo, así que son las más afectadas y el tumor deja de crecer. Sí afectará también a células no tumorales, sobre todo a las que se dividen mucho (médula ósea, epitelio intestinal, folículos pilosos), lo que explica efectos secundarios como la bajada de defensas o la caída del pelo; además, los microtúbulos tienen otras funciones (transporte en las neuronas, forma celular).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 178 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-179",
+   "block": "Célula",
+   "topic": "Fases de la mitosis en la raíz de cebolla y número de cromosomas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Identifique las fases de la mitosis en que se encuentran las células de cada una de las micrografías del dibujo adjunto:</b><br>a) ¿En qué orden las colocaría para que se correspondiesen con el orden temporal de la mitosis? Utilice los números asignados a cada imagen para indicar la secuencia. Justifique la respuesta <span class=\"redactado\">[0,7]</span><br>b) Si el número haploide de la cebolla es 24, ¿cuántos cromosomas tiene una célula del tallo de la cebolla? Justifique la respuesta <span class=\"redactado\">[0,65]</span><br>c) ¿Y un grano de polen de la misma planta? Justifique la respuesta <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">1: anafase (las cromátidas se separan hacia los polos). 2: profase (cromosomas condensándose dentro del núcleo). 3: interfase (núcleo con la cromatina descondensada). 4: metafase (cromosomas en el plano ecuatorial). 5: telofase y citocinesis (dos núcleos separados por la nueva pared). Orden: 3 → 2 → 4 → 1 → 5.</span>",
+    "b) <span class=\"redactado\">48 cromosomas: las células del tallo son somáticas, diploides (2n = 2 × 24).</span>",
+    "c) <span class=\"redactado\">24 cromosomas: el grano de polen se forma a partir de una espora producida por meiosis, de modo que sus células son haploides (n = 24).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 179 (recogida de la PAU de La Rioja)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-179.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-179.thumb.webp",
+   "imageDesc": "Cinco microfotografías de células de raíz: 1, cromosomas separándose en dos grupos; 2, núcleo con cromosomas condensándose; 3, núcleo en reposo; 4, cromosomas en el centro; 5, dos núcleos separados por un tabique.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-180",
+   "block": "Célula",
+   "topic": "Estructuras de la mitocondria y vías metabólicas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El esquema representa una mitocondria con diferentes detalles de su estructura.</b><br>a) Identifique las estructuras numeradas 1 a 8. <span class=\"redactado\">[1]</span><br>b) Indique dos vías metabólicas de las células eucariotas que tengan lugar exclusivamente en las mitocondrias y, para cada una de ellas, establezca una relación con al menos una de las estructuras indicadas en el esquema. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">1: matriz mitocondrial. 2: cresta mitocondrial. 3: ribosomas mitocondriales. 4: espacio intermembrana. 5: membrana externa. 6: membrana interna. 7: ATP sintasa. 8: complejos de la cadena de transporte de electrones (cadena respiratoria).</span>",
+    "b) <span class=\"redactado\">El ciclo de Krebs, que ocurre en la matriz (1), donde están sus enzimas; y la cadena respiratoria con la fosforilación oxidativa, que ocurre en la membrana interna (6), en los complejos de transporte de electrones (8) y la ATP sintasa (7), gracias al gradiente de protones creado con el espacio intermembrana (4). También la β-oxidación de los ácidos grasos, en la matriz.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 180 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-180.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-180.thumb.webp",
+   "imageDesc": "Mitocondria con ADN circular, matriz (1) y crestas (2); ampliación de una cresta con ribosomas (3), espacio intermembrana (4), membranas externa (5) e interna (6); ampliación de la membrana con la ATP sintasa (7) y los complejos de la cadena (8).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-183",
+   "block": "Célula",
+   "topic": "Cantidad de ADN de una célula humana: la meiosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En la gráfica se representa la variación a lo largo del tiempo de la cantidad de ADN de una célula del organismo humano.</b><br>a) ¿Qué proceso tiene lugar en la célula? Justifica tu respuesta <span class=\"redactado\">[0,5]</span><br>b) ¿Qué fases del proceso representan las letras A, B, C, D, E, F y G? <span class=\"redactado\">[0,5]</span><br>c) ¿En qué células del organismo tiene lugar este proceso? <span class=\"redactado\">[0,5]</span><br>d) Según los datos de la gráfica, ¿cuál es la cantidad de ADN (en pg) que hay en la inmensa mayoría de las células de ese organismo cuando no se dividen? Justifica tu respuesta. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La meiosis: tras duplicarse, la cantidad de ADN se reduce dos veces a la mitad y la célula final tiene la mitad del ADN que la inicial (de 6 a 3 pg).</span>",
+    "b) <span class=\"redactado\">A: fase G1 (6 pg). B: fase S, replicación del ADN (de 6 a 12 pg). C: fase G2 (12 pg). D: meiosis I hasta la telofase I (12 pg). E: final de la primera división, que reparte el ADN en dos células (6 pg). F: meiosis II (6 pg). G: final de la segunda división, células haploides (3 pg).</span>",
+    "c) <span class=\"redactado\">En las células germinales de las gónadas (testículos y ovarios), que dan lugar a los gametos.</span>",
+    "d) <span class=\"redactado\">6 pg: es la cantidad de las células somáticas diploides en G1 (o G0), antes de replicar su ADN.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 183 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-183.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-183.thumb.webp",
+   "imageDesc": "Cantidad de ADN (pg) frente al tiempo (horas): A, 6; B, sube a 12; C y D, 12; E, baja a 6; F, 6; G, baja a 3.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-184",
+   "block": "Célula",
+   "topic": "El aparato de Golgi: descripción y funciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Conteste las siguientes cuestiones:</b><br>a) Identifique y describa este orgánulo. ¿En qué tipo de células está presente? <span class=\"redactado\">[1]</span><br>b) Identifique dos funciones que realice este orgánulo en las células y señale la importancia que tienen ambas para la vida de la célula. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es el aparato de Golgi: un conjunto de dictiosomas, pilas de 4-8 cisternas o sáculos aplanados de membrana, con una cara cis (convexa, de entrada, junto al retículo) y otra trans (cóncava, de salida), rodeados de vesículas. Está presente en las células eucariotas, animales y vegetales.</span>",
+    "b) <span class=\"redactado\">Modifica y madura las proteínas y lípidos procedentes del retículo endoplasmático (por ejemplo, completa su glucosilación) y los clasifica y empaqueta en vesículas, que se dirigen a la membrana (secreción por exocitosis, renovación de la membrana) o forman los lisosomas. Es importante porque permite a la célula exportar sustancias (hormonas, enzimas digestivas) y digerir material (lisosomas). En las células vegetales sintetiza además polisacáridos de la pared y forma el fragmoplasto en la citocinesis.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 184 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-184.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-184.thumb.webp",
+   "imageDesc": "Dibujo de un dictiosoma: varias cisternas curvas apiladas con vesículas a su alrededor.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-185",
+   "block": "Célula",
+   "topic": "Componentes de la membrana plasmática (mosaico fluido)",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La imagen reproduce el modelo de una estructura de gran importancia en las células.</b><br>a) Indique el nombre de las estructuras u orgánulos celulares señaladas en el gráfico adjunto por líneas y representados por números. <span class=\"redactado\">[1]</span><br>b) Indique una de las funciones de cinco de estas estructuras (utilice un máximo de 10 palabras en cada caso). <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">1: proteína integral (transmembrana). 2: glucolípido. 3: glucoproteína. 4: colesterol. 5: oligosacárido (glúcido del glucocáliz). 6: proteína periférica (de la cara interna). 7: proteína transmembrana (en hélice α). 8: filamentos del citoesqueleto. 9: proteína canal (transmembrana). 10: fosfolípido.</span>",
+    "b) <span class=\"redactado\">Fosfolípidos: forman la bicapa, barrera semipermeable. Colesterol: regula la fluidez y estabiliza la membrana. Glucoproteínas y glucolípidos: reconocimiento celular. Proteína canal: transporte de iones y agua. Citoesqueleto: da forma y sostén a la membrana.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 185 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-185.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-185.thumb.webp",
+   "imageDesc": "Bicapa de fosfolípidos con proteínas integrales (1, 7, 9), una periférica (6), glucolípidos (2), glucoproteínas (3), colesterol (4), un oligosacárido (5), filamentos del citoesqueleto (8) y un fosfolípido (10).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-186",
+   "block": "Célula",
+   "topic": "Anafase I de la meiosis y sobrecruzamiento",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) Identifique el tipo de división celular representada en la imagen, así como la fase del mismo. Indique el nombre de las estructuras señaladas (1, 2, 3 y 4). <span class=\"redactado\">[0,7]</span><br>b) Explique en qué consiste el fenómeno de sobrecruzamiento, en qué fase de la división celular ocurre y que repercusión tiene. <span class=\"redactado\">[0,65]</span><br>c) La célula representada en la imagen, ¿es animal o vegetal? Razone la respuesta. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es una meiosis, en la anafase I: los cromosomas homólogos (cada uno con sus dos cromátidas) se separan hacia polos opuestos. 1: microtúbulos del huso acromático (cinetocóricos). 2: cromosomas homólogos (de dos cromátidas). 3: centriolos (centrosoma). 4: áster (microtúbulos astrales).</span>",
+    "b) <span class=\"redactado\">El sobrecruzamiento es el intercambio de fragmentos entre cromátidas no hermanas de dos cromosomas homólogos apareados. Ocurre en la profase I de la meiosis. Su repercusión es la recombinación genética: se forman nuevas combinaciones de alelos, lo que aumenta la variabilidad genética de los gametos y de la descendencia.</span>",
+    "c) <span class=\"redactado\">Animal: tiene centriolos y ásteres en los polos del huso (las células vegetales no los tienen).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 186 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-186.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-186.thumb.webp",
+   "imageDesc": "Célula en división: dos grupos de cromosomas (rojos y verdes) que se separan hacia los polos, con los microtúbulos (1), los cromosomas (2), los centriolos (3) y el áster (4).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-187",
+   "block": "Célula",
+   "topic": "Célula animal: estructuras, membrana plasmática y transporte activo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Responda las siguientes preguntas:<br>a) La figura adjunta representa de forma esquemática una célula. Indique el tipo celular, el nombre y un máximo de 10 palabras sobre una de las funciones de cada una de las estructuras numeradas del 1 al 10. <span class=\"redactado\">[0,7]</span><br>b) Describa cuáles son los componentes básicos de la membrana plasmática de esta célula. ¿Podría indicar cuál de estos elementos es el más asimétrico? <span class=\"redactado\">[0,65]</span><br>c) Explique las características del transporte activo, citando un ejemplo. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Célula eucariota animal. 1: aparato de Golgi (modifica, empaqueta y secreta proteínas). 2: centrosoma con centriolos (organiza los microtúbulos y el huso). 3: envoltura nuclear (separa el núcleo y regula el paso por sus poros). 4: retículo endoplasmático liso (síntesis de lípidos). 5: nucléolo (síntesis del ARN ribosómico). 6: núcleo (contiene el ADN y controla la célula). 7: citoesqueleto (forma y movimiento celular). 8: retículo endoplasmático rugoso (síntesis de proteínas). 9: mitocondria (respiración celular, ATP). 10: lisosoma (digestión intracelular).</span>",
+    "b) <span class=\"redactado\">Fosfolípidos (bicapa), colesterol, proteínas (integrales y periféricas) y glúcidos unidos a proteínas y lípidos (glucoproteínas y glucolípidos). El componente más asimétrico son los glúcidos: solo están en la cara externa, formando el glucocáliz (las proteínas también se disponen de forma asimétrica).</span>",
+    "c) <span class=\"redactado\">Transporta sustancias en contra de su gradiente de concentración, con gasto de energía (normalmente ATP), mediante proteínas transportadoras específicas (bombas), que pueden saturarse. Ejemplo: la bomba de Na⁺/K⁺, que saca 3 Na⁺ e introduce 2 K⁺ por cada ATP.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 187 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-187.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-187.thumb.webp",
+   "imageDesc": "Célula animal con aparato de Golgi (1), centrosoma (2), envoltura nuclear (3), retículo liso (4), nucléolo (5), núcleo (6), citoesqueleto (7), retículo rugoso (8), mitocondria (9) y lisosoma (10).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-188",
+   "block": "Célula",
+   "topic": "La mitocondria: identificación, función y partes",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La microfotografía (A) es de un corte del interior de una célula animal, en la que se observa un típico orgánulo celular cuya estructura también se detalla en (B).</b><br>a) Identifica de qué orgánulo celular se trata, e indica en qué tipos de células están presentes. Razona tus respuestas. <span class=\"redactado\">[0,7]</span><br>b) ¿Qué función celular tiene este orgánulo y qué papel desempeña el oxígeno en esa función? Explica brevemente qué tipo de reacciones bioquímicas tienen lugar en su interior. Razona tus respuestas. <span class=\"redactado\">[0,65]</span><br>c) Identifica las partes del esquema (B) numeradas de (1) a (4). <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es una mitocondria: se reconoce por su doble membrana y las crestas de la membrana interna. Está presente en casi todas las células eucariotas (animales, vegetales, hongos y protoctistas).</span>",
+    "b) <span class=\"redactado\">Su función es la respiración celular aerobia: oxida la materia orgánica para obtener energía en forma de ATP. El oxígeno es el aceptor final de los electrones de la cadena respiratoria y se reduce a agua; sin él la cadena se detiene. En su interior ocurren reacciones catabólicas de oxidación: la descarboxilación del piruvato, la β-oxidación de los ácidos grasos y el ciclo de Krebs, en la matriz, y el transporte de electrones y la fosforilación oxidativa (síntesis de ATP), en la membrana interna.</span>",
+    "c) <span class=\"redactado\">1: membrana interna. 2: membrana externa. 3: ADN mitocondrial. 4: matriz mitocondrial.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 188 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-188.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-188.thumb.webp",
+   "imageDesc": "A, micrografía electrónica de una mitocondria con crestas; B, esquema de una mitocondria cortada: 1, membrana interna; 2, membrana externa; 3, una molécula circular en la matriz; 4, matriz.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-190",
+   "block": "Célula",
+   "topic": "Célula animal: tipo, estructuras y funciones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En la imagen inferior se muestra esquemáticamente la estructura de una célula.</b><br>a) Identifica de qué tipo de célula se trata y si es de tipo procariótico o eucariótico. Razona tus respuestas. <span class=\"redactado\">[0,7]</span><br>b) Identifica qué tipos de estructuras/orgánulos se señalan con los números de 1 a 8. <span class=\"redactado\">[0,65]</span><br>c) Explica brevemente las funciones que realizan en la célula las estructuras/orgánulos señaladas con los números 2, 3, 4 y 8. Razona tus respuestas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es una célula eucariota, porque tiene núcleo rodeado de envoltura y orgánulos membranosos; animal, porque tiene centriolos y no tiene pared celular, cloroplastos ni vacuola central.</span>",
+    "b) <span class=\"redactado\">1: ribosomas libres (polirribosomas). 2: aparato de Golgi. 3: mitocondria. 4: retículo endoplasmático rugoso. 5: núcleo. 6: nucléolo. 7: membrana plasmática. 8: centriolos (centrosoma).</span>",
+    "c) <span class=\"redactado\">2, aparato de Golgi: modifica, clasifica y empaqueta proteínas y lípidos para su secreción y forma los lisosomas. 3, mitocondria: respiración celular y síntesis de ATP. 4, RER: síntesis de proteínas de secreción y de membrana en sus ribosomas. 8, centriolos: organizan los microtúbulos del huso acromático en la división y originan cilios y flagelos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 190 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-190.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-190.thumb.webp",
+   "imageDesc": "Célula animal con ribosomas libres (1), aparato de Golgi (2), mitocondrias (3), retículo rugoso (4), núcleo (5), nucléolo (6), membrana plasmática (7) y centriolos (8).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-191",
+   "block": "Célula",
+   "topic": "El cloroplasto: estructuras y metabolismo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En la imagen (A) se muestra el detalle de una estructura de un orgánulo celular que se esquematiza en (B).</b><br>a) Identifica de qué orgánulo celular se trata, e indica en qué tipos de células están presentes. Razona tus respuestas. <span class=\"redactado\">[0,7]</span><br>b) Identifica las estructuras que se señalan con los números de la viñeta (B), e indica la función que desempeñan. <span class=\"redactado\">[0,65]</span><br>c) ¿Qué papel desempeñan estos orgánulos en el metabolismo celular? Explica brevemente qué tipo de reacciones bioquímicas tienen lugar en su interior, qué tipo de compuestos se sintetizan y a partir de qué precursores. Razona tus respuestas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un cloroplasto: en la micrografía (A) se ven los tilacoides apilados en grana. Está en las células fotosintéticas de plantas y algas (por ejemplo, en el parénquima de las hojas).</span>",
+    "b) <span class=\"redactado\">1: membrana interna; 2: membrana externa (ambas forman la envoltura, que regula el intercambio con el citosol). 3: estroma (contiene ADN, ribosomas y enzimas; en él se realiza el ciclo de Calvin). 4: grana (pilas de tilacoides, con los pigmentos y la cadena de transporte de electrones de la fase luminosa). 5: tilacoide (del estroma; también interviene en la fase luminosa).</span>",
+    "c) <span class=\"redactado\">Realizan la fotosíntesis: transforman la energía luminosa en química. En la fase luminosa, en los tilacoides, se capta la luz, se rompe el agua (liberando O₂) y se sintetizan ATP y NADPH. En el ciclo de Calvin, en el estroma, se fija el CO₂ con esos ATP y NADPH y se sintetizan glúcidos (glucosa, almidón, sacarosa); también se sintetizan aminoácidos y ácidos grasos. Los precursores son compuestos inorgánicos: CO₂, H₂O, nitratos y sulfatos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 191 (recogida de la PAU de País Vasco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-191.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-191.thumb.webp",
+   "imageDesc": "A, micrografía de grana apilados; B, esquema de un cloroplasto cortado: 2, membrana externa; 1, membrana interna; 3, estroma; 4, granum; 5, tilacoide.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-c-18+19",
+   "block": "Célula",
+   "topic": "Cuatro diferencias entre células eucariotas y procariotas · Relacionar estructuras celulares con su característica",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Describa brevemente cuatro diferencias entre células eucariotas y células procariotas. <i>(1 punto)</i><br><br><b>II.</b> Relacionar el nombre de la columna de la izquierda con el correspondiente término de la columna de la derecha.<br>1. Microtúbulos · 2. Ribosomas · 3. Pared celular de celulosa · 4. Cromatina · 5. Poros · 6. Aparato de Golgi · 7. Orgánulo transductor de energía · 8. Lisosomas · 9. Flagelo · 10. Membrana plasmática<br>a. Retículo endoplasmático rugoso · b. Movimiento · c. Transporte de iones · d. Citoesqueleto · e. Célula vegetal · f. Núcleo · g. Membrana nuclear · h. Almacenamiento de lípidos · i. Proteolisis · j. Mitocondria <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Las eucariotas tienen núcleo rodeado de envoltura nuclear, y las procariotas no: su ADN está en el citoplasma (nucleoide). Las eucariotas tienen orgánulos membranosos (mitocondrias, retículo endoplasmático, Golgi, lisosomas, cloroplastos) y las procariotas no. El ADN eucariota es lineal, está asociado a histonas y forma varios cromosomas; el procariota es una molécula circular, sin histonas (con plásmidos). Los ribosomas eucariotas (citoplasmáticos) son 80S y los procariotas 70S. También: las eucariotas son mucho mayores, tienen citoesqueleto y se dividen por mitosis; las procariotas, por bipartición.</span>",
+    "<b>II.</b> <span class=\"redactado\">1-d (microtúbulos: citoesqueleto); 2-a (ribosomas: retículo endoplasmático rugoso); 3-e (pared de celulosa: célula vegetal); 4-f (cromatina: núcleo); 5-g (poros: membrana nuclear); 6-h (aparato de Golgi: almacenamiento, es la opción que queda; acumula y modifica lípidos y proteínas); 7-j (orgánulo transductor de energía: mitocondria); 8-i (lisosomas: proteolisis); 9-b (flagelo: movimiento); 10-c (membrana plasmática: transporte de iones).</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-c-18",
+    "pau2025-aragon-c-19"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 18 + Bloque C · Biología celular, pregunta 19",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-c-20+27",
+   "block": "Célula",
+   "topic": "Relacionar orgánulos con su función · Tres orgánulos membranosos y su función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Relacionar un número de la columna de la izquierda con una letra de la derecha.<br>1. Retículo endoplasmático liso · 2. Ribosomas · 3. Flagelos · 4. Cloroplastos · 5. Cromatina · 6. Orgánulo transductor de energía · 7. Separa la célula del exterior · 8. Síntesis de ARNr · 9. Modifica y transporta moléculas a vesículas · 10. Contiene enzimas hidrolíticas<br>a. Movimiento · b. Fotosíntesis · c. Síntesis de lípidos · d. Retículo endoplasmático rugoso · e. Lisosomas · f. Núcleo · g. Mitocondrias · h. Membrana plasmática · i. Aparato de Golgi · j. Nucléolo <i>(1 punto)</i><br><br><b>II.</b> Enumere 3 orgánulos citoplasmáticos membranosos y cite una función para cada uno de ellos. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">1-c (REL: síntesis de lípidos); 2-d (ribosomas: retículo endoplasmático rugoso); 3-a (flagelos: movimiento); 4-b (cloroplastos: fotosíntesis); 5-f (cromatina: núcleo); 6-g (orgánulo transductor de energía: mitocondrias); 7-h (separa la célula del exterior: membrana plasmática); 8-j (síntesis de ARNr: nucléolo); 9-i (modifica y transporta moléculas a vesículas: aparato de Golgi); 10-e (contiene enzimas hidrolíticas: lisosomas).</span>",
+    "<b>II.</b> <span class=\"redactado\">Por ejemplo: mitocondria (respiración celular, síntesis de ATP); retículo endoplasmático rugoso (síntesis de proteínas de secreción y de membrana); aparato de Golgi (modificación, empaquetado y secreción de proteínas; formación de lisosomas). También valen el REL (síntesis de lípidos), los lisosomas (digestión intracelular), los peroxisomas (oxidaciones, degradación del H₂O₂), las vacuolas (almacenamiento, turgencia) o los cloroplastos (fotosíntesis).</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-c-20",
+    "pau2025-aragon-c-27"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 20 + Bloque C · Biología celular, pregunta 27",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-c-28+35",
+   "block": "Célula",
+   "topic": "El citoesqueleto: qué es y su función · Tres diferencias entre células eucariotas y procariotas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Explique qué es el citoesqueleto y qué función cumple. <i>(1 punto)</i><br><br><b>II.</b> Indica tres diferencias entre las células eucariotas y las células procariotas <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Es una red de filamentos proteicos que recorre el citoplasma de las células eucariotas: microfilamentos (de actina), filamentos intermedios y microtúbulos (de tubulina). Funciones: mantiene la forma de la célula y le da resistencia; organiza y fija los orgánulos; permite el movimiento celular (pseudópodos, cilios y flagelos) y la contracción muscular; interviene en el transporte de vesículas y orgánulos; y forma el huso acromático, que reparte los cromosomas en la división, y el anillo contráctil de la citocinesis.</span>",
+    "<b>II.</b> <span class=\"redactado\">Las eucariotas tienen un núcleo verdadero, delimitado por la envoltura nuclear; las procariotas no lo tienen y su ADN está en el citoplasma. Las eucariotas tienen orgánulos membranosos (mitocondrias, retículo, Golgi…), ausentes en las procariotas. El ADN eucariota es lineal y asociado a histonas; el procariota, circular y sin histonas (también: ribosomas 80S frente a 70S, o mayor tamaño de las eucariotas).</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-c-28",
+    "pau2025-aragon-c-35"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 28 + Bloque C · Biología celular, pregunta 35",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-c-37+38",
+   "block": "Microbiología",
+   "topic": "Por qué los virus no son células · Características de células procariotas y eucariotas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> ¿Por qué los virus no son considerados células? Razone la respuesta. <i>(1 punto)</i><br><br><b>II.</b> <b>De las características que se proponen, indique las que son propias de las células procariotas y las que pertenecen a las células eucariotas:</b><br>a) carecen de lisosomas<br>b) poseen mesosomas<br>c) presentan vacuolas<br>d) ADN de doble cadena circular<br>e) ausencia de retículo endoplasmático<br>f) poseen ribosomas<br>g) carecen de nucléolo<br>h) presentan membrana nuclear. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Porque no cumplen la teoría celular: no tienen estructura celular (no tienen membrana plasmática, citoplasma ni ribosomas), solo un ácido nucleico (ADN o ARN, nunca los dos) rodeado de una cápsida de proteínas. No tienen metabolismo propio ni pueden reproducirse por sí mismos: son parásitos obligados que necesitan la maquinaria de una célula hospedadora para replicarse. Fuera de ella son partículas inertes (viriones).</span>",
+    "<b>II.</b> <span class=\"redactado\">Procariotas: a (carecen de lisosomas), b (poseen mesosomas, invaginaciones de la membrana), d (ADN de doble cadena circular), e (ausencia de retículo endoplasmático) y g (carecen de nucléolo). Eucariotas: c (presentan vacuolas) y h (presentan membrana nuclear). La f (poseen ribosomas) es común a ambas: 70S en las procariotas y 80S en el citoplasma de las eucariotas.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-c-37",
+    "pau2025-aragon-c-38"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 37 + Bloque C · Biología celular, pregunta 38",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-c-40+42",
+   "block": "Célula",
+   "topic": "Eucariotas y procariotas: citoesqueleto, envoltura nuclear, ribosomas y ADN · Muchos ribosomas en las células pancreáticas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Diferencias entre célula eucariota y procariota en relación con la presencia/ausencia de citoesqueleto, envoltura nuclear, ribosomas y ADN <i>(1 punto)</i><br><br><b>II.</b> Las células pancreáticas, muy activas en la síntesis de enzimas digestivas, tienen un número muy elevado de ribosomas. ¿A qué cree que es debido? <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Citoesqueleto: las eucariotas tienen un citoesqueleto desarrollado (microtúbulos, microfilamentos y filamentos intermedios); las procariotas no lo tienen como tal (solo proteínas parecidas). Envoltura nuclear: presente en las eucariotas, que tienen núcleo; ausente en las procariotas, cuyo ADN está en el citoplasma (nucleoide). Ribosomas: ambas los tienen; 80S en el citoplasma eucariota y 70S en las procariotas (y en mitocondrias y cloroplastos). ADN: en las eucariotas, lineal, asociado a histonas y repartido en varios cromosomas; en las procariotas, una molécula circular sin histonas, más plásmidos.</span>",
+    "<b>II.</b> <span class=\"redactado\">Porque los ribosomas son los orgánulos donde se sintetizan las proteínas, y las enzimas digestivas son proteínas. Como estas células producen y secretan grandes cantidades de enzimas, necesitan muchos ribosomas, sobre todo unidos al retículo endoplasmático rugoso, que es donde se sintetizan las proteínas de secreción; después pasan al aparato de Golgi y se secretan por exocitosis.</span>"
+   ],
+   "isNew": true,
+   "competencial": true,
+   "unida": [
+    "pau2025-aragon-c-40",
+    "pau2025-aragon-c-42"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 40 + Bloque C · Biología celular, pregunta 42",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-c-46+47",
+   "block": "Célula",
+   "topic": "Fármacos anticancerígenos que bloquean los microtúbulos · Relacionar estructuras con su término",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Muchos anticancerígenos son drogas que impiden la organización (polimerización y despolimerización) de los microtúbulos. Justifique razonadamente esta afirmación. <i>(1 punto)</i><br><br><b>II.</b> Relacionar el nombre de la columna de la izquierda con el correspondiente término de la columna de la derecha.<br>1. Microtúbulos · 2. Ribosomas · 3. Pared celular de celulosa · 4. Cloroplasto · 5. Célula vegetal · 6. Cromatina · 7. Orgánulo transductor de energía · 8. Hialoplasma · 9. Célula animal<br>a. Retículo endoplasmático rugoso · b. Fotosíntesis · c. Plasto · d. Citoesqueleto · e. Célula vegetal · f. Núcleo · g. Citosol · h. Matriz extracelular · i. Mitocondria <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Los microtúbulos forman el huso acromático, que separa los cromosomas durante la mitosis, y para ello tienen que polimerizarse (formar el huso) y despolimerizarse (acortarse para llevar los cromosomas a los polos). Si un fármaco lo impide, la célula no puede completar la división y se detiene en metafase. Como las células cancerosas se dividen de forma descontrolada y mucho más a menudo que las normales, son las más afectadas, de modo que estos fármacos frenan el crecimiento del tumor (también afectan a las células normales que se dividen mucho, lo que explica algunos efectos secundarios).</span>",
+    "<b>II.</b> <span class=\"redactado\">1-d (microtúbulos: citoesqueleto); 2-a (ribosomas: retículo endoplasmático rugoso); 3-e (pared de celulosa: célula vegetal); 4-b (cloroplasto: fotosíntesis); 5-c (célula vegetal: plasto); 6-f (cromatina: núcleo); 7-i (orgánulo transductor de energía: mitocondria); 8-g (hialoplasma: citosol); 9-h (célula animal: matriz extracelular).</span>"
+   ],
+   "isNew": true,
+   "competencial": true,
+   "unida": [
+    "pau2025-aragon-c-46",
+    "pau2025-aragon-c-47"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 46 + Bloque C · Biología celular, pregunta 47",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-c-63+87",
+   "block": "Célula",
+   "topic": "Qué ocurre en la fase S del ciclo celular · Cantidad de ADN a lo largo de una división: la meiosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "q": "<b>I.</b> ¿Qué ocurre en la fase S del ciclo celular? <i>(1 punto)</i><br><br><b>II.</b> En la siguiente gráfica se representa la cantidad de ADN en un tipo de división celular. Razone de qué tipo de división se trata: <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">En la fase S (de síntesis) de la interfase se replica el ADN: cada molécula se duplica de forma semiconservativa, de modo que cada cromosoma pasa a tener dos cromátidas hermanas idénticas, unidas por el centrómero, y la cantidad de ADN se duplica (de 2c a 4c). También se sintetizan las histonas necesarias para empaquetar el nuevo ADN y, en las células animales, empieza la duplicación de los centriolos.</span>",
+    "<b>II.</b> <span class=\"redactado\">Es una meiosis. La cantidad de ADN (2) se duplica en la fase S (4), y después se reduce dos veces seguidas a la mitad: primero a 2, en la primera división (separación de los homólogos), y luego a 1, en la segunda (separación de las cromátidas), sin que haya replicación entre ambas. El resultado son células con la mitad del ADN de la célula inicial (haploides). En una mitosis, tras duplicarse, el ADN solo bajaría una vez, de 4 a 2.</span>"
+   ],
+   "isNew": true,
+   "competencial": true,
+   "unida": [
+    "pau2025-aragon-c-63",
+    "pau2025-aragon-c-87"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 63 + Bloque C · Biología celular, pregunta 87",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-87.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-87.thumb.webp",
+   "imageDesc": "Cantidad de ADN por célula frente al tiempo: 2, sube a 4, baja a 2 y después a 1."
+  },
+  {
+   "id": "pau2025-aragon-c-95+96",
+   "block": "Célula",
+   "topic": "Legumbres en remojo: entrada de agua · Plasmólisis y turgencia en células vegetales",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Para cocinar ciertas legumbres, como los garbanzos o las judías, es necesario sumergirlas en agua la noche anterior. Al día siguiente las legumbres aparecerán hinchadas. Explique este fenómeno. <i>(1 punto)</i><br><br><b>II.</b> Explique las diferencias entre los términos de plasmólisis y turgencia en células vegetales. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Las células de la semilla seca tienen una concentración de solutos mucho mayor que el agua en que se sumergen, de modo que el agua es un medio hipotónico y entra en las células por ósmosis (además, las macromoléculas de la semilla, como el almidón y las proteínas, absorben agua por imbibición). Las células ganan agua, aumentan su volumen y la legumbre se hincha (turgencia).</span>",
+    "<b>II.</b> <span class=\"redactado\">La plasmólisis ocurre cuando una célula vegetal está en un medio hipertónico: pierde agua por ósmosis, la vacuola se reduce y la membrana plasmática se separa de la pared celular. La turgencia ocurre en un medio hipotónico: la célula gana agua, la vacuola se hincha y el contenido celular presiona contra la pared, que impide que la célula estalle; mantiene erguidas las partes no leñosas de la planta.</span>"
+   ],
+   "isNew": true,
+   "competencial": true,
+   "unida": [
+    "pau2025-aragon-c-95",
+    "pau2025-aragon-c-96"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 95 + Bloque C · Biología celular, pregunta 96",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-c-98+100",
+   "block": "Célula",
+   "topic": "Eucromatina y heterocromatina · Función del ATP en el metabolismo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Respecto al núcleo celular: Indique las diferencias estructurales y funcionales entre la eucromatina y la heterocromatina. <i>(1 punto)</i><br><br><b>II.</b> Indique la función de la molécula de ATP en el metabolismo de la célula. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Estructurales: la eucromatina está poco condensada (descondensada) y se tiñe débilmente; la heterocromatina está muy condensada, se tiñe intensamente y suele situarse junto a la envoltura nuclear y en zonas como los centrómeros y telómeros. Funcionales: la eucromatina es accesible a la ARN polimerasa y contiene los genes que se están transcribiendo (activos); la heterocromatina no se transcribe (genes inactivos). El grado de condensación es uno de los mecanismos de regulación de la expresión génica que permiten la diferenciación celular.</span>",
+    "<b>II.</b> <span class=\"redactado\">El ATP es la molécula que almacena y transfiere energía en la célula: en los procesos catabólicos (respiración, fermentación) y en la fotosíntesis se sintetiza a partir de ADP y Pi, almacenando energía en sus enlaces fosfato, y al hidrolizarse a ADP + Pi libera esa energía para los procesos que la consumen: biosíntesis (anabolismo), transporte activo, contracción muscular o movimiento celular. Acopla así las reacciones que liberan energía con las que la necesitan.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-c-98",
+    "pau2025-aragon-c-100"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 98 (recogida de la PAU de Madrid) + Bloque C · Biología celular, pregunta 100 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-c-101+102",
+   "block": "Célula",
+   "topic": "Cuatro acontecimientos de la primera división meiótica · Función del nucléolo, RER, lisosomas y aparato de Golgi",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Indique cuatro de los principales acontecimientos que tienen lugar durante la primera división meiótica. <i>(1 punto)</i><br><br><b>II.</b> Indique una función del nucléolo, del retículo endoplasmático rugoso, de los lisosomas y del aparato de Golgi. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Apareamiento de los cromosomas homólogos (sinapsis), formando bivalentes, en la profase I. Sobrecruzamiento entre cromátidas no hermanas de los homólogos, con intercambio de fragmentos (recombinación), en la profase I. Colocación de los bivalentes en el plano ecuatorial, con orientación al azar, en la metafase I. Separación de los cromosomas homólogos, cada uno con sus dos cromátidas, hacia polos opuestos en la anafase I, lo que reduce a la mitad el número de cromosomas.</span>",
+    "<b>II.</b> <span class=\"redactado\">Nucléolo: síntesis del ARN ribosómico y ensamblaje de las subunidades de los ribosomas. Retículo endoplasmático rugoso: síntesis de proteínas de secreción, de membrana y lisosómicas. Lisosomas: digestión intracelular mediante enzimas hidrolíticas. Aparato de Golgi: modificación (glucosilación), clasificación y empaquetado de proteínas y lípidos, secreción y formación de lisosomas.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-c-101",
+    "pau2025-aragon-c-102"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 101 (recogida de la PAU de Madrid) + Bloque C · Biología celular, pregunta 102 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-c-103+104",
+   "block": "Célula",
+   "topic": "Cuatro funciones de la membrana plasmática · Componentes del citoesqueleto y sus proteínas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Indique cuatro funciones de la membrana celular. <i>(1 punto)</i><br><br><b>II.</b> Cite los tres elementos que configuran el citoesqueleto y las proteínas fundamentales que los forman. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Separa la célula del medio y mantiene su medio interno (barrera). Regula el intercambio de sustancias con el exterior (permeabilidad selectiva, transporte pasivo y activo, endocitosis y exocitosis). Permite el reconocimiento celular y la recepción de señales (glucocáliz, receptores de hormonas y neurotransmisores). Mantiene diferencias de concentración de iones y el potencial de membrana, necesario para el impulso nervioso; también interviene en la adhesión entre células.</span>",
+    "<b>II.</b> <span class=\"redactado\">Microfilamentos, formados por actina. Filamentos intermedios, formados por diversas proteínas fibrosas según el tipo de célula (como la queratina o la vimentina). Microtúbulos, formados por tubulina (dímeros de α- y β-tubulina).</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-c-103",
+    "pau2025-aragon-c-104"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 103 (recogida de la PAU de Madrid) + Bloque C · Biología celular, pregunta 104 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-c-105+106",
+   "block": "Célula",
+   "topic": "Funciones del retículo endoplasmático rugoso y liso · Tres orgánulos con doble membrana",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Cite las diferencias en cuanto a su función entre el retículo endoplasmático rugoso y retículo endoplasmático liso. <i>(1 punto)</i><br><br><b>II.</b> Cite tres orgánulos que posean doble membrana. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">El retículo endoplasmático rugoso, con ribosomas en su cara externa, sintetiza proteínas de secreción, de membrana y de los lisosomas, las introduce en su luz, donde se pliegan, y comienza su glucosilación. El retículo liso, sin ribosomas, sintetiza lípidos (fosfolípidos, colesterol, hormonas esteroideas), detoxifica sustancias (fármacos, alcohol), almacena Ca²⁺ (en el músculo) e interviene en la liberación de glucosa a partir del glucógeno en el hígado.</span>",
+    "<b>II.</b> <span class=\"redactado\">El núcleo (envoltura nuclear), las mitocondrias y los cloroplastos (plastos).</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-c-105",
+    "pau2025-aragon-c-106"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 105 (recogida de la PAU de Madrid) + Bloque C · Biología celular, pregunta 106 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-c-107+108",
+   "block": "Metabolismo",
+   "topic": "El ATP y su síntesis por fosforilación · Importancia ecológica de la fotosíntesis oxigénica",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Identifique la molécula formada por adenina, ribosa y tres moléculas de ácido fosfórico. Indicar cómo se denomina la reacción en la que se sintetiza dicha molécula. <i>(1 punto)</i><br><br><b>II.</b> Explique la importancia ecológica del proceso de fotosíntesis oxigénica. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Es el ATP (adenosín trifosfato). Se sintetiza por fosforilación del ADP (ADP + Pi → ATP): fosforilación a nivel de sustrato, fosforilación oxidativa (en las mitocondrias) o fotofosforilación (en los cloroplastos).</span>",
+    "<b>II.</b> <span class=\"redactado\">La fotosíntesis oxigénica (de plantas, algas y cianobacterias) transforma la energía de la luz en energía química y produce materia orgánica a partir de CO₂ y agua: es la base de casi todas las cadenas tróficas, porque los organismos fotosintéticos son los productores. Además, libera O₂ al romper el agua, que mantiene el oxígeno de la atmósfera, necesario para la respiración aerobia, y forma la capa de ozono que filtra la radiación ultravioleta. También retira CO₂ de la atmósfera, lo que contribuye a regular el efecto invernadero.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-c-107",
+    "pau2025-aragon-c-108"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 107 (recogida de la PAU de Madrid) + Bloque C · Biología celular, pregunta 108 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-c-113+114",
+   "block": "Célula",
+   "topic": "Qué moléculas pasan libremente la membrana y cuáles necesitan transportadores · El glucocáliz: definición, localización y función",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> En relación con las membranas celulares: Indique qué característica tienen que tener las biomoléculas para poder pasar libremente por la membrana y cuáles necesitan transportadores, explicando por qué. <i>(1 punto)</i><br><br><b>II.</b> Defina glicocálix, su localización y función. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">Pasan libremente por difusión simple las moléculas pequeñas y apolares (liposolubles), como el O₂, el CO₂, el N₂ o las hormonas esteroideas, y el agua y otras moléculas polares pequeñas sin carga, en pequeña cantidad, porque pueden atravesar el interior hidrófobo de la bicapa lipídica. Necesitan proteínas transportadoras o canales los iones (Na⁺, K⁺, Ca²⁺, Cl⁻) y las moléculas polares grandes (glucosa, aminoácidos, nucleótidos), porque su carga o su polaridad les impiden atravesar las colas hidrófobas de los fosfolípidos.</span>",
+    "<b>II.</b> <span class=\"redactado\">El glucocáliz es la capa de glúcidos (oligosacáridos) unidos a proteínas (glucoproteínas) y lípidos (glucolípidos) de la membrana plasmática. Se localiza en la cara externa de la membrana de las células animales. Funciones: reconocimiento celular (marcadores de identidad, como los antígenos de los grupos sanguíneos), recepción de señales (hormonas, virus), adhesión entre células y protección mecánica y química de la superficie celular.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-c-113",
+    "pau2025-aragon-c-114"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 113 (recogida de la PAU de Madrid) + Bloque C · Biología celular, pregunta 114 (recogida de la PAU de Madrid)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-c-181+182",
+   "block": "Célula",
+   "topic": "Mitosis y meiosis: células que intervienen y células resultantes · Cromosomas y cromátidas de las células hijas de una meiosis",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "q": "<b>I.</b> <b>Indique las diferencias más significativas entre mitosis y meiosis en relación a:</b><br>a) Los tipos de células que intervienen en los procesos.<br>b) El número de células resultantes. <i>(1 punto)</i><br><br><b>II.</b> En el esquema adjunto, describa el número de cromosomas y cromátidas de las células hijas.¿Son idénticos los cromosomas de las células hijas respecto a la célula madre? Justifique la respuesta. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> a) <span class=\"redactado\">La mitosis ocurre en las células somáticas (y en eucariotas unicelulares); la meiosis, en las células germinales que forman los gametos (en las gónadas) o las esporas.</span>",
+    "<b>I.</b> b) <span class=\"redactado\">La mitosis da 2 células hijas diploides, idénticas a la madre; la meiosis da 4 células hijas haploides, genéticamente distintas.</span>",
+    "<b>II.</b> <span class=\"redactado\">El esquema es una meiosis de una célula con 2n = 4. Cada una de las cuatro células hijas tiene 2 cromosomas (n = 2), uno de cada par de homólogos, y cada cromosoma tiene una sola cromátida. No son idénticos a los de la célula madre: tienen la mitad de cromosomas y, además, por el sobrecruzamiento de la profase I, algunas cromátidas llevan fragmentos intercambiados con el homólogo (mezcla de colores), y por la segregación al azar cada célula recibe una combinación distinta de cromosomas de origen paterno y materno.</span>"
+   ],
+   "isNew": true,
+   "competencial": true,
+   "unida": [
+    "pau2025-aragon-c-181",
+    "pau2025-aragon-c-182"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque C · Biología celular",
+    "referencia": "Bloque C · Biología celular, pregunta 181 (recogida de la PAU de Asturias) + Bloque C · Biología celular, pregunta 182 (recogida de la PAU de Asturias)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-c-182.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-c-182.thumb.webp",
+   "imageDesc": "Una célula con dos pares de cromosomas (rojos y verdes) pasa por la meiosis I y la II y da cuatro células con dos cromosomas cada una, algunos con fragmentos de los dos colores."
+  },
+  {
+   "id": "pau2025-aragon-evau-2021-13",
+   "block": "Célula",
+   "topic": "Células del hipotálamo sensibles a la concentración de sales: ósmosis",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2021",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En el hipotálamo, una parte de nuestro sistema nervioso, poseemos unas células que son sensibles a la concentración de sales del medio extracelular, de manera que actúan como «medidores» de dicha concentración. Dependiendo del medio, estas células modifican su volumen.</b><br>a) Defina el fenómeno físico que sufren estas células. Explique el comportamiento de estas células en función de la concentración del medio (utilice la terminología adecuada) [1,1].<br>b) ¿Cómo se llama el fenómeno por el que aumentan su volumen? ¿Y por el que disminuye? [0,4]<br>c) ¿Cuál es la diferencia de este fenómeno entre las células animales y vegetales? Razónelo [0,5].",
+   "c": [
+    "a) <mark class=\"clave-criterio\">Ósmosis</mark> (0,1): <mark class=\"clave-criterio\">flujo de agua</mark> entre dos soluciones de distinta concentración, separadas por una <mark class=\"clave-criterio\">membrana semipermeable</mark>, <mark class=\"clave-criterio\">desde la más diluida a la más concentrada</mark> hasta alcanzar igual presión osmótica (<mark class=\"clave-criterio\">equilibrio osmótico</mark>) (0,4). Por el carácter semipermeable de la membrana, el volumen cambia con la concentración del medio (0,6): en un medio <mark class=\"clave-criterio\">isotónico</mark> el movimiento de agua está equilibrado y el volumen no cambia; en un medio <mark class=\"clave-criterio\">hipertónico</mark> el agua sale y el <mark class=\"clave-criterio\">volumen disminuye</mark>; en un medio <mark class=\"clave-criterio\">hipotónico</mark> el agua entra y el <mark class=\"clave-criterio\">volumen aumenta</mark>.",
+    "b) Aumento de volumen: <mark class=\"clave-criterio\">turgencia o lisis</mark> (0,2). Disminución: <mark class=\"clave-criterio\">plasmólisis o crenasis</mark> (0,2).",
+    "c) La célula animal en un medio hipotónico <mark class=\"clave-criterio\">se hincha y se lisa</mark>, mientras que la vegetal está <mark class=\"clave-criterio\">protegida por su pared celular</mark>, que le permite seguir manteniendo su forma."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2021",
+    "referencia": "EvAU de Aragón, convocatoria extraordinaria 2021 (pregunta 13 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-evau-2021-14",
+   "block": "Célula",
+   "topic": "Célula vegetal y animal: estructuras, lisosomas y ADN",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2021",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) ¿A qué tipo de célula corresponden los dibujos A y B? [0,2]<br>b) Cite el nombre y la función de las estructuras numeradas (1 a 9) [0,9].<br>c) ¿Qué son los lisosomas? Indique su función, señalando dos procesos en los que intervengan [0,6].<br>d) ¿En qué estructuras de las células representadas podemos encontrar ADN? [0,3]",
+   "c": [
+    "a) A: <mark class=\"clave-criterio\">célula eucariota vegetal</mark>. B: <mark class=\"clave-criterio\">célula eucariota animal</mark>.",
+    "b) 1. <mark class=\"clave-criterio\">Núcleo</mark>: contiene el ADN; en él se produce la duplicación del ADN. 2. <mark class=\"clave-criterio\">Membrana plasmática</mark>: separa el medio intracelular y el extracelular. 3. <mark class=\"clave-criterio\">Mitocondria</mark>: respiración celular, producir ATP. 4. <mark class=\"clave-criterio\">Retículo endoplasmático rugoso</mark>: almacenamiento de las proteínas sintetizadas por los ribosomas para su glicosilación. 5. <mark class=\"clave-criterio\">Aparato de Golgi</mark>: secreción proteica, formación de la pared celular y de lisosomas. 6. <mark class=\"clave-criterio\">Centriolos</mark>: división celular y formación de cilios y flagelos. 7. <mark class=\"clave-criterio\">Vacuola</mark>: control osmótico, almacén de sustancias y digestión celular. 8. <mark class=\"clave-criterio\">Cloroplasto</mark>: fotosíntesis. 9. <mark class=\"clave-criterio\">Pared celular</mark>: protección mecánica y forma de la célula. (0,1 por respuesta correcta; basta una función por estructura.)",
+    "c) Son pequeñas <mark class=\"clave-criterio\">vesículas que contienen enzimas hidrolíticas</mark> que rompen macromoléculas (0,4). Intervienen en la <mark class=\"clave-criterio\">digestión del material que penetra por endocitosis o fagocitosis</mark> y en la digestión de <mark class=\"clave-criterio\">estructuras celulares</mark> que ya no son útiles (autofagia) (0,2).",
+    "d) <mark class=\"clave-criterio\">Núcleo, mitocondrias y cloroplastos</mark> (0,1 cada uno)."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2021",
+    "referencia": "EvAU de Aragón, convocatoria extraordinaria 2021 (pregunta 14 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-evau-14.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-evau-14.thumb.webp",
+   "imageDesc": "Dos células: A, vegetal, con pared (9), cloroplastos (8) y vacuola (7); B, animal, con centriolos (6); en ambas, núcleo (1), membrana (2), mitocondrias (3), retículo rugoso (4), Golgi (5) y lisosomas.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-evau-2021-15",
+   "block": "Célula",
+   "topic": "Dónde ocurren diez procesos en una célula eucariota",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2021",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Indique en qué parte de la célula se llevarían a cabo los siguientes procesos en una célula eucariota (indicar el/los orgánulo/s y parte concreta del mismo/s, cuando sea posible):</b><br>a) fase luminosa de la fotosíntesis; <span class=\"redactado\">[0,25]</span> b) glucolisis; <span class=\"redactado\">[0,25]</span> c) fermentación láctica; <span class=\"redactado\">[0,25]</span> d) fosforilación oxidativa; <span class=\"redactado\">[0,25]</span> e) replicación del ADN; <span class=\"redactado\">[0,25]</span> f) ciclo de Krebs; <span class=\"redactado\">[0,25]</span> g) ciclo de Calvin; <span class=\"redactado\">[0,25]</span> h) pinocitosis; i) traducción; j) transcripción. [0,2 cada uno] <span class=\"redactado\">[0,25]</span> <i>(2 puntos)</i>",
+   "c": [
+    "a) <mark class=\"clave-criterio\">Tilacoides</mark> de los cloroplastos. b) <mark class=\"clave-criterio\">Citosol</mark>. c) <mark class=\"clave-criterio\">Citosol</mark>. d) <mark class=\"clave-criterio\">Crestas mitocondriales</mark>. e) <mark class=\"clave-criterio\">Núcleo</mark>. f) <mark class=\"clave-criterio\">Matriz mitocondrial</mark>. g) <mark class=\"clave-criterio\">Estroma</mark> del cloroplasto. h) <mark class=\"clave-criterio\">Membrana plasmática</mark>. i) <mark class=\"clave-criterio\">Ribosomas</mark>. j) <mark class=\"clave-criterio\">Nucléolo</mark>. <span class=\"redactado\">Así figura en el criterio oficial; en realidad el nucléolo solo transcribe el ARN ribosómico, y el resto de los genes se transcriben en todo el núcleo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2021",
+    "referencia": "EvAU de Aragón, convocatoria extraordinaria 2021 (pregunta 15 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-evau-2022-8",
+   "block": "Célula",
+   "topic": "Difusión y ósmosis en un tubo en U",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2022",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En el laboratorio se colocan dos soluciones con diferente concentración de soluto, separadas por una membrana permeable al agua y al soluto, tal y como muestra la figura. Transcurrido un tiempo, ambos compartimentos han igualado la concentración de soluto, pero no han variado el volumen.</b><br>a) ¿Qué fenómeno representa la figura? [0,5]<br>b) Si repitiésemos el experimento, pero con una membrana impermeable al soluto y permeable al agua, ¿cómo se llamaría el fenómeno que observaríamos? [0,5]<br>c) En este último caso, ¿cómo sería la concentración de soluto y el volumen al término de la prueba a un lado y otro de la membrana? Explíquelo [1].",
+   "c": [
+    "a) <mark class=\"clave-criterio\">Difusión simple</mark> a través de membrana.",
+    "b) <mark class=\"clave-criterio\">Ósmosis</mark>.",
+    "c) El agua podría atravesar la membrana, pero el soluto no. El agua pasaría <mark class=\"clave-criterio\">desde donde hay menos concentración de soluto hacia el lado donde es mayor</mark>, es decir, del lado izquierdo al derecho. Al final, el <mark class=\"clave-criterio\">volumen</mark> (la altura de la columna) del <mark class=\"clave-criterio\">lado derecho sería mayor</mark> y la <mark class=\"clave-criterio\">concentración</mark> de soluto se <mark class=\"clave-criterio\">igualaría</mark> a ambos lados de la membrana."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2022",
+    "referencia": "EvAU de Aragón, convocatoria extraordinaria 2022 (pregunta 8 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-evau-8.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-evau-8.thumb.webp",
+   "imageDesc": "Tubo en U con una membrana en el centro: el compartimento 1 tiene baja concentración de soluto y el 2 alta; al final, ambos tienen la misma concentración y el mismo volumen.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-evau-2022-9",
+   "block": "Célula",
+   "topic": "Sistema de endomembranas, lisosomas, exocitosis y endocitosis",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2022",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En relación con la figura adjunta, conteste las siguientes cuestiones:</b><br>a) Indique el nombre de los orgánulos o estructuras señalados con los números 1, 2, 3, 4a y 4b [0,5].<br>b) Describa cómo es la estructura del orgánulo 2 y explique brevemente una de sus funciones. Lo mismo para el orgánulo 3 [0,6].<br>c) Identifique los procesos señalados como A y B [0,4].<br>d) Nombre dos procesos metabólicos que tengan lugar en el orgánulo señalado como 1 [0,5].",
+   "c": [
+    "a) 1. <mark class=\"clave-criterio\">Mitocondria</mark>. 2. <mark class=\"clave-criterio\">Retículo endoplásmico rugoso</mark> (RER). 3. <mark class=\"clave-criterio\">Aparato de Golgi</mark>. 4a. <mark class=\"clave-criterio\">Lisosoma primario</mark>. 4b. <mark class=\"clave-criterio\">Lisosoma secundario</mark>.",
+    "b) Orgánulo 2, RER: sistema membranoso de <mark class=\"clave-criterio\">sáculos aplanados comunicados</mark> entre sí, con <mark class=\"clave-criterio\">ribosomas</mark> fijados en el exterior de su membrana; se encarga de la <mark class=\"clave-criterio\">síntesis y almacenamiento de proteínas</mark>. Orgánulo 3, aparato de Golgi: formado por uno o varios <mark class=\"clave-criterio\">dictiosomas</mark> (de cuatro a ocho <mark class=\"clave-criterio\">sáculos discoidales</mark>) con vesículas, con una <mark class=\"clave-criterio\">cara cis</mark>, próxima al RER, y una <mark class=\"clave-criterio\">cara trans</mark>; se encarga del <mark class=\"clave-criterio\">transporte, maduración, acumulación y secreción de proteínas</mark> procedentes del RER, de la <mark class=\"clave-criterio\">glucosilación</mark> de lípidos y proteínas, de formar los <mark class=\"clave-criterio\">lisosomas</mark> y de sintetizar polisacáridos de la matriz extracelular o de la pared vegetal.",
+    "c) A: <mark class=\"clave-criterio\">Exocitosis</mark>. B: <mark class=\"clave-criterio\">Endocitosis</mark> o fagocitosis.",
+    "d) <mark class=\"clave-criterio\">Ciclo de Krebs</mark>; <mark class=\"clave-criterio\">β-oxidación</mark>; cadena respiratoria (<mark class=\"clave-criterio\">fosforilación oxidativa</mark>)."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2022",
+    "referencia": "EvAU de Aragón, convocatoria extraordinaria 2022 (pregunta 9 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-evau-9.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-evau-9.thumb.webp",
+   "imageDesc": "Esquema: mitocondria (1) que es digerida; retículo rugoso (2) y aparato de Golgi (3) del que salen lisosomas primarios (4a) que forman lisosomas secundarios (4b); vesículas que salen (A) y entran (B) por la membrana (5).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-evau-2022-10",
+   "block": "Célula",
+   "topic": "Eritrocitos en tres disoluciones: ósmosis, crenación y hemólisis",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2022",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La imagen adjunta representa una suspensión de eritrocitos introducidos en tres disoluciones de NaCl de diferente concentración.</b><br>a) ¿Cuál es el nombre del proceso representado? [0,2]<br>b) Dada la reacción de estas células, explique cómo debe de ser la concentración salina de la disolución en cada caso (A, B y C), razonando el motivo por el que cambian de forma las células [0,9].<br>c) ¿Cómo se llama el fenómeno que están sufriendo las células en el caso A? ¿Y en el caso C? [0,6]<br>d) En base a los tipos de transporte que pueden darse en la membrana, si estas células se quedaran sin ATP en su interior, ¿este proceso seguiría ocurriendo? Razone su respuesta [0,3].",
+   "c": [
+    "a) <mark class=\"clave-criterio\">Ósmosis</mark>.",
+    "b) El agua tiende a moverse, a través de la <mark class=\"clave-criterio\">membrana semipermeable</mark>, del compartimento <mark class=\"clave-criterio\">más diluido al de mayor concentración</mark> de solutos, hasta igualarlas. A: medio <mark class=\"clave-criterio\">hipertónico</mark> (hiperosmótico): el exterior tiene más solutos y las células <mark class=\"clave-criterio\">han perdido agua</mark>. B: medio <mark class=\"clave-criterio\">isotónico</mark>: no hay pérdida ni ganancia neta de agua y conservan su volumen. C: medio <mark class=\"clave-criterio\">hipotónico</mark>: el agua <mark class=\"clave-criterio\">entra</mark> en las células, que se hinchan y llegan a romperse.",
+    "c) A: <mark class=\"clave-criterio\">crenación</mark> (crenasis). C: <mark class=\"clave-criterio\">turgencia</mark> (o <mark class=\"clave-criterio\">lisis</mark> celular, <mark class=\"clave-criterio\">hemólisis</mark> por tratarse de eritrocitos); en el dibujo se muestran ambos casos.",
+    "d) <mark class=\"clave-criterio\">Sí</mark>, porque es un <mark class=\"clave-criterio\">transporte pasivo</mark>: el agua se mueve <mark class=\"clave-criterio\">a favor de gradiente</mark>, sin coste de energía (ATP) para la célula."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2022",
+    "referencia": "EvAU de Aragón, convocatoria ordinaria 2022 (pregunta 10 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-evau-10.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-evau-10.thumb.webp",
+   "imageDesc": "Eritrocitos en tres disoluciones: A, arrugados; B, con su forma normal; C, hinchados y uno roto.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-evau-2022-11",
+   "block": "Célula",
+   "topic": "Mitocondria y retículo endoplasmático rugoso al microscopio electrónico",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2022",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda las siguientes cuestiones:</b><br>a) Indique qué orgánulos son los marcados con los números 1 y 2 [0,2].<br>b) Explique en un par de líneas la función principal de ambos orgánulos [0,6].<br>c) La fotografía, ¿podría pertenecer a una célula procariota? ¿Y vegetal? ¿Y animal? Razónelo [0,6].<br>d) La imagen de la derecha corresponde a una región ampliada del orgánulo 1. Indique los nombres de las estructuras numeradas del 3 al 6 [0,4].<br>e) Indique una ruta metabólica que se lleve a cabo en la región numerada como 6 [0,2].",
+   "c": [
+    "a) 1. <mark class=\"clave-criterio\">Mitocondria</mark>. 2. <mark class=\"clave-criterio\">Retículo endoplásmico rugoso</mark>.",
+    "b) RER: <mark class=\"clave-criterio\">síntesis y almacenamiento de proteínas</mark>, que se sintetizan en los ribosomas de su membrana citosólica. Mitocondria: interviene en la mayor parte de las <mark class=\"clave-criterio\">reacciones oxidativas</mark> celulares y obtiene energía que almacena en forma de <mark class=\"clave-criterio\">ATP</mark> (<mark class=\"clave-criterio\">respiración celular</mark>).",
+    "c) <mark class=\"clave-criterio\">No</mark> podría ser <mark class=\"clave-criterio\">procariota</mark>, porque estas <mark class=\"clave-criterio\">no tienen orgánulos membranosos</mark>. <mark class=\"clave-criterio\">Sí</mark> podría ser <mark class=\"clave-criterio\">vegetal</mark> y <mark class=\"clave-criterio\">sí</mark> podría ser <mark class=\"clave-criterio\">animal</mark>, porque ambas tienen orgánulos membranosos, entre ellos <mark class=\"clave-criterio\">mitocondrias y RER</mark>.",
+    "d) 3. <mark class=\"clave-criterio\">Membrana mitocondrial externa</mark>. 4. <mark class=\"clave-criterio\">Membrana mitocondrial interna</mark> (o espacio intermembrana). 5. <mark class=\"clave-criterio\">Cresta mitocondrial</mark> (o membrana interna). 6. <mark class=\"clave-criterio\">Matriz mitocondrial</mark>.",
+    "e) <span class=\"redactado\">El criterio no indica la respuesta; por ejemplo, el ciclo de Krebs o la β-oxidación de los ácidos grasos, que ocurren en la matriz.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2022",
+    "referencia": "EvAU de Aragón, convocatoria ordinaria 2022 (pregunta 11 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-evau-11.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-evau-11.thumb.webp",
+   "imageDesc": "Micrografía electrónica de una mitocondria (1) junto a retículo rugoso (2), con una ampliación de su borde: 3 y 4, membranas; 5, cresta; 6, matriz.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-evau-2022-12",
+   "block": "Célula",
+   "topic": "Gametos de una célula AaBb, dotación cromosómica y recombinación",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2022",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>A la derecha se representan los dos pares de cromosomas de una célula somática de un animal. Las letras indican los alelos que posee para un par de genes.</b><br>a) Conociendo la dotación cromosómica de este animal y con ayuda de las letras, represente los posibles gametos que podrá generar [0,4].<br>b) ¿Cuál es la dotación cromosómica de las células resultantes de dicha división? ¿Cuál es el significado biológico de este resultado? Razónelo [0,6].<br>c) ¿En qué consiste la recombinación genética? ¿En qué fase se produce? ¿Qué significado biológico tiene? [1]",
+   "c": [
+    "a) <mark class=\"clave-criterio\">AB; Ab; aB; ab</mark>.",
+    "b) Las células hijas tendrán <mark class=\"clave-criterio\">n=2</mark>. Se ha <mark class=\"clave-criterio\">reducido a la mitad el número de cromosomas</mark> (de 2n=4 a n=2), para que, al unirse dos gametos en la reproducción sexual, <mark class=\"clave-criterio\">se mantenga constante el número de cromosomas</mark> en la descendencia.",
+    "c) Es el proceso por el que los <mark class=\"clave-criterio\">cromosomas homólogos intercambian fragmentos</mark> de ADN de sus brazos mediante el <mark class=\"clave-criterio\">sobrecruzamiento</mark> (entrecruzamiento o crossing over). Se produce en la <mark class=\"clave-criterio\">profase I</mark> de la meiosis. Consigue <mark class=\"clave-criterio\">aumentar la variabilidad genética</mark> de los futuros gametos."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2022",
+    "referencia": "EvAU de Aragón, convocatoria ordinaria 2022 (pregunta 12 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-evau-12.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-evau-12.thumb.webp",
+   "imageDesc": "Dos pares de cromosomas homólogos: uno con los alelos A y a, otro con B y b.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-evau-2023-5",
+   "block": "Célula",
+   "topic": "Bicapa lipídica al microscopio electrónico: fosfolípidos",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2023",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Las membranas plasmáticas aparecen al microscopio electrónico como dos líneas oscuras separadas por una banda clara de unos 7-8 nm de espesor:</b><br>a) ¿Cómo se llaman las moléculas que forman parte de la membrana plasmática y que le dan este aspecto? [0,2]<br>b) Cite los componentes que forman parte de estas moléculas y el nombre de los enlaces que los unen entre sí [0,8].<br>c) ¿Cómo se llama la disposición descrita en el enunciado que se ve en la fotografía? ¿A qué componentes se corresponden las líneas oscuras? ¿Y la banda clara? ¿A qué se debe esta disposición? [1]",
+   "c": [
+    "a) <mark class=\"clave-criterio\">Fosfolípidos</mark>.",
+    "b) <mark class=\"clave-criterio\">Glicerina</mark> o glicerol, unida mediante <mark class=\"clave-criterio\">enlaces éster</mark> a los <mark class=\"clave-criterio\">ácidos grasos</mark> (normalmente dos); y un <mark class=\"clave-criterio\">grupo fosfato</mark> (ácido fosfórico), unido mediante <mark class=\"clave-criterio\">enlace fosfodiéster</mark> a la glicerina. Muchas veces al fosfato se une un <mark class=\"clave-criterio\">aminoalcohol</mark> mediante un enlace fosfodiéster. (0,2 puntos por componente y 0,1 por enlace, hasta 0,8.)",
+    "c) La disposición se llama <mark class=\"clave-criterio\">bicapa lipídica</mark> (0,2). Las <mark class=\"clave-criterio\">líneas oscuras</mark> corresponden al <mark class=\"clave-criterio\">grupo fosfato</mark> (y aminoalcoholes) (0,2), y la <mark class=\"clave-criterio\">banda clara</mark> a la glicerina y los <mark class=\"clave-criterio\">ácidos grasos</mark> (0,2). Se debe a que los componentes de las bandas oscuras son <mark class=\"clave-criterio\">hidrófilos (polares)</mark> y los de la banda clara <mark class=\"clave-criterio\">hidrófobos (apolares)</mark>: como la membrana está expuesta a un medio acuoso a ambos lados, los componentes polares interactúan con el agua y los hidrófobos quedan en el interior de la bicapa (0,4)."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2023",
+    "referencia": "EvAU de Aragón, convocatoria extraordinaria 2023 (pregunta 5 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-evau-2023-6",
+   "block": "Célula",
+   "topic": "Entrecruzamiento; metafase y anafase de la mitosis y de la meiosis I",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2023",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda a las siguientes preguntas:</b><br>a) ¿En qué consiste el entrecruzamiento (sobrecruzamiento o crossing over)? ¿En qué fase de la meiosis ocurre? [0,5]<br>b) ¿Qué repercusiones tiene el entrecruzamiento? ¿Por qué es importante la meiosis en la reproducción sexual? [0,5]<br>c) Indique la diferencia entre la metafase de la mitosis y la metafase de la primera división meiótica [0,5].<br>d) Señale las diferencias entre la anafase de la mitosis y la anafase de la primera división meiótica [0,5].",
+   "c": [
+    "a) Es un fenómeno de <mark class=\"clave-criterio\">intercambio de segmentos de ADN</mark> (genes) <mark class=\"clave-criterio\">entre cromátidas no hermanas y homólogas</mark> (0,3). Se produce durante la <mark class=\"clave-criterio\">profase I</mark> de la meiosis (0,2).",
+    "b) Al intercambiarse material genético, <mark class=\"clave-criterio\">aumenta la variación genética</mark> de la descendencia (0,25). La meiosis se lleva a cabo en la síntesis de los <mark class=\"clave-criterio\">gametos</mark>, que tienen la <mark class=\"clave-criterio\">mitad de la dotación cromosómica (n)</mark>; al unirse dos gametos, el individuo tiene la misma dotación que sus padres, propia de la especie (2n): gracias a la meiosis, el <mark class=\"clave-criterio\">número de cromosomas se mantiene constante</mark> a lo largo de las generaciones (0,25).",
+    "c) <mark class=\"clave-criterio\">Mitosis</mark>: desaparecida la membrana nuclear, los <mark class=\"clave-criterio\">cromosomas</mark> se unen en el <mark class=\"clave-criterio\">plano ecuatorial</mark> al huso (0,25). <mark class=\"clave-criterio\">Meiosis</mark>: son los <mark class=\"clave-criterio\">bivalentes</mark> (pares de cromosomas homólogos) los que se unen al huso (0,25).",
+    "d) <mark class=\"clave-criterio\">Mitosis</mark>: en la anafase <mark class=\"clave-criterio\">las cromátidas hermanas</mark> de cada cromosoma <mark class=\"clave-criterio\">se separan</mark> por sus centrómeros y un juego de cromosomas va a cada polo (0,25). <mark class=\"clave-criterio\">Meiosis I</mark>: las dos cromátidas de cada cromosoma del bivalente <mark class=\"clave-criterio\">se desplazan juntas</mark> (0,25). En resumen, en la meiosis se separan y migran los <mark class=\"clave-criterio\">cromosomas</mark> y en la mitosis las <mark class=\"clave-criterio\">cromátidas</mark>."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2023",
+    "referencia": "EvAU de Aragón, convocatoria extraordinaria 2023 (pregunta 6 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-evau-2023-7",
+   "block": "Célula",
+   "topic": "Difusión, ósmosis y transporte activo de una sustancia A",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2023",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La concentración extracelular de una sustancia A es de 0,09 mol/L, mientras que su concentración intracelular es de 0,01 mol/L:</b><br>a) Si esta sustancia A puede difundir a través de la membrana, ¿en qué sentido será su difusión neta y hasta qué momento difundirá? [0,4]<br>b) Imagine ahora que esta célula es impermeable a la sustancia A y solo difunde el solvente, ¿cómo se denomina este fenómeno? ¿Hacia dónde se moverá el solvente y hasta qué momento? [0,4]<br>c) ¿Qué ocurrirá con el volumen celular y cómo se llama el fenómeno en las células eucariotas? [0,6]<br>d) Ante las mismas concentraciones del enunciado, otra célula es capaz de expulsar la sustancia A al exterior. Indique qué tipo de transporte se estará utilizando en este caso y cuáles son las características principales en este tipo de transporte [0,6].",
+   "c": [
+    "a) La difusión neta será <mark class=\"clave-criterio\">desde el medio extracelular al intracelular</mark> y continuará <mark class=\"clave-criterio\">hasta que se alcance un equilibrio de concentración</mark> entre ambos lados de la membrana.",
+    "b) Se denomina <mark class=\"clave-criterio\">ósmosis</mark>. El agua se moverá <mark class=\"clave-criterio\">del medio más diluido al más concentrado</mark>, en este caso <mark class=\"clave-criterio\">del interior al exterior</mark> de la célula, <mark class=\"clave-criterio\">hasta que se igualen las concentraciones</mark>.",
+    "c) Al salir agua, la célula <mark class=\"clave-criterio\">perderá volumen</mark>. En las células vegetales se llama <mark class=\"clave-criterio\">plasmólisis</mark> y en las animales <mark class=\"clave-criterio\">crenación</mark>.",
+    "d) Un <mark class=\"clave-criterio\">transporte activo</mark>: el soluto se mueve <mark class=\"clave-criterio\">contra gradiente</mark> y supone un <mark class=\"clave-criterio\">gasto de energía</mark> para la célula."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2023",
+    "referencia": "EvAU de Aragón, convocatoria ordinaria 2023 (pregunta 7 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-evau-2024-1",
+   "block": "Célula",
+   "topic": "Fragmento de una célula: identificar orgánulos y su función",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2024",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En el esquema adjunto se representa parte de una célula. Responda las siguientes preguntas:</b><br>a) Identifique las estructuras numeradas de 1 al 7 [0,7].<br>b) Indique una función de cada una de las estructuras numeradas [0,7].<br>c) ¿En qué otro orgánulo de la célula puede encontrarse la estructura 7? [0,2]<br>d) Teniendo en cuenta que el dibujo representa un fragmento de una célula, ¿podría decir de qué tipo de célula se trata? Razone su respuesta [0,4].",
+   "c": [
+    "a) 1. <mark class=\"clave-criterio\">Aparato de Golgi</mark>; 2. <mark class=\"clave-criterio\">Retículo endoplásmico liso</mark>; 3. <mark class=\"clave-criterio\">Retículo endoplásmico rugoso</mark>; 4. <mark class=\"clave-criterio\">Núcleo</mark>; 5. <mark class=\"clave-criterio\">Envoltura nuclear</mark>; 6. <mark class=\"clave-criterio\">Membrana plasmática</mark>; 7. <mark class=\"clave-criterio\">Ribosoma</mark>.",
+    "b) Son válidas estas u otras igualmente correctas. 1. Aparato de Golgi: <mark class=\"clave-criterio\">modificación, clasificación y empaquetamiento de proteínas y lípidos</mark> para su secreción o entrega a otras partes de la célula; síntesis de algunos polisacáridos; <mark class=\"clave-criterio\">producción de lisosomas</mark>. 2. REL: <mark class=\"clave-criterio\">síntesis de lípidos</mark>, incluidos fosfolípidos y esteroides; metabolismo de los carbohidratos; <mark class=\"clave-criterio\">desintoxicación</mark> de drogas y venenos. 3. RER: <mark class=\"clave-criterio\">síntesis de proteínas</mark> destinadas a la secreción, a la membrana o a los lisosomas; modificación y plegamiento de proteínas. 4. Núcleo: alberga la mayor parte del <mark class=\"clave-criterio\">material genético</mark> de la célula. 5. Envoltura nuclear: doble membrana que <mark class=\"clave-criterio\">separa el contenido nuclear del citoplasma</mark>, con <mark class=\"clave-criterio\">poros nucleares</mark> que permiten el transporte selectivo de moléculas (ARN, proteínas). 6. Membrana plasmática: <mark class=\"clave-criterio\">barrera selectiva</mark> que regula el paso de sustancias; comunicación celular mediante receptores; mantiene el equilibrio osmótico y el potencial eléctrico. 7. Ribosoma: complejos de ARN y proteínas responsables de la <mark class=\"clave-criterio\">síntesis de proteínas</mark> a partir del ARNm.",
+    "c) En las <mark class=\"clave-criterio\">mitocondrias</mark> o en los <mark class=\"clave-criterio\">cloroplastos</mark>.",
+    "d) Se trata de una <mark class=\"clave-criterio\">célula eucariota</mark>, por la presencia de <mark class=\"clave-criterio\">orgánulos membranosos</mark> como el núcleo, el RER o el Golgi. El alumno tendrá que justificar si puede ser vegetal o animal, argumentando que podría ser una <mark class=\"clave-criterio\">célula animal</mark> por <mark class=\"clave-criterio\">carecer de pared celular</mark>."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2024",
+    "referencia": "EvAU de Aragón, convocatoria extraordinaria 2024 (pregunta 1 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-evau-1.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-evau-1.thumb.webp",
+   "imageDesc": "Fragmento de célula: aparato de Golgi (1), retículo liso (2) y rugoso (3), núcleo (4), envoltura nuclear (5), membrana plasmática (6) y ribosomas (7).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-evau-2024-2",
+   "block": "Célula",
+   "topic": "Mitosis y meiosis: diferencias, reproducción sexual y variabilidad",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2024",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas relacionadas con la mitosis y la meiosis:</b><br>a) Explique dos diferencias importantes que existen entre la mitosis y la meiosis. Para ello puede servirse de un ejemplo en el que se parta de una célula con una dotación cromosómica 2n=10 [0,8].<br>b) ¿Por qué la meiosis es importante en la reproducción sexual? Puede explicarlo apoyándose en el mismo ejemplo del apartado anterior [0,4].<br>c) ¿Por qué la meiosis es importante para la variabilidad de las especies? [0,4]<br>d) ¿Cuál es la diferencia fundamental entre la anafase I y la anafase II de la meiosis? [0,4]",
+   "c": [
+    "a) Por ejemplo: <mark class=\"clave-criterio\">número de divisiones</mark>: la mitosis tiene <mark class=\"clave-criterio\">una única división</mark> y da <mark class=\"clave-criterio\">dos células hijas</mark>; la meiosis comprende <mark class=\"clave-criterio\">dos divisiones</mark> sucesivas y da <mark class=\"clave-criterio\">cuatro células hijas</mark>. <mark class=\"clave-criterio\">Resultados genéticos</mark>: la mitosis produce células <mark class=\"clave-criterio\">genéticamente idénticas</mark> a la madre, con la misma dotación (<mark class=\"clave-criterio\">2n=10</mark>); la meiosis da células <mark class=\"clave-criterio\">haploides (n=5)</mark>, cada una <mark class=\"clave-criterio\">genéticamente única</mark>. También: la mitosis sirve para el <mark class=\"clave-criterio\">crecimiento, la reparación de tejidos</mark> y la reproducción asexual, y la meiosis para la <mark class=\"clave-criterio\">formación de gametos</mark>.",
+    "b) Porque <mark class=\"clave-criterio\">reduce a la mitad la dotación cromosómica</mark> de los gametos (de 2n a n): una célula 2n=10 da gametos n=5, y al unirse dos gametos en la <mark class=\"clave-criterio\">fecundación</mark> el zigoto recupera la dotación diploide (2n=10). Así se <mark class=\"clave-criterio\">mantiene constante el número de cromosomas</mark> de una generación a la siguiente.",
+    "c) Introduce variabilidad genética mediante el <mark class=\"clave-criterio\">entrecruzamiento</mark> (crossing over) en la profase I, en el que se intercambian segmentos de <mark class=\"clave-criterio\">cromosomas homólogos</mark>, y la <mark class=\"clave-criterio\">segregación independiente de los cromosomas homólogos</mark> en la anafase I. Así se forman gametos con <mark class=\"clave-criterio\">combinaciones genéticas únicas</mark>, base de la adaptación y la evolución.",
+    "d) En la <mark class=\"clave-criterio\">anafase I</mark> se separan los <mark class=\"clave-criterio\">cromosomas homólogos</mark>, cada uno todavía con <mark class=\"clave-criterio\">dos cromátidas</mark> unidas por el centrómero; en la <mark class=\"clave-criterio\">anafase II</mark> se separan las <mark class=\"clave-criterio\">cromátidas</mark> de cada cromosoma."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2024",
+    "referencia": "EvAU de Aragón, convocatoria extraordinaria 2024 (pregunta 2 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-evau-2024-3",
+   "block": "Célula",
+   "topic": "Lisosomas: función, origen, síntesis de sus enzimas y tipos",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2024",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) ¿Cuál es la función principal de los lisosomas y qué contienen principalmente en su interior? [0,6]<br>b) ¿A partir de qué orgánulo se originan los lisosomas? Explíquelo brevemente [0,4].<br>c) ¿Dónde se sintetizan los componentes mayoritarios que los lisosomas contienen en su interior? Explíquelo brevemente [0,4].<br>d) ¿Qué diferencia existe entre un lisosoma primario y uno secundario? [0,6]",
+   "c": [
+    "a) Se encargan de la <mark class=\"clave-criterio\">degradación de materiales biológicos</mark>: son el <mark class=\"clave-criterio\">sistema de digestión de la célula</mark>. Contienen principalmente <mark class=\"clave-criterio\">enzimas hidrolíticas</mark> o digestivas, capaces de romper todo tipo de biomoléculas.",
+    "b) Del <mark class=\"clave-criterio\">aparato de Golgi</mark>, un complejo de cisternas y vesículas que transitan desde la <mark class=\"clave-criterio\">cara cis</mark> (próxima al RER) hasta la <mark class=\"clave-criterio\">cara trans</mark>, con distintos destinos, entre ellos el lisosoma.",
+    "c) Las enzimas hidrolíticas se sintetizan en el <mark class=\"clave-criterio\">retículo endoplasmático rugoso</mark>; después son transportadas al <mark class=\"clave-criterio\">aparato de Golgi</mark>, donde se modifican y se dirigen a los lisosomas.",
+    "d) El <mark class=\"clave-criterio\">lisosoma primario</mark> aún <mark class=\"clave-criterio\">no ha entrado en contacto con el material a digerir</mark>. El <mark class=\"clave-criterio\">lisosoma secundario</mark> se forma cuando un primario <mark class=\"clave-criterio\">se fusiona con una vesícula</mark> que contiene material para ser digerido."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2024",
+    "referencia": "EvAU de Aragón, convocatoria ordinaria 2024 (pregunta 3 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-evau-2024-4",
+   "block": "Célula",
+   "topic": "Componentes de la membrana plasmática, cara externa e interna",
+   "anio": 2025,
+   "etiqueta": "EvAU Aragón 2024",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La figura adjunta representa la membrana plasmática de una célula. Responda las siguientes preguntas:</b><br>a) Identifique cada uno de los componentes bioquímicos señalados (1-5). Sea lo más concreto posible [0,5].<br>b) ¿Cuál de los dos lados de la membrana representada es el intracelular y cuál el extracelular (A/B)? Razónelo [0,6].<br>c) ¿Cuál de los componentes de membrana tiene función de reconocimiento celular? [0,4]<br>d) Explique brevemente la función que podría tener la molécula señalada con el número 5 [0,5].",
+   "c": [
+    "a) 1) <mark class=\"clave-criterio\">Glucolípidos</mark>. 2) <mark class=\"clave-criterio\">Glucoproteína</mark>. 3) <mark class=\"clave-criterio\">Colesterol</mark>. 4) <mark class=\"clave-criterio\">Fosfolípido</mark>. 5) <mark class=\"clave-criterio\">Proteína transmembrana</mark> o proteína de canal (proteína intrínseca).",
+    "b) El lado <mark class=\"clave-criterio\">B es el intracelular</mark>: lo indica la presencia del <mark class=\"clave-criterio\">citoesqueleto</mark> y de las proteínas periféricas asociadas a él (también vale decir que en este lado <mark class=\"clave-criterio\">no hay glúcidos</mark>). El lado <mark class=\"clave-criterio\">A es el exterior</mark>, porque la mayor parte de los <mark class=\"clave-criterio\">hidratos de carbono</mark> unidos a proteínas y lípidos (<mark class=\"clave-criterio\">glucocálix</mark>) está en el lado extracelular.",
+    "c) Los <mark class=\"clave-criterio\">glúcidos unidos a las proteínas o lípidos</mark>; la capa de glucoproteínas y glucolípidos de la superficie externa es el <mark class=\"clave-criterio\">glucocálix</mark>.",
+    "d) Es una <mark class=\"clave-criterio\">proteína de canal o transportadora</mark>: su función es <mark class=\"clave-criterio\">facilitar el transporte de sustancias</mark> a través de la membrana; pueden ser <mark class=\"clave-criterio\">canales iónicos</mark> que dejan pasar iones o moléculas específicas que de otro modo no podrían atravesarla."
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025), con exámenes de la EvAU y sus criterios · EvAU de Aragón 2024",
+    "referencia": "EvAU de Aragón, convocatoria ordinaria 2024 (pregunta 4 de las recogidas en el bloque C del banco)",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "criterios": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/3. Evau 2025_BLOQUE C_Biologia celular.pdf",
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-evau-4.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-evau-4.thumb.webp",
+   "imageDesc": "Membrana plasmática: cara A arriba con glúcidos, cara B abajo con filamentos; 1, glucolípido; 2, glucoproteína; 3, colesterol; 4, fosfolípido; 5, proteína transmembrana.",
+   "isNew": true
   },
   {
    "id": "pau2025-aragon-a-248+31a3",
