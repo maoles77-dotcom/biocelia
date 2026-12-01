@@ -1,7 +1,7 @@
 /* ══════════════════════════════════════════════════════════════
    Generado por tools/generar_banco_historico.py el 2026-12-01.
    NO editar a mano: se regenera desde data/historico/pau-*.json.
-   1680 preguntas para Entrenamiento y 1310 para Simulacro,
+   1675 preguntas para Entrenamiento y 1305 para Simulacro,
    de exámenes PAU oficiales con sus criterios de corrección.
    ══════════════════════════════════════════════════════════════ */
 window.BIOCELIA_HISTORICO = {
@@ -37165,57 +37165,6 @@ window.BIOCELIA_HISTORICO = {
    "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 44, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
   },
   {
-   "id": "pau2025-aragon-a-46",
-   "block": "Biomoléculas",
-   "topic": "El agua: estructura, propiedades, funciones y disoluciones coloidales",
-   "anio": 2025,
-   "etiqueta": "Banco Aragón",
-   "hasImg": false,
-   "puntos": 2,
-   "competencial": false,
-   "q": "<b>Responda las siguientes preguntas sobre el agua:</b><br>a) Describa la estructura de la molécula de agua y represéntela mediante un esquema. <span class=\"redactado\">[0,5]</span><br>b) Enumere cuatro de sus propiedades fisicoquímicas relacionándolas con sus funciones biológicas <span class=\"redactado\">[0,5]</span><br>c) Enumere cuatro de las funciones biológicas del agua relacionándolas con las propiedades fisicoquímicas que las hacen posibles <span class=\"redactado\">[0,5]</span><br>d) Explique qué es una disolución coloidal e indica su importancia en los seres vivos. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
-   "c": [
-    "a) <span class=\"redactado\">Un átomo de oxígeno unido a dos de hidrógeno por enlaces covalentes, con un ángulo de unos 104,5°. El oxígeno, más electronegativo, atrae los electrones: queda con carga parcial negativa y los hidrógenos con carga parcial positiva, así que es una molécula dipolar que forma puentes de hidrógeno con otras moléculas de agua. Esquema: H–O–H en forma de V con δ⁻ en el oxígeno y δ⁺ en los hidrógenos.</span>",
-    "b) <span class=\"redactado\">Elevado poder disolvente (por su polaridad), que la hace el medio donde ocurren las reacciones; elevado calor específico, que la convierte en amortiguador térmico; elevado calor de vaporización, que permite refrigerar mediante la transpiración y el sudor; elevada cohesión y adhesión (capilaridad), que permite el ascenso de la savia; y menor densidad del hielo que del agua líquida, que permite la vida bajo el hielo.</span>",
-    "c) <span class=\"redactado\">Disolvente y medio de reacción (poder disolvente), transporte de sustancias (disolvente y capilaridad), termorreguladora (calor específico y de vaporización), estructural o de sostén (cohesión: esqueleto hidrostático, turgencia) y amortiguadora en las articulaciones (incompresibilidad, líquido sinovial).</span>",
-    "d) <span class=\"redactado\">Es una dispersión en agua de partículas de gran tamaño (macromoléculas como las proteínas), que no sedimentan. Pueden estar en estado de sol (fluido) o de gel (semisólido); el citoplasma es un coloide, y el paso de sol a gel interviene en el movimiento celular y en la formación de pseudópodos.</span>"
-   ],
-   "origen": {
-    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
-    "referencia": "Bloque A · Las biomoléculas, pregunta 46",
-    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
-    "criterios": null,
-    "examen_anio": 2025,
-    "verificado": true
-   },
-   "isNew": false,
-   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 46, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
-  },
-  {
-   "id": "pau2025-aragon-a-47",
-   "block": "Biomoléculas",
-   "topic": "Oligoelementos y biomoléculas",
-   "anio": 2025,
-   "etiqueta": "Banco Aragón",
-   "hasImg": false,
-   "puntos": 2,
-   "competencial": false,
-   "q": "Define el concepto de oligoelemento y pon dos ejemplos nombrando qué papel juegan en el funcionamiento del organismo. Define biomolécula y haz el esquema de los mismos. <span class=\"redactado\"><i>(2 puntos)</i></span>",
-   "c": [
-    "<span class=\"redactado\">Un oligoelemento es un bioelemento que se encuentra en los seres vivos en proporción muy pequeña (menos del 0,1 %), pero que es imprescindible. Por ejemplo: el hierro (Fe), que forma parte del grupo hemo de la hemoglobina y transporta el oxígeno; el yodo (I), que forma parte de las hormonas tiroideas; el magnesio y el cobalto también son ejemplos (el Mg en la clorofila, el Co en la vitamina B12). Una biomolécula (principio inmediato) es una molécula que forma parte de los seres vivos, constituida por bioelementos. Esquema: inorgánicas (agua, sales minerales, gases) y orgánicas (glúcidos, lípidos, proteínas y ácidos nucleicos).</span>"
-   ],
-   "origen": {
-    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
-    "referencia": "Bloque A · Las biomoléculas, pregunta 47",
-    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
-    "criterios": null,
-    "examen_anio": 2025,
-    "verificado": true
-   },
-   "isNew": false,
-   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 47, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
-  },
-  {
    "id": "pau2025-aragon-a-48",
    "block": "Biomoléculas",
    "topic": "La molécula de agua: características y puentes de hidrógeno",
@@ -38399,36 +38348,6 @@ window.BIOCELIA_HISTORICO = {
    "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 116, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
   },
   {
-   "id": "pau2025-aragon-a-117",
-   "block": "Genética",
-   "topic": "Niveles de empaquetamiento del ADN: cromosoma, solenoide y nucleosoma",
-   "anio": 2025,
-   "etiqueta": "Banco Aragón",
-   "hasImg": true,
-   "puntos": 2,
-   "competencial": true,
-   "q": "<b>La figura representa los niveles de organización de una macromolécula.</b><br>a) ¿De qué macromolécula se trata? <span class=\"redactado\">[0,5]</span><br>b) Identifica los números con cada una de las siguientes estructuras: solenoide, telómero, histona, centrómero, nucleosoma. <span class=\"redactado\">[0,5]</span><br>c) ¿Cuál es la naturaleza química del número 5? <span class=\"redactado\">[0,5]</span><br>d) ¿Cuál es la principal función de la estructura englobada en el recuadro A? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
-   "c": [
-    "a) <span class=\"redactado\">Del ADN (cromatina), con sus niveles de empaquetamiento hasta el cromosoma.</span>",
-    "b) <span class=\"redactado\">1: telómero; 2: centrómero; 3: solenoide (fibra de 300 Å); 4: nucleosoma; 5: histona.</span>",
-    "c) <span class=\"redactado\">Es una proteína: las histonas son proteínas básicas, ricas en lisina y arginina.</span>",
-    "d) <span class=\"redactado\">El cromosoma metafásico permite repartir el ADN de forma ordenada y equitativa entre las dos células hijas durante la división celular; cada cromosoma tiene dos cromátidas hermanas idénticas.</span>"
-   ],
-   "origen": {
-    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
-    "referencia": "Bloque A · Las biomoléculas, pregunta 117",
-    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
-    "criterios": null,
-    "examen_anio": 2025,
-    "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/aragon/aragon-a-117.webp",
-   "imgThumb": "assets/figuras/historico/aragon/aragon-a-117.thumb.webp",
-   "imageDesc": "Empaquetamiento del ADN: doble hélice, nucleosomas (4), fibra de 300 Å (3) y cromosoma metafásico en el recuadro A con telómero (1) y centrómero (2); 5 señala una histona.",
-   "isNew": false,
-   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 117, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
-  },
-  {
    "id": "pau2025-aragon-a-119",
    "block": "Genética",
    "topic": "El ADN como portador de la información genética; cambio de una base",
@@ -38629,33 +38548,6 @@ window.BIOCELIA_HISTORICO = {
    },
    "isNew": false,
    "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 130, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
-  },
-  {
-   "id": "pau2025-aragon-a-132",
-   "block": "Biomoléculas",
-   "topic": "Enlace fosfodiéster, nucleosoma, nucleótido e histonas",
-   "anio": 2025,
-   "etiqueta": "Banco Aragón",
-   "hasImg": false,
-   "puntos": 2,
-   "competencial": false,
-   "q": "<b>Explica brevemente los siguientes conceptos:</b><br>a) Enlace fosfodiéster. <span class=\"redactado\">[0,5]</span><br>b) nucleosoma <span class=\"redactado\">[0,5]</span><br>c) nucleótido <span class=\"redactado\">[0,5]</span><br>d) histonas <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
-   "c": [
-    "a) <span class=\"redactado\">Enlace que une los nucleótidos de una cadena de ácido nucleico: el grupo fosfato del carbono 5′ de un nucleótido se une por un enlace éster al –OH del carbono 3′ del siguiente, de modo que el fosfato forma dos enlaces éster.</span>",
-    "b) <span class=\"redactado\">Unidad básica de empaquetamiento de la cromatina: un octámero de histonas (dos de cada H2A, H2B, H3 y H4) alrededor del cual se enrollan unos 146 pares de bases de ADN, unido al siguiente por un ADN espaciador (y la histona H1). Da la fibra de 100 Å, o collar de perlas.</span>",
-    "c) <span class=\"redactado\">Monómero de los ácidos nucleicos, formado por una base nitrogenada, una pentosa (ribosa o desoxirribosa) y uno o varios grupos fosfato.</span>",
-    "d) <span class=\"redactado\">Proteínas básicas (ricas en lisina y arginina, con carga positiva) que se unen al ADN de los eucariotas, con carga negativa, y lo empaquetan formando los nucleosomas; intervienen también en la regulación de la expresión génica.</span>"
-   ],
-   "origen": {
-    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
-    "referencia": "Bloque A · Las biomoléculas, pregunta 132",
-    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
-    "criterios": null,
-    "examen_anio": 2025,
-    "verificado": true
-   },
-   "isNew": false,
-   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 132, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
   },
   {
    "id": "pau2025-aragon-a-133",
@@ -40227,35 +40119,6 @@ window.BIOCELIA_HISTORICO = {
    },
    "isNew": false,
    "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 267 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
-  },
-  {
-   "id": "pau2025-aragon-a-268",
-   "block": "Biomoléculas",
-   "topic": "Bioelementos y biomoléculas orgánicas e inorgánicas",
-   "anio": 2025,
-   "etiqueta": "Banco Aragón",
-   "hasImg": true,
-   "puntos": 2,
-   "competencial": true,
-   "q": "<b>Bioelementos y biomoléculas:</b><br>a) Define brevemente qué es un bioelemento primario, un bioelemento secundario y un oligoelemento. Pon ejemplos de cada tipo. <span class=\"redactado\">[0,7]</span><br>b) Indica entre estas biomoléculas, cuáles son orgánicas y cuáles inorgánicas. ¿Cuáles son los grupos funcionales que presentan las que son orgánicas? Razona tus respuestas. <span class=\"redactado\">[0,65]</span><br>c) Indica las principales funciones de las biomoléculas inorgánicas en los seres vivos. Razona tu respuesta. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
-   "c": [
-    "a) <span class=\"redactado\">Bioelementos primarios: los más abundantes (cerca del 96 % de la materia viva) y que forman las biomoléculas: C, H, O, N, P y S. Secundarios: están en menor proporción, como el Na, K, Ca, Mg y Cl. Oligoelementos: están en cantidades muy pequeñas (menos del 0,1 %) pero son imprescindibles, como el Fe, I, Cu, Zn o Co.</span>",
-    "b) <span class=\"redactado\">Orgánicas: A (aminoácido, con grupos amino y carboxilo), B (una cetosa, con grupo cetona y grupos hidroxilo), E (una aldosa, con grupo aldehído e hidroxilos) y F (un ácido graso insaturado, con grupo carboxilo). Inorgánicas: C (agua) y D (bicarbonato sódico, una sal mineral); no tienen esqueleto de carbono e hidrógeno.</span>",
-    "c) <span class=\"redactado\">El agua: disolvente y medio de reacción, transporte, termorreguladora, estructural (turgencia). Las sales minerales: estructural cuando están precipitadas (huesos, conchas); y disueltas, mantienen el equilibrio osmótico, regulan el pH (tampón bicarbonato) y tienen funciones específicas (impulso nervioso, contracción muscular, cofactores enzimáticos).</span>"
-   ],
-   "origen": {
-    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
-    "referencia": "Bloque A · Las biomoléculas, pregunta 268 (recogida de la PAU de País Vasco)",
-    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
-    "criterios": null,
-    "examen_anio": 2025,
-    "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/aragon/aragon-a-268.webp",
-   "imgThumb": "assets/figuras/historico/aragon/aragon-a-268.thumb.webp",
-   "imageDesc": "A: aminoácido; B: cetosa (CH2OH-CO-…); C: molécula de agua; D: bicarbonato sódico; E: aldohexosa; F: ácido graso con un doble enlace.",
-   "isNew": false,
-   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 268 (recogida de la PAU de País Vasco), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
   },
   {
    "id": "pau2025-aragon-a-269",
@@ -74889,55 +74752,6 @@ window.BIOCELIA_HISTORICO = {
    "isNew": true
   },
   {
-   "id": "pau2025-aragon-a-46",
-   "block": "Biomoléculas",
-   "topic": "El agua: estructura, propiedades, funciones y disoluciones coloidales",
-   "anio": 2025,
-   "etiqueta": "Banco Aragón",
-   "hasImg": false,
-   "puntos": 2,
-   "competencial": false,
-   "q": "<b>Responda las siguientes preguntas sobre el agua:</b><br>a) Describa la estructura de la molécula de agua y represéntela mediante un esquema. <span class=\"redactado\">[0,5]</span><br>b) Enumere cuatro de sus propiedades fisicoquímicas relacionándolas con sus funciones biológicas <span class=\"redactado\">[0,5]</span><br>c) Enumere cuatro de las funciones biológicas del agua relacionándolas con las propiedades fisicoquímicas que las hacen posibles <span class=\"redactado\">[0,5]</span><br>d) Explique qué es una disolución coloidal e indica su importancia en los seres vivos. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
-   "c": [
-    "a) <span class=\"redactado\">Un átomo de oxígeno unido a dos de hidrógeno por enlaces covalentes, con un ángulo de unos 104,5°. El oxígeno, más electronegativo, atrae los electrones: queda con carga parcial negativa y los hidrógenos con carga parcial positiva, así que es una molécula dipolar que forma puentes de hidrógeno con otras moléculas de agua. Esquema: H–O–H en forma de V con δ⁻ en el oxígeno y δ⁺ en los hidrógenos.</span>",
-    "b) <span class=\"redactado\">Elevado poder disolvente (por su polaridad), que la hace el medio donde ocurren las reacciones; elevado calor específico, que la convierte en amortiguador térmico; elevado calor de vaporización, que permite refrigerar mediante la transpiración y el sudor; elevada cohesión y adhesión (capilaridad), que permite el ascenso de la savia; y menor densidad del hielo que del agua líquida, que permite la vida bajo el hielo.</span>",
-    "c) <span class=\"redactado\">Disolvente y medio de reacción (poder disolvente), transporte de sustancias (disolvente y capilaridad), termorreguladora (calor específico y de vaporización), estructural o de sostén (cohesión: esqueleto hidrostático, turgencia) y amortiguadora en las articulaciones (incompresibilidad, líquido sinovial).</span>",
-    "d) <span class=\"redactado\">Es una dispersión en agua de partículas de gran tamaño (macromoléculas como las proteínas), que no sedimentan. Pueden estar en estado de sol (fluido) o de gel (semisólido); el citoplasma es un coloide, y el paso de sol a gel interviene en el movimiento celular y en la formación de pseudópodos.</span>"
-   ],
-   "origen": {
-    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
-    "referencia": "Bloque A · Las biomoléculas, pregunta 46",
-    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
-    "criterios": null,
-    "examen_anio": 2025,
-    "verificado": true
-   },
-   "isNew": false
-  },
-  {
-   "id": "pau2025-aragon-a-47",
-   "block": "Biomoléculas",
-   "topic": "Oligoelementos y biomoléculas",
-   "anio": 2025,
-   "etiqueta": "Banco Aragón",
-   "hasImg": false,
-   "puntos": 2,
-   "competencial": false,
-   "q": "Define el concepto de oligoelemento y pon dos ejemplos nombrando qué papel juegan en el funcionamiento del organismo. Define biomolécula y haz el esquema de los mismos. <span class=\"redactado\"><i>(2 puntos)</i></span>",
-   "c": [
-    "<span class=\"redactado\">Un oligoelemento es un bioelemento que se encuentra en los seres vivos en proporción muy pequeña (menos del 0,1 %), pero que es imprescindible. Por ejemplo: el hierro (Fe), que forma parte del grupo hemo de la hemoglobina y transporta el oxígeno; el yodo (I), que forma parte de las hormonas tiroideas; el magnesio y el cobalto también son ejemplos (el Mg en la clorofila, el Co en la vitamina B12). Una biomolécula (principio inmediato) es una molécula que forma parte de los seres vivos, constituida por bioelementos. Esquema: inorgánicas (agua, sales minerales, gases) y orgánicas (glúcidos, lípidos, proteínas y ácidos nucleicos).</span>"
-   ],
-   "origen": {
-    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
-    "referencia": "Bloque A · Las biomoléculas, pregunta 47",
-    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
-    "criterios": null,
-    "examen_anio": 2025,
-    "verificado": true
-   },
-   "isNew": false
-  },
-  {
    "id": "pau2025-aragon-a-48",
    "block": "Biomoléculas",
    "topic": "La molécula de agua: características y puentes de hidrógeno",
@@ -75793,35 +75607,6 @@ window.BIOCELIA_HISTORICO = {
    "isNew": false
   },
   {
-   "id": "pau2025-aragon-a-117",
-   "block": "Genética",
-   "topic": "Niveles de empaquetamiento del ADN: cromosoma, solenoide y nucleosoma",
-   "anio": 2025,
-   "etiqueta": "Banco Aragón",
-   "hasImg": true,
-   "puntos": 2,
-   "competencial": true,
-   "q": "<b>La figura representa los niveles de organización de una macromolécula.</b><br>a) ¿De qué macromolécula se trata? <span class=\"redactado\">[0,5]</span><br>b) Identifica los números con cada una de las siguientes estructuras: solenoide, telómero, histona, centrómero, nucleosoma. <span class=\"redactado\">[0,5]</span><br>c) ¿Cuál es la naturaleza química del número 5? <span class=\"redactado\">[0,5]</span><br>d) ¿Cuál es la principal función de la estructura englobada en el recuadro A? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
-   "c": [
-    "a) <span class=\"redactado\">Del ADN (cromatina), con sus niveles de empaquetamiento hasta el cromosoma.</span>",
-    "b) <span class=\"redactado\">1: telómero; 2: centrómero; 3: solenoide (fibra de 300 Å); 4: nucleosoma; 5: histona.</span>",
-    "c) <span class=\"redactado\">Es una proteína: las histonas son proteínas básicas, ricas en lisina y arginina.</span>",
-    "d) <span class=\"redactado\">El cromosoma metafásico permite repartir el ADN de forma ordenada y equitativa entre las dos células hijas durante la división celular; cada cromosoma tiene dos cromátidas hermanas idénticas.</span>"
-   ],
-   "origen": {
-    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
-    "referencia": "Bloque A · Las biomoléculas, pregunta 117",
-    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
-    "criterios": null,
-    "examen_anio": 2025,
-    "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/aragon/aragon-a-117.webp",
-   "imgThumb": "assets/figuras/historico/aragon/aragon-a-117.thumb.webp",
-   "imageDesc": "Empaquetamiento del ADN: doble hélice, nucleosomas (4), fibra de 300 Å (3) y cromosoma metafásico en el recuadro A con telómero (1) y centrómero (2); 5 señala una histona.",
-   "isNew": true
-  },
-  {
    "id": "pau2025-aragon-a-119",
    "block": "Genética",
    "topic": "El ADN como portador de la información genética; cambio de una base",
@@ -75985,32 +75770,6 @@ window.BIOCELIA_HISTORICO = {
    "origen": {
     "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
     "referencia": "Bloque A · Las biomoléculas, pregunta 130",
-    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
-    "criterios": null,
-    "examen_anio": 2025,
-    "verificado": true
-   },
-   "isNew": false
-  },
-  {
-   "id": "pau2025-aragon-a-132",
-   "block": "Biomoléculas",
-   "topic": "Enlace fosfodiéster, nucleosoma, nucleótido e histonas",
-   "anio": 2025,
-   "etiqueta": "Banco Aragón",
-   "hasImg": false,
-   "puntos": 2,
-   "competencial": false,
-   "q": "<b>Explica brevemente los siguientes conceptos:</b><br>a) Enlace fosfodiéster. <span class=\"redactado\">[0,5]</span><br>b) nucleosoma <span class=\"redactado\">[0,5]</span><br>c) nucleótido <span class=\"redactado\">[0,5]</span><br>d) histonas <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
-   "c": [
-    "a) <span class=\"redactado\">Enlace que une los nucleótidos de una cadena de ácido nucleico: el grupo fosfato del carbono 5′ de un nucleótido se une por un enlace éster al –OH del carbono 3′ del siguiente, de modo que el fosfato forma dos enlaces éster.</span>",
-    "b) <span class=\"redactado\">Unidad básica de empaquetamiento de la cromatina: un octámero de histonas (dos de cada H2A, H2B, H3 y H4) alrededor del cual se enrollan unos 146 pares de bases de ADN, unido al siguiente por un ADN espaciador (y la histona H1). Da la fibra de 100 Å, o collar de perlas.</span>",
-    "c) <span class=\"redactado\">Monómero de los ácidos nucleicos, formado por una base nitrogenada, una pentosa (ribosa o desoxirribosa) y uno o varios grupos fosfato.</span>",
-    "d) <span class=\"redactado\">Proteínas básicas (ricas en lisina y arginina, con carga positiva) que se unen al ADN de los eucariotas, con carga negativa, y lo empaquetan formando los nucleosomas; intervienen también en la regulación de la expresión génica.</span>"
-   ],
-   "origen": {
-    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
-    "referencia": "Bloque A · Las biomoléculas, pregunta 132",
     "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
     "criterios": null,
     "examen_anio": 2025,
@@ -77044,34 +76803,6 @@ window.BIOCELIA_HISTORICO = {
     "verificado": true
    },
    "isNew": false
-  },
-  {
-   "id": "pau2025-aragon-a-268",
-   "block": "Biomoléculas",
-   "topic": "Bioelementos y biomoléculas orgánicas e inorgánicas",
-   "anio": 2025,
-   "etiqueta": "Banco Aragón",
-   "hasImg": true,
-   "puntos": 2,
-   "competencial": true,
-   "q": "<b>Bioelementos y biomoléculas:</b><br>a) Define brevemente qué es un bioelemento primario, un bioelemento secundario y un oligoelemento. Pon ejemplos de cada tipo. <span class=\"redactado\">[0,7]</span><br>b) Indica entre estas biomoléculas, cuáles son orgánicas y cuáles inorgánicas. ¿Cuáles son los grupos funcionales que presentan las que son orgánicas? Razona tus respuestas. <span class=\"redactado\">[0,65]</span><br>c) Indica las principales funciones de las biomoléculas inorgánicas en los seres vivos. Razona tu respuesta. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
-   "c": [
-    "a) <span class=\"redactado\">Bioelementos primarios: los más abundantes (cerca del 96 % de la materia viva) y que forman las biomoléculas: C, H, O, N, P y S. Secundarios: están en menor proporción, como el Na, K, Ca, Mg y Cl. Oligoelementos: están en cantidades muy pequeñas (menos del 0,1 %) pero son imprescindibles, como el Fe, I, Cu, Zn o Co.</span>",
-    "b) <span class=\"redactado\">Orgánicas: A (aminoácido, con grupos amino y carboxilo), B (una cetosa, con grupo cetona y grupos hidroxilo), E (una aldosa, con grupo aldehído e hidroxilos) y F (un ácido graso insaturado, con grupo carboxilo). Inorgánicas: C (agua) y D (bicarbonato sódico, una sal mineral); no tienen esqueleto de carbono e hidrógeno.</span>",
-    "c) <span class=\"redactado\">El agua: disolvente y medio de reacción, transporte, termorreguladora, estructural (turgencia). Las sales minerales: estructural cuando están precipitadas (huesos, conchas); y disueltas, mantienen el equilibrio osmótico, regulan el pH (tampón bicarbonato) y tienen funciones específicas (impulso nervioso, contracción muscular, cofactores enzimáticos).</span>"
-   ],
-   "origen": {
-    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
-    "referencia": "Bloque A · Las biomoléculas, pregunta 268 (recogida de la PAU de País Vasco)",
-    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
-    "criterios": null,
-    "examen_anio": 2025,
-    "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/aragon/aragon-a-268.webp",
-   "imgThumb": "assets/figuras/historico/aragon/aragon-a-268.thumb.webp",
-   "imageDesc": "A: aminoácido; B: cetosa (CH2OH-CO-…); C: molécula de agua; D: bicarbonato sódico; E: aldohexosa; F: ácido graso con un doble enlace.",
-   "isNew": true
   },
   {
    "id": "pau2025-aragon-a-269",

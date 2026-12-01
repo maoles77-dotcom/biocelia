@@ -36697,39 +36697,6 @@
   },
   {
     "id": 1411,
-    "clave": "pau2025-aragon-a-46",
-    "bloque": "Biomoléculas",
-    "tema": "El agua: estructura, propiedades, funciones y disoluciones coloidales",
-    "tipo": "respuesta breve",
-    "pregunta": "Responda las siguientes preguntas sobre el agua: a) Describa la estructura de la molécula de agua y represéntela mediante un esquema. [0,5] b) Enumere cuatro de sus propiedades fisicoquímicas relacionándolas con sus funciones biológicas [0,5] c) Enumere cuatro de las funciones biológicas del agua relacionándolas con las propiedades fisicoquímicas que las hacen posibles [0,5] d) Explique qué es una disolución coloidal e indica su importancia en los seres vivos. [0,5] (2 puntos)",
-    "respuesta": [
-      "a) Un átomo de oxígeno unido a dos de hidrógeno por enlaces covalentes, con un ángulo de unos 104,5°. El oxígeno, más electronegativo, atrae los electrones: queda con carga parcial negativa y los hidrógenos con carga parcial positiva, así que es una molécula dipolar que forma puentes de hidrógeno con otras moléculas de agua. Esquema: H–O–H en forma de V con δ⁻ en el oxígeno y δ⁺ en los hidrógenos.",
-      "b) Elevado poder disolvente (por su polaridad), que la hace el medio donde ocurren las reacciones; elevado calor específico, que la convierte en amortiguador térmico; elevado calor de vaporización, que permite refrigerar mediante la transpiración y el sudor; elevada cohesión y adhesión (capilaridad), que permite el ascenso de la savia; y menor densidad del hielo que del agua líquida, que permite la vida bajo el hielo.",
-      "c) Disolvente y medio de reacción (poder disolvente), transporte de sustancias (disolvente y capilaridad), termorreguladora (calor específico y de vaporización), estructural o de sostén (cohesión: esqueleto hidrostático, turgencia) y amortiguadora en las articulaciones (incompresibilidad, líquido sinovial).",
-      "d) Es una dispersión en agua de partículas de gran tamaño (macromoléculas como las proteínas), que no sedimentan. Pueden estar en estado de sol (fluido) o de gel (semisólido); el citoplasma es un coloide, y el paso de sol a gel interviene en el movimiento celular y en la formación de pseudópodos."
-    ],
-    "palabras_clave": [],
-    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
-    "criterios": null,
-    "dificultad": "media"
-  },
-  {
-    "id": 1412,
-    "clave": "pau2025-aragon-a-47",
-    "bloque": "Biomoléculas",
-    "tema": "Oligoelementos y biomoléculas",
-    "tipo": "respuesta breve",
-    "pregunta": "Define el concepto de oligoelemento y pon dos ejemplos nombrando qué papel juegan en el funcionamiento del organismo. Define biomolécula y haz el esquema de los mismos. (2 puntos)",
-    "respuesta": [
-      "Un oligoelemento es un bioelemento que se encuentra en los seres vivos en proporción muy pequeña (menos del 0,1 %), pero que es imprescindible. Por ejemplo: el hierro (Fe), que forma parte del grupo hemo de la hemoglobina y transporta el oxígeno; el yodo (I), que forma parte de las hormonas tiroideas; el magnesio y el cobalto también son ejemplos (el Mg en la clorofila, el Co en la vitamina B12). Una biomolécula (principio inmediato) es una molécula que forma parte de los seres vivos, constituida por bioelementos. Esquema: inorgánicas (agua, sales minerales, gases) y orgánicas (glúcidos, lípidos, proteínas y ácidos nucleicos)."
-    ],
-    "palabras_clave": [],
-    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
-    "criterios": null,
-    "dificultad": "media"
-  },
-  {
-    "id": 1413,
     "clave": "pau2025-aragon-a-48",
     "bloque": "Biomoléculas",
     "tema": "La molécula de agua: características y puentes de hidrógeno",
@@ -36745,7 +36712,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-48.webp"
   },
   {
-    "id": 1414,
+    "id": 1412,
     "clave": "pau2025-aragon-a-49",
     "bloque": "Biomoléculas",
     "tema": "Celulosa como nutriente; jabones y saponificación",
@@ -36761,7 +36728,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1415,
+    "id": 1413,
     "clave": "pau2025-aragon-a-51",
     "bloque": "Biomoléculas",
     "tema": "Relacionar glúcidos con su descripción",
@@ -36776,7 +36743,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1416,
+    "id": 1414,
     "clave": "pau2025-aragon-a-52",
     "bloque": "Biomoléculas",
     "tema": "Celulosa de la pared vegetal y otros polisacáridos",
@@ -36793,7 +36760,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1417,
+    "id": 1415,
     "clave": "pau2025-aragon-a-54",
     "bloque": "Biomoléculas",
     "tema": "Semejanzas y diferencias entre celulosa y almidón",
@@ -36809,7 +36776,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1418,
+    "id": 1416,
     "clave": "pau2025-aragon-a-55",
     "bloque": "Biomoléculas",
     "tema": "Glucógeno, celulosa y almidón; glucoproteínas",
@@ -36828,7 +36795,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1419,
+    "id": 1417,
     "clave": "pau2025-aragon-a-56",
     "bloque": "Biomoléculas",
     "tema": "Celulosa y glucógeno: estructura, enlace, función y localización",
@@ -36844,7 +36811,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1420,
+    "id": 1418,
     "clave": "pau2025-aragon-a-57",
     "bloque": "Biomoléculas",
     "tema": "Monosacáridos: definición, aldosas y cetosas; dos polisacáridos",
@@ -36861,7 +36828,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1421,
+    "id": 1419,
     "clave": "pau2025-aragon-a-59",
     "bloque": "Biomoléculas",
     "tema": "Papel de glucosa, ribosa, celulosa, almidón y glucógeno",
@@ -36876,7 +36843,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1422,
+    "id": 1420,
     "clave": "pau2025-aragon-a-60",
     "bloque": "Biomoléculas",
     "tema": "Identificar el glucógeno (o la amilopectina): enlaces y ejemplos de polisacáridos",
@@ -36895,7 +36862,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-60.webp"
   },
   {
-    "id": 1423,
+    "id": 1421,
     "clave": "pau2025-aragon-a-61",
     "bloque": "Biomoléculas",
     "tema": "Homopolisacáridos: almidón, glucógeno y celulosa",
@@ -36912,7 +36879,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1424,
+    "id": 1422,
     "clave": "pau2025-aragon-a-62",
     "bloque": "Biomoléculas",
     "tema": "Glúcidos: características, clasificación, pentosas y hexosas",
@@ -36927,7 +36894,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1425,
+    "id": 1423,
     "clave": "pau2025-aragon-a-63",
     "bloque": "Biomoléculas",
     "tema": "El colesterol: por qué es necesario, tipo de molécula y grupo",
@@ -36944,7 +36911,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1426,
+    "id": 1424,
     "clave": "pau2025-aragon-a-64",
     "bloque": "Biomoléculas",
     "tema": "Lípidos de la bicapa de las membranas",
@@ -36959,7 +36926,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1427,
+    "id": 1425,
     "clave": "pau2025-aragon-a-65",
     "bloque": "Biomoléculas",
     "tema": "Productos de la hidrólisis de un fosfolípido",
@@ -36974,7 +36941,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1428,
+    "id": 1426,
     "clave": "pau2025-aragon-a-66",
     "bloque": "Biomoléculas",
     "tema": "Lípidos con función estructural, hormonal y de reserva",
@@ -36991,7 +36958,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1429,
+    "id": 1427,
     "clave": "pau2025-aragon-a-67",
     "bloque": "Biomoléculas",
     "tema": "Triglicéridos y fosfoglicéridos: diferencias y semejanzas",
@@ -37006,7 +36973,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1430,
+    "id": 1428,
     "clave": "pau2025-aragon-a-68",
     "bloque": "Biomoléculas",
     "tema": "Esterificación, acilglicéridos y jabones",
@@ -37023,7 +36990,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1431,
+    "id": 1429,
     "clave": "pau2025-aragon-a-70",
     "bloque": "Biomoléculas",
     "tema": "Lípidos: definición, clasificación, anfipáticos y bicapa",
@@ -37041,7 +37008,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1432,
+    "id": 1430,
     "clave": "pau2025-aragon-a-72",
     "bloque": "Biomoléculas",
     "tema": "Fosfolípidos: composición, saponificación y anfipatía",
@@ -37058,7 +37025,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1433,
+    "id": 1431,
     "clave": "pau2025-aragon-a-73",
     "bloque": "Biomoléculas",
     "tema": "Acilglicéridos, ácidos grasos, fosfolípidos, micelas y bicapas",
@@ -37079,7 +37046,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1434,
+    "id": 1432,
     "clave": "pau2025-aragon-a-75",
     "bloque": "Biomoléculas",
     "tema": "Ácido linoleico: tipo de molécula, función, propiedad y dobles enlaces",
@@ -37097,7 +37064,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1435,
+    "id": 1433,
     "clave": "pau2025-aragon-a-76",
     "bloque": "Biomoléculas",
     "tema": "Colesterol: tipo de biomolécula; otros esteroides y su función",
@@ -37114,7 +37081,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-76.webp"
   },
   {
-    "id": 1436,
+    "id": 1434,
     "clave": "pau2025-aragon-a-78",
     "bloque": "Biomoléculas",
     "tema": "Comportamiento de los lípidos anfipáticos en el agua: bicapa y micela",
@@ -37130,7 +37097,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-78.webp"
   },
   {
-    "id": 1437,
+    "id": 1435,
     "clave": "pau2025-aragon-a-81",
     "bloque": "Biomoléculas",
     "tema": "La secuencia de aminoácidos determina la estructura y la función",
@@ -37145,7 +37112,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1438,
+    "id": 1436,
     "clave": "pau2025-aragon-a-83",
     "bloque": "Biomoléculas",
     "tema": "Relación entre la actividad enzimática y las vitaminas",
@@ -37160,7 +37127,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1439,
+    "id": 1437,
     "clave": "pau2025-aragon-a-86",
     "bloque": "Biomoléculas",
     "tema": "El tripéptido Ala-Gly-Ser; función y nivel estructural; funciones no proteicas",
@@ -37178,7 +37145,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-86.webp"
   },
   {
-    "id": 1440,
+    "id": 1438,
     "clave": "pau2025-aragon-a-87",
     "bloque": "Biomoléculas",
     "tema": "Proteínas globulares: estructura terciaria, funciones y desnaturalización",
@@ -37196,7 +37163,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1441,
+    "id": 1439,
     "clave": "pau2025-aragon-a-88",
     "bloque": "Biomoléculas",
     "tema": "Desnaturalización de las proteínas: concepto, factores, enlaces y reversibilidad",
@@ -37214,7 +37181,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1442,
+    "id": 1440,
     "clave": "pau2025-aragon-a-90",
     "bloque": "Biomoléculas",
     "tema": "Niveles estructurales de las proteínas; desnaturalizar la albúmina del huevo",
@@ -37230,7 +37197,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1443,
+    "id": 1441,
     "clave": "pau2025-aragon-a-92",
     "bloque": "Biomoléculas",
     "tema": "Funciones estructural, catalítica, transportadora y de reconocimiento de las proteínas",
@@ -37245,7 +37212,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1444,
+    "id": 1442,
     "clave": "pau2025-aragon-a-95",
     "bloque": "Biomoléculas",
     "tema": "Solubilidad y desnaturalización de las proteínas",
@@ -37261,7 +37228,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1445,
+    "id": 1443,
     "clave": "pau2025-aragon-a-96",
     "bloque": "Biomoléculas",
     "tema": "Polisacáridos y proteínas: monómeros, enlaces y funciones",
@@ -37279,7 +37246,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1446,
+    "id": 1444,
     "clave": "pau2025-aragon-a-98",
     "bloque": "Biomoléculas",
     "tema": "Estructuras de las proteínas, enzimas, centro activo e inhibición",
@@ -37300,7 +37267,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-98.webp"
   },
   {
-    "id": 1447,
+    "id": 1445,
     "clave": "pau2025-aragon-a-100",
     "bloque": "Biomoléculas",
     "tema": "Estructura terciaria y cuaternaria, desnaturalización y funciones de las proteínas",
@@ -37317,7 +37284,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1448,
+    "id": 1446,
     "clave": "pau2025-aragon-a-102",
     "bloque": "Célula",
     "tema": "Orgánulo de la síntesis de proteínas",
@@ -37332,7 +37299,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1449,
+    "id": 1447,
     "clave": "pau2025-aragon-a-105",
     "bloque": "Biomoléculas",
     "tema": "Aminoácido: polimerización, enlace peptídico y orden de unión",
@@ -37351,7 +37318,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-105.webp"
   },
   {
-    "id": 1450,
+    "id": 1448,
     "clave": "pau2025-aragon-a-106",
     "bloque": "Biomoléculas",
     "tema": "La α-amilasa de la saliva: cantidad tras la reacción, pH, naturaleza y apoenzima",
@@ -37369,7 +37336,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1451,
+    "id": 1449,
     "clave": "pau2025-aragon-a-107",
     "bloque": "Biomoléculas",
     "tema": "Actividad de dos enzimas frente a la temperatura",
@@ -37386,7 +37353,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-107.webp"
   },
   {
-    "id": 1452,
+    "id": 1450,
     "clave": "pau2025-aragon-a-108",
     "bloque": "Biomoléculas",
     "tema": "La RuBisCo: cantidad tras la reacción, especificidad, naturaleza y centro activo",
@@ -37404,7 +37371,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1453,
+    "id": 1451,
     "clave": "pau2025-aragon-a-110",
     "bloque": "Biomoléculas",
     "tema": "Temperatura y acción enzimática; conservación de alimentos congelados",
@@ -37419,7 +37386,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1454,
+    "id": 1452,
     "clave": "pau2025-aragon-a-111",
     "bloque": "Biomoléculas",
     "tema": "Enzimas: naturaleza, temperatura, saturación, inhibidores, niveles estructurales e intolerancia a la lactosa",
@@ -37439,7 +37406,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1455,
+    "id": 1453,
     "clave": "pau2025-aragon-a-114",
     "bloque": "Biomoléculas",
     "tema": "Composición, actuación e inactivación de las enzimas",
@@ -37454,7 +37421,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1456,
+    "id": 1454,
     "clave": "pau2025-aragon-a-115",
     "bloque": "Biomoléculas",
     "tema": "Hexoquinasa: factores que afectan a la velocidad, sustrato y cofactores",
@@ -37472,7 +37439,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-115.webp"
   },
   {
-    "id": 1457,
+    "id": 1455,
     "clave": "pau2025-aragon-a-116",
     "bloque": "Biomoléculas",
     "tema": "Nucleótidos de ADN y ARN, enlaces de la doble hélice y ADN extranuclear",
@@ -37489,26 +37456,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1458,
-    "clave": "pau2025-aragon-a-117",
-    "bloque": "Genética",
-    "tema": "Niveles de empaquetamiento del ADN: cromosoma, solenoide y nucleosoma",
-    "tipo": "respuesta breve",
-    "pregunta": "La figura representa los niveles de organización de una macromolécula. a) ¿De qué macromolécula se trata? [0,5] b) Identifica los números con cada una de las siguientes estructuras: solenoide, telómero, histona, centrómero, nucleosoma. [0,5] c) ¿Cuál es la naturaleza química del número 5? [0,5] d) ¿Cuál es la principal función de la estructura englobada en el recuadro A? [0,5] (2 puntos)",
-    "respuesta": [
-      "a) Del ADN (cromatina), con sus niveles de empaquetamiento hasta el cromosoma.",
-      "b) 1: telómero; 2: centrómero; 3: solenoide (fibra de 300 Å); 4: nucleosoma; 5: histona.",
-      "c) Es una proteína: las histonas son proteínas básicas, ricas en lisina y arginina.",
-      "d) El cromosoma metafásico permite repartir el ADN de forma ordenada y equitativa entre las dos células hijas durante la división celular; cada cromosoma tiene dos cromátidas hermanas idénticas."
-    ],
-    "palabras_clave": [],
-    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
-    "criterios": null,
-    "dificultad": "media",
-    "imagen": "assets/figuras/historico/aragon/aragon-a-117.webp"
-  },
-  {
-    "id": 1459,
+    "id": 1456,
     "clave": "pau2025-aragon-a-119",
     "bloque": "Genética",
     "tema": "El ADN como portador de la información genética; cambio de una base",
@@ -37524,7 +37472,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1460,
+    "id": 1457,
     "clave": "pau2025-aragon-a-121",
     "bloque": "Genética",
     "tema": "Secuencia que codifica una enzima de ratón: ADN o ARNm y número de aminoácidos",
@@ -37541,7 +37489,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1461,
+    "id": 1458,
     "clave": "pau2025-aragon-a-122",
     "bloque": "Biomoléculas",
     "tema": "Ácido nucleico monocatenario con uracilo: composición, función y localización",
@@ -37559,7 +37507,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1462,
+    "id": 1459,
     "clave": "pau2025-aragon-a-124",
     "bloque": "Biomoléculas",
     "tema": "Proporción de bases a partir de la adenina o la guanina (reglas de Chargaff)",
@@ -37574,7 +37522,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1463,
+    "id": 1460,
     "clave": "pau2025-aragon-a-125",
     "bloque": "Biomoléculas",
     "tema": "Nucleótidos del ADN, tipos de ácidos nucleicos y funciones y localización del ARN",
@@ -37592,7 +37540,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1464,
+    "id": 1461,
     "clave": "pau2025-aragon-a-127",
     "bloque": "Biomoléculas",
     "tema": "Nucleótidos de ARN y ADN; tipos de ARN y su función",
@@ -37608,7 +37556,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1465,
+    "id": 1462,
     "clave": "pau2025-aragon-a-128",
     "bloque": "Biomoléculas",
     "tema": "Composición, estructura y funciones de los nucleótidos",
@@ -37623,7 +37571,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1466,
+    "id": 1463,
     "clave": "pau2025-aragon-a-130",
     "bloque": "Biomoléculas",
     "tema": "Diferencias estructurales, funcionales y de localización entre ADN y ARN",
@@ -37638,25 +37586,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1467,
-    "clave": "pau2025-aragon-a-132",
-    "bloque": "Biomoléculas",
-    "tema": "Enlace fosfodiéster, nucleosoma, nucleótido e histonas",
-    "tipo": "respuesta breve",
-    "pregunta": "Explica brevemente los siguientes conceptos: a) Enlace fosfodiéster. [0,5] b) nucleosoma [0,5] c) nucleótido [0,5] d) histonas [0,5] (2 puntos)",
-    "respuesta": [
-      "a) Enlace que une los nucleótidos de una cadena de ácido nucleico: el grupo fosfato del carbono 5′ de un nucleótido se une por un enlace éster al –OH del carbono 3′ del siguiente, de modo que el fosfato forma dos enlaces éster.",
-      "b) Unidad básica de empaquetamiento de la cromatina: un octámero de histonas (dos de cada H2A, H2B, H3 y H4) alrededor del cual se enrollan unos 146 pares de bases de ADN, unido al siguiente por un ADN espaciador (y la histona H1). Da la fibra de 100 Å, o collar de perlas.",
-      "c) Monómero de los ácidos nucleicos, formado por una base nitrogenada, una pentosa (ribosa o desoxirribosa) y uno o varios grupos fosfato.",
-      "d) Proteínas básicas (ricas en lisina y arginina, con carga positiva) que se unen al ADN de los eucariotas, con carga negativa, y lo empaquetan formando los nucleosomas; intervienen también en la regulación de la expresión génica."
-    ],
-    "palabras_clave": [],
-    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
-    "criterios": null,
-    "dificultad": "media"
-  },
-  {
-    "id": 1468,
+    "id": 1464,
     "clave": "pau2025-aragon-a-133",
     "bloque": "Metabolismo",
     "tema": "Mecanismos de síntesis de ATP y su localización",
@@ -37672,7 +37602,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1469,
+    "id": 1465,
     "clave": "pau2025-aragon-a-134",
     "bloque": "Biomoléculas",
     "tema": "Fragmento de ADN: pentosas, bases, puentes de hidrógeno y procesos",
@@ -37691,7 +37621,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-134.webp"
   },
   {
-    "id": 1470,
+    "id": 1466,
     "clave": "pau2025-aragon-a-137",
     "bloque": "Biomoléculas",
     "tema": "Identificar ARNt, ADN, ARN y ATP",
@@ -37707,7 +37637,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-137.webp"
   },
   {
-    "id": 1471,
+    "id": 1467,
     "clave": "pau2025-aragon-a-138",
     "bloque": "Biomoléculas",
     "tema": "Completar un nucleótido: fosfato, ribosa y citosina",
@@ -37725,7 +37655,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-138.webp"
   },
   {
-    "id": 1472,
+    "id": 1468,
     "clave": "pau2025-aragon-a-139",
     "bloque": "Biomoléculas",
     "tema": "Eritrocitos en tres disoluciones de NaCl: crenación, isotonía y hemólisis",
@@ -37741,7 +37671,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-139.webp"
   },
   {
-    "id": 1473,
+    "id": 1469,
     "clave": "pau2025-aragon-a-140",
     "bloque": "Biomoléculas",
     "tema": "Polisacáridos α y β: diferencias estructurales y funcionales",
@@ -37756,7 +37686,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1474,
+    "id": 1470,
     "clave": "pau2025-aragon-a-141",
     "bloque": "Biomoléculas",
     "tema": "Grasas saturadas e insaturadas",
@@ -37771,7 +37701,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1475,
+    "id": 1471,
     "clave": "pau2025-aragon-a-142",
     "bloque": "Biomoléculas",
     "tema": "Lípidos anfipáticos y su ventaja para los seres vivos",
@@ -37786,7 +37716,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1476,
+    "id": 1472,
     "clave": "pau2025-aragon-a-143",
     "bloque": "Biomoléculas",
     "tema": "Comportamiento anfótero de los aminoácidos y regulación del pH",
@@ -37801,7 +37731,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1477,
+    "id": 1473,
     "clave": "pau2025-aragon-a-144",
     "bloque": "Biomoléculas",
     "tema": "Importancia de la temperatura corporal para el metabolismo: la fiebre",
@@ -37816,7 +37746,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1478,
+    "id": 1474,
     "clave": "pau2025-aragon-a-145",
     "bloque": "Biomoléculas",
     "tema": "Temperatura óptima y desnaturalización de una enzima",
@@ -37832,7 +37762,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-145.webp"
   },
   {
-    "id": 1479,
+    "id": 1475,
     "clave": "pau2025-aragon-a-146",
     "bloque": "Genética",
     "tema": "Transcribir, traducir y mutar una secuencia de ADN",
@@ -37849,7 +37779,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1480,
+    "id": 1476,
     "clave": "pau2025-aragon-a-147",
     "bloque": "Genética",
     "tema": "Tipos de mutaciones puntuales en una hebra de ADN",
@@ -37864,7 +37794,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1481,
+    "id": 1477,
     "clave": "pau2025-aragon-a-148",
     "bloque": "Genética",
     "tema": "Completar una tabla de ADN, ARNm, ARNt y aminoácidos",
@@ -37880,7 +37810,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-148.webp"
   },
   {
-    "id": 1482,
+    "id": 1478,
     "clave": "pau2025-aragon-a-149",
     "bloque": "Genética",
     "tema": "Diferencias entre el ARNm eucariótico y el procariótico",
@@ -37895,7 +37825,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1483,
+    "id": 1479,
     "clave": "pau2025-aragon-a-150",
     "bloque": "Biomoléculas",
     "tema": "Densidad anómala, calor específico y polaridad del agua",
@@ -37910,7 +37840,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1484,
+    "id": 1480,
     "clave": "pau2025-aragon-a-151",
     "bloque": "Célula",
     "tema": "Orgánulos que intervienen en la síntesis de una glucosidasa",
@@ -37925,7 +37855,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1485,
+    "id": 1481,
     "clave": "pau2025-aragon-a-152",
     "bloque": "Biomoléculas",
     "tema": "Porcentajes de bases en una muestra de ADN forense",
@@ -37940,7 +37870,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1486,
+    "id": 1482,
     "clave": "pau2025-aragon-a-154",
     "bloque": "Biomoléculas",
     "tema": "Contenido de bases de un ácido nucleico bicatenario",
@@ -37955,7 +37885,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1487,
+    "id": 1483,
     "clave": "pau2025-aragon-a-156",
     "bloque": "Biomoléculas",
     "tema": "Estructura y tipos de ARN; transcripción",
@@ -37972,7 +37902,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1488,
+    "id": 1484,
     "clave": "pau2025-aragon-a-158",
     "bloque": "Biomoléculas",
     "tema": "Asociar propiedades del agua con sus consecuencias",
@@ -37987,7 +37917,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1489,
+    "id": 1485,
     "clave": "pau2025-aragon-a-159",
     "bloque": "Biomoléculas",
     "tema": "Ejemplos de biomoléculas según su función",
@@ -38002,7 +37932,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1490,
+    "id": 1486,
     "clave": "pau2025-aragon-a-160",
     "bloque": "Biomoléculas",
     "tema": "Función y naturaleza química de las enzimas",
@@ -38017,7 +37947,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1491,
+    "id": 1487,
     "clave": "pau2025-aragon-a-161",
     "bloque": "Biomoléculas",
     "tema": "Ejemplos: aldohexosa, lípido insaponificable, disacárido, proteína estructural y fosfolípido",
@@ -38032,7 +37962,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1492,
+    "id": 1488,
     "clave": "pau2025-aragon-a-162",
     "bloque": "Biomoléculas",
     "tema": "Célula vegetal en medio hipertónico e hipotónico",
@@ -38047,7 +37977,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1493,
+    "id": 1489,
     "clave": "pau2025-aragon-a-163",
     "bloque": "Biomoléculas",
     "tema": "Polisacárido animal y polisacárido vegetal y su función",
@@ -38062,7 +37992,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1494,
+    "id": 1490,
     "clave": "pau2025-aragon-a-164",
     "bloque": "Biomoléculas",
     "tema": "Hemoglobina, actina y NADH: tipo de biomolécula y función",
@@ -38077,7 +38007,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1495,
+    "id": 1491,
     "clave": "pau2025-aragon-a-165",
     "bloque": "Biomoléculas",
     "tema": "Formación del enlace peptídico",
@@ -38093,7 +38023,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-165.webp"
   },
   {
-    "id": 1496,
+    "id": 1492,
     "clave": "pau2025-aragon-a-166",
     "bloque": "Biomoléculas",
     "tema": "Anfipático, anfótero, anómero y enantiómero",
@@ -38108,7 +38038,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1497,
+    "id": 1493,
     "clave": "pau2025-aragon-a-167",
     "bloque": "Biomoléculas",
     "tema": "Temperatura y actividad de una enzima; centro activo y coenzimas",
@@ -38126,7 +38056,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-167.webp"
   },
   {
-    "id": 1498,
+    "id": 1494,
     "clave": "pau2025-aragon-a-168",
     "bloque": "Biomoléculas",
     "tema": "Fosfoglicérido: comportamiento en el agua y función",
@@ -38142,7 +38072,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-168.webp"
   },
   {
-    "id": 1499,
+    "id": 1495,
     "clave": "pau2025-aragon-a-169",
     "bloque": "Biomoléculas",
     "tema": "Asociar moléculas con su tipo",
@@ -38157,7 +38087,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1500,
+    "id": 1496,
     "clave": "pau2025-aragon-a-170",
     "bloque": "Biomoléculas",
     "tema": "Sacarosa: monómeros, enlace dicarbonílico y poder reductor",
@@ -38175,7 +38105,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-170.webp"
   },
   {
-    "id": 1501,
+    "id": 1497,
     "clave": "pau2025-aragon-a-171",
     "bloque": "Biomoléculas",
     "tema": "Estructura secundaria y terciaria de las proteínas",
@@ -38191,7 +38121,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1502,
+    "id": 1498,
     "clave": "pau2025-aragon-a-172",
     "bloque": "Biomoléculas",
     "tema": "Asociar biomoléculas con una característica estructural",
@@ -38206,7 +38136,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1503,
+    "id": 1499,
     "clave": "pau2025-aragon-a-173",
     "bloque": "Biomoléculas",
     "tema": "Factores de la actividad enzimática, centro activo e inhibidor",
@@ -38224,7 +38154,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1504,
+    "id": 1500,
     "clave": "pau2025-aragon-a-178",
     "bloque": "Biomoléculas",
     "tema": "Catalasa del hígado: burbujeo con agua oxigenada y efecto de hervirlo",
@@ -38240,7 +38170,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1505,
+    "id": 1501,
     "clave": "pau2025-aragon-a-220",
     "bloque": "Biomoléculas",
     "tema": "El ATP: papel, procesos en que se obtiene y en que se utiliza",
@@ -38256,7 +38186,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-220.webp"
   },
   {
-    "id": 1506,
+    "id": 1502,
     "clave": "pau2025-aragon-a-243",
     "bloque": "Biomoléculas",
     "tema": "Estructura terciaria y efecto del pH",
@@ -38271,7 +38201,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1507,
+    "id": 1503,
     "clave": "pau2025-aragon-a-244",
     "bloque": "Biomoléculas",
     "tema": "Glucógeno y celulosa: diferencias estructurales y funcionales",
@@ -38286,7 +38216,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1508,
+    "id": 1504,
     "clave": "pau2025-aragon-a-245",
     "bloque": "Biomoléculas",
     "tema": "Fosfolípidos: composición, enlaces, localización y anfipatía",
@@ -38301,7 +38231,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1509,
+    "id": 1505,
     "clave": "pau2025-aragon-a-246",
     "bloque": "Biomoléculas",
     "tema": "Tres propiedades del agua y su importancia biológica",
@@ -38316,7 +38246,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1510,
+    "id": 1506,
     "clave": "pau2025-aragon-a-247",
     "bloque": "Biomoléculas",
     "tema": "Tipos de biomoléculas; colágeno y celulosa: monómeros y enlaces",
@@ -38331,7 +38261,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1511,
+    "id": 1507,
     "clave": "pau2025-aragon-a-248",
     "bloque": "Genética",
     "tema": "Tipos de ARN en la traducción y su función",
@@ -38346,7 +38276,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1512,
+    "id": 1508,
     "clave": "pau2025-aragon-a-249",
     "bloque": "Biomoléculas",
     "tema": "Lípidos saponificables e insaponificables: ejemplos y funciones",
@@ -38361,7 +38291,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1513,
+    "id": 1509,
     "clave": "pau2025-aragon-a-250",
     "bloque": "Biomoléculas",
     "tema": "Dos monosacáridos, dos disacáridos y dos polisacáridos y sus funciones",
@@ -38376,7 +38306,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1514,
+    "id": 1510,
     "clave": "pau2025-aragon-a-251",
     "bloque": "Biomoléculas",
     "tema": "Clasificación de los polisacáridos por su función",
@@ -38391,7 +38321,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1515,
+    "id": 1511,
     "clave": "pau2025-aragon-a-254",
     "bloque": "Biomoléculas",
     "tema": "El enlace peptídico y su relación con los caracteres hereditarios",
@@ -38408,7 +38338,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-254.webp"
   },
   {
-    "id": 1516,
+    "id": 1512,
     "clave": "pau2025-aragon-a-255",
     "bloque": "Biomoléculas",
     "tema": "Enlace peptídico y niveles estructurales de las enzimas",
@@ -38424,7 +38354,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1517,
+    "id": 1513,
     "clave": "pau2025-aragon-a-256",
     "bloque": "Biomoléculas",
     "tema": "Proteínas: seis funciones; formación de triacilglicéridos; desnaturalización",
@@ -38442,7 +38372,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-256.webp"
   },
   {
-    "id": 1518,
+    "id": 1514,
     "clave": "pau2025-aragon-a-257",
     "bloque": "Biomoléculas",
     "tema": "Ácido graso saturado: insaturaciones, fusión y anfipatía; hidrólisis de un triglicérido",
@@ -38463,7 +38393,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-257.webp"
   },
   {
-    "id": 1519,
+    "id": 1515,
     "clave": "pau2025-aragon-a-258",
     "bloque": "Biomoléculas",
     "tema": "Glucosa y almidón: enlace y función; enlace peptídico; lípidos saponificables",
@@ -38481,7 +38411,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-258.webp"
   },
   {
-    "id": 1520,
+    "id": 1516,
     "clave": "pau2025-aragon-a-259",
     "bloque": "Biomoléculas",
     "tema": "Enzimas: concepto, relación con la estructura y papel de los coenzimas",
@@ -38497,7 +38427,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1521,
+    "id": 1517,
     "clave": "pau2025-aragon-a-260",
     "bloque": "Biomoléculas",
     "tema": "Lámina β de la lisozima, inhibición enzimática y centro activo",
@@ -38515,7 +38445,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-260.webp"
   },
   {
-    "id": 1522,
+    "id": 1518,
     "clave": "pau2025-aragon-a-261",
     "bloque": "Biomoléculas",
     "tema": "El ARN de transferencia: composición, estructura y función",
@@ -38532,7 +38462,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-261.webp"
   },
   {
-    "id": 1523,
+    "id": 1519,
     "clave": "pau2025-aragon-a-262",
     "bloque": "Biomoléculas",
     "tema": "Síndrome de Sanfilippo: enzimas, lisosomas y causa genética",
@@ -38549,7 +38479,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1524,
+    "id": 1520,
     "clave": "pau2025-aragon-a-263",
     "bloque": "Biomoléculas",
     "tema": "Definiciones de monosacáridos, péptidos, lípidos y nucleótidos",
@@ -38567,7 +38497,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1525,
+    "id": 1521,
     "clave": "pau2025-aragon-a-264",
     "bloque": "Biomoléculas",
     "tema": "Lípidos: colesterol, fosfoglicérido, triacilglicérido y ácido graso",
@@ -38584,7 +38514,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-264.webp"
   },
   {
-    "id": 1526,
+    "id": 1522,
     "clave": "pau2025-aragon-a-265",
     "bloque": "Biomoléculas",
     "tema": "Aminoácido, monosacárido y nucleótido: grupos funcionales, polímeros y funciones",
@@ -38602,7 +38532,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-265.webp"
   },
   {
-    "id": 1527,
+    "id": 1523,
     "clave": "pau2025-aragon-a-266",
     "bloque": "Biomoléculas",
     "tema": "Proteína, ácido nucleico y polisacárido: monómeros, enlaces y funciones",
@@ -38621,7 +38551,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-266.webp"
   },
   {
-    "id": 1528,
+    "id": 1524,
     "clave": "pau2025-aragon-a-267",
     "bloque": "Biomoléculas",
     "tema": "Ácidos grasos, fosfolípidos, funciones de los lípidos e insaturación en las membranas",
@@ -38638,25 +38568,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1529,
-    "clave": "pau2025-aragon-a-268",
-    "bloque": "Biomoléculas",
-    "tema": "Bioelementos y biomoléculas orgánicas e inorgánicas",
-    "tipo": "respuesta breve",
-    "pregunta": "Bioelementos y biomoléculas: a) Define brevemente qué es un bioelemento primario, un bioelemento secundario y un oligoelemento. Pon ejemplos de cada tipo. [0,7] b) Indica entre estas biomoléculas, cuáles son orgánicas y cuáles inorgánicas. ¿Cuáles son los grupos funcionales que presentan las que son orgánicas? Razona tus respuestas. [0,65] c) Indica las principales funciones de las biomoléculas inorgánicas en los seres vivos. Razona tu respuesta. [0,65] (2 puntos)",
-    "respuesta": [
-      "a) Bioelementos primarios: los más abundantes (cerca del 96 % de la materia viva) y que forman las biomoléculas: C, H, O, N, P y S. Secundarios: están en menor proporción, como el Na, K, Ca, Mg y Cl. Oligoelementos: están en cantidades muy pequeñas (menos del 0,1 %) pero son imprescindibles, como el Fe, I, Cu, Zn o Co.",
-      "b) Orgánicas: A (aminoácido, con grupos amino y carboxilo), B (una cetosa, con grupo cetona y grupos hidroxilo), E (una aldosa, con grupo aldehído e hidroxilos) y F (un ácido graso insaturado, con grupo carboxilo). Inorgánicas: C (agua) y D (bicarbonato sódico, una sal mineral); no tienen esqueleto de carbono e hidrógeno.",
-      "c) El agua: disolvente y medio de reacción, transporte, termorreguladora, estructural (turgencia). Las sales minerales: estructural cuando están precipitadas (huesos, conchas); y disueltas, mantienen el equilibrio osmótico, regulan el pH (tampón bicarbonato) y tienen funciones específicas (impulso nervioso, contracción muscular, cofactores enzimáticos)."
-    ],
-    "palabras_clave": [],
-    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
-    "criterios": null,
-    "dificultad": "media",
-    "imagen": "assets/figuras/historico/aragon/aragon-a-268.webp"
-  },
-  {
-    "id": 1530,
+    "id": 1525,
     "clave": "pau2025-aragon-a-269",
     "bloque": "Biomoléculas",
     "tema": "Identificar aminoácido, cetosa, aldosa y ácido graso; enlaces y macromoléculas",
@@ -38674,7 +38586,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-269.webp"
   },
   {
-    "id": 1531,
+    "id": 1526,
     "clave": "pau2025-aragon-a-270",
     "bloque": "Biomoléculas",
     "tema": "La arginina del anuncio: aminoácido, proteínas y enlace peptídico",
@@ -38692,7 +38604,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-270.webp"
   },
   {
-    "id": 1532,
+    "id": 1527,
     "clave": "pau2025-aragon-a-271",
     "bloque": "Biomoléculas",
     "tema": "Enzimas: especificidad, coenzimas y gráficas de sustrato, pH y temperatura",
@@ -38711,7 +38623,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-271.webp"
   },
   {
-    "id": 1533,
+    "id": 1528,
     "clave": "pau2025-aragon-a-272",
     "bloque": "Biomoléculas",
     "tema": "El agua líquida, solubilidad, turgencia y plasmólisis",
@@ -38728,7 +38640,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1534,
+    "id": 1529,
     "clave": "pau2025-aragon-a-273",
     "bloque": "Biomoléculas",
     "tema": "Aminoácidos: estructura, aminoácidos esenciales, enlace peptídico y proteínas",
@@ -38746,7 +38658,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1535,
+    "id": 1530,
     "clave": "pau2025-aragon-a-274",
     "bloque": "Biomoléculas",
     "tema": "Ácidos grasos, fosfolípidos anfipáticos y lípidos insaponificables",
@@ -38763,7 +38675,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1536,
+    "id": 1531,
     "clave": "pau2025-aragon-a-275",
     "bloque": "Biomoléculas",
     "tema": "Triacilglicéridos saturado e insaturado: hidrólisis y funciones",
@@ -38782,7 +38694,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-275.webp"
   },
   {
-    "id": 1537,
+    "id": 1532,
     "clave": "pau2025-aragon-a-276",
     "bloque": "Biomoléculas",
     "tema": "La glucosa y sus disacáridos",
@@ -38801,7 +38713,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-276.webp"
   },
   {
-    "id": 1538,
+    "id": 1533,
     "clave": "pau2025-aragon-a-297",
     "bloque": "Biomoléculas",
     "tema": "Identificar glúcidos, lípidos y otras biomoléculas por su fórmula",
@@ -38820,7 +38732,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-297.webp"
   },
   {
-    "id": 1539,
+    "id": 1534,
     "clave": "pau2025-aragon-a-298",
     "bloque": "Biomoléculas",
     "tema": "Leche materna: un triacilglicérido y la lactosa",
@@ -38838,7 +38750,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-a-298.webp"
   },
   {
-    "id": 1540,
+    "id": 1535,
     "clave": "pau2025-aragon-a-299",
     "bloque": "Biomoléculas",
     "tema": "Alimentos que liberan glucosa al digerirse",
@@ -38853,7 +38765,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1541,
+    "id": 1536,
     "clave": "pau2025-aragon-b-2",
     "bloque": "Genética",
     "tema": "Replicar y transcribir 3′ TCTGGACCT 5′; transcripción y código genético",
@@ -38871,7 +38783,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1542,
+    "id": 1537,
     "clave": "pau2025-aragon-b-3",
     "bloque": "Genética",
     "tema": "Replicación y transcripción en eucariotas: definición, significado, etapas y enzima",
@@ -38888,7 +38800,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1543,
+    "id": 1538,
     "clave": "pau2025-aragon-b-4",
     "bloque": "Genética",
     "tema": "Cadena complementaria, ARN, número de aminoácidos y anticodones",
@@ -38905,7 +38817,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1544,
+    "id": 1539,
     "clave": "pau2025-aragon-b-8",
     "bloque": "Genética",
     "tema": "Secuencia complementaria y ARN de un fragmento de ADN",
@@ -38921,7 +38833,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1545,
+    "id": 1540,
     "clave": "pau2025-aragon-b-9",
     "bloque": "Genética",
     "tema": "ADN, péptido y mutación de un ARNm 5′ UUCGCCAAUGUAACCAAAACUCCUCGG 3′",
@@ -38939,7 +38851,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-b-9.webp"
   },
   {
-    "id": 1546,
+    "id": 1541,
     "clave": "pau2025-aragon-b-10",
     "bloque": "Genética",
     "tema": "ARN de un fragmento de ADN y mutación que produce un codón de terminación",
@@ -38956,7 +38868,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-b-10.webp"
   },
   {
-    "id": 1547,
+    "id": 1542,
     "clave": "pau2025-aragon-b-11",
     "bloque": "Genética",
     "tema": "Características del código genético; ARNm, péptido y tipo de mutación",
@@ -38974,7 +38886,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-b-11.webp"
   },
   {
-    "id": 1548,
+    "id": 1543,
     "clave": "pau2025-aragon-b-13",
     "bloque": "Genética",
     "tema": "ARNm de un gen y dos proteínas mutantes",
@@ -38991,7 +38903,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-b-13.webp"
   },
   {
-    "id": 1549,
+    "id": 1544,
     "clave": "pau2025-aragon-b-14",
     "bloque": "Genética",
     "tema": "Del péptido Met-Pro-Ala-Gly-Tyr-Arg-Leu al ARNm y al ADN; mutación Gly → Cys",
@@ -39010,7 +38922,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-b-14.webp"
   },
   {
-    "id": 1550,
+    "id": 1545,
     "clave": "pau2025-aragon-b-15",
     "bloque": "Genética",
     "tema": "Codón y anticodón, ARNm y ARNt, características del código genético",
@@ -39027,7 +38939,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1551,
+    "id": 1546,
     "clave": "pau2025-aragon-b-19",
     "bloque": "Genética",
     "tema": "Código genético frente a secuencia de ADN: detención gracias al ADN de un familiar",
@@ -39044,7 +38956,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1552,
+    "id": 1547,
     "clave": "pau2025-aragon-b-21",
     "bloque": "Genética",
     "tema": "Sustitución de aminoácidos en una enzima; genes distintos que codifican la misma proteína",
@@ -39060,7 +38972,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1553,
+    "id": 1548,
     "clave": "pau2025-aragon-b-22",
     "bloque": "Genética",
     "tema": "Codón y anticodón: qué son, cuántos hay y dónde interaccionan",
@@ -39077,7 +38989,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1554,
+    "id": 1549,
     "clave": "pau2025-aragon-b-24",
     "bloque": "Genética",
     "tema": "Código genético: definición, características y error del periodista",
@@ -39093,7 +39005,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1555,
+    "id": 1550,
     "clave": "pau2025-aragon-b-25",
     "bloque": "Genética",
     "tema": "El código genético: características y el codón",
@@ -39109,7 +39021,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1556,
+    "id": 1551,
     "clave": "pau2025-aragon-b-27",
     "bloque": "Genética",
     "tema": "Mutaciones tras Fukushima: tipos, evolución y herencia",
@@ -39125,7 +39037,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1557,
+    "id": 1552,
     "clave": "pau2025-aragon-b-28",
     "bloque": "Genética",
     "tema": "Mutaciones, agentes mutágenos y evolución",
@@ -39142,7 +39054,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1558,
+    "id": 1553,
     "clave": "pau2025-aragon-b-30",
     "bloque": "Genética",
     "tema": "Mutaciones cromosómicas y genómicas, agentes mutágenos, azar y selección",
@@ -39160,7 +39072,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1559,
+    "id": 1554,
     "clave": "pau2025-aragon-b-31",
     "bloque": "Genética",
     "tema": "Mutaciones génicas, genómicas y cromosómicas, mutágenos y herencia",
@@ -39179,7 +39091,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1560,
+    "id": 1555,
     "clave": "pau2025-aragon-b-32",
     "bloque": "Genética",
     "tema": "Mutaciones: concepto, tipos según células y extensión, significado evolutivo",
@@ -39195,7 +39107,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1561,
+    "id": 1556,
     "clave": "pau2025-aragon-b-34",
     "bloque": "Genética",
     "tema": "Mutaciones: definición, clasificación, mutágenos y evolución",
@@ -39212,7 +39124,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1562,
+    "id": 1557,
     "clave": "pau2025-aragon-b-35",
     "bloque": "Genética",
     "tema": "Mutación por sustitución de una base: tipo, agentes, consecuencias y herencia",
@@ -39231,7 +39143,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-b-35.webp"
   },
   {
-    "id": 1563,
+    "id": 1558,
     "clave": "pau2025-aragon-b-38",
     "bloque": "Genética",
     "tema": "Mutación génica: biomoléculas afectadas, tipos, agentes y consecuencias",
@@ -39249,7 +39161,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1564,
+    "id": 1559,
     "clave": "pau2025-aragon-b-39",
     "bloque": "Genética",
     "tema": "Mutación génica, espontánea e inducida, mutágenos y valor evolutivo",
@@ -39267,7 +39179,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1565,
+    "id": 1560,
     "clave": "pau2025-aragon-b-40",
     "bloque": "Genética",
     "tema": "Inserción o deleción de un nucleótido: desplazamiento del marco de lectura",
@@ -39282,7 +39194,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1566,
+    "id": 1561,
     "clave": "pau2025-aragon-b-42",
     "bloque": "Genética",
     "tema": "Mutaciones de los mamuts de la isla de Wrangel",
@@ -39300,7 +39212,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1567,
+    "id": 1562,
     "clave": "pau2025-aragon-b-43",
     "bloque": "Genética",
     "tema": "Mutaciones somáticas y germinales: consecuencias e importancia evolutiva",
@@ -39316,7 +39228,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1568,
+    "id": 1563,
     "clave": "pau2025-aragon-b-44",
     "bloque": "Genética",
     "tema": "Célula sin ARN polimerasa",
@@ -39331,7 +39243,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1569,
+    "id": 1564,
     "clave": "pau2025-aragon-b-47",
     "bloque": "Genética",
     "tema": "Polirribosoma: ribosomas, ARNm, cadenas polipeptídicas y ARNt",
@@ -39351,7 +39263,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-b-47.webp"
   },
   {
-    "id": 1570,
+    "id": 1565,
     "clave": "pau2025-aragon-b-48",
     "bloque": "Genética",
     "tema": "Transcripción y maduración del ARNm eucariota",
@@ -39369,7 +39281,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-b-48.webp"
   },
   {
-    "id": 1571,
+    "id": 1566,
     "clave": "pau2025-aragon-b-49",
     "bloque": "Genética",
     "tema": "Transcripción: cadenas de ADN, ARN y ARN polimerasa",
@@ -39388,7 +39300,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-b-49.webp"
   },
   {
-    "id": 1572,
+    "id": 1567,
     "clave": "pau2025-aragon-b-50",
     "bloque": "Genética",
     "tema": "Horquilla de replicación: hebras, cebadores y fragmentos de Okazaki",
@@ -39407,7 +39319,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-b-50.webp"
   },
   {
-    "id": 1573,
+    "id": 1568,
     "clave": "pau2025-aragon-b-52",
     "bloque": "Genética",
     "tema": "Replicación del ADN: fase, característica, estructuras de la horquilla y orgánulos",
@@ -39428,7 +39340,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-b-52.webp"
   },
   {
-    "id": 1574,
+    "id": 1569,
     "clave": "pau2025-aragon-b-53",
     "bloque": "Genética",
     "tema": "Transcripción y traducción simultáneas en una célula procariota",
@@ -39446,7 +39358,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-b-53.webp"
   },
   {
-    "id": 1575,
+    "id": 1570,
     "clave": "pau2025-aragon-b-57",
     "bloque": "Genética",
     "tema": "Expresión génica: transcripción y traducción",
@@ -39463,7 +39375,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-b-57.webp"
   },
   {
-    "id": 1576,
+    "id": 1571,
     "clave": "pau2025-aragon-b-59",
     "bloque": "Genética",
     "tema": "Número de aminoácidos en eucariotas y procariotas; replicación procariota y eucariota",
@@ -39482,7 +39394,7 @@
     "imagen": "assets/figuras/historico/aragon/aragon-b-59.webp"
   },
   {
-    "id": 1577,
+    "id": 1572,
     "clave": "pau2025-aragon-b-60",
     "bloque": "Genética",
     "tema": "Código genético; transcripción y traducción en procariotas",
@@ -39499,7 +39411,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1578,
+    "id": 1573,
     "clave": "pau2025-aragon-b-61",
     "bloque": "Genética",
     "tema": "Transcripción en procariotas: iniciación, elongación y terminación",
@@ -39514,7 +39426,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1579,
+    "id": 1574,
     "clave": "pau2025-aragon-b-62",
     "bloque": "Genética",
     "tema": "La transcripción: descripción global y significado",
@@ -39529,7 +39441,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1580,
+    "id": 1575,
     "clave": "pau2025-aragon-b-63",
     "bloque": "Genética",
     "tema": "Replicación: fase, orgánulos, semiconservativa, fragmentos de Okazaki y ligasa",
@@ -39547,7 +39459,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1581,
+    "id": 1576,
     "clave": "pau2025-aragon-b-64",
     "bloque": "Genética",
     "tema": "Dos diferencias en la replicación procariota y eucariota",
@@ -39562,7 +39474,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1582,
+    "id": 1577,
     "clave": "pau2025-aragon-b-65",
     "bloque": "Genética",
     "tema": "Horquilla de replicación, hebras conductora y retardada, fragmentos de Okazaki y complejo de replicación",
@@ -39581,7 +39493,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1583,
+    "id": 1578,
     "clave": "pau2025-aragon-b-66",
     "bloque": "Genética",
     "tema": "Nucleótidos, pares de bases, características de la replicación y cadena molde de un ARNm",
@@ -39598,7 +39510,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1584,
+    "id": 1579,
     "clave": "pau2025-aragon-b-67",
     "bloque": "Genética",
     "tema": "Replicación, transcripción y traducción en eucariotas; codón y anticodón",
@@ -39615,7 +39527,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1585,
+    "id": 1580,
     "clave": "pau2025-aragon-b-71",
     "bloque": "Genética",
     "tema": "Cromatina, cromátida, centrómero y cromosomas homólogos",
@@ -39633,7 +39545,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1586,
+    "id": 1581,
     "clave": "pau2025-aragon-b-73",
     "bloque": "Genética",
     "tema": "Bases del ADN y del ARN de los virus; la cápsida",
@@ -39651,7 +39563,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1587,
+    "id": 1582,
     "clave": "pau2025-aragon-b-75",
     "bloque": "Genética",
     "tema": "Cromosoma, cromatina y cromátidas hermanas",
@@ -39670,7 +39582,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1588,
+    "id": 1583,
     "clave": "pau2025-andalucia-modelo-1",
     "bloque": "Biomoléculas",
     "tema": "Identificar glucosa, maltosa, sacarosa y almidón por sus propiedades",
@@ -39698,7 +39610,7 @@
     "imagen": "assets/figuras/historico/2025-otras/andalucia-modelo-1.webp"
   },
   {
-    "id": 1589,
+    "id": 1584,
     "clave": "pau2025-andalucia-modelo-12",
     "bloque": "Célula",
     "tema": "Un fármaco aumenta los dobles enlaces de los ácidos grasos de la membrana",
@@ -39736,7 +39648,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1590,
+    "id": 1585,
     "clave": "pau2025-andalucia-modelo-22",
     "bloque": "Célula",
     "tema": "Toxinas que atacan el nucléolo y significado de la mitosis",
@@ -39769,7 +39681,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1591,
+    "id": 1586,
     "clave": "pau2025-andalucia-modelo-13",
     "bloque": "Metabolismo",
     "tema": "β-oxidación en mitocondrias y peroxisomas",
@@ -39801,7 +39713,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1592,
+    "id": 1587,
     "clave": "pau2025-andalucia-modelo-23",
     "bloque": "Metabolismo",
     "tema": "Destinos del piruvato y estructura de la mitocondria",
@@ -39836,7 +39748,7 @@
     "imagen": "assets/figuras/historico/2025-otras/andalucia-modelo-3-2.webp"
   },
   {
-    "id": 1593,
+    "id": 1588,
     "clave": "pau2025-andalucia-modelo-14",
     "bloque": "Genética",
     "tema": "Completar codones, anticodones y ADN molde; código genético",
@@ -39859,7 +39771,7 @@
     "imagen": "assets/figuras/historico/2025-otras/andalucia-modelo-4-1.webp"
   },
   {
-    "id": 1594,
+    "id": 1589,
     "clave": "pau2025-andalucia-modelo-24",
     "bloque": "Biotecnología",
     "tema": "Aznalcóllar: biorremediación y OMG",
@@ -39891,7 +39803,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1595,
+    "id": 1590,
     "clave": "pau2025-andalucia-modelo-15",
     "bloque": "Inmunología",
     "tema": "Vacunas de la COVID-19: enzimas de restricción y anticuerpos anti-N y anti-S",
@@ -39917,7 +39829,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1596,
+    "id": 1591,
     "clave": "pau2025-andalucia-modelo-25",
     "bloque": "Inmunología",
     "tema": "Alergia y rechazo de un trasplante",
@@ -39949,7 +39861,7 @@
     "imagen": "assets/figuras/historico/2025-otras/andalucia-modelo-5-2.webp"
   },
   {
-    "id": 1597,
+    "id": 1592,
     "clave": "pau2025-madrid-modelo-1",
     "bloque": "Metabolismo",
     "tema": "Metabolismo aeróbico y anaeróbico en el ejercicio; diabetes e insulina",
@@ -39992,7 +39904,7 @@
     "imagen": "assets/figuras/historico/2025-otras/madrid-modelo-1.webp"
   },
   {
-    "id": 1598,
+    "id": 1593,
     "clave": "pau2025-madrid-modelo-a2",
     "bloque": "Biomoléculas",
     "tema": "Biomoléculas características de alimentos; glúcidos no energéticos",
@@ -40027,7 +39939,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1599,
+    "id": 1594,
     "clave": "pau2025-madrid-modelo-b2",
     "bloque": "Biomoléculas",
     "tema": "Nucleótidos del ADN, Chargaff y temperatura de desnaturalización",
@@ -40055,7 +39967,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1600,
+    "id": 1595,
     "clave": "pau2025-madrid-modelo-a3",
     "bloque": "Genética",
     "tema": "Transcripción, anticodones y terminación de la traducción",
@@ -40081,7 +39993,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1601,
+    "id": 1596,
     "clave": "pau2025-madrid-modelo-b3",
     "bloque": "Genética",
     "tema": "Relacionar conceptos de replicación, transcripción, traducción y mutación",
@@ -40104,7 +40016,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1602,
+    "id": 1597,
     "clave": "pau2025-madrid-modelo-a4",
     "bloque": "Célula",
     "tema": "Huso acromático, cromoplastos, peroxisomas y envoltura nuclear",
@@ -40133,7 +40045,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1603,
+    "id": 1598,
     "clave": "pau2025-madrid-modelo-b4",
     "bloque": "Célula",
     "tema": "Identificar orgánulos por su composición; variabilidad en la meiosis",
@@ -40158,7 +40070,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1604,
+    "id": 1599,
     "clave": "pau2025-madrid-modelo-a5",
     "bloque": "Inmunología",
     "tema": "Curso de la COVID-19: incubación, contagio sin síntomas, IgM e IgG",
@@ -40187,7 +40099,7 @@
     "imagen": "assets/figuras/historico/2025-otras/madrid-modelo-5a.webp"
   },
   {
-    "id": 1605,
+    "id": 1600,
     "clave": "pau2025-madrid-modelo-b5",
     "bloque": "Inmunología",
     "tema": "Vacunas atenuadas e inactivadas; dosis de recuerdo; inmunidad pasiva",
@@ -40217,7 +40129,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1606,
+    "id": 1601,
     "clave": "pau2025-aragon-modelo-1",
     "bloque": "Célula",
     "tema": "Tipos de células según su metabolismo; fermentación; fotólisis del agua; sistema de endomembranas",
@@ -40238,7 +40150,7 @@
     "imagen": "assets/figuras/historico/2025-otras/aragon-modelo-1.webp"
   },
   {
-    "id": 1607,
+    "id": 1602,
     "clave": "pau2025-aragon-modelo-a2",
     "bloque": "Genética",
     "tema": "Código genético; mutaciones génicas y sus consecuencias; evolución",
@@ -40257,7 +40169,7 @@
     "imagen": "assets/figuras/historico/2025-otras/aragon-modelo-2a.webp"
   },
   {
-    "id": 1608,
+    "id": 1603,
     "clave": "pau2025-aragon-modelo-b2",
     "bloque": "Genética",
     "tema": "Transcripción, maduración del ARNm y traducción en eucariotas",
@@ -40277,7 +40189,7 @@
     "imagen": "assets/figuras/historico/2025-otras/aragon-modelo-2b.webp"
   },
   {
-    "id": 1609,
+    "id": 1604,
     "clave": "pau2025-aragon-modelo-a3",
     "bloque": "Biomoléculas",
     "tema": "Bases nitrogenadas; complementariedad; tipos de ARN",
@@ -40294,7 +40206,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1610,
+    "id": 1605,
     "clave": "pau2025-aragon-modelo-b3",
     "bloque": "Biomoléculas",
     "tema": "Enzimas: temperatura óptima, desnaturalización e inhibición",
@@ -40312,7 +40224,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1611,
+    "id": 1606,
     "clave": "pau2025-aragon-modelo-a4",
     "bloque": "Biotecnología",
     "tema": "PCR: fases, Taq polimerasa y marcador de peso molecular",
@@ -40330,7 +40242,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1612,
+    "id": 1607,
     "clave": "pau2025-aragon-modelo-b4",
     "bloque": "Microbiología",
     "tema": "Fermentación láctica y alcohólica: yogur y pan; esterilización",
@@ -40346,7 +40258,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1613,
+    "id": 1608,
     "clave": "pau2025-aragon-modelo-a5",
     "bloque": "Inmunología",
     "tema": "Gripe: vacunación, respuesta primaria y secundaria, tipos de inmunidad",
@@ -40364,7 +40276,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1614,
+    "id": 1609,
     "clave": "pau2025-aragon-modelo-b5",
     "bloque": "Inmunología",
     "tema": "Anticuerpos monoclonales: estructura, puentes disulfuro, clases de inmunoglobulinas, fagocitosis",
@@ -40383,7 +40295,7 @@
     "imagen": "assets/figuras/historico/2025-otras/aragon-modelo-5b.webp"
   },
   {
-    "id": 1615,
+    "id": 1610,
     "clave": "pau2025-canarias-1",
     "bloque": "Biomoléculas",
     "tema": "Funciones del agua; sustancias hidrófobas e hidrófilas; disoluciones tampón",
@@ -40401,7 +40313,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1616,
+    "id": 1611,
     "clave": "pau2025-canarias-2",
     "bloque": "Biomoléculas",
     "tema": "Lactosa y lactasa: monómeros, enlaces, aminoácidos y heterósidos",
@@ -40419,7 +40331,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1617,
+    "id": 1612,
     "clave": "pau2025-canarias-3",
     "bloque": "Biomoléculas",
     "tema": "Identificación de lípidos y glúcidos; almidón y glucógeno; heteropolisacáridos; pentosas de los ácidos nucleicos",
@@ -40438,7 +40350,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-3.webp"
   },
   {
-    "id": 1618,
+    "id": 1613,
     "clave": "pau2025-canarias-4",
     "bloque": "Biomoléculas",
     "tema": "Lípidos saponificables; anfipáticos; ácidos grasos insaturados; funciones de los lípidos",
@@ -40456,7 +40368,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1619,
+    "id": 1614,
     "clave": "pau2025-canarias-5",
     "bloque": "Biomoléculas",
     "tema": "Niveles de estructura de las proteínas; holoproteínas, heteroproteínas y grupo prostético",
@@ -40474,7 +40386,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1620,
+    "id": 1615,
     "clave": "pau2025-canarias-6",
     "bloque": "Biomoléculas",
     "tema": "Colesterol y esteroides; vitaminas; desnaturalización de proteínas",
@@ -40492,7 +40404,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1621,
+    "id": 1616,
     "clave": "pau2025-canarias-7",
     "bloque": "Biomoléculas",
     "tema": "ATP, NADP y FAD; enlaces ricos en energía; ARN de transferencia",
@@ -40511,7 +40423,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-7.webp"
   },
   {
-    "id": 1622,
+    "id": 1617,
     "clave": "pau2025-canarias-8",
     "bloque": "Genética",
     "tema": "Replicación, transcripción y traducción; localización en células animales y vegetales",
@@ -40528,7 +40440,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1623,
+    "id": 1618,
     "clave": "pau2025-canarias-9",
     "bloque": "Genética",
     "tema": "Genoma; cariotipo humano; mutaciones génicas y genómicas",
@@ -40546,7 +40458,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1624,
+    "id": 1619,
     "clave": "pau2025-canarias-10",
     "bloque": "Genética",
     "tema": "Traducción con la tabla del código genético; características del código",
@@ -40564,7 +40476,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-10.webp"
   },
   {
-    "id": 1625,
+    "id": 1620,
     "clave": "pau2025-canarias-11",
     "bloque": "Célula",
     "tema": "Membrana plasmática: componentes, funciones, mosaico fluido; pared celular",
@@ -40583,7 +40495,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-11.webp"
   },
   {
-    "id": 1626,
+    "id": 1621,
     "clave": "pau2025-canarias-12",
     "bloque": "Célula",
     "tema": "Mitosis y meiosis: fases, dotación cromosómica y tipos de células",
@@ -40602,7 +40514,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-12.webp"
   },
   {
-    "id": 1627,
+    "id": 1622,
     "clave": "pau2025-canarias-13",
     "bloque": "Célula",
     "tema": "Sistema de endomembranas: aparato de Golgi y lisosomas",
@@ -40621,7 +40533,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-13.webp"
   },
   {
-    "id": 1628,
+    "id": 1623,
     "clave": "pau2025-canarias-14",
     "bloque": "Metabolismo",
     "tema": "Mitocondrias; fermentación láctica en células humanas",
@@ -40639,7 +40551,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1629,
+    "id": 1624,
     "clave": "pau2025-canarias-15",
     "bloque": "Metabolismo",
     "tema": "Fase luminosa de la fotosíntesis: cloroplasto, transporte electrónico y NADPH",
@@ -40658,7 +40570,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-15.webp"
   },
   {
-    "id": 1630,
+    "id": 1625,
     "clave": "pau2025-canarias-16",
     "bloque": "Metabolismo",
     "tema": "Ciclo de Krebs, cadena respiratoria y fosforilación oxidativa",
@@ -40677,7 +40589,7 @@
     "imagen": "assets/figuras/historico/2025-otras/canarias-16.webp"
   },
   {
-    "id": 1631,
+    "id": 1626,
     "clave": "pau2025-canarias-17",
     "bloque": "Biotecnología",
     "tema": "PCR: pasos, aplicaciones y Taq polimerasa",
@@ -40694,7 +40606,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1632,
+    "id": 1627,
     "clave": "pau2025-canarias-18",
     "bloque": "Biotecnología",
     "tema": "Secuenciación; electroforesis; biotecnología ambiental",
@@ -40711,7 +40623,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1633,
+    "id": 1628,
     "clave": "pau2025-canarias-19",
     "bloque": "Inmunología",
     "tema": "Alergia e hipersensibilidad; choque anafiláctico",
@@ -40729,7 +40641,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1634,
+    "id": 1629,
     "clave": "pau2025-canarias-20",
     "bloque": "Inmunología",
     "tema": "Suero o vacuna: inmunidad pasiva y activa artificial",
@@ -40745,7 +40657,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1635,
+    "id": 1630,
     "clave": "pau2025-cantabria-modelo-1",
     "bloque": "Biomoléculas",
     "tema": "Enlaces O-glucosídico, éster y peptídico",
@@ -40763,7 +40675,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1636,
+    "id": 1631,
     "clave": "pau2025-cantabria-modelo-2",
     "bloque": "Biomoléculas",
     "tema": "Texto con conceptos: enzima, centro activo, velocidad máxima, desnaturalización",
@@ -40778,7 +40690,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1637,
+    "id": 1632,
     "clave": "pau2025-cantabria-modelo-3",
     "bloque": "Genética",
     "tema": "Traducción con la tabla del código genético; mutación de sustitución",
@@ -40796,7 +40708,7 @@
     "imagen": "assets/figuras/historico/2025-otras/cantabria-modelo-3.webp"
   },
   {
-    "id": 1638,
+    "id": 1633,
     "clave": "pau2025-cantabria-modelo-4",
     "bloque": "Genética",
     "tema": "Mutaciones: verdadero o falso",
@@ -40815,7 +40727,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1639,
+    "id": 1634,
     "clave": "pau2025-cantabria-modelo-5",
     "bloque": "Célula",
     "tema": "Meiosis de una célula 2n = 4; diferencias entre espermatogénesis y ovogénesis",
@@ -40831,7 +40743,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1640,
+    "id": 1635,
     "clave": "pau2025-cantabria-modelo-6",
     "bloque": "Célula",
     "tema": "El núcleo en microfotografía: estructuras y funciones",
@@ -40850,7 +40762,7 @@
     "imagen": "assets/figuras/historico/2025-otras/cantabria-modelo-6.webp"
   },
   {
-    "id": 1641,
+    "id": 1636,
     "clave": "pau2025-cantabria-modelo-7",
     "bloque": "Célula",
     "tema": "Modelo del mosaico fluido; funciones de la membrana",
@@ -40867,7 +40779,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1642,
+    "id": 1637,
     "clave": "pau2025-cantabria-modelo-8",
     "bloque": "Metabolismo",
     "tema": "β-oxidación de los ácidos grasos: fases y localización",
@@ -40883,7 +40795,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1643,
+    "id": 1638,
     "clave": "pau2025-cantabria-modelo-9",
     "bloque": "Metabolismo",
     "tema": "Glucólisis; respiración y fermentación",
@@ -40900,7 +40812,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1644,
+    "id": 1639,
     "clave": "pau2025-cantabria-modelo-10",
     "bloque": "Metabolismo",
     "tema": "Fase luminosa: espacios del cloroplasto, transporte electrónico y fotofosforilación",
@@ -40918,7 +40830,7 @@
     "imagen": "assets/figuras/historico/2025-otras/cantabria-modelo-10.webp"
   },
   {
-    "id": 1645,
+    "id": 1640,
     "clave": "pau2025-cantabria-modelo-11",
     "bloque": "Microbiología",
     "tema": "Fermentación alcohólica y láctica en la industria alimentaria",
@@ -40936,7 +40848,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1646,
+    "id": 1641,
     "clave": "pau2025-cantabria-modelo-12",
     "bloque": "Biotecnología",
     "tema": "Ingeniería genética y biotecnología",
@@ -40952,7 +40864,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1647,
+    "id": 1642,
     "clave": "pau2025-cantabria-modelo-13",
     "bloque": "Inmunología",
     "tema": "Respuesta primaria y secundaria: escenarios en gemelos univitelinos",
@@ -40969,7 +40881,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1648,
+    "id": 1643,
     "clave": "pau2025-murcia-modelo-a1",
     "bloque": "Metabolismo",
     "tema": "Intercambio de gases en una planta: fotosíntesis y respiración",
@@ -40987,7 +40899,7 @@
     "imagen": "assets/figuras/historico/2025-otras/murcia-modelo-1-1.webp"
   },
   {
-    "id": 1649,
+    "id": 1644,
     "clave": "pau2025-murcia-modelo-b1",
     "bloque": "Biomoléculas",
     "tema": "Grasas saturadas e insaturadas; fibra alimentaria",
@@ -41004,7 +40916,7 @@
     "imagen": "assets/figuras/historico/2025-otras/murcia-modelo-1-2.webp"
   },
   {
-    "id": 1650,
+    "id": 1645,
     "clave": "pau2025-murcia-modelo-a2",
     "bloque": "Genética",
     "tema": "Herencia ligada al cromosoma X: portadora y afectado",
@@ -41020,7 +40932,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1651,
+    "id": 1646,
     "clave": "pau2025-murcia-modelo-b2",
     "bloque": "Genética",
     "tema": "Herencia autosómica con dominancia: rabo corto y largo en perros",
@@ -41036,7 +40948,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1652,
+    "id": 1647,
     "clave": "pau2025-murcia-modelo-3",
     "bloque": "Biomoléculas",
     "tema": "ARN: nucleótidos, enlaces y diferencias con el ADN",
@@ -41052,7 +40964,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1653,
+    "id": 1648,
     "clave": "pau2025-murcia-modelo-4",
     "bloque": "Célula",
     "tema": "Meiosis: metafase I, huso acromático, sobrecruzamiento y resultado",
@@ -41071,7 +40983,7 @@
     "imagen": "assets/figuras/historico/2025-otras/murcia-modelo-4.webp"
   },
   {
-    "id": 1654,
+    "id": 1649,
     "clave": "pau2025-murcia-modelo-5",
     "bloque": "Metabolismo",
     "tema": "Destinos del piruvato: respiración aerobia y fermentación",
@@ -41088,7 +41000,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1655,
+    "id": 1650,
     "clave": "pau2025-murcia-modelo-6",
     "bloque": "Genética",
     "tema": "Gen, intrón, exón y factor epigenético",
@@ -41106,7 +41018,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1656,
+    "id": 1651,
     "clave": "pau2025-murcia-modelo-7",
     "bloque": "Biotecnología",
     "tema": "Técnicas de ingeniería genética y aplicaciones",
@@ -41122,7 +41034,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1657,
+    "id": 1652,
     "clave": "pau2025-murcia-modelo-8",
     "bloque": "Inmunología",
     "tema": "Respuesta inmunitaria primaria y secundaria",
@@ -41139,7 +41051,7 @@
     "imagen": "assets/figuras/historico/2025-otras/murcia-modelo-8.webp"
   },
   {
-    "id": 1658,
+    "id": 1653,
     "clave": "pau2025-galicia-modelo-1",
     "bloque": "Biotecnología",
     "tema": "Diabetes: avances biotecnológicos, insulina recombinante, sacarosa y sacarasa",
@@ -41159,7 +41071,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-1.webp"
   },
   {
-    "id": 1659,
+    "id": 1654,
     "clave": "pau2025-galicia-modelo-a2",
     "bloque": "Genética",
     "tema": "Complementariedad de bases; transcripción y α-amanitina",
@@ -41175,7 +41087,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1660,
+    "id": 1655,
     "clave": "pau2025-galicia-modelo-b2",
     "bloque": "Genética",
     "tema": "Complementariedad de bases; la traducción en el ribosoma",
@@ -41192,7 +41104,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-2b.webp"
   },
   {
-    "id": 1661,
+    "id": 1656,
     "clave": "pau2025-galicia-modelo-a3",
     "bloque": "Célula",
     "tema": "Célula vegetal; fermentación alcohólica en el pan",
@@ -41209,7 +41121,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-3.webp"
   },
   {
-    "id": 1662,
+    "id": 1657,
     "clave": "pau2025-galicia-modelo-b3",
     "bloque": "Célula",
     "tema": "Célula vegetal; mecanismo de acción enzimática",
@@ -41226,7 +41138,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-3-3b.webp"
   },
   {
-    "id": 1663,
+    "id": 1658,
     "clave": "pau2025-galicia-modelo-a4",
     "bloque": "Inmunología",
     "tema": "Respuesta inmunitaria frente a un virus; células del sistema inmunitario",
@@ -41243,7 +41155,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-4.webp"
   },
   {
-    "id": 1664,
+    "id": 1659,
     "clave": "pau2025-galicia-modelo-b4",
     "bloque": "Inmunología",
     "tema": "Respuesta inmunitaria frente a un virus; respuesta primaria y secundaria y vacunas",
@@ -41260,7 +41172,7 @@
     "imagen": "assets/figuras/historico/2025-otras/galicia-modelo-4-4b.webp"
   },
   {
-    "id": 1665,
+    "id": 1660,
     "clave": "pau2026-modelo-1",
     "bloque": "Genética",
     "tema": "Replicación en una célula procariota",
@@ -41296,7 +41208,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1666,
+    "id": 1661,
     "clave": "pau2026-modelo-2",
     "bloque": "Célula",
     "tema": "Tipos celulares, nutrición y teoría celular",
@@ -41329,7 +41241,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1667,
+    "id": 1662,
     "clave": "pau2026-modelo-13",
     "bloque": "Metabolismo",
     "tema": "Cadena respiratoria y fosforilación oxidativa",
@@ -41367,7 +41279,7 @@
     "imagen": "assets/figuras/historico/2026/ej3-op1.webp"
   },
   {
-    "id": 1668,
+    "id": 1663,
     "clave": "pau2026-modelo-23",
     "bloque": "Metabolismo",
     "tema": "Fase fotoquímica y lípidos de membrana",
@@ -41408,7 +41320,7 @@
     "imagen": "assets/figuras/historico/2026/ej3-op2.webp"
   },
   {
-    "id": 1669,
+    "id": 1664,
     "clave": "pau2026-modelo-14",
     "bloque": "Biotecnología",
     "tema": "La PCR paso a paso",
@@ -41441,7 +41353,7 @@
     "imagen": "assets/figuras/historico/2026/ej4-op1.webp"
   },
   {
-    "id": 1670,
+    "id": 1665,
     "clave": "pau2026-modelo-24",
     "bloque": "Microbiología",
     "tema": "El yogur y otros usos de los microorganismos",
@@ -41473,7 +41385,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1671,
+    "id": 1666,
     "clave": "pau2026-modelo-15",
     "bloque": "Inmunología",
     "tema": "Inmunoglobulinas y grupos sanguíneos",
@@ -41511,7 +41423,7 @@
     "imagen": "assets/figuras/historico/2026/ej5-op1.webp"
   },
   {
-    "id": 1672,
+    "id": 1667,
     "clave": "pau2026-modelo-25",
     "bloque": "Inmunología",
     "tema": "Curso de una infección: IgM e IgG",
@@ -41548,7 +41460,7 @@
     "imagen": "assets/figuras/historico/2026/ej5-op2.webp"
   },
   {
-    "id": 1673,
+    "id": 1668,
     "clave": "pau2026-ord-s1-1",
     "bloque": "Célula",
     "tema": "Citoesqueleto, citocinesis y biorremediación",
@@ -41583,7 +41495,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1674,
+    "id": 1669,
     "clave": "pau2026-ord-s1-2",
     "bloque": "Metabolismo",
     "tema": "Fotosíntesis y respiración en una misma célula",
@@ -41619,7 +41531,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej2.webp"
   },
   {
-    "id": 1675,
+    "id": 1670,
     "clave": "pau2026-ord-s1-13",
     "bloque": "Microbiología",
     "tema": "El vino: fermentación alcohólica y rechazo de trasplantes",
@@ -41651,7 +41563,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej3-op1.webp"
   },
   {
-    "id": 1676,
+    "id": 1671,
     "clave": "pau2026-ord-s1-23",
     "bloque": "Biotecnología",
     "tema": "La PCR y la replicación semiconservativa",
@@ -41686,7 +41598,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej3-op2.webp"
   },
   {
-    "id": 1677,
+    "id": 1672,
     "clave": "pau2026-ord-s1-14",
     "bloque": "Inmunología",
     "tema": "Vacuna de la gripe y tipos de inmunidad",
@@ -41719,7 +41631,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1678,
+    "id": 1673,
     "clave": "pau2026-ord-s1-24",
     "bloque": "Inmunología",
     "tema": "Clases de anticuerpos y su secreción",
@@ -41757,7 +41669,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej4-op2.webp"
   },
   {
-    "id": 1679,
+    "id": 1674,
     "clave": "pau2026-ord-s1-15",
     "bloque": "Biomoléculas",
     "tema": "Coenzimas, vitaminas y enfermedades carenciales",
@@ -41789,7 +41701,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej5-op1.webp"
   },
   {
-    "id": 1680,
+    "id": 1675,
     "clave": "pau2026-ord-s1-25",
     "bloque": "Biomoléculas",
     "tema": "Aspartamo: aminoácidos y enlace peptídico",
@@ -41823,7 +41735,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s1-ej5-op2.webp"
   },
   {
-    "id": 1681,
+    "id": 1676,
     "clave": "pau2026-ord-s2-1",
     "bloque": "Biomoléculas",
     "tema": "Fiebre y actividad de una enzima digestiva",
@@ -41855,7 +41767,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s2-ej1.webp"
   },
   {
-    "id": 1682,
+    "id": 1677,
     "clave": "pau2026-ord-s2-2",
     "bloque": "Genética",
     "tema": "Código genético, cadena molde y mutaciones",
@@ -41886,7 +41798,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1683,
+    "id": 1678,
     "clave": "pau2026-ord-s2-13",
     "bloque": "Biomoléculas",
     "tema": "Ósmosis en glóbulos rojos y hemoglobina",
@@ -41925,7 +41837,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s2-ej3-op1.webp"
   },
   {
-    "id": 1684,
+    "id": 1679,
     "clave": "pau2026-ord-s2-23",
     "bloque": "Célula",
     "tema": "Tipos celulares y operón lac",
@@ -41973,7 +41885,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s2-ej3-op2.webp"
   },
   {
-    "id": 1685,
+    "id": 1680,
     "clave": "pau2026-ord-s2-14",
     "bloque": "Metabolismo",
     "tema": "β-oxidación y ácidos grasos",
@@ -42002,7 +41914,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1686,
+    "id": 1681,
     "clave": "pau2026-ord-s2-24",
     "bloque": "Metabolismo",
     "tema": "Glucólisis y fermentación en una bacteria",
@@ -42032,7 +41944,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1687,
+    "id": 1682,
     "clave": "pau2026-ord-s2-15",
     "bloque": "Biotecnología",
     "tema": "Vacunas recombinantes: enzimas, PCR y vectores",
@@ -42067,7 +41979,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1688,
+    "id": 1683,
     "clave": "pau2026-ord-s2-25",
     "bloque": "Biotecnología",
     "tema": "Ámbitos de la biotecnología y anticuerpos",
@@ -42104,7 +42016,7 @@
     "imagen": "assets/figuras/historico/2026/ord-s2-ej5-op2.webp"
   },
   {
-    "id": 1689,
+    "id": 1684,
     "clave": "pau2026-ext-t-1",
     "bloque": "Microbiología",
     "tema": "Pan, masa madre, cerveza y bacterias transformadas",
@@ -42136,7 +42048,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1690,
+    "id": 1685,
     "clave": "pau2026-ext-t-2",
     "bloque": "Inmunología",
     "tema": "Inflamación y fagocitosis a partir de un análisis",
@@ -42168,7 +42080,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej2.webp"
   },
   {
-    "id": 1691,
+    "id": 1686,
     "clave": "pau2026-ext-t-13",
     "bloque": "Biomoléculas",
     "tema": "Sacarosa, lactosa, amilosa y amilopectina",
@@ -42197,7 +42109,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej3-op1.webp"
   },
   {
-    "id": 1692,
+    "id": 1687,
     "clave": "pau2026-ext-t-23",
     "bloque": "Biomoléculas",
     "tema": "El ATP: estructura, funciones y síntesis",
@@ -42231,7 +42143,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej3-op2.webp"
   },
   {
-    "id": 1693,
+    "id": 1688,
     "clave": "pau2026-ext-t-14",
     "bloque": "Genética",
     "tema": "Transcripción y su ARN polimerasa",
@@ -42271,7 +42183,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej4-op1.webp"
   },
   {
-    "id": 1694,
+    "id": 1689,
     "clave": "pau2026-ext-t-24",
     "bloque": "Genética",
     "tema": "Traducción y universalidad del código",
@@ -42308,7 +42220,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej4-op2.webp"
   },
   {
-    "id": 1695,
+    "id": 1690,
     "clave": "pau2026-ext-t-15",
     "bloque": "Célula",
     "tema": "Orgánulos al microscopio electrónico",
@@ -42344,7 +42256,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej5-op1.webp"
   },
   {
-    "id": 1696,
+    "id": 1691,
     "clave": "pau2026-ext-t-25",
     "bloque": "Célula",
     "tema": "Ciclo celular y no disyunción en anafase",
@@ -42377,7 +42289,7 @@
     "imagen": "assets/figuras/historico/2026/ext-t-ej5-op2.webp"
   },
   {
-    "id": 1697,
+    "id": 1692,
     "clave": "pau2026-ext-s1-1",
     "bloque": "Genética",
     "tema": "Desnaturalización del ADN y tipos de ARN",
@@ -42413,7 +42325,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s1-ej1.webp"
   },
   {
-    "id": 1698,
+    "id": 1693,
     "clave": "pau2026-ext-s1-2",
     "bloque": "Inmunología",
     "tema": "IgM e IgG: respuesta primaria y secundaria; PCR",
@@ -42445,7 +42357,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1699,
+    "id": 1694,
     "clave": "pau2026-ext-s1-13",
     "bloque": "Genética",
     "tema": "Mutaciones y variabilidad en las lagartijas de Doñana",
@@ -42483,7 +42395,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1700,
+    "id": 1695,
     "clave": "pau2026-ext-s1-23",
     "bloque": "Genética",
     "tema": "Gen, alelo, meiosis y expresión génica",
@@ -42519,7 +42431,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1701,
+    "id": 1696,
     "clave": "pau2026-ext-s1-14",
     "bloque": "Metabolismo",
     "tema": "Glucólisis, destino del piruvato y fosforilación oxidativa",
@@ -42552,7 +42464,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1702,
+    "id": 1697,
     "clave": "pau2026-ext-s1-24",
     "bloque": "Metabolismo",
     "tema": "Respiración celular y fermentaciones",
@@ -42582,7 +42494,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1703,
+    "id": 1698,
     "clave": "pau2026-ext-s1-15",
     "bloque": "Microbiología",
     "tema": "Estructura bacteriana y horquilla de replicación",
@@ -42624,7 +42536,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s1-ej5-op1.webp"
   },
   {
-    "id": 1704,
+    "id": 1699,
     "clave": "pau2026-ext-s1-25",
     "bloque": "Célula",
     "tema": "Membrana plasmática: componentes y fluidez",
@@ -42665,7 +42577,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s1-ej5-op2.webp"
   },
   {
-    "id": 1705,
+    "id": 1700,
     "clave": "pau2026-ext-s2-1",
     "bloque": "Biotecnología",
     "tema": "Pasos para obtener una vacuna recombinante",
@@ -42685,7 +42597,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej1.webp"
   },
   {
-    "id": 1706,
+    "id": 1701,
     "clave": "pau2026-ext-s2-2",
     "bloque": "Metabolismo",
     "tema": "Catabolismo de los ácidos grasos y transporte de glucosa",
@@ -42704,7 +42616,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej2.webp"
   },
   {
-    "id": 1707,
+    "id": 1702,
     "clave": "pau2026-ext-s2-13",
     "bloque": "Inmunología",
     "tema": "Bacterias, virus, COVID-19 y antibióticos",
@@ -42722,7 +42634,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1708,
+    "id": 1703,
     "clave": "pau2026-ext-s2-23",
     "bloque": "Inmunología",
     "tema": "Barreras externas, histamina y microbiota",
@@ -42740,7 +42652,7 @@
     "dificultad": "media"
   },
   {
-    "id": 1709,
+    "id": 1704,
     "clave": "pau2026-ext-s2-14",
     "bloque": "Célula",
     "tema": "Membrana plasmática, colesterol y fosfolípidos",
@@ -42758,7 +42670,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej4-op1.webp"
   },
   {
-    "id": 1710,
+    "id": 1705,
     "clave": "pau2026-ext-s2-24",
     "bloque": "Biomoléculas",
     "tema": "Funciones de las proteínas y su síntesis",
@@ -42776,7 +42688,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej4-op2.webp"
   },
   {
-    "id": 1711,
+    "id": 1706,
     "clave": "pau2026-ext-s2-15",
     "bloque": "Genética",
     "tema": "Tipos de mutaciones y agentes mutagénicos",
@@ -42795,7 +42707,7 @@
     "imagen": "assets/figuras/historico/2026/ext-s2-ej5-op1.webp"
   },
   {
-    "id": 1712,
+    "id": 1707,
     "clave": "pau2026-ext-s2-25",
     "bloque": "Genética",
     "tema": "Del gen del maíz a la proteína: código genético",

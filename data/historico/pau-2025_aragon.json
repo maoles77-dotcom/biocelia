@@ -464,29 +464,6 @@
           ]
         },
         {
-          "n": 46,
-          "bloque": "Biomoléculas",
-          "tema": "El agua: estructura, propiedades, funciones y disoluciones coloidales",
-          "q": "<b>Responda las siguientes preguntas sobre el agua:</b><br>a) Describa la estructura de la molécula de agua y represéntela mediante un esquema.<br>b) Enumere cuatro de sus propiedades fisicoquímicas relacionándolas con sus funciones biológicas<br>c) Enumere cuatro de las funciones biológicas del agua relacionándolas con las propiedades fisicoquímicas que las hacen posibles<br>d) Explique qué es una disolución coloidal e indica su importancia en los seres vivos.",
-          "ref": "Bloque A · Las biomoléculas, pregunta 46",
-          "c": [
-            "a) ((Un átomo de oxígeno unido a dos de hidrógeno por enlaces covalentes, con un ángulo de unos 104,5°. El oxígeno, más electronegativo, atrae los electrones: queda con carga parcial negativa y los hidrógenos con carga parcial positiva, así que es una molécula dipolar que forma puentes de hidrógeno con otras moléculas de agua. Esquema: H–O–H en forma de V con δ⁻ en el oxígeno y δ⁺ en los hidrógenos.))",
-            "b) ((Elevado poder disolvente (por su polaridad), que la hace el medio donde ocurren las reacciones; elevado calor específico, que la convierte en amortiguador térmico; elevado calor de vaporización, que permite refrigerar mediante la transpiración y el sudor; elevada cohesión y adhesión (capilaridad), que permite el ascenso de la savia; y menor densidad del hielo que del agua líquida, que permite la vida bajo el hielo.))",
-            "c) ((Disolvente y medio de reacción (poder disolvente), transporte de sustancias (disolvente y capilaridad), termorreguladora (calor específico y de vaporización), estructural o de sostén (cohesión: esqueleto hidrostático, turgencia) y amortiguadora en las articulaciones (incompresibilidad, líquido sinovial).))",
-            "d) ((Es una dispersión en agua de partículas de gran tamaño (macromoléculas como las proteínas), que no sedimentan. Pueden estar en estado de sol (fluido) o de gel (semisólido); el citoplasma es un coloide, y el paso de sol a gel interviene en el movimiento celular y en la formación de pseudópodos.))"
-          ]
-        },
-        {
-          "n": 47,
-          "bloque": "Biomoléculas",
-          "tema": "Oligoelementos y biomoléculas",
-          "q": "Define el concepto de oligoelemento y pon dos ejemplos nombrando qué papel juegan en el funcionamiento del organismo. Define biomolécula y haz el esquema de los mismos.",
-          "ref": "Bloque A · Las biomoléculas, pregunta 47",
-          "c": [
-            "((Un oligoelemento es un bioelemento que se encuentra en los seres vivos en proporción muy pequeña (menos del 0,1 %), pero que es imprescindible. Por ejemplo: el hierro (Fe), que forma parte del grupo hemo de la hemoglobina y transporta el oxígeno; el yodo (I), que forma parte de las hormonas tiroideas; el magnesio y el cobalto también son ejemplos (el Mg en la clorofila, el Co en la vitamina B12). Una biomolécula (principio inmediato) es una molécula que forma parte de los seres vivos, constituida por bioelementos. Esquema: inorgánicas (agua, sales minerales, gases) y orgánicas (glúcidos, lípidos, proteínas y ácidos nucleicos).))"
-          ]
-        },
-        {
           "n": 48,
           "bloque": "Biomoléculas",
           "tema": "La molécula de agua: características y puentes de hidrógeno",
@@ -1046,21 +1023,6 @@
           ]
         },
         {
-          "n": 117,
-          "bloque": "Genética",
-          "tema": "Niveles de empaquetamiento del ADN: cromosoma, solenoide y nucleosoma",
-          "q": "<b>La figura representa los niveles de organización de una macromolécula.</b><br>a) ¿De qué macromolécula se trata?<br>b) Identifica los números con cada una de las siguientes estructuras: solenoide, telómero, histona, centrómero, nucleosoma.<br>c) ¿Cuál es la naturaleza química del número 5?<br>d) ¿Cuál es la principal función de la estructura englobada en el recuadro A?",
-          "ref": "Bloque A · Las biomoléculas, pregunta 117",
-          "figura": "assets/figuras/historico/aragon/aragon-a-117.webp",
-          "figuraDesc": "Empaquetamiento del ADN: doble hélice, nucleosomas (4), fibra de 300 Å (3) y cromosoma metafásico en el recuadro A con telómero (1) y centrómero (2); 5 señala una histona.",
-          "c": [
-            "a) ((Del ADN (cromatina), con sus niveles de empaquetamiento hasta el cromosoma.))",
-            "b) ((1: telómero; 2: centrómero; 3: solenoide (fibra de 300 Å); 4: nucleosoma; 5: histona.))",
-            "c) ((Es una proteína: las histonas son proteínas básicas, ricas en lisina y arginina.))",
-            "d) ((El cromosoma metafásico permite repartir el ADN de forma ordenada y equitativa entre las dos células hijas durante la división celular; cada cromosoma tiene dos cromátidas hermanas idénticas.))"
-          ]
-        },
-        {
           "n": 119,
           "bloque": "Genética",
           "tema": "El ADN como portador de la información genética; cambio de una base",
@@ -1150,19 +1112,6 @@
           "ref": "Bloque A · Las biomoléculas, pregunta 130",
           "c": [
             "((Estructura: el ADN tiene desoxirribosa y las bases A, G, C y T, y suele ser una doble hélice de dos cadenas antiparalelas y complementarias, muy larga; el ARN tiene ribosa y las bases A, G, C y U, y suele ser una sola cadena, más corta, que puede plegarse sobre sí misma. Función: el ADN almacena y transmite la información genética (se replica); el ARN la expresa, al participar en la síntesis de proteínas (ARNm, ARNt y ARNr), y en algunos virus es el material genético. Localización: en eucariotas, el ADN está en el núcleo, las mitocondrias y los cloroplastos; el ARN, en el núcleo y el nucléolo, en el citoplasma y en los ribosomas (y en mitocondrias y cloroplastos). En procariotas, ambos están en el citoplasma.))"
-          ]
-        },
-        {
-          "n": 132,
-          "bloque": "Biomoléculas",
-          "tema": "Enlace fosfodiéster, nucleosoma, nucleótido e histonas",
-          "q": "<b>Explica brevemente los siguientes conceptos:</b><br>a) Enlace fosfodiéster.<br>b) nucleosoma<br>c) nucleótido<br>d) histonas",
-          "ref": "Bloque A · Las biomoléculas, pregunta 132",
-          "c": [
-            "a) ((Enlace que une los nucleótidos de una cadena de ácido nucleico: el grupo fosfato del carbono 5′ de un nucleótido se une por un enlace éster al –OH del carbono 3′ del siguiente, de modo que el fosfato forma dos enlaces éster.))",
-            "b) ((Unidad básica de empaquetamiento de la cromatina: un octámero de histonas (dos de cada H2A, H2B, H3 y H4) alrededor del cual se enrollan unos 146 pares de bases de ADN, unido al siguiente por un ADN espaciador (y la histona H1). Da la fibra de 100 Å, o collar de perlas.))",
-            "c) ((Monómero de los ácidos nucleicos, formado por una base nitrogenada, una pentosa (ribosa o desoxirribosa) y uno o varios grupos fosfato.))",
-            "d) ((Proteínas básicas (ricas en lisina y arginina, con carga positiva) que se unen al ADN de los eucariotas, con carga negativa, y lo empaquetan formando los nucleosomas; intervienen también en la regulación de la expresión génica.))"
           ]
         },
         {
@@ -1890,20 +1839,6 @@
             "a) ((Ácido graso: ácido carboxílico de cadena hidrocarbonada larga, con número par de carbonos. Ácido graso poliinsaturado: el que tiene dos o más dobles enlaces en la cadena (linoleico, linolénico). Fosfolípido: lípido anfipático con un grupo fosfato, formado (en los fosfoglicéridos) por glicerina, dos ácidos grasos, fosfato y un alcohol. Pertenece a los lípidos saponificables.))",
             "b) ((En los animales: reserva energética y aislamiento térmico (triacilglicéridos del tejido adiposo), estructural (fosfolípidos y colesterol de las membranas), hormonal (hormonas esteroideas) y protectora (ceras). En los vegetales: reserva energética en las semillas (aceites), estructural (fosfolípidos de las membranas), protectora e impermeabilizante (ceras de la cutícula) y pigmentos fotosintéticos (carotenoides).))",
             "c) ((Los dobles enlaces de los ácidos grasos forman codos en las colas de los fosfolípidos, que se empaquetan peor: la bicapa es más fluida y más permeable. Cuantos más ácidos grasos insaturados (y más cortos), más fluida es la membrana; con más saturados es más rígida y menos permeable.))"
-          ]
-        },
-        {
-          "n": 268,
-          "bloque": "Biomoléculas",
-          "tema": "Bioelementos y biomoléculas orgánicas e inorgánicas",
-          "q": "<b>Bioelementos y biomoléculas:</b><br>a) Define brevemente qué es un bioelemento primario, un bioelemento secundario y un oligoelemento. Pon ejemplos de cada tipo.<br>b) Indica entre estas biomoléculas, cuáles son orgánicas y cuáles inorgánicas. ¿Cuáles son los grupos funcionales que presentan las que son orgánicas? Razona tus respuestas.<br>c) Indica las principales funciones de las biomoléculas inorgánicas en los seres vivos. Razona tu respuesta.",
-          "ref": "Bloque A · Las biomoléculas, pregunta 268 (recogida de la PAU de País Vasco)",
-          "figura": "assets/figuras/historico/aragon/aragon-a-268.webp",
-          "figuraDesc": "A: aminoácido; B: cetosa (CH2OH-CO-…); C: molécula de agua; D: bicarbonato sódico; E: aldohexosa; F: ácido graso con un doble enlace.",
-          "c": [
-            "a) ((Bioelementos primarios: los más abundantes (cerca del 96 % de la materia viva) y que forman las biomoléculas: C, H, O, N, P y S. Secundarios: están en menor proporción, como el Na, K, Ca, Mg y Cl. Oligoelementos: están en cantidades muy pequeñas (menos del 0,1 %) pero son imprescindibles, como el Fe, I, Cu, Zn o Co.))",
-            "b) ((Orgánicas: A (aminoácido, con grupos amino y carboxilo), B (una cetosa, con grupo cetona y grupos hidroxilo), E (una aldosa, con grupo aldehído e hidroxilos) y F (un ácido graso insaturado, con grupo carboxilo). Inorgánicas: C (agua) y D (bicarbonato sódico, una sal mineral); no tienen esqueleto de carbono e hidrógeno.))",
-            "c) ((El agua: disolvente y medio de reacción, transporte, termorreguladora, estructural (turgencia). Las sales minerales: estructural cuando están precipitadas (huesos, conchas); y disueltas, mantienen el equilibrio osmótico, regulan el pH (tampón bicarbonato) y tienen funciones específicas (impulso nervioso, contracción muscular, cofactores enzimáticos).))"
           ]
         },
         {
