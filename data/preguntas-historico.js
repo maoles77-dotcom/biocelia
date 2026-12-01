@@ -1,7 +1,7 @@
 /* ══════════════════════════════════════════════════════════════
    Generado por tools/generar_banco_historico.py el 2026-12-01.
    NO editar a mano: se regenera desde data/historico/pau-*.json.
-   1633 preguntas para Entrenamiento y 1266 para Simulacro,
+   1680 preguntas para Entrenamiento y 1310 para Simulacro,
    de exámenes PAU oficiales con sus criterios de corrección.
    ══════════════════════════════════════════════════════════════ */
 window.BIOCELIA_HISTORICO = {
@@ -40568,6 +40568,1274 @@ window.BIOCELIA_HISTORICO = {
    "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque A · Las biomoléculas, pregunta 299 (recogida de la PAU de Cataluña), 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
   },
   {
+   "id": "pau2025-aragon-b-2",
+   "block": "Genética",
+   "topic": "Replicar y transcribir 3′ TCTGGACCT 5′; transcripción y código genético",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Suponga una cadena de ADN cuya secuencia es: 3′ … TCTGGACCT ….5′</b><br>a) Escribir la cadena complementaria tras la replicación <span class=\"redactado\">[0,5]</span><br>b) Escribir la cadena resultante tras la transcripción <span class=\"redactado\">[0,5]</span><br>c) Explicar brevemente la transcripción celular y su finalidad <span class=\"redactado\">[0,5]</span><br>d) ¿Qué se entiende por código genético? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">5′ AGACCTGGA 3′: complementaria (A-T, G-C) y antiparalela.</span>",
+    "b) <span class=\"redactado\">Tomando esa cadena como molde, el ARN es 5′ AGACCUGGA 3′: complementario del molde, con uracilo en lugar de timina.</span>",
+    "c) <span class=\"redactado\">La transcripción es la síntesis de una molécula de ARN complementaria a un fragmento de una de las cadenas del ADN (la cadena molde), catalizada por la ARN polimerasa, que lee el molde en sentido 3′→5′ y une ribonucleótidos en sentido 5′→3′. Tiene tres etapas: iniciación (la ARN polimerasa se une al promotor y abre la doble hélice), elongación y terminación (al llegar a la señal de terminación se libera el ARN). Su finalidad es copiar la información de los genes en ARN: el ARNm se traduce a proteínas, y el ARNt y el ARNr intervienen en la traducción.</span>",
+    "d) <span class=\"redactado\">Es la relación entre la secuencia de bases del ARNm, leída de tres en tres (codones), y la secuencia de aminoácidos de las proteínas. Es universal (con excepciones), degenerado, sin solapamiento y continuo (sin comas), y tiene un codón de inicio (AUG) y tres de terminación.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 2",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 2, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-3",
+   "block": "Genética",
+   "topic": "Replicación y transcripción en eucariotas: definición, significado, etapas y enzima",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Con relación al material hereditario en eucariotas:</b><br>a) Defina el proceso de replicación del ADN y explique su significado biológico. <span class=\"redactado\">[0,7]</span><br>b) Defina el proceso de transcripción e indique las etapas del mismo. <span class=\"redactado\">[0,65]</span><br>c) Indique la localización celular del proceso referido en el apartado anterior y cite el nombre de la enzima responsable de realizarlo. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La replicación es la síntesis de una copia del ADN a partir de un ADN original: cada cadena sirve de molde para una nueva complementaria (semiconservativa), de forma bidireccional y en sentido 5′→3′. Su significado biológico es que, antes de la división celular, la información genética se copia con fidelidad para que cada célula hija reciba la misma información.</span>",
+    "b) <span class=\"redactado\">La transcripción es la síntesis de ARN complementario a una de las cadenas del ADN (molde), en sentido 5′→3′. Etapas: iniciación (la ARN polimerasa, con los factores de transcripción, se une al promotor y abre la doble hélice), elongación (añade ribonucleótidos complementarios al molde) y terminación (se libera el ARN); en eucariotas, el ARNm madura después: caperuza en 5′, cola de poli-A en 3′ y eliminación de intrones.</span>",
+    "c) <span class=\"redactado\">En el núcleo (también en las mitocondrias y los cloroplastos). La enzima es la ARN polimerasa (en eucariotas hay tres; la ARN polimerasa II sintetiza el ARNm).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 3",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 3, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-4",
+   "block": "Genética",
+   "topic": "Cadena complementaria, ARN, número de aminoácidos y anticodones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En referencia al material hereditario:</b><br>a) Si la cadena molde de un fragmento de ADN tiene la secuencia: 3´ TACGACATGCGGATTACG 5´. ¿Cuál es la secuencia y polaridad de la otra cadena de la doble hélice? <span class=\"redactado\">[0,7]</span><br>b) Escriba la secuencia de ARN producto de la transcripción con sus polaridades. <span class=\"redactado\">[0,65]</span><br>c) Indique cuántos aminoácidos se traducirán a partir de la secuencia de ARN transcrita y escriba las secuencias de los anticodones de los ARN transferentes de los mismos y sus polaridades. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">5′ ATGCTGTACGCCTAATGC 3′.</span>",
+    "b) <span class=\"redactado\">5′ AUGCUGUACGCCUAAUGC 3′ (complementario del molde y con la misma secuencia que la otra cadena, con U en lugar de T).</span>",
+    "c) <span class=\"redactado\">Los codones son AUG-CUG-UAC-GCC-UAA-UGC: se traducen 4 aminoácidos (Met-Leu-Tyr-Ala), porque UAA es un codón de terminación. Anticodones, escritos 3′→5′ frente a cada codón: 3′ UAC 5′, 3′ GAC 5′, 3′ AUG 5′ y 3′ CGG 5′ (es decir, 5′ CAU 3′, 5′ CAG 3′, 5′ GUA 3′ y 5′ GGC 3′).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 4",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 4, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-8",
+   "block": "Genética",
+   "topic": "Secuencia complementaria y ARN de un fragmento de ADN",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Imagina que estás trabajando en un laboratorio de biología molecular donde se están estudiando mutaciones genéticas que pueden influir en el desarrollo de una nueva enfermedad. Un equipo de investigadores te ha dado una secuencia de ADN que corresponde a una región crítica de un gen implicado en el metabolismo celular. La secuencia de ADN es: … ATATACGAGATGCC…</b><br>a) ¿Cuál es la secuencia de la cadena complementaria que se formaría durante la replicación de esta región del ADN? <span class=\"redactado\">[1]</span><br>b) Si esta región es transcrita a ARN para la síntesis de una proteína, ¿cuál sería la secuencia de ARN generada a partir de la cadena complementaria? <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">TATATGCTCTACGG, complementaria y antiparalela: si la secuencia dada se lee 5′→3′, la nueva es 3′ TATATGCTCTACGG 5′.</span>",
+    "b) <span class=\"redactado\">Si la cadena complementaria es el molde, el ARN tiene la misma secuencia que la cadena dada, con U en lugar de T: 5′ AUAUACGAGAUGCC 3′.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 8",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 8, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-9",
+   "block": "Genética",
+   "topic": "ADN, péptido y mutación de un ARNm 5′ UUCGCCAAUGUAACCAAAACUCCUCGG 3′",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La secuencia representa una parte de una molécula de ARN mensajero, que codifica que codifica un fragmento de un polipéptido: 5′…UUCGCCAAUGUAACCAAAACUCCUCGG…3′</b><br>a) Determine la secuencia de las dos hebras del fragmento de ADN del que proviene este ARN y la correspondiente secuencia de aminoácidos que se origina en la traducción (indicando las polaridades en ambos casos). Utilice el código genético del anexo final. <span class=\"redactado\">[0,7]</span><br>b) En una célula aparece una variante de este péptido, que contiene Lisina y Leucina, en los aminoácidos 3º y 4º de la secuencia. ¿Qué secuencia de bases tendrá la hebra de ADN modificada en este fragmento? ¿Qué tipo de mutación pudo provocar la modificación? <span class=\"redactado\">[0,65]</span><br>c) ¿Existen otras secuencias de bases que se traduzcan en esta misma secuencia polipeptídica? Si es así́, indica alguna de estas otras secuencias. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">ADN: cadena molde 3′ AAGCGGTTACATTGGTTTTGAGGAGCC 5′ y cadena codificante 5′ TTCGCCAATGTAACCAAAACTCCTCGG 3′. Péptido (codones UUC-GCC-AAU-GUA-ACC-AAA-ACU-CCU-CGG): N-terminal Phe-Ala-Asn-Val-Thr-Lys-Thr-Pro-Arg C-terminal.</span>",
+    "b) <span class=\"redactado\">Los codones 3 y 4 (AAU, Asn; GUA, Val) deben pasar a codificar Lys (AAA o AAG) y Leu (UUA, UUG o CUN). Por ejemplo, AAG-UUA: en el ADN molde, 3′ …TTA CAT… 5′ pasa a 3′ …TTC AAT… 5′, y la hebra molde queda 3′ AAGCGGTTCAATTGGTTTTGAGGAGCC 5′. Son mutaciones génicas o puntuales por sustitución de bases (aquí equivalen a que el par UG se invierta a GU), de cambio de sentido, porque cambian dos aminoácidos.</span>",
+    "c) <span class=\"redactado\">Sí, porque el código genético es degenerado: casi todos los aminoácidos tienen varios codones. Por ejemplo, 5′ UUU GCU AAC GUU ACU AAG ACC CCC CGU 3′ da el mismo péptido.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 9",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-9.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-9.thumb.webp",
+   "imageDesc": "Tabla del código genético (anexo del banco): codones de ARNm por primera, segunda y tercera letra, con su aminoácido; UAA, UAG y UGA son STOP y AUG es Met.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 9, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-10",
+   "block": "Genética",
+   "topic": "ARN de un fragmento de ADN y mutación que produce un codón de terminación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El siguiente fragmento de ADN codifica para un segmento intersticial de un polipéptido. 5′.. GGT CTA CAT CCG CAG ACA GCC..3′ 3′.. CCA GAT GTA GGC GTC TGT CGG..5′</b><br>a) Indique la secuencia nucleotídica del ARN si la transcripción se realiza desde la izquierda a la derecha (recuerde que la transcriptasa lee la cadena en el sentido 3′– 5′). <span class=\"redactado\">[1]</span><br>b) Proponga una mutación puntual en el ADN que suponga la aparición de un codón de terminación (señalando el codón afectado por ella). Identifique de qué tipo de mutación se trata y cuál sería la secuencia resultante. Utilice el anexo final. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La cadena molde es la que se lee 3′→5′ de izquierda a derecha, la de abajo. El ARN es 5′ GGU CUA CAU CCG CAG ACA GCC 3′ (Gly-Leu-His-Pro-Gln-Thr-Ala).</span>",
+    "b) <span class=\"redactado\">Por ejemplo, cambiar la C del quinto codón de la cadena de arriba por T (y la G de la cadena molde por A): ADN 5′ …CCG TAG ACA… 3′, ARNm …CCG UAG ACA… Ahora CAG (Gln) pasa a UAG, codón de terminación, y el péptido queda Gly-Leu-His-Pro. Es una mutación génica puntual por sustitución (transición), sin sentido, porque produce una proteína incompleta.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 10",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-10.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-10.thumb.webp",
+   "imageDesc": "Tabla del código genético (anexo del banco): codones de ARNm por primera, segunda y tercera letra, con su aminoácido; UAA, UAG y UGA son STOP y AUG es Met.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 10, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-11",
+   "block": "Genética",
+   "topic": "Características del código genético; ARNm, péptido y tipo de mutación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Responda a las siguientes preguntas:<br>a) Explique las características del código genético. <span class=\"redactado\">[0,7]</span><br>b) A continuación se muestra la secuencia de ADN de un segmento de un gen. Indique la secuencia del ARNm correspondiente, así como su polaridad. Indique la cadena de aminoácidos resultante.<br>5′ – ATCCCTAGTATTATG – 3′<br>3′ – TAGGGATCATAATAC – 5′ <span class=\"redactado\">[0,65]</span><br>c) Tras una mutación en el gen indicado en el apartado b, se obtiene la siguiente secuencia de aminoácidos: Ile-Pro-Asn-Ile-Met. Razone qué tipo de mutación puede explicar el cambio en la cadena de aminoácidos. Utilice el anexo final. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Universal (casi todos los seres vivos usan el mismo, con pequeñas excepciones como las mitocondrias); degenerado (un aminoácido puede tener varios codones); sin solapamiento (cada base pertenece a un solo codón); continuo o sin comas (se lee seguido, sin separaciones, desde un codón de inicio, AUG, hasta uno de terminación: UAA, UAG o UGA).</span>",
+    "b) <span class=\"redactado\">La cadena de abajo es el molde: ARNm 5′ AUC CCU AGU AUU AUG 3′. Péptido: Ile-Pro-Ser-Ile-Met.</span>",
+    "c) <span class=\"redactado\">Ser (AGU) pasa a Asn (AAU), y los demás aminoácidos no cambian: es una mutación puntual por sustitución de una base (transición): en el ARNm, la G del tercer codón pasa a A (en el ADN, G por A en la cadena de arriba y C por T en el molde). Es de cambio de sentido.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 11",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-11.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-11.thumb.webp",
+   "imageDesc": "Tabla del código genético (anexo del banco): codones de ARNm por primera, segunda y tercera letra, con su aminoácido; UAA, UAG y UGA son STOP y AUG es Met.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 11, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-13",
+   "block": "Genética",
+   "topic": "ARNm de un gen y dos proteínas mutantes",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Responda a las siguientes preguntas:<br>ADN 3′… AAG CAA TGT GGG CGG AGA CCA …5′<br>Proteína normal: N… Phe Val Thr Pro Ala Ser Gly …C<br>Proteína mutante 1: N… Phe Val Thr Leu Ala Ser Gly …C<br>Proteína mutante 2: N… Phe Val Tyr Thr Arg Leu Trp …C<br>Arriba se indica la secuencia de bases de parte de un gen (hebra codificante), así como la correspondiente secuencia de aminoácidos del polipéptido que codifica. Además, se indican los segmentos correspondientes de los polipéptidos codificados por dos mutaciones diferentes de ese gen.<br>a) Determine la secuencia de ARNm correspondiente al fragmento de ADN de la figura, indicando la polaridad. <span class=\"redactado\">[1]</span><br>b) Para los dos mutantes de la figura, razone brevemente qué tipo de mutación en el ADN podría explicar el correspondiente cambio en la secuencia de aminoácidos. Utilice el código genético del anexo. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">ARNm 5′ UUC GUU ACA CCC GCC UCU GGU 3′. Codifica Phe-Val-Thr-Pro-Ala-Ser-Gly, de modo que la hebra dada, escrita 3′→5′, actúa como molde.</span>",
+    "b) <span class=\"redactado\">Mutante 1: solo cambia Pro por Leu. Es una sustitución de una base: CCC pasa a CUC (en el ADN, GGG pasa a GAG). Es una mutación puntual de cambio de sentido. Mutante 2: cambian todos los aminoácidos desde el tercero. Es una inserción de un nucleótido que desplaza el marco de lectura: si se inserta una U tras GUU, el ARNm queda UUC GUU UAC ACC CGC CUC UGG U…, que codifica Phe-Val-Tyr-Thr-Arg-Leu-Trp (en el ADN, se inserta una A en el molde).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 13",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-13.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-13.thumb.webp",
+   "imageDesc": "Tabla del código genético (anexo del banco): codones de ARNm por primera, segunda y tercera letra, con su aminoácido; UAA, UAG y UGA son STOP y AUG es Met.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 13, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-14",
+   "block": "Genética",
+   "topic": "Del péptido Met-Pro-Ala-Gly-Tyr-Arg-Leu al ARNm y al ADN; mutación Gly → Cys",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "En la tabla del anexo final aparece el código genético. Si partimos de una cadena polipeptídica cuya secuencia es NH<sub>2</sub>–Met-Pro-Ala-Gly-Tyr-Arg-Leu–COOH:<br>a) Deduce una posible secuencia de bases del ARNm que se traduzca en esta secuencia polipeptídica. <span class=\"redactado\">[0,5]</span><br>b) ¿Existen otras secuencias de bases que se traduzcan en esta misma secuencia polipeptídica? Si es así, indica alguna de estas otras secuencias. <span class=\"redactado\">[0,5]</span><br>c) Deduce la secuencia de bases de la cadena de ADN que codificaría el ARNm del apartado a). <span class=\"redactado\">[0,5]</span><br>d) Señala una posible mutación de una sola base del ADN que cambiaría el aminoácido Gly por Cys. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Por ejemplo, 5′ AUG CCU GCU GGU UAU CGU CUU 3′ (seguido de un codón de terminación).</span>",
+    "b) <span class=\"redactado\">Sí, porque el código está degenerado. Por ejemplo, 5′ AUG CCC GCC GGC UAC CGC CUC 3′ o 5′ AUG CCA GCA GGA UAU AGA UUA 3′.</span>",
+    "c) <span class=\"redactado\">Cadena molde: 3′ TAC GGA CGA CCA ATA GCA GAA 5′ (y la codificante, 5′ ATG CCT GCT GGT TAT CGT CTT 3′).</span>",
+    "d) <span class=\"redactado\">Gly (GGU) pasa a Cys (UGU) si cambia la primera base del codón: en el ADN molde, 3′ CCA 5′ pasa a 3′ ACA 5′ (en la codificante, GGT pasa a TGT). Es una sustitución (transversión) de cambio de sentido.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 14",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-14.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-14.thumb.webp",
+   "imageDesc": "Tabla del código genético (anexo del banco): codones de ARNm por primera, segunda y tercera letra, con su aminoácido; UAA, UAG y UGA son STOP y AUG es Met.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 14, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-15",
+   "block": "Genética",
+   "topic": "Codón y anticodón, ARNm y ARNt, características del código genético",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Estás colaborando con un equipo de investigación que trabaja en la síntesis de proteínas utilizando la edición genética. Durante el análisis de los procesos moleculares, uno de tus compañeros te pide que expliques ciertos conceptos clave para asegurarse de que todo el equipo está en la misma página.</b><br>a) ¿Podrías definir los términos codón y anticodón y explicar cómo participan en el proceso de traducción del ARN a proteínas? <span class=\"redactado\">[0,7]</span><br>b) Además, el equipo necesita un recordatorio sobre las funciones específicas del ARN mensajero (ARNm) y del ARN transferente (ARNt) en la síntesis de proteínas. ¿Podrías describirlas brevemente? <span class=\"redactado\">[0,65]</span><br>c) Finalmente, menciona tres características del código genético que son cruciales para asegurar que las proteínas se ensamblen correctamente. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un codón es un triplete de bases del ARNm que codifica un aminoácido o una señal de inicio o de terminación. Un anticodón es el triplete del ARNt complementario de un codón. En la traducción, en el ribosoma, el anticodón de cada ARNt se aparea con el codón del ARNm, de modo que el aminoácido que transporta se coloca en el orden indicado por el ARNm.</span>",
+    "b) <span class=\"redactado\">El ARNm lleva la información de un gen desde el ADN hasta los ribosomas, en forma de codones, y sirve de molde para la secuencia de aminoácidos. El ARNt transporta los aminoácidos (cada uno, el suyo) hasta el ribosoma y los coloca según el codón mediante su anticodón.</span>",
+    "c) <span class=\"redactado\">Universal (con excepciones), degenerado (varios codones para un mismo aminoácido), sin solapamiento y continuo o sin comas, con un codón de inicio (AUG) y codones de terminación (UAA, UAG, UGA).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 15",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 15, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-19",
+   "block": "Genética",
+   "topic": "Código genético frente a secuencia de ADN: detención gracias al ADN de un familiar",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En 2018, la versión española del MIT Technology Review publicaba una noticia en la que anunciaba la detención de un famoso asesino en California. Al parecer, fue arrestado gracias a una muestra de ADN de un familiar próximo. La noticia explica que “eso fue posible porque el código genético entre familiares, como hermanos, primos y otros parientes, es parcialmente idéntico”.</b><br>a) ¿Qué es el código genético y cuál es su significado biológico? ¿Por qué se dice que es universal? <span class=\"redactado\">[0,7]</span><br>b) Si tenemos la secuencia aminoacídica de una proteína, ¿podríamos determinar la secuencia exacta del ADN a partir del cual se sintetizó? Explique de manera razonada la respuesta. <span class=\"redactado\">[0,65]</span><br>c) ¿Es correcta la frase entrecomillada del enunciado? Razónelo. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El código genético es la correspondencia entre los codones (tripletes de bases) del ARNm y los aminoácidos de las proteínas. Su significado biológico es que permite traducir la información de los genes en proteínas. Se dice universal porque es el mismo, salvo pequeñas excepciones (como el de las mitocondrias), en todos los seres vivos, lo que indica un origen común.</span>",
+    "b) <span class=\"redactado\">No: el código es degenerado (un mismo aminoácido puede estar codificado por varios codones), de modo que de una secuencia de aminoácidos no se puede deducir la secuencia exacta de bases. Además, el gen puede tener intrones y regiones que no se traducen.</span>",
+    "c) <span class=\"redactado\">No: el código genético es el mismo en todas las personas (y en casi todos los seres vivos). Lo que es parcialmente idéntico entre familiares es la secuencia de bases del ADN (el genoma o la información genética), heredada de antepasados comunes.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 19",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 19, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-21",
+   "block": "Genética",
+   "topic": "Sustitución de aminoácidos en una enzima; genes distintos que codifican la misma proteína",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Está trabajando en un laboratorio de bioquímica que investiga mutaciones genéticas responsables de desórdenes metabólicos. Durante tus análisis, descubre que una proteína crucial para la descomposición de los carbohidratos presenta una mutación que sustituye varios aminoácidos en su secuencia, lo que impide que la enzima lleve a cabo su función catalítica.</b><br>a) ¿Cómo podría explicar el hecho de que la sustitución de algunos aminoácidos en la secuencia de esta proteína catalítica impida su función? Proporcione una explicación razonada que incluya el impacto en la estructura y función de la proteína. <span class=\"redactado\">[1]</span><br>b) Justifique el hecho de que genes con secuencias no idénticas de DNA puedan codificar la misma proteína. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La función de una enzima depende de su estructura tridimensional, y esta depende de la secuencia de aminoácidos. Si se sustituyen aminoácidos, pueden cambiar los enlaces entre las cadenas laterales que mantienen las estructuras secundaria y terciaria: la proteína se pliega de otra forma y se altera su centro activo, o cambian los aminoácidos del propio centro activo, de modo que el sustrato no encaja o no se produce la catálisis, y la enzima pierde su función.</span>",
+    "b) <span class=\"redactado\">Porque el código genético es degenerado: casi todos los aminoácidos están codificados por varios codones, que suelen diferir en la tercera base. Dos genes con secuencias distintas pueden dar los mismos aminoácidos. Además, las secuencias de los intrones, que se eliminan, pueden ser distintas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 21",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 21, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-22",
+   "block": "Genética",
+   "topic": "Codón y anticodón: qué son, cuántos hay y dónde interaccionan",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique:</b><br>a) ¿Qué es un codón? ¿Cuántos hay? ¿Son todos equivalentes? ¿Puede explicar qué tipo de codones conoce? <span class=\"redactado\">[0,7]</span><br>b) ¿Y un anticodón? <span class=\"redactado\">[0,65]</span><br>c) ¿En qué proceso interaccionan codón y anticodón? ¿En qué estructura se produce la interacción? ¿Cuál es la finalidad de la interacción? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un codón es un triplete de bases del ARNm que codifica un aminoácido o una señal. Hay 64 (4³). No son todos equivalentes: 61 codifican aminoácidos (uno de ellos, AUG, es además el codón de inicio, que codifica metionina) y 3 son codones de terminación o sin sentido (UAA, UAG y UGA), que no codifican ningún aminoácido.</span>",
+    "b) <span class=\"redactado\">Es el triplete de bases del ARNt complementario y antiparalelo de un codón del ARNm.</span>",
+    "c) <span class=\"redactado\">En la traducción (síntesis de proteínas), en el ribosoma. La finalidad es que cada aminoácido se coloque en el lugar que indica la secuencia del ARNm, de modo que la proteína tenga la secuencia codificada en el gen.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 22",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 22, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-24",
+   "block": "Genética",
+   "topic": "Código genético: definición, características y error del periodista",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>A finales de los años 90, el alcalde de una pequeña localidad solicitó a los vecinos de dicho municipio que, de manera voluntaria, entregaran una muestra de ADN para resolver un crimen que se había cometido. Años más tarde, cuando se resolvió el caso, un conocido periódico recogió la noticia diciendo que “[…] mediante esta recogida de muestras se pretendía comprobar si el código genético de alguno de los vecinos coincidía con el del culpable”.</b><br>a) ¿Qué es el código genético?. Explique dos características del código genético. <span class=\"redactado\">[1]</span><br>b) La frase entrecomillada del enunciado es incorrecta. ¿Cuál es el error? ¿Qué debería haber escrito el periodista? Explíquelo brevemente <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es la relación entre la secuencia de bases del ARNm, leída en tripletes (codones), y la secuencia de aminoácidos de las proteínas. Características: es universal, el mismo en casi todos los seres vivos; y es degenerado, porque un mismo aminoácido puede estar codificado por varios codones (también: sin solapamiento, continuo, con codones de inicio y de terminación).</span>",
+    "b) <span class=\"redactado\">El error es hablar del «código genético» de una persona, como si fuera distinto en cada uno: el código genético es el mismo para todos. Debería haber escrito que se pretendía comprobar si el ADN (el perfil genético o la secuencia de ciertas regiones del ADN) de algún vecino coincidía con el del culpable.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 24",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 24, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-25",
+   "block": "Genética",
+   "topic": "El código genético: características y el codón",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "<b>El código genético:</b><br>a) Características <span class=\"redactado\">[0,5]</span><br>b) El codón <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Universal (con excepciones), degenerado (varios codones por aminoácido), sin solapamiento y continuo o sin comas; tiene un codón de inicio (AUG, metionina) y tres de terminación (UAA, UAG, UGA).</span>",
+    "b) <span class=\"redactado\">Triplete de bases consecutivas del ARNm que codifica un aminoácido concreto o una señal de inicio o de terminación de la traducción. Hay 64 codones: 61 codifican aminoácidos y 3 son de terminación.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 25",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 25, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-27",
+   "block": "Genética",
+   "topic": "Mutaciones tras Fukushima: tipos, evolución y herencia",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Desgraciadamente, el reciente terremoto de Japón ha afectado gravemente la estructura de la central nuclear de Fukushima con el riesgo de que ocurran fugas radiactivas que pueden originar mutaciones en los seres vivos afectados.</b><br>a) Define qué es una mutación. Tipos de mutaciones. Papel de las mutaciones en la evolución de los seres vivos. Razona tus respuestas. <span class=\"redactado\">[1]</span><br>b) Si se somete una célula de un organismo pluricelular a la acción de un agente mutagénico, ¿qué efectos puede causar sobre la secuencia de bases del ADN? ¿Serán siempre estos efectos transmisibles a la descendencia? Razona tus respuestas. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una mutación es un cambio en el material genético. Tipos según el nivel: génicas o puntuales, que afectan a la secuencia de un gen (sustituciones, inserciones, deleciones); cromosómicas, que alteran la estructura de un cromosoma (deleciones, duplicaciones, inversiones, translocaciones); y genómicas, que alteran el número de cromosomas (aneuploidías, poliploidías). Según la célula afectada, somáticas o germinales, y según su causa, espontáneas o inducidas. Las mutaciones son la fuente primaria de variabilidad genética: producen nuevos alelos, sobre los que actúa la selección natural, y así son la base de la evolución.</span>",
+    "b) <span class=\"redactado\">Puede producir sustituciones, inserciones o deleciones de bases (o roturas de los cromosomas), que pueden alterar las proteínas codificadas. Solo se transmiten a la descendencia si afectan a las células germinales (las que forman los gametos); si afectan a células somáticas, solo afectan al individuo y a las células que deriven de la célula mutada (por ejemplo, pueden originar un cáncer).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 27",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 27, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-28",
+   "block": "Genética",
+   "topic": "Mutaciones, agentes mutágenos y evolución",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Imagine que forma parte de un equipo de biólogos evolutivos que estudia cómo ciertas mutaciones han permitido la adaptación de especies a ambientes extremos. Durante una reunión, le piden que explique los fundamentos de las mutaciones y su relación con la evolución.</b><br>a) Defina el concepto de mutación y clasifique los diferentes tipos de mutaciones que pueden ocurrir en el ADN. <span class=\"redactado\">[0,7]</span><br>b) Explique qué son los agentes mutágenos, proporcionando algunos ejemplos comunes que pueden provocar mutaciones en organismos vivos. <span class=\"redactado\">[0,65]</span><br>c) Finalmente, describa cómo las mutaciones se relacionan con el proceso de evolución, y de qué manera pueden ser beneficiosas o perjudiciales para la supervivencia de una especie en su entorno. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una mutación es un cambio en el material genético. Según su extensión, pueden ser génicas o puntuales (sustituciones, inserciones y deleciones de nucleótidos), cromosómicas (cambios en la estructura de los cromosomas: deleciones, duplicaciones, inversiones y translocaciones) o genómicas (cambios en el número de cromosomas: aneuploidías y poliploidías). También se clasifican según su causa (espontáneas o inducidas), según las células afectadas (somáticas o germinales) y según su efecto (perjudiciales, neutras o beneficiosas).</span>",
+    "b) <span class=\"redactado\">Son los factores que aumentan la frecuencia de las mutaciones. Físicos: radiaciones ionizantes (rayos X, rayos gamma) y radiación ultravioleta. Químicos: ácido nitroso, agentes alquilantes, análogos de bases, sustancias del humo del tabaco. Biológicos: algunos virus y transposones.</span>",
+    "c) <span class=\"redactado\">Las mutaciones son la fuente primaria de variabilidad genética, porque crean nuevos alelos. Si una mutación da una ventaja en un ambiente concreto (por ejemplo, tolerar un ambiente extremo), los individuos que la tienen sobreviven y se reproducen más, y el alelo se extiende en la población por selección natural: es beneficiosa. La mayoría son neutras o perjudiciales, porque alteran proteínas necesarias y disminuyen la supervivencia; las que se heredan son las de las células germinales.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 28",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 28, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-30",
+   "block": "Genética",
+   "topic": "Mutaciones cromosómicas y genómicas, agentes mutágenos, azar y selección",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Mutaciones:</b><br>a) Diferencias entre mutaciones cromosómicas y genómicas. <span class=\"redactado\">[0,5]</span><br>b) Indique dos agentes mutágenos. <span class=\"redactado\">[0,5]</span><br>c) ¿Las mutaciones son alteraciones al azar o dirigidas hacia un cambio concreto? Razone la respuesta. <span class=\"redactado\">[0,5]</span><br>d) ¿Por qué las mutaciones son la base de la selección en las especies? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Las mutaciones cromosómicas alteran la estructura de un cromosoma (deleciones, duplicaciones, inversiones, translocaciones); las genómicas alteran el número de cromosomas (aneuploidías, como una trisomía, o poliploidías).</span>",
+    "b) <span class=\"redactado\">Por ejemplo, la radiación ultravioleta o los rayos X (físicos) y el ácido nitroso o el benzopireno del tabaco (químicos).</span>",
+    "c) <span class=\"redactado\">Se producen al azar: no están dirigidas hacia un cambio concreto ni aparecen porque el organismo las necesite. Su efecto puede ser perjudicial, neutro o, rara vez, beneficioso según el ambiente.</span>",
+    "d) <span class=\"redactado\">Porque son la fuente primaria de variabilidad genética: crean nuevos alelos, y la selección natural favorece la supervivencia y reproducción de los individuos con variantes ventajosas en su ambiente, de modo que esas variantes aumentan en la población.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 30",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 30, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-31",
+   "block": "Genética",
+   "topic": "Mutaciones génicas, genómicas y cromosómicas, mutágenos y herencia",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Durante el último año, hemos oído en repetidas ocasiones en diferentes medios de comunicación que pueden aparecer diferentes variantes de un virus debido a que este muta. Sabemos que esto no es exclusivo de los virus y que una célula eucariota también puede sufrir mutaciones. Responda las siguientes preguntas:</b><br>a) ¿Qué es una mutación génica o puntual? Explique brevemente los tipos de mutación génica y las posibles repercusiones de estas. <span class=\"redactado\">[0,4]</span><br>b) ¿Qué es una mutación genómica? <span class=\"redactado\">[0,4]</span><br>c) ¿Y una mutación cromosómica? <span class=\"redactado\">[0,4]</span><br>d) ¿Qué es un agente mutagénico y qué tipos hay? <span class=\"redactado\">[0,4]</span><br>e) Un grupo de individuos ha estado expuesto a un potente agente mutagénico, sufriendo mutaciones génicas. ¿Heredarán sus descendientes dichas alteraciones? Razone la respuesta. <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un cambio en la secuencia de nucleótidos de un gen. Tipos: sustitución de una base por otra (puede ser silenciosa, si da el mismo aminoácido; de cambio de sentido, si cambia el aminoácido; o sin sentido, si aparece un codón de terminación) e inserciones o deleciones de nucleótidos, que, si no son múltiplos de tres, desplazan el marco de lectura y alteran todos los aminoácidos siguientes. Repercusiones: pueden no tener efecto, alterar o anular la función de la proteína o, rara vez, mejorarla.</span>",
+    "b) <span class=\"redactado\">Es una alteración del número de cromosomas: aneuploidías (se gana o pierde algún cromosoma, como una trisomía) o euploidías, como la poliploidía (juegos completos de más).</span>",
+    "c) <span class=\"redactado\">Es una alteración de la estructura de un cromosoma: deleción, duplicación, inversión o translocación de un fragmento.</span>",
+    "d) <span class=\"redactado\">Es un agente que aumenta la frecuencia de las mutaciones. Puede ser físico (radiaciones ionizantes y ultravioleta), químico (ácido nitroso, agentes alquilantes, análogos de bases) o biológico (algunos virus, transposones).</span>",
+    "e) <span class=\"redactado\">Solo si las mutaciones afectan a sus células germinales (las que forman los gametos). Las de las células somáticas no se transmiten a la descendencia, aunque pueden afectar al individuo (por ejemplo, causar un cáncer).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 31",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 31, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-32",
+   "block": "Genética",
+   "topic": "Mutaciones: concepto, tipos según células y extensión, significado evolutivo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Mutaciones.</b><br>a) Explique brevemente el concepto de mutaciones e indique los tipos que se pueden dar según las células afectadas y la extensión. <span class=\"redactado\">[1]</span><br>b) Indicar el significado de las mutaciones desde el punto de vista evolutivo. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una mutación es un cambio en el material genético. Según las células afectadas, pueden ser somáticas (no se heredan; afectan solo al individuo) o germinales (afectan a los gametos y se transmiten a la descendencia). Según su extensión, pueden ser génicas o puntuales (cambios en la secuencia de un gen), cromosómicas (cambios en la estructura de un cromosoma) o genómicas (cambios en el número de cromosomas).</span>",
+    "b) <span class=\"redactado\">Son la fuente primaria de variabilidad genética, ya que originan nuevos alelos. Sobre esa variabilidad actúa la selección natural, que favorece a los individuos con variantes ventajosas; así, las mutaciones hacen posible la evolución y la biodiversidad.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 32",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 32, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-34",
+   "block": "Genética",
+   "topic": "Mutaciones: definición, clasificación, mutágenos y evolución",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes cuestiones sobre las mutaciones.</b><br>a) Definición y clasificación. <span class=\"redactado\">[0,7]</span><br>b) Agentes mutágenos. <span class=\"redactado\">[0,65]</span><br>c) Relación de las mutaciones con la evolución. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una mutación es un cambio en el material genético. Se clasifican según su extensión en génicas, cromosómicas y genómicas; según la célula afectada, en somáticas y germinales; según su causa, en espontáneas e inducidas; y según su efecto, en perjudiciales, neutras y beneficiosas.</span>",
+    "b) <span class=\"redactado\">Son los factores que aumentan la frecuencia de mutación: físicos (radiaciones ionizantes, como los rayos X y gamma, y radiación ultravioleta), químicos (ácido nitroso, agentes alquilantes, análogos de bases) y biológicos (algunos virus, transposones).</span>",
+    "c) <span class=\"redactado\">Las mutaciones son la fuente primaria de variabilidad genética; junto con la recombinación y la reproducción sexual, aportan la variabilidad sobre la que actúa la selección natural, por lo que son la base de la evolución.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 34",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 34, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-35",
+   "block": "Genética",
+   "topic": "Mutación por sustitución de una base: tipo, agentes, consecuencias y herencia",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En relación con la figura adjunta, responda las siguientes cuestiones:</b><br>a) ¿De qué tipo de mutación se trata? Sea lo más concreto posible. <span class=\"redactado\">[0,5]</span><br>b) ¿Qué tipos de agentes pueden generar mutaciones? <span class=\"redactado\">[0,5]</span><br>c) Exponga qué consecuencias puede tener una mutación de este tipo en relación con la estructura y funcionalidad de las proteínas codificadas por el fragmento de ADN afectado. Razone la respuesta. <span class=\"redactado\">[0,5]</span><br>d) Suponiendo que la mutación representada, aparece en una célula de un individuo pluricelular, ¿Afectará dicha mutación a su descendencia? Razone la respuesta. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es una mutación génica o puntual por sustitución de una base: una G se sustituye por una A (una purina por otra purina, una transición). La nueva base aparece al replicarse el ADN.</span>",
+    "b) <span class=\"redactado\">Agentes físicos (radiaciones ionizantes y ultravioleta), químicos (ácido nitroso, agentes alquilantes, análogos de bases) y biológicos (virus, transposones). También puede ser espontánea, por un error de la ADN polimerasa durante la replicación no corregido.</span>",
+    "c) <span class=\"redactado\">Cambia un solo codón. Si el nuevo codón codifica el mismo aminoácido (por la degeneración del código), la mutación es silenciosa y la proteína no cambia. Si codifica otro aminoácido (cambio de sentido), la proteína puede seguir funcionando o perder su función, según el lugar y el tipo de aminoácido. Si aparece un codón de terminación (sin sentido), la proteína queda incompleta y suele no ser funcional.</span>",
+    "d) <span class=\"redactado\">Solo si la célula es germinal, porque sus gametos llevarán la mutación. Si es una célula somática, la mutación solo pasa a las células que deriven de ella por mitosis y no se transmite a la descendencia.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 35",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-35.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-35.thumb.webp",
+   "imageDesc": "ADN original y ADN replicado: en la cadena de abajo, una G (marcada) aparece sustituida por una A después de la replicación.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 35, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-38",
+   "block": "Genética",
+   "topic": "Mutación génica: biomoléculas afectadas, tipos, agentes y consecuencias",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas referentes a las mutaciones:</b><br>a) Indica qué es una mutación génica, a qué tipo de biomoléculas afecta y en qué tipo de biomoléculas se traduce. <span class=\"redactado\">[0,5]</span><br>b) Menciona diferentes tipos de mutaciones génicas ayudándote de un esquema. <span class=\"redactado\">[0,5]</span><br>c) Indica qué agentes pueden producir una mutación génica y qué consecuencias puede tener la misma. Razona tu respuesta <span class=\"redactado\">[0,5]</span><br>d) Razona si todas las mutaciones son negativas o no en los seres a los que afectan. Si no lo son, indica qué ventaja tienen para el organismo mutado. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un cambio en la secuencia de nucleótidos de un gen. Afecta al ADN (un ácido nucleico) y, al transcribirse y traducirse, se refleja en el ARNm y en la proteína codificada.</span>",
+    "b) <span class=\"redactado\">Sustitución (una base cambia por otra), inserción (se añade uno o varios nucleótidos) y deleción (se pierde uno o varios). Esquema: ATG CCA GGT → sustitución ATG CTA GGT; inserción ATG CCA AGG T…; deleción ATG CAG GT… (las dos últimas desplazan el marco de lectura).</span>",
+    "c) <span class=\"redactado\">Agentes físicos (radiaciones UV, rayos X, rayos gamma), químicos (ácido nitroso, agentes alquilantes, benzopireno) y biológicos (virus, transposones); también se producen espontáneamente por errores de replicación. Consecuencias: pueden no tener efecto (silenciosas), cambiar un aminoácido, acortar la proteína o desplazar el marco de lectura y producir una proteína no funcional; pueden causar enfermedades o, en células somáticas, cáncer.</span>",
+    "d) <span class=\"redactado\">No: muchas son neutras y algunas son beneficiosas. Una mutación beneficiosa produce una proteína con una función nueva o mejor en un ambiente determinado (por ejemplo, la resistencia a un antibiótico en una bacteria), con lo que el organismo sobrevive y se reproduce más, y la mutación se extiende por selección natural.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 38",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 38, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-39",
+   "block": "Genética",
+   "topic": "Mutación génica, espontánea e inducida, mutágenos y valor evolutivo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación con las mutaciones:</b><br>a) Indica qué es una mutación génica y menciona diferentes tipos de mutaciones génicas. <span class=\"redactado\">[0,5]</span><br>b) Indica la diferencia entre mutación espontánea e inducida. Razona tu respuesta. <span class=\"redactado\">[0,5]</span><br>c) Define qué son los agentes mutagénicos y de qué tipo pueden ser. Pon algún ejemplo. <span class=\"redactado\">[0,5]</span><br>d) Las mutaciones pueden ser letales para el individuo que las sufre, sin embargo, son muy importantes desde el punto de vista evolutivo. Explica razonadamente esta aparente contradicción. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un cambio en la secuencia de nucleótidos de un gen. Tipos: sustituciones (transiciones y transversiones), inserciones y deleciones de nucleótidos.</span>",
+    "b) <span class=\"redactado\">Las espontáneas se producen sin intervención de agentes externos, por errores naturales en la replicación, la recombinación o la reparación del ADN. Las inducidas las provocan agentes mutágenos externos y son mucho más frecuentes en presencia de ellos.</span>",
+    "c) <span class=\"redactado\">Son los agentes que aumentan la frecuencia de mutación. Físicos: radiación ultravioleta, rayos X y gamma. Químicos: ácido nitroso, agentes alquilantes, análogos de bases, sustancias del humo del tabaco. Biológicos: algunos virus y transposones.</span>",
+    "d) <span class=\"redactado\">Para el individuo, una mutación que altera una proteína esencial puede ser letal. Pero para la especie, las mutaciones son la fuente primaria de variabilidad genética: de vez en cuando aparece una mutación ventajosa en un ambiente concreto, y la selección natural hace que se extienda. Sin mutaciones no habría variabilidad ni, por tanto, evolución.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 39",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 39, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-40",
+   "block": "Genética",
+   "topic": "Inserción o deleción de un nucleótido: desplazamiento del marco de lectura",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": true,
+   "q": "Imagine que usted es parte de un equipo de genética que investiga las causas de enfermedades hereditarias. Durante su trabajo, descubre que una mutación en la secuencia codificante de un gen ha provocado la ganancia o pérdida de un nucleótido, y desea comprender cómo esto afecta a la proteína resultante. a) Explique de qué manera la ganancia o pérdida de un nucleótido en la secuencia codificante de un gen, como consecuencia de una mutación, puede alterar la proteína codificada. Razone su respuesta considerando el efecto en el marco de lectura y en la función de la proteína. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El ARNm se lee en tripletes consecutivos, sin comas, desde el codón de inicio. Si se gana o se pierde un nucleótido, se desplaza el marco de lectura: cambian todos los codones a partir de ese punto, de modo que la secuencia de aminoácidos cambia por completo desde la mutación y a menudo aparece un codón de terminación prematuro. La proteína resultante tiene otra secuencia, se pliega de otra forma o queda incompleta, por lo que normalmente pierde su función, lo que puede causar una enfermedad hereditaria. Cuanto más cerca del inicio del gen esté la mutación, mayor es el daño.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 40",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 40, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-42",
+   "block": "Genética",
+   "topic": "Mutaciones de los mamuts de la isla de Wrangel",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Según un artículo publicado en febrero de 2020 en la revista Genome Biology and Evolution, un grupo de científicos ha descubierto en los restos de unos mamuts hallados en la isla de Wrangel, que estos animales acumularon un alto número de mutaciones, responsables de numerosas enfermedades, algunas de ellas graves. Conteste a las siguientes cuestiones:</b><br>a) Defina mutación ¿Qué consecuencias suelen tener para el individuo? <span class=\"redactado\">[0,5]</span><br>b) Explique brevemente los tipos de mutaciones puntuales (o génicas) que conozca. <span class=\"redactado\">[0,5]</span><br>c) Suponga que se produce una mutación en el ADN de una célula, ¿qué repercusión tendrá sobre el ARNm transcrito? ¿Y sobre la proteína codificada por el gen afectado? Razone la respuesta. <span class=\"redactado\">[0,5]</span><br>d) ¿Existe alguna diferencia si la mutación se produce en una célula somática o en una célula germinal? Razone la respuesta. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una mutación es un cambio en el material genético. Para el individuo, la mayoría son neutras (por ejemplo, las silenciosas o las que ocurren en ADN no codificante) o perjudiciales, porque alteran proteínas necesarias y pueden causar enfermedades; muy pocas son beneficiosas.</span>",
+    "b) <span class=\"redactado\">Sustitución de una base por otra (transición o transversión), que cambia un solo codón; inserción y deleción de uno o varios nucleótidos, que, si no son múltiplos de tres, desplazan el marco de lectura.</span>",
+    "c) <span class=\"redactado\">El ARNm se transcribe a partir del ADN, así que llevará el cambio de bases correspondiente (si la mutación está en el gen). En la proteína, el efecto depende del tipo: puede no cambiar (mutación silenciosa, por la degeneración del código), cambiar un aminoácido, quedar incompleta (codón de terminación) o cambiar por completo a partir de la mutación (desplazamiento del marco de lectura).</span>",
+    "d) <span class=\"redactado\">Sí: si ocurre en una célula somática, solo afecta a ese individuo (y a las células que deriven de ella) y no se hereda; si ocurre en una célula germinal, pasa a los gametos y se transmite a la descendencia, por lo que puede extenderse en la población.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 42",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 42, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-43",
+   "block": "Genética",
+   "topic": "Mutaciones somáticas y germinales: consecuencias e importancia evolutiva",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En un reciente estudio sobre el cáncer, los investigadores destacaron cómo las mutaciones en las células somáticas pueden conducir al desarrollo de la enfermedad, mientras que las mutaciones en las células germinales pueden transmitirse a las siguientes generaciones. Estas diferencias son fundamentales para entender cómo las mutaciones afectan tanto la salud individual como la evolución de las especies:</b><br>a) ¿Tienen las mismas consecuencias las mutaciones que se producen en las células somáticas que las que se producen en las células germinales? <span class=\"redactado\">[1]</span><br>b) ¿Tendrán la misma importancia evolutiva? Razone las respuestas. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">No. Las mutaciones somáticas afectan solo al individuo y a las células que deriven de la célula mutada; pueden causar enfermedades como el cáncer, pero no se heredan. Las germinales se producen en las células que originan los gametos y se transmiten a la descendencia, que llevará la mutación en todas sus células.</span>",
+    "b) <span class=\"redactado\">No. Solo las germinales tienen importancia evolutiva, porque pasan a la siguiente generación y aportan nueva variabilidad genética a la población, sobre la que actúa la selección natural. Las somáticas desaparecen con el individuo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 43",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 43, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-44",
+   "block": "Genética",
+   "topic": "Célula sin ARN polimerasa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Si debido a una mutación, una célula no tuviera actividad ARN polimerasa, ¿qué proceso no se produciría y por qué? <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">No se produciría la transcripción, porque la ARN polimerasa es la enzima que sintetiza ARN a partir del molde de ADN. Sin ARN no hay ARNm, ARNt ni ARNr, de modo que tampoco habría traducción ni síntesis de proteínas, y la célula no podría expresar sus genes. Además, la primasa, que es una ARN polimerasa distinta, sintetiza los cebadores de la replicación, de modo que esta seguiría produciéndose.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 44",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 44, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-47",
+   "block": "Genética",
+   "topic": "Polirribosoma: ribosomas, ARNm, cadenas polipeptídicas y ARNt",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Observe el esquema y responda a las cuestiones planteadas:</b><br>a) ¿Qué proceso se representa de forma esquemática? <span class=\"redactado\">[0,4]</span><br>b) Identifique con detalle qué se señala con los números1 y 2, y explique su papel en el proceso. <span class=\"redactado\">[0,4]</span><br>c) ¿Qué se indica con el número 3? <span class=\"redactado\">[0,4]</span><br>d) ¿Qué tipo de enlace es necesario para dar lugar a las moléculas señaladas con el número 3? ¿Dónde ocurre este enlace en el proceso del esquema? <span class=\"redactado\">[0,4]</span><br>e) ¿Qué papel desempeña el RNA de transferencia? <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La traducción (síntesis de proteínas) en un polirribosoma o polisoma: varios ribosomas traducen a la vez el mismo ARNm.</span>",
+    "b) <span class=\"redactado\">1: ribosoma, formado por dos subunidades de ARNr y proteínas; se une al ARNm, lo recorre en sentido 5′→3′ y en él se unen los aminoácidos. 2: ARN mensajero, que lleva la información del gen en codones y determina el orden de los aminoácidos.</span>",
+    "c) <span class=\"redactado\">Cadenas polipeptídicas en formación (con su extremo amino, NH₃⁺, libre); son más largas cuanto más avanzado está el ribosoma hacia el extremo 3′.</span>",
+    "d) <span class=\"redactado\">El enlace peptídico, entre el grupo carboxilo de un aminoácido y el grupo amino del siguiente. Se forma en el ribosoma, en la subunidad mayor, catalizado por la peptidil transferasa (actividad del ARNr), durante la elongación.</span>",
+    "e) <span class=\"redactado\">Transporta cada aminoácido hasta el ribosoma y, mediante su anticodón, se aparea con el codón complementario del ARNm, de modo que el aminoácido se coloca en el lugar correcto de la cadena.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 47",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-47.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-47.thumb.webp",
+   "imageDesc": "Un ARNm (2) con cuatro ribosomas (1) que lo recorren de 5′ a 3′; de cada ribosoma sale una cadena de aminoácidos (3), más larga cuanto más avanzado está.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 47, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-48",
+   "block": "Genética",
+   "topic": "Transcripción y maduración del ARNm eucariota",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El esquema que se adjunta representa un importante proceso celular:</b><br>a) ¿Cómo se llama el proceso? <span class=\"redactado\">[0,7]</span><br>b) Sustituya los números por los nombres correspondientes. <span class=\"redactado\">[0,65]</span><br>c) ¿Cómo se llama la molécula obtenida y para qué se usa en la célula? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La transcripción y la maduración (procesamiento) del ARNm en una célula eucariota.</span>",
+    "b) <span class=\"redactado\">1: ADN (cadenas molde y codificante). 2: ARN transcrito (pre-ARNm o transcrito primario), que crece en sentido 5′→3′. 3: ARN polimerasa (II). 4: caperuza de 7-metilguanosina (m⁷Gppp), añadida en el extremo 5′. 5: exón. 6: intrón. 7: cola de poli-A, añadida en el extremo 3′. 8: corte y empalme (eliminación de los intrones y unión de los exones).</span>",
+    "c) <span class=\"redactado\">ARNm maduro. Sale del núcleo al citoplasma y se traduce en los ribosomas: sirve de molde para la síntesis de una proteína.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 48",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-48.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-48.thumb.webp",
+   "imageDesc": "Arriba, la ARN polimerasa (3) transcribe el ADN (1) y sale un ARN (2) con caperuza (4); en medio, el pre-ARNm con caperuza Gppp, exones (5), intrones (6) y cola AAAA (7); abajo, tras el paso 8, el ARNm maduro sin intrones.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 48, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-49",
+   "block": "Genética",
+   "topic": "Transcripción: cadenas de ADN, ARN y ARN polimerasa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Observe atentamente este esquema, y conteste a las cuestiones planteadas:</b><br>a) ¿Qué proceso representa el esquema? <span class=\"redactado\">[0,5]</span><br>b) Identifique lo señalado con los números 1, 2 y 3. <span class=\"redactado\">[0,5]</span><br>c) Describa con detalle qué es lo que está ocurriendo <span class=\"redactado\">[0,5]</span><br>d) ¿Qué tarea lleva a cabo la enzima que es la principal responsable de que esto ocurra? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La transcripción.</span>",
+    "b) <span class=\"redactado\">1: cadena codificante del ADN (la que no se copia). 2: cadena molde del ADN. 3: ARN (ARNm) en síntesis, que se va separando del molde.</span>",
+    "c) <span class=\"redactado\">La doble hélice se abre en una zona (burbuja de transcripción). La ARN polimerasa recorre la cadena molde en sentido 3′→5′ y une ribonucleótidos complementarios (A con U, T con A, G con C, C con G) al extremo 3′ del ARN, que crece en sentido 5′→3′. Detrás, el ARN se separa y el ADN vuelve a cerrarse.</span>",
+    "d) <span class=\"redactado\">La ARN polimerasa reconoce el promotor, abre la doble hélice, selecciona los ribonucleótidos complementarios al molde y forma los enlaces fosfodiéster entre ellos (en sentido 5′→3′), hasta que llega a la señal de terminación y libera el ARN.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 49",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-49.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-49.thumb.webp",
+   "imageDesc": "Burbuja de ADN abierta: la cadena 1 arriba, la cadena 2 abajo con un ARN (3) emparejado que sale hacia la izquierda; nucleótidos libres se incorporan a su extremo 3′.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 49, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-50",
+   "block": "Genética",
+   "topic": "Horquilla de replicación: hebras, cebadores y fragmentos de Okazaki",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Observe el esquema que simplifica un importante proceso y conteste a las siguientes cuestiones:</b><br>a) ¿Qué proceso representa? <span class=\"redactado\">[0,5]</span><br>b) ¿A qué corresponde lo indicado por cada uno de los números 1, 2, 3, 4 y 5? <span class=\"redactado\">[0,5]</span><br>c) Explique de forma esquemática lo que está ocurriendo <span class=\"redactado\">[0,5]</span><br>d) ¿Qué papel desempeñan las moléculas indicadas con el número 4? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La replicación del ADN (una horquilla de replicación).</span>",
+    "b) <span class=\"redactado\">1: hebra molde (cadena original) de la hebra conductora. 2: hebra conductora, que se sintetiza de forma continua, en sentido 5′→3′, hacia la horquilla. 3: hebra molde de la hebra retardada. 4: cebador de ARN. 5: fragmento de Okazaki (con su cebador), un tramo de la hebra retardada.</span>",
+    "c) <span class=\"redactado\">La helicasa separa las dos cadenas y la horquilla avanza (flecha azul). La ADN polimerasa solo sintetiza en sentido 5′→3′ a partir de un cebador: en una hebra lo hace de forma continua, hacia la horquilla (hebra conductora); en la otra, de forma discontinua, en fragmentos de Okazaki que se alejan de la horquilla y empiezan cada uno con un cebador (hebra retardada). Después se eliminan los cebadores, se rellenan los huecos con ADN y la ADN ligasa une los fragmentos.</span>",
+    "d) <span class=\"redactado\">Son cebadores: fragmentos cortos de ARN sintetizados por la primasa, que aportan el extremo 3′-OH que necesita la ADN polimerasa para empezar a añadir nucleótidos (no puede iniciar una cadena por sí misma).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 50",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-50.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-50.thumb.webp",
+   "imageDesc": "Horquilla: arriba, la hebra 1 (molde) con la hebra 2 que se alarga hacia la horquilla; abajo, la hebra 3 (molde) con varios trozos naranjas (4) y tramos sintetizados (5) que se alejan de la horquilla; una flecha azul indica el avance.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 50, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-52",
+   "block": "Genética",
+   "topic": "Replicación del ADN: fase, característica, estructuras de la horquilla y orgánulos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda los siguientes apartados:</b><br>a) ¿Cómo se llama el proceso representado? ¿Qué finalidad tiene? <span class=\"redactado\">[0,35]</span><br>b) ¿En qué fase del ciclo celular se produce? <span class=\"redactado\">[0,35]</span><br>c) Cite una característica de dicho proceso. Explíquela en un par de líneas. <span class=\"redactado\">[0,35]</span><br>d) Identifique las estructuras marcadas con letras (a-e) <span class=\"redactado\">[0,35]</span><br>e) ¿Cuál es el motivo de que las estructuras “a” y “b” no se sinteticen de igual manera? Explique brevemente las diferencias. <span class=\"redactado\">[0,3]</span><br>f) ¿En qué orgánulo u orgánulos aparece este proceso? <span class=\"redactado\">[0,3]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La replicación del ADN. Su finalidad es obtener dos copias idénticas del ADN para que cada célula hija reciba la misma información genética en la división celular.</span>",
+    "b) <span class=\"redactado\">En la fase S de la interfase.</span>",
+    "c) <span class=\"redactado\">Por ejemplo, es semiconservativa: cada molécula hija conserva una cadena original y tiene otra nueva, sintetizada usando la original como molde. También es bidireccional, con dos horquillas que avanzan en sentidos opuestos desde cada origen, y la síntesis va en sentido 5′→3′.</span>",
+    "d) <span class=\"redactado\">a: hebra conductora (continua). b: hebra retardada (discontinua). c: hebra molde (cadena original). d: fragmentos de Okazaki con sus cebadores de ARN. e: helicasa, que separa las dos cadenas en la horquilla.</span>",
+    "e) <span class=\"redactado\">Porque las dos cadenas de ADN son antiparalelas y la ADN polimerasa solo sintetiza en sentido 5′→3′. Así, la hebra a crece hacia la horquilla de forma continua, con un solo cebador, mientras que la b crece en sentido contrario al avance de la horquilla, de forma discontinua, en fragmentos de Okazaki que necesitan cada uno su cebador y que después se unen con la ADN ligasa.</span>",
+    "f) <span class=\"redactado\">En el núcleo, las mitocondrias y los cloroplastos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 52",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-52.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-52.thumb.webp",
+   "imageDesc": "Horquilla de replicación que avanza hacia la derecha: a, hebra nueva continua (flecha azul); b, recuadro con la hebra nueva discontinua; c, hebra molde; d, fragmentos con sus cebadores; e, enzima amarilla en la horquilla.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 52, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-53",
+   "block": "Genética",
+   "topic": "Transcripción y traducción simultáneas en una célula procariota",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) ¿Qué proceso o procesos celulares están representados en la figura? <span class=\"redactado\">[0,7]</span><br>b) Cite el nombre de las estructuras señaladas con las letras A, B, C, D, E y F. <span class=\"redactado\">[0,65]</span><br>c) ¿La figura representada pertenece a una célula eucariota o procariota? Razónelo adecuadamente. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La transcripción y la traducción, que ocurren a la vez.</span>",
+    "b) <span class=\"redactado\">A: ADN. B: ARNm. C: ARN polimerasa. D: ribosoma. E: cadena polipeptídica. F: ARN de transferencia.</span>",
+    "c) <span class=\"redactado\">A una célula procariota: los ribosomas traducen el ARNm mientras todavía se está transcribiendo. Esto solo es posible si no hay núcleo; en las eucariotas la transcripción ocurre en el núcleo, el ARNm madura y sale al citoplasma antes de traducirse.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 53",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-53.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-53.thumb.webp",
+   "imageDesc": "Una doble hélice de ADN (A) con varias ARN polimerasas (C); de cada una sale un ARNm (B) al que ya se han unido ribosomas (D) que forman cadenas de aminoácidos (E); también hay ARNt sueltos (F).",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 53, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-57",
+   "block": "Genética",
+   "topic": "Expresión génica: transcripción y traducción",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En el esquema se representa un proceso metabólico fundamental, que se realiza en todas las células.</b><br>a) Identifique el proceso, señalando qué representa cada una de las letras. <span class=\"redactado\">[1]</span><br>b) Describa brevemente el proceso representado, indicando las partes de la célula en las que ocurre. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La expresión de la información genética: la transcripción (de a a b) y la traducción (g). a: ADN; h: cadena codificante del ADN; b: ARNm; c: ribosoma; d: ARNt ya descargado que sale del ribosoma; e: ARNt cargado con un aminoácido que entra en el ribosoma; f: cadena polipeptídica en formación; g: traducción.</span>",
+    "b) <span class=\"redactado\">En la transcripción, la ARN polimerasa copia una de las cadenas del ADN (la molde) en un ARNm, uniendo ribonucleótidos complementarios en sentido 5′→3′. En la traducción, el ribosoma se une al ARNm y lo recorre de 5′ a 3′ desde el codón de inicio (AUG); los ARNt llevan los aminoácidos, su anticodón se aparea con cada codón y en el ribosoma se forman los enlaces peptídicos, hasta llegar a un codón de terminación (aquí, UGA), que libera la proteína. En eucariotas, la transcripción ocurre en el núcleo (y en mitocondrias y cloroplastos) y la traducción en los ribosomas del citoplasma (libres o en el retículo endoplasmático rugoso); en procariotas, ambas en el citoplasma.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 57",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-57.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-57.thumb.webp",
+   "imageDesc": "Arriba, una burbuja de ADN (a; h, la cadena que no se copia) de la que sale un ARN (b); la flecha g lleva a un ribosoma (c) sobre el ARNm AAUGGUAUCAGCUACAAAUUGCGAUGA, con un ARNt que sale (d), otro cargado que entra (e) y la cadena de aminoácidos (f).",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 57, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-59",
+   "block": "Genética",
+   "topic": "Número de aminoácidos en eucariotas y procariotas; replicación procariota y eucariota",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda las siguientes cuestiones:</b><br>a) Si una cadena de ADN de 300 nucleótidos codifica para una proteína que se sintetiza en el hígado, i) ¿podemos saber el número de aminoácidos que tendrá esa proteína? ii) ¿Y si se trata de un ADN bacteriano? Razone la respuesta en ambos casos. <span class=\"redactado\">[0,5]</span><br>b) Indique qué representan en el dibujo los procesos A y B y razone a qué tipo celular corresponde cada uno de ellos. <span class=\"redactado\">[0,5]</span><br>c) ¿Qué nombre reciben las estructuras C-E? <span class=\"redactado\">[0,5]</span><br>d) Nombre 2 enzimas implicadas en llevar a cabo este proceso celular y mencione su función en el mismo. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">i) No con exactitud: en una célula del hígado (eucariota) el gen tiene intrones, que se eliminan del ARNm, y regiones que no se traducen, de modo que solo podemos decir que tendrá menos de 100 aminoácidos (300/3 codones, menos el de terminación). ii) En una bacteria los genes no tienen intrones, así que se puede calcular mejor: 300/3 = 100 codones; si toda la secuencia es codificante, 99 aminoácidos, ya que el último es el codón de terminación.</span>",
+    "b) <span class=\"redactado\">A: replicación de un ADN circular con un único origen de replicación, del que salen dos horquillas en sentidos opuestos: célula procariota (bacteria). B: replicación de un ADN lineal con varios orígenes de replicación a la vez: célula eucariota, cuyo ADN es mucho más largo.</span>",
+    "c) <span class=\"redactado\">Burbujas u ojos de replicación (cada una formada a partir de un origen de replicación, con dos horquillas).</span>",
+    "d) <span class=\"redactado\">Por ejemplo, la helicasa, que separa las dos cadenas rompiendo los puentes de hidrógeno; la ADN polimerasa, que sintetiza la nueva cadena en sentido 5′→3′ y corrige errores; también la primasa (sintetiza los cebadores), la ADN ligasa (une los fragmentos de Okazaki) o la topoisomerasa (elimina las tensiones de superenrollamiento).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 59",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-59.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-59.thumb.webp",
+   "imageDesc": "A: cromosoma circular con una burbuja de replicación y dos horquillas; B: ADN lineal con tres burbujas de replicación (C, D y E) que se abren en ambos sentidos.",
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 59, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-60",
+   "block": "Genética",
+   "topic": "Código genético; transcripción y traducción en procariotas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique brevemente:</b><br>a) Código genético. <span class=\"redactado\">[0,7]</span><br>b) Mecanismo de transcripción en procariotas. <span class=\"redactado\">[0,65]</span><br>c) Mecanismo de traducción o biosíntesis de proteínas en procariotas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Correspondencia entre los codones (tripletes de bases) del ARNm y los aminoácidos de las proteínas. Es universal, degenerado, sin solapamiento y continuo, con un codón de inicio (AUG) y tres de terminación (UAA, UAG, UGA).</span>",
+    "b) <span class=\"redactado\">Iniciación: la ARN polimerasa (con el factor sigma) reconoce el promotor, se une a él y abre la doble hélice. Elongación: recorre la cadena molde en sentido 3′→5′ y une ribonucleótidos complementarios, de modo que el ARN crece en sentido 5′→3′. Terminación: al llegar a una señal de terminación se separa del ADN y libera el ARN, que no necesita madurar.</span>",
+    "c) <span class=\"redactado\">Iniciación: la subunidad pequeña del ribosoma se une al ARNm, el ARNt iniciador (con formilmetionina) se aparea con el codón AUG y se une la subunidad grande. Elongación: un ARNt cargado entra en el sitio A, se forma el enlace peptídico con la cadena del sitio P y el ribosoma avanza un codón (translocación), mientras sale el ARNt descargado. Terminación: al llegar a un codón de terminación entra un factor de liberación y se libera la proteína; el ribosoma se separa. En procariotas, la traducción empieza mientras el ARNm aún se está transcribiendo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 60",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 60, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-61",
+   "block": "Genética",
+   "topic": "Transcripción en procariotas: iniciación, elongación y terminación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Descripción general del proceso de transcripción en procariotas: a) iniciación, elongación y terminación. (No se exigirá el conocimiento de la maduración de RNAs ribosómico y transferente). <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Iniciación: la ARN polimerasa, gracias al factor sigma, reconoce el promotor (secuencia de ADN anterior al gen), se une a él y abre la doble hélice. Elongación: la ARN polimerasa recorre la cadena molde en sentido 3′→5′ y añade ribonucleótidos complementarios (A-U, T-A, G-C, C-G), formando enlaces fosfodiéster, de modo que el ARN crece en sentido 5′→3′; detrás, el ADN se cierra. Terminación: al llegar a una secuencia de terminación (por ejemplo, una zona que forma una horquilla en el ARN), la polimerasa se detiene, se separa del ADN y libera el ARN, que en procariotas puede traducirse ya mientras se forma.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 61",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 61, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-62",
+   "block": "Genética",
+   "topic": "La transcripción: descripción global y significado",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "La transcripción: descripción global del proceso y su significado en las células (qué se transcribe y qué papel tienen los transcritos). <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">La transcripción es la síntesis de una molécula de ARN complementaria a un fragmento de una de las cadenas del ADN (la cadena molde), catalizada por la ARN polimerasa, en sentido 5′→3′; tiene lugar en tres etapas: iniciación (en el promotor), elongación y terminación. Se transcriben los genes, es decir, fragmentos concretos del ADN, y no todo el ADN a la vez: cada célula transcribe los genes que necesita. Los transcritos son el ARNm, que lleva la información a los ribosomas para fabricar proteínas; el ARNt, que transporta los aminoácidos; y el ARNr, que forma los ribosomas. Así, la transcripción es el primer paso de la expresión génica; en eucariotas, ocurre en el núcleo y los ARN maduran antes de salir al citoplasma.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 62",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 62, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-63",
+   "block": "Genética",
+   "topic": "Replicación: fase, orgánulos, semiconservativa, fragmentos de Okazaki y ligasa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas relacionadas con la replicación del ADN:</b><br>a) ¿En qué fase del ciclo celular se produce? ¿En qué orgánulos se produce? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué significa que es un proceso semiconservativo? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué son los fragmentos de Okazaki? ¿Qué finalidad tienen? ¿Cómo se generan? <span class=\"redactado\">[0,5]</span><br>d) ¿Qué función tiene la ADN ligasa? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">En la fase S de la interfase. En el núcleo, y también en las mitocondrias y los cloroplastos, que tienen su propio ADN.</span>",
+    "b) <span class=\"redactado\">Que cada molécula hija de ADN está formada por una cadena original (que sirvió de molde) y una cadena nueva.</span>",
+    "c) <span class=\"redactado\">Son fragmentos cortos de ADN, cada uno iniciado con un cebador de ARN, que forman la hebra retardada. Como la ADN polimerasa solo sintetiza en sentido 5′→3′ y las cadenas son antiparalelas, una de las hebras tiene que sintetizarse de forma discontinua, en sentido contrario al avance de la horquilla: su finalidad es permitir la replicación de esa hebra. Se generan cuando la primasa sintetiza un cebador cerca de la horquilla y la ADN polimerasa lo alarga hasta llegar al fragmento anterior.</span>",
+    "d) <span class=\"redactado\">Une los fragmentos de Okazaki (una vez eliminados los cebadores y rellenados los huecos), formando un enlace fosfodiéster entre ellos, de modo que la hebra retardada queda continua.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 63",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 63, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-64",
+   "block": "Genética",
+   "topic": "Dos diferencias en la replicación procariota y eucariota",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 1,
+   "competencial": false,
+   "q": "Indique dos diferencias respecto al proceso de replicación entre una célula procariota y una célula eucariota. <span class=\"redactado\"><i>(1 punto)</i></span>",
+   "c": [
+    "<span class=\"redactado\">Por ejemplo: en procariotas hay un único origen de replicación en un ADN circular, mientras que en eucariotas hay muchos orígenes en cada molécula de ADN lineal, porque es mucho más larga; en procariotas la replicación es más rápida y los fragmentos de Okazaki más largos (unos 1000-2000 nucleótidos) que en eucariotas (unos 100-200). También: en eucariotas el ADN está asociado a histonas, que hay que duplicar, y hay más tipos de ADN polimerasas; además, sus extremos (telómeros) tienen un problema especial que resuelve la telomerasa.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 64",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 64, 1 punto). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-65",
+   "block": "Genética",
+   "topic": "Horquilla de replicación, hebras conductora y retardada, fragmentos de Okazaki y complejo de replicación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Recientemente, un artículo de una revista científica explicó cómo se han hecho grandes avances en la comprensión de los mecanismos de replicación del ADN, lo que podría tener implicaciones en el tratamiento de enfermedades genéticas. Este estudio detalla cómo el ADN se copia con precisión en las células antes de que se dividan, gracias a la acción de estructuras y procesos clave durante la replicación:</b><br>a) horquilla de replicación, <span class=\"redactado\">[0,4]</span><br>b) hebra conductora, <span class=\"redactado\">[0,4]</span><br>c) hebra retardada, <span class=\"redactado\">[0,4]</span><br>d) fragmentos de Okazaki, y <span class=\"redactado\">[0,4]</span><br>e) complejo de replicación. <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Horquilla de replicación: zona en forma de Y en la que la doble hélice se está abriendo (por la helicasa) y en la que se sintetizan las nuevas cadenas; a partir de cada origen avanzan dos horquillas en sentidos opuestos.</span>",
+    "b) <span class=\"redactado\">Hebra conductora (adelantada): la que se sintetiza de forma continua, en sentido 5′→3′, en la misma dirección en que avanza la horquilla, con un solo cebador.</span>",
+    "c) <span class=\"redactado\">Hebra retardada: la que se sintetiza de forma discontinua, en sentido contrario al avance de la horquilla, en fragmentos que después se unen.</span>",
+    "d) <span class=\"redactado\">Fragmentos de Okazaki: tramos cortos de ADN de la hebra retardada, cada uno iniciado con un cebador de ARN; después se eliminan los cebadores, se rellenan los huecos y la ADN ligasa los une.</span>",
+    "e) <span class=\"redactado\">Complejo de replicación (replisoma): conjunto de enzimas y proteínas que actúan juntas en la horquilla: helicasa, topoisomerasa, proteínas SSB que estabilizan las cadenas separadas, primasa, ADN polimerasas y ADN ligasa.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 65",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 65, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-66",
+   "block": "Genética",
+   "topic": "Nucleótidos, pares de bases, características de la replicación y cadena molde de un ARNm",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Referente al material hereditario, su replicación y expresión:<br>a) Ácidos nucleicos: indique los tres componentes de un nucleótido de ADN. ¿Qué bases se unen por dos puentes de hidrógeno? ¿Qué bases se unen por tres puentes de hidrógeno? ¿Cuáles son las bases púricas? ¿Cuáles las pirimidínicas? <span class=\"redactado\">[0,7]</span><br>b) Indique las tres características de la replicación del ADN y qué significa cada una de ellas. <span class=\"redactado\">[0,65]</span><br>c) Determine la secuencia de nucleótidos y polaridad de la cadena de ADN a partir de la cual se transcribió el siguiente fragmento de ARNm: 5′ AGGUUUAACC 3′. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un grupo fosfato, una desoxirribosa y una base nitrogenada. A y T se unen por dos puentes de hidrógeno; G y C, por tres. Bases púricas: adenina y guanina. Pirimidínicas: citosina, timina (y uracilo, en el ARN).</span>",
+    "b) <span class=\"redactado\">Semiconservativa: cada molécula hija tiene una cadena original y otra nueva. Bidireccional: desde cada origen avanzan dos horquillas en sentidos opuestos. Semidiscontinua: una hebra se sintetiza de forma continua (conductora) y la otra en fragmentos de Okazaki (retardada), porque la síntesis siempre es en sentido 5′→3′.</span>",
+    "c) <span class=\"redactado\">La cadena molde es complementaria y antiparalela al ARNm: 3′ TCCAAATTGG 5′ (o, escrita al revés, 5′ GGTTAAACCT 3′).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 66",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 66, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-67",
+   "block": "Genética",
+   "topic": "Replicación, transcripción y traducción en eucariotas; codón y anticodón",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Respecto a la expresión génica en células eucariotas:</b><br>a) Indique cómo se denomina el proceso de síntesis de ADN, en qué dirección se sintetiza una cadena de ADN, cómo se denomina la enzima que lo realiza y en qué compartimento celular ocurre. <span class=\"redactado\">[0,7]</span><br>b) Defina brevemente los procesos de transcripción y traducción e indique en qué compartimento celular ocurre cada uno de ellos. <span class=\"redactado\">[0,65]</span><br>c) Explique brevemente qué es un codón y un anticodón. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es la replicación. La nueva cadena se sintetiza en sentido 5′→3′, la enzima es la ADN polimerasa y ocurre en el núcleo (también en las mitocondrias y los cloroplastos).</span>",
+    "b) <span class=\"redactado\">Transcripción: síntesis de un ARN complementario a una de las cadenas de un gen (la molde), por la ARN polimerasa; ocurre en el núcleo. Traducción: síntesis de una proteína a partir de la información del ARNm, en los ribosomas, con la participación de los ARNt; ocurre en el citoplasma (ribosomas libres o del retículo endoplasmático rugoso).</span>",
+    "c) <span class=\"redactado\">Codón: triplete de bases del ARNm que codifica un aminoácido o una señal de inicio o terminación. Anticodón: triplete del ARNt complementario de un codón, que permite colocar el aminoácido en su lugar.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 67",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 67, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-71",
+   "block": "Genética",
+   "topic": "Cromatina, cromátida, centrómero y cromosomas homólogos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En 2024, un documental popular sobre la genética de los seres humanos destacó cómo la comprensión de los cromosomas ha permitido avances importantes en medicina, como el diagnóstico de enfermedades hereditarias y el desarrollo de terapias génicas. El documental también explicó los conceptos fundamentales de la teoría cromosómica de la herencia, esenciales para entender cómo se transmite la información genética. Basado en el documental y los avances en genética, defina los siguientes conceptos relacionados con la teoría cromosómica de la herencia:</b><br>a) Cromatina. <span class=\"redactado\">[0,5]</span><br>b) Cromátida. <span class=\"redactado\">[0,5]</span><br>c) Centrómero. <span class=\"redactado\">[0,5]</span><br>d) Cromosomas homólogos. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Cromatina: complejo de ADN y proteínas (sobre todo histonas) que forma el material genético del núcleo de las células eucariotas en interfase, más o menos condensado (eucromatina y heterocromatina).</span>",
+    "b) <span class=\"redactado\">Cromátida: cada una de las dos mitades longitudinales de un cromosoma duplicado; las dos cromátidas hermanas son copias idénticas formadas en la replicación y unidas por el centrómero.</span>",
+    "c) <span class=\"redactado\">Centrómero: constricción primaria del cromosoma que une las dos cromátidas hermanas; en él están los cinetocoros, donde se unen los microtúbulos del huso durante la división.</span>",
+    "d) <span class=\"redactado\">Cromosomas homólogos: pareja de cromosomas, uno de origen paterno y otro materno, con la misma forma y tamaño y los mismos genes en los mismos lugares (loci), aunque pueden tener alelos distintos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 71",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 71, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-73",
+   "block": "Genética",
+   "topic": "Bases del ADN y del ARN de los virus; la cápsida",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En el DNA bicatenario de un virus:</b><br>a) ¿Qué tipos de bases nitrogenadas podríamos encontrar? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué proporciones cuantitativas podría esperar entre dichas bases? <span class=\"redactado\">[0,5]</span><br>c) En el caso de un virus con RNA monocatenario ¿qué tipos bases nitrogenadas esperaría encontrar? <span class=\"redactado\">[0,5]</span><br>d) ¿Qué es la cápsida de un virus? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Adenina, guanina, citosina y timina.</span>",
+    "b) <span class=\"redactado\">Por la complementariedad de bases, A = T y G = C (y la suma de purinas igual a la de pirimidinas, A + G = T + C), según las reglas de Chargaff.</span>",
+    "c) <span class=\"redactado\">Adenina, guanina, citosina y uracilo; al ser monocatenario no tiene por qué cumplir A = U ni G = C.</span>",
+    "d) <span class=\"redactado\">Es la cubierta de proteína que rodea y protege el ácido nucleico del virus. Está formada por subunidades llamadas capsómeros y puede tener simetría helicoidal, icosaédrica o compleja; interviene en el reconocimiento y la unión a la célula hospedadora.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 73",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 73, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
+   "id": "pau2025-aragon-b-75",
+   "block": "Genética",
+   "topic": "Cromosoma, cromatina y cromátidas hermanas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda a las siguientes cuestiones:</b><br>a) ¿Qué es un cromosoma? <span class=\"redactado\">[0,4]</span><br>b) ¿Cómo se relaciona con la cromatina? <span class=\"redactado\">[0,4]</span><br>c) ¿Cuál es la razón de hablar de cromátidas \"hermanas\"? <span class=\"redactado\">[0,4]</span><br>d) ¿Cuándo se forman las cromátidas hermanas? <span class=\"redactado\">[0,4]</span><br>e) ¿Hay alguna situación en que las cromátidas hermanas puedan ser diferentes? <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es cada una de las estructuras en que se organiza el ADN de una célula, asociado a proteínas. En eucariotas, se ve muy condensado durante la división celular, con su forma característica.</span>",
+    "b) <span class=\"redactado\">Es la misma molécula de ADN y proteínas en distinto grado de condensación: en interfase se encuentra como cromatina, dispersa, y al empezar la división se condensa y forma los cromosomas.</span>",
+    "c) <span class=\"redactado\">Porque son dos copias idénticas de la misma molécula de ADN, obtenidas en la replicación, unidas por el centrómero.</span>",
+    "d) <span class=\"redactado\">En la fase S de la interfase, al replicarse el ADN.</span>",
+    "e) <span class=\"redactado\">Sí: si durante la replicación se produce una mutación que no se repara, o tras el sobrecruzamiento (recombinación) de la profase I de la meiosis, en el que las cromátidas intercambian fragmentos con las del cromosoma homólogo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 75",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false,
+   "f": "Pregunta del banco de ejercicios tipo PAU de la comisión de Biología de Aragón (Bloque B · Genética molecular y evolución, pregunta 75, 2 puntos). No hay criterios oficiales: la solución y el reparto de la nota, en morado, los propone BioCelia."
+  },
+  {
    "id": "pau2025-andalucia-modelo-1",
    "block": "Biomoléculas",
    "topic": "Identificar glucosa, maltosa, sacarosa y almidón por sus propiedades",
@@ -76638,6 +77906,1173 @@ window.BIOCELIA_HISTORICO = {
     "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque A · Las biomoléculas",
     "referencia": "Bloque A · Las biomoléculas, pregunta 169 (recogida de la PAU de Madrid) + Bloque A · Las biomoléculas, pregunta 172 (recogida de la PAU de Madrid)",
     "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/1. Evau 2025_BLOQUE A_Las biomoleculas.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-b-2",
+   "block": "Genética",
+   "topic": "Replicar y transcribir 3′ TCTGGACCT 5′; transcripción y código genético",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Suponga una cadena de ADN cuya secuencia es: 3′ … TCTGGACCT ….5′</b><br>a) Escribir la cadena complementaria tras la replicación <span class=\"redactado\">[0,5]</span><br>b) Escribir la cadena resultante tras la transcripción <span class=\"redactado\">[0,5]</span><br>c) Explicar brevemente la transcripción celular y su finalidad <span class=\"redactado\">[0,5]</span><br>d) ¿Qué se entiende por código genético? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">5′ AGACCTGGA 3′: complementaria (A-T, G-C) y antiparalela.</span>",
+    "b) <span class=\"redactado\">Tomando esa cadena como molde, el ARN es 5′ AGACCUGGA 3′: complementario del molde, con uracilo en lugar de timina.</span>",
+    "c) <span class=\"redactado\">La transcripción es la síntesis de una molécula de ARN complementaria a un fragmento de una de las cadenas del ADN (la cadena molde), catalizada por la ARN polimerasa, que lee el molde en sentido 3′→5′ y une ribonucleótidos en sentido 5′→3′. Tiene tres etapas: iniciación (la ARN polimerasa se une al promotor y abre la doble hélice), elongación y terminación (al llegar a la señal de terminación se libera el ARN). Su finalidad es copiar la información de los genes en ARN: el ARNm se traduce a proteínas, y el ARNt y el ARNr intervienen en la traducción.</span>",
+    "d) <span class=\"redactado\">Es la relación entre la secuencia de bases del ARNm, leída de tres en tres (codones), y la secuencia de aminoácidos de las proteínas. Es universal (con excepciones), degenerado, sin solapamiento y continuo (sin comas), y tiene un codón de inicio (AUG) y tres de terminación.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 2",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-b-3",
+   "block": "Genética",
+   "topic": "Replicación y transcripción en eucariotas: definición, significado, etapas y enzima",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Con relación al material hereditario en eucariotas:</b><br>a) Defina el proceso de replicación del ADN y explique su significado biológico. <span class=\"redactado\">[0,7]</span><br>b) Defina el proceso de transcripción e indique las etapas del mismo. <span class=\"redactado\">[0,65]</span><br>c) Indique la localización celular del proceso referido en el apartado anterior y cite el nombre de la enzima responsable de realizarlo. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La replicación es la síntesis de una copia del ADN a partir de un ADN original: cada cadena sirve de molde para una nueva complementaria (semiconservativa), de forma bidireccional y en sentido 5′→3′. Su significado biológico es que, antes de la división celular, la información genética se copia con fidelidad para que cada célula hija reciba la misma información.</span>",
+    "b) <span class=\"redactado\">La transcripción es la síntesis de ARN complementario a una de las cadenas del ADN (molde), en sentido 5′→3′. Etapas: iniciación (la ARN polimerasa, con los factores de transcripción, se une al promotor y abre la doble hélice), elongación (añade ribonucleótidos complementarios al molde) y terminación (se libera el ARN); en eucariotas, el ARNm madura después: caperuza en 5′, cola de poli-A en 3′ y eliminación de intrones.</span>",
+    "c) <span class=\"redactado\">En el núcleo (también en las mitocondrias y los cloroplastos). La enzima es la ARN polimerasa (en eucariotas hay tres; la ARN polimerasa II sintetiza el ARNm).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 3",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-b-4",
+   "block": "Genética",
+   "topic": "Cadena complementaria, ARN, número de aminoácidos y anticodones",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En referencia al material hereditario:</b><br>a) Si la cadena molde de un fragmento de ADN tiene la secuencia: 3´ TACGACATGCGGATTACG 5´. ¿Cuál es la secuencia y polaridad de la otra cadena de la doble hélice? <span class=\"redactado\">[0,7]</span><br>b) Escriba la secuencia de ARN producto de la transcripción con sus polaridades. <span class=\"redactado\">[0,65]</span><br>c) Indique cuántos aminoácidos se traducirán a partir de la secuencia de ARN transcrita y escriba las secuencias de los anticodones de los ARN transferentes de los mismos y sus polaridades. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">5′ ATGCTGTACGCCTAATGC 3′.</span>",
+    "b) <span class=\"redactado\">5′ AUGCUGUACGCCUAAUGC 3′ (complementario del molde y con la misma secuencia que la otra cadena, con U en lugar de T).</span>",
+    "c) <span class=\"redactado\">Los codones son AUG-CUG-UAC-GCC-UAA-UGC: se traducen 4 aminoácidos (Met-Leu-Tyr-Ala), porque UAA es un codón de terminación. Anticodones, escritos 3′→5′ frente a cada codón: 3′ UAC 5′, 3′ GAC 5′, 3′ AUG 5′ y 3′ CGG 5′ (es decir, 5′ CAU 3′, 5′ CAG 3′, 5′ GUA 3′ y 5′ GGC 3′).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 4",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-b-8",
+   "block": "Genética",
+   "topic": "Secuencia complementaria y ARN de un fragmento de ADN",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Imagina que estás trabajando en un laboratorio de biología molecular donde se están estudiando mutaciones genéticas que pueden influir en el desarrollo de una nueva enfermedad. Un equipo de investigadores te ha dado una secuencia de ADN que corresponde a una región crítica de un gen implicado en el metabolismo celular. La secuencia de ADN es: … ATATACGAGATGCC…</b><br>a) ¿Cuál es la secuencia de la cadena complementaria que se formaría durante la replicación de esta región del ADN? <span class=\"redactado\">[1]</span><br>b) Si esta región es transcrita a ARN para la síntesis de una proteína, ¿cuál sería la secuencia de ARN generada a partir de la cadena complementaria? <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">TATATGCTCTACGG, complementaria y antiparalela: si la secuencia dada se lee 5′→3′, la nueva es 3′ TATATGCTCTACGG 5′.</span>",
+    "b) <span class=\"redactado\">Si la cadena complementaria es el molde, el ARN tiene la misma secuencia que la cadena dada, con U en lugar de T: 5′ AUAUACGAGAUGCC 3′.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 8",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-9",
+   "block": "Genética",
+   "topic": "ADN, péptido y mutación de un ARNm 5′ UUCGCCAAUGUAACCAAAACUCCUCGG 3′",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>La secuencia representa una parte de una molécula de ARN mensajero, que codifica que codifica un fragmento de un polipéptido: 5′…UUCGCCAAUGUAACCAAAACUCCUCGG…3′</b><br>a) Determine la secuencia de las dos hebras del fragmento de ADN del que proviene este ARN y la correspondiente secuencia de aminoácidos que se origina en la traducción (indicando las polaridades en ambos casos). Utilice el código genético del anexo final. <span class=\"redactado\">[0,7]</span><br>b) En una célula aparece una variante de este péptido, que contiene Lisina y Leucina, en los aminoácidos 3º y 4º de la secuencia. ¿Qué secuencia de bases tendrá la hebra de ADN modificada en este fragmento? ¿Qué tipo de mutación pudo provocar la modificación? <span class=\"redactado\">[0,65]</span><br>c) ¿Existen otras secuencias de bases que se traduzcan en esta misma secuencia polipeptídica? Si es así́, indica alguna de estas otras secuencias. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">ADN: cadena molde 3′ AAGCGGTTACATTGGTTTTGAGGAGCC 5′ y cadena codificante 5′ TTCGCCAATGTAACCAAAACTCCTCGG 3′. Péptido (codones UUC-GCC-AAU-GUA-ACC-AAA-ACU-CCU-CGG): N-terminal Phe-Ala-Asn-Val-Thr-Lys-Thr-Pro-Arg C-terminal.</span>",
+    "b) <span class=\"redactado\">Los codones 3 y 4 (AAU, Asn; GUA, Val) deben pasar a codificar Lys (AAA o AAG) y Leu (UUA, UUG o CUN). Por ejemplo, AAG-UUA: en el ADN molde, 3′ …TTA CAT… 5′ pasa a 3′ …TTC AAT… 5′, y la hebra molde queda 3′ AAGCGGTTCAATTGGTTTTGAGGAGCC 5′. Son mutaciones génicas o puntuales por sustitución de bases (aquí equivalen a que el par UG se invierta a GU), de cambio de sentido, porque cambian dos aminoácidos.</span>",
+    "c) <span class=\"redactado\">Sí, porque el código genético es degenerado: casi todos los aminoácidos tienen varios codones. Por ejemplo, 5′ UUU GCU AAC GUU ACU AAG ACC CCC CGU 3′ da el mismo péptido.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 9",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-9.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-9.thumb.webp",
+   "imageDesc": "Tabla del código genético (anexo del banco): codones de ARNm por primera, segunda y tercera letra, con su aminoácido; UAA, UAG y UGA son STOP y AUG es Met.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-10",
+   "block": "Genética",
+   "topic": "ARN de un fragmento de ADN y mutación que produce un codón de terminación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El siguiente fragmento de ADN codifica para un segmento intersticial de un polipéptido. 5′.. GGT CTA CAT CCG CAG ACA GCC..3′ 3′.. CCA GAT GTA GGC GTC TGT CGG..5′</b><br>a) Indique la secuencia nucleotídica del ARN si la transcripción se realiza desde la izquierda a la derecha (recuerde que la transcriptasa lee la cadena en el sentido 3′– 5′). <span class=\"redactado\">[1]</span><br>b) Proponga una mutación puntual en el ADN que suponga la aparición de un codón de terminación (señalando el codón afectado por ella). Identifique de qué tipo de mutación se trata y cuál sería la secuencia resultante. Utilice el anexo final. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La cadena molde es la que se lee 3′→5′ de izquierda a derecha, la de abajo. El ARN es 5′ GGU CUA CAU CCG CAG ACA GCC 3′ (Gly-Leu-His-Pro-Gln-Thr-Ala).</span>",
+    "b) <span class=\"redactado\">Por ejemplo, cambiar la C del quinto codón de la cadena de arriba por T (y la G de la cadena molde por A): ADN 5′ …CCG TAG ACA… 3′, ARNm …CCG UAG ACA… Ahora CAG (Gln) pasa a UAG, codón de terminación, y el péptido queda Gly-Leu-His-Pro. Es una mutación génica puntual por sustitución (transición), sin sentido, porque produce una proteína incompleta.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 10",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-10.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-10.thumb.webp",
+   "imageDesc": "Tabla del código genético (anexo del banco): codones de ARNm por primera, segunda y tercera letra, con su aminoácido; UAA, UAG y UGA son STOP y AUG es Met.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-11",
+   "block": "Genética",
+   "topic": "Características del código genético; ARNm, péptido y tipo de mutación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Responda a las siguientes preguntas:<br>a) Explique las características del código genético. <span class=\"redactado\">[0,7]</span><br>b) A continuación se muestra la secuencia de ADN de un segmento de un gen. Indique la secuencia del ARNm correspondiente, así como su polaridad. Indique la cadena de aminoácidos resultante.<br>5′ – ATCCCTAGTATTATG – 3′<br>3′ – TAGGGATCATAATAC – 5′ <span class=\"redactado\">[0,65]</span><br>c) Tras una mutación en el gen indicado en el apartado b, se obtiene la siguiente secuencia de aminoácidos: Ile-Pro-Asn-Ile-Met. Razone qué tipo de mutación puede explicar el cambio en la cadena de aminoácidos. Utilice el anexo final. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Universal (casi todos los seres vivos usan el mismo, con pequeñas excepciones como las mitocondrias); degenerado (un aminoácido puede tener varios codones); sin solapamiento (cada base pertenece a un solo codón); continuo o sin comas (se lee seguido, sin separaciones, desde un codón de inicio, AUG, hasta uno de terminación: UAA, UAG o UGA).</span>",
+    "b) <span class=\"redactado\">La cadena de abajo es el molde: ARNm 5′ AUC CCU AGU AUU AUG 3′. Péptido: Ile-Pro-Ser-Ile-Met.</span>",
+    "c) <span class=\"redactado\">Ser (AGU) pasa a Asn (AAU), y los demás aminoácidos no cambian: es una mutación puntual por sustitución de una base (transición): en el ARNm, la G del tercer codón pasa a A (en el ADN, G por A en la cadena de arriba y C por T en el molde). Es de cambio de sentido.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 11",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-11.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-11.thumb.webp",
+   "imageDesc": "Tabla del código genético (anexo del banco): codones de ARNm por primera, segunda y tercera letra, con su aminoácido; UAA, UAG y UGA son STOP y AUG es Met.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-13",
+   "block": "Genética",
+   "topic": "ARNm de un gen y dos proteínas mutantes",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "Responda a las siguientes preguntas:<br>ADN 3′… AAG CAA TGT GGG CGG AGA CCA …5′<br>Proteína normal: N… Phe Val Thr Pro Ala Ser Gly …C<br>Proteína mutante 1: N… Phe Val Thr Leu Ala Ser Gly …C<br>Proteína mutante 2: N… Phe Val Tyr Thr Arg Leu Trp …C<br>Arriba se indica la secuencia de bases de parte de un gen (hebra codificante), así como la correspondiente secuencia de aminoácidos del polipéptido que codifica. Además, se indican los segmentos correspondientes de los polipéptidos codificados por dos mutaciones diferentes de ese gen.<br>a) Determine la secuencia de ARNm correspondiente al fragmento de ADN de la figura, indicando la polaridad. <span class=\"redactado\">[1]</span><br>b) Para los dos mutantes de la figura, razone brevemente qué tipo de mutación en el ADN podría explicar el correspondiente cambio en la secuencia de aminoácidos. Utilice el código genético del anexo. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">ARNm 5′ UUC GUU ACA CCC GCC UCU GGU 3′. Codifica Phe-Val-Thr-Pro-Ala-Ser-Gly, de modo que la hebra dada, escrita 3′→5′, actúa como molde.</span>",
+    "b) <span class=\"redactado\">Mutante 1: solo cambia Pro por Leu. Es una sustitución de una base: CCC pasa a CUC (en el ADN, GGG pasa a GAG). Es una mutación puntual de cambio de sentido. Mutante 2: cambian todos los aminoácidos desde el tercero. Es una inserción de un nucleótido que desplaza el marco de lectura: si se inserta una U tras GUU, el ARNm queda UUC GUU UAC ACC CGC CUC UGG U…, que codifica Phe-Val-Tyr-Thr-Arg-Leu-Trp (en el ADN, se inserta una A en el molde).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 13",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-13.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-13.thumb.webp",
+   "imageDesc": "Tabla del código genético (anexo del banco): codones de ARNm por primera, segunda y tercera letra, con su aminoácido; UAA, UAG y UGA son STOP y AUG es Met.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-14",
+   "block": "Genética",
+   "topic": "Del péptido Met-Pro-Ala-Gly-Tyr-Arg-Leu al ARNm y al ADN; mutación Gly → Cys",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "En la tabla del anexo final aparece el código genético. Si partimos de una cadena polipeptídica cuya secuencia es NH<sub>2</sub>–Met-Pro-Ala-Gly-Tyr-Arg-Leu–COOH:<br>a) Deduce una posible secuencia de bases del ARNm que se traduzca en esta secuencia polipeptídica. <span class=\"redactado\">[0,5]</span><br>b) ¿Existen otras secuencias de bases que se traduzcan en esta misma secuencia polipeptídica? Si es así, indica alguna de estas otras secuencias. <span class=\"redactado\">[0,5]</span><br>c) Deduce la secuencia de bases de la cadena de ADN que codificaría el ARNm del apartado a). <span class=\"redactado\">[0,5]</span><br>d) Señala una posible mutación de una sola base del ADN que cambiaría el aminoácido Gly por Cys. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Por ejemplo, 5′ AUG CCU GCU GGU UAU CGU CUU 3′ (seguido de un codón de terminación).</span>",
+    "b) <span class=\"redactado\">Sí, porque el código está degenerado. Por ejemplo, 5′ AUG CCC GCC GGC UAC CGC CUC 3′ o 5′ AUG CCA GCA GGA UAU AGA UUA 3′.</span>",
+    "c) <span class=\"redactado\">Cadena molde: 3′ TAC GGA CGA CCA ATA GCA GAA 5′ (y la codificante, 5′ ATG CCT GCT GGT TAT CGT CTT 3′).</span>",
+    "d) <span class=\"redactado\">Gly (GGU) pasa a Cys (UGU) si cambia la primera base del codón: en el ADN molde, 3′ CCA 5′ pasa a 3′ ACA 5′ (en la codificante, GGT pasa a TGT). Es una sustitución (transversión) de cambio de sentido.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 14",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-14.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-14.thumb.webp",
+   "imageDesc": "Tabla del código genético (anexo del banco): codones de ARNm por primera, segunda y tercera letra, con su aminoácido; UAA, UAG y UGA son STOP y AUG es Met.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-15",
+   "block": "Genética",
+   "topic": "Codón y anticodón, ARNm y ARNt, características del código genético",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Estás colaborando con un equipo de investigación que trabaja en la síntesis de proteínas utilizando la edición genética. Durante el análisis de los procesos moleculares, uno de tus compañeros te pide que expliques ciertos conceptos clave para asegurarse de que todo el equipo está en la misma página.</b><br>a) ¿Podrías definir los términos codón y anticodón y explicar cómo participan en el proceso de traducción del ARN a proteínas? <span class=\"redactado\">[0,7]</span><br>b) Además, el equipo necesita un recordatorio sobre las funciones específicas del ARN mensajero (ARNm) y del ARN transferente (ARNt) en la síntesis de proteínas. ¿Podrías describirlas brevemente? <span class=\"redactado\">[0,65]</span><br>c) Finalmente, menciona tres características del código genético que son cruciales para asegurar que las proteínas se ensamblen correctamente. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un codón es un triplete de bases del ARNm que codifica un aminoácido o una señal de inicio o de terminación. Un anticodón es el triplete del ARNt complementario de un codón. En la traducción, en el ribosoma, el anticodón de cada ARNt se aparea con el codón del ARNm, de modo que el aminoácido que transporta se coloca en el orden indicado por el ARNm.</span>",
+    "b) <span class=\"redactado\">El ARNm lleva la información de un gen desde el ADN hasta los ribosomas, en forma de codones, y sirve de molde para la secuencia de aminoácidos. El ARNt transporta los aminoácidos (cada uno, el suyo) hasta el ribosoma y los coloca según el codón mediante su anticodón.</span>",
+    "c) <span class=\"redactado\">Universal (con excepciones), degenerado (varios codones para un mismo aminoácido), sin solapamiento y continuo o sin comas, con un codón de inicio (AUG) y codones de terminación (UAA, UAG, UGA).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 15",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-19",
+   "block": "Genética",
+   "topic": "Código genético frente a secuencia de ADN: detención gracias al ADN de un familiar",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En 2018, la versión española del MIT Technology Review publicaba una noticia en la que anunciaba la detención de un famoso asesino en California. Al parecer, fue arrestado gracias a una muestra de ADN de un familiar próximo. La noticia explica que “eso fue posible porque el código genético entre familiares, como hermanos, primos y otros parientes, es parcialmente idéntico”.</b><br>a) ¿Qué es el código genético y cuál es su significado biológico? ¿Por qué se dice que es universal? <span class=\"redactado\">[0,7]</span><br>b) Si tenemos la secuencia aminoacídica de una proteína, ¿podríamos determinar la secuencia exacta del ADN a partir del cual se sintetizó? Explique de manera razonada la respuesta. <span class=\"redactado\">[0,65]</span><br>c) ¿Es correcta la frase entrecomillada del enunciado? Razónelo. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">El código genético es la correspondencia entre los codones (tripletes de bases) del ARNm y los aminoácidos de las proteínas. Su significado biológico es que permite traducir la información de los genes en proteínas. Se dice universal porque es el mismo, salvo pequeñas excepciones (como el de las mitocondrias), en todos los seres vivos, lo que indica un origen común.</span>",
+    "b) <span class=\"redactado\">No: el código es degenerado (un mismo aminoácido puede estar codificado por varios codones), de modo que de una secuencia de aminoácidos no se puede deducir la secuencia exacta de bases. Además, el gen puede tener intrones y regiones que no se traducen.</span>",
+    "c) <span class=\"redactado\">No: el código genético es el mismo en todas las personas (y en casi todos los seres vivos). Lo que es parcialmente idéntico entre familiares es la secuencia de bases del ADN (el genoma o la información genética), heredada de antepasados comunes.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 19",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-21",
+   "block": "Genética",
+   "topic": "Sustitución de aminoácidos en una enzima; genes distintos que codifican la misma proteína",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Está trabajando en un laboratorio de bioquímica que investiga mutaciones genéticas responsables de desórdenes metabólicos. Durante tus análisis, descubre que una proteína crucial para la descomposición de los carbohidratos presenta una mutación que sustituye varios aminoácidos en su secuencia, lo que impide que la enzima lleve a cabo su función catalítica.</b><br>a) ¿Cómo podría explicar el hecho de que la sustitución de algunos aminoácidos en la secuencia de esta proteína catalítica impida su función? Proporcione una explicación razonada que incluya el impacto en la estructura y función de la proteína. <span class=\"redactado\">[1]</span><br>b) Justifique el hecho de que genes con secuencias no idénticas de DNA puedan codificar la misma proteína. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La función de una enzima depende de su estructura tridimensional, y esta depende de la secuencia de aminoácidos. Si se sustituyen aminoácidos, pueden cambiar los enlaces entre las cadenas laterales que mantienen las estructuras secundaria y terciaria: la proteína se pliega de otra forma y se altera su centro activo, o cambian los aminoácidos del propio centro activo, de modo que el sustrato no encaja o no se produce la catálisis, y la enzima pierde su función.</span>",
+    "b) <span class=\"redactado\">Porque el código genético es degenerado: casi todos los aminoácidos están codificados por varios codones, que suelen diferir en la tercera base. Dos genes con secuencias distintas pueden dar los mismos aminoácidos. Además, las secuencias de los intrones, que se eliminan, pueden ser distintas.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 21",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-22",
+   "block": "Genética",
+   "topic": "Codón y anticodón: qué son, cuántos hay y dónde interaccionan",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique:</b><br>a) ¿Qué es un codón? ¿Cuántos hay? ¿Son todos equivalentes? ¿Puede explicar qué tipo de codones conoce? <span class=\"redactado\">[0,7]</span><br>b) ¿Y un anticodón? <span class=\"redactado\">[0,65]</span><br>c) ¿En qué proceso interaccionan codón y anticodón? ¿En qué estructura se produce la interacción? ¿Cuál es la finalidad de la interacción? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un codón es un triplete de bases del ARNm que codifica un aminoácido o una señal. Hay 64 (4³). No son todos equivalentes: 61 codifican aminoácidos (uno de ellos, AUG, es además el codón de inicio, que codifica metionina) y 3 son codones de terminación o sin sentido (UAA, UAG y UGA), que no codifican ningún aminoácido.</span>",
+    "b) <span class=\"redactado\">Es el triplete de bases del ARNt complementario y antiparalelo de un codón del ARNm.</span>",
+    "c) <span class=\"redactado\">En la traducción (síntesis de proteínas), en el ribosoma. La finalidad es que cada aminoácido se coloque en el lugar que indica la secuencia del ARNm, de modo que la proteína tenga la secuencia codificada en el gen.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 22",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-b-24",
+   "block": "Genética",
+   "topic": "Código genético: definición, características y error del periodista",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>A finales de los años 90, el alcalde de una pequeña localidad solicitó a los vecinos de dicho municipio que, de manera voluntaria, entregaran una muestra de ADN para resolver un crimen que se había cometido. Años más tarde, cuando se resolvió el caso, un conocido periódico recogió la noticia diciendo que “[…] mediante esta recogida de muestras se pretendía comprobar si el código genético de alguno de los vecinos coincidía con el del culpable”.</b><br>a) ¿Qué es el código genético?. Explique dos características del código genético. <span class=\"redactado\">[1]</span><br>b) La frase entrecomillada del enunciado es incorrecta. ¿Cuál es el error? ¿Qué debería haber escrito el periodista? Explíquelo brevemente <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es la relación entre la secuencia de bases del ARNm, leída en tripletes (codones), y la secuencia de aminoácidos de las proteínas. Características: es universal, el mismo en casi todos los seres vivos; y es degenerado, porque un mismo aminoácido puede estar codificado por varios codones (también: sin solapamiento, continuo, con codones de inicio y de terminación).</span>",
+    "b) <span class=\"redactado\">El error es hablar del «código genético» de una persona, como si fuera distinto en cada uno: el código genético es el mismo para todos. Debería haber escrito que se pretendía comprobar si el ADN (el perfil genético o la secuencia de ciertas regiones del ADN) de algún vecino coincidía con el del culpable.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 24",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-27",
+   "block": "Genética",
+   "topic": "Mutaciones tras Fukushima: tipos, evolución y herencia",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Desgraciadamente, el reciente terremoto de Japón ha afectado gravemente la estructura de la central nuclear de Fukushima con el riesgo de que ocurran fugas radiactivas que pueden originar mutaciones en los seres vivos afectados.</b><br>a) Define qué es una mutación. Tipos de mutaciones. Papel de las mutaciones en la evolución de los seres vivos. Razona tus respuestas. <span class=\"redactado\">[1]</span><br>b) Si se somete una célula de un organismo pluricelular a la acción de un agente mutagénico, ¿qué efectos puede causar sobre la secuencia de bases del ADN? ¿Serán siempre estos efectos transmisibles a la descendencia? Razona tus respuestas. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una mutación es un cambio en el material genético. Tipos según el nivel: génicas o puntuales, que afectan a la secuencia de un gen (sustituciones, inserciones, deleciones); cromosómicas, que alteran la estructura de un cromosoma (deleciones, duplicaciones, inversiones, translocaciones); y genómicas, que alteran el número de cromosomas (aneuploidías, poliploidías). Según la célula afectada, somáticas o germinales, y según su causa, espontáneas o inducidas. Las mutaciones son la fuente primaria de variabilidad genética: producen nuevos alelos, sobre los que actúa la selección natural, y así son la base de la evolución.</span>",
+    "b) <span class=\"redactado\">Puede producir sustituciones, inserciones o deleciones de bases (o roturas de los cromosomas), que pueden alterar las proteínas codificadas. Solo se transmiten a la descendencia si afectan a las células germinales (las que forman los gametos); si afectan a células somáticas, solo afectan al individuo y a las células que deriven de la célula mutada (por ejemplo, pueden originar un cáncer).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 27",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-28",
+   "block": "Genética",
+   "topic": "Mutaciones, agentes mutágenos y evolución",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Imagine que forma parte de un equipo de biólogos evolutivos que estudia cómo ciertas mutaciones han permitido la adaptación de especies a ambientes extremos. Durante una reunión, le piden que explique los fundamentos de las mutaciones y su relación con la evolución.</b><br>a) Defina el concepto de mutación y clasifique los diferentes tipos de mutaciones que pueden ocurrir en el ADN. <span class=\"redactado\">[0,7]</span><br>b) Explique qué son los agentes mutágenos, proporcionando algunos ejemplos comunes que pueden provocar mutaciones en organismos vivos. <span class=\"redactado\">[0,65]</span><br>c) Finalmente, describa cómo las mutaciones se relacionan con el proceso de evolución, y de qué manera pueden ser beneficiosas o perjudiciales para la supervivencia de una especie en su entorno. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una mutación es un cambio en el material genético. Según su extensión, pueden ser génicas o puntuales (sustituciones, inserciones y deleciones de nucleótidos), cromosómicas (cambios en la estructura de los cromosomas: deleciones, duplicaciones, inversiones y translocaciones) o genómicas (cambios en el número de cromosomas: aneuploidías y poliploidías). También se clasifican según su causa (espontáneas o inducidas), según las células afectadas (somáticas o germinales) y según su efecto (perjudiciales, neutras o beneficiosas).</span>",
+    "b) <span class=\"redactado\">Son los factores que aumentan la frecuencia de las mutaciones. Físicos: radiaciones ionizantes (rayos X, rayos gamma) y radiación ultravioleta. Químicos: ácido nitroso, agentes alquilantes, análogos de bases, sustancias del humo del tabaco. Biológicos: algunos virus y transposones.</span>",
+    "c) <span class=\"redactado\">Las mutaciones son la fuente primaria de variabilidad genética, porque crean nuevos alelos. Si una mutación da una ventaja en un ambiente concreto (por ejemplo, tolerar un ambiente extremo), los individuos que la tienen sobreviven y se reproducen más, y el alelo se extiende en la población por selección natural: es beneficiosa. La mayoría son neutras o perjudiciales, porque alteran proteínas necesarias y disminuyen la supervivencia; las que se heredan son las de las células germinales.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 28",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-30",
+   "block": "Genética",
+   "topic": "Mutaciones cromosómicas y genómicas, agentes mutágenos, azar y selección",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Mutaciones:</b><br>a) Diferencias entre mutaciones cromosómicas y genómicas. <span class=\"redactado\">[0,5]</span><br>b) Indique dos agentes mutágenos. <span class=\"redactado\">[0,5]</span><br>c) ¿Las mutaciones son alteraciones al azar o dirigidas hacia un cambio concreto? Razone la respuesta. <span class=\"redactado\">[0,5]</span><br>d) ¿Por qué las mutaciones son la base de la selección en las especies? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Las mutaciones cromosómicas alteran la estructura de un cromosoma (deleciones, duplicaciones, inversiones, translocaciones); las genómicas alteran el número de cromosomas (aneuploidías, como una trisomía, o poliploidías).</span>",
+    "b) <span class=\"redactado\">Por ejemplo, la radiación ultravioleta o los rayos X (físicos) y el ácido nitroso o el benzopireno del tabaco (químicos).</span>",
+    "c) <span class=\"redactado\">Se producen al azar: no están dirigidas hacia un cambio concreto ni aparecen porque el organismo las necesite. Su efecto puede ser perjudicial, neutro o, rara vez, beneficioso según el ambiente.</span>",
+    "d) <span class=\"redactado\">Porque son la fuente primaria de variabilidad genética: crean nuevos alelos, y la selección natural favorece la supervivencia y reproducción de los individuos con variantes ventajosas en su ambiente, de modo que esas variantes aumentan en la población.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 30",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-b-31",
+   "block": "Genética",
+   "topic": "Mutaciones génicas, genómicas y cromosómicas, mutágenos y herencia",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Durante el último año, hemos oído en repetidas ocasiones en diferentes medios de comunicación que pueden aparecer diferentes variantes de un virus debido a que este muta. Sabemos que esto no es exclusivo de los virus y que una célula eucariota también puede sufrir mutaciones. Responda las siguientes preguntas:</b><br>a) ¿Qué es una mutación génica o puntual? Explique brevemente los tipos de mutación génica y las posibles repercusiones de estas. <span class=\"redactado\">[0,4]</span><br>b) ¿Qué es una mutación genómica? <span class=\"redactado\">[0,4]</span><br>c) ¿Y una mutación cromosómica? <span class=\"redactado\">[0,4]</span><br>d) ¿Qué es un agente mutagénico y qué tipos hay? <span class=\"redactado\">[0,4]</span><br>e) Un grupo de individuos ha estado expuesto a un potente agente mutagénico, sufriendo mutaciones génicas. ¿Heredarán sus descendientes dichas alteraciones? Razone la respuesta. <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un cambio en la secuencia de nucleótidos de un gen. Tipos: sustitución de una base por otra (puede ser silenciosa, si da el mismo aminoácido; de cambio de sentido, si cambia el aminoácido; o sin sentido, si aparece un codón de terminación) e inserciones o deleciones de nucleótidos, que, si no son múltiplos de tres, desplazan el marco de lectura y alteran todos los aminoácidos siguientes. Repercusiones: pueden no tener efecto, alterar o anular la función de la proteína o, rara vez, mejorarla.</span>",
+    "b) <span class=\"redactado\">Es una alteración del número de cromosomas: aneuploidías (se gana o pierde algún cromosoma, como una trisomía) o euploidías, como la poliploidía (juegos completos de más).</span>",
+    "c) <span class=\"redactado\">Es una alteración de la estructura de un cromosoma: deleción, duplicación, inversión o translocación de un fragmento.</span>",
+    "d) <span class=\"redactado\">Es un agente que aumenta la frecuencia de las mutaciones. Puede ser físico (radiaciones ionizantes y ultravioleta), químico (ácido nitroso, agentes alquilantes, análogos de bases) o biológico (algunos virus, transposones).</span>",
+    "e) <span class=\"redactado\">Solo si las mutaciones afectan a sus células germinales (las que forman los gametos). Las de las células somáticas no se transmiten a la descendencia, aunque pueden afectar al individuo (por ejemplo, causar un cáncer).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 31",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-32",
+   "block": "Genética",
+   "topic": "Mutaciones: concepto, tipos según células y extensión, significado evolutivo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Mutaciones.</b><br>a) Explique brevemente el concepto de mutaciones e indique los tipos que se pueden dar según las células afectadas y la extensión. <span class=\"redactado\">[1]</span><br>b) Indicar el significado de las mutaciones desde el punto de vista evolutivo. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una mutación es un cambio en el material genético. Según las células afectadas, pueden ser somáticas (no se heredan; afectan solo al individuo) o germinales (afectan a los gametos y se transmiten a la descendencia). Según su extensión, pueden ser génicas o puntuales (cambios en la secuencia de un gen), cromosómicas (cambios en la estructura de un cromosoma) o genómicas (cambios en el número de cromosomas).</span>",
+    "b) <span class=\"redactado\">Son la fuente primaria de variabilidad genética, ya que originan nuevos alelos. Sobre esa variabilidad actúa la selección natural, que favorece a los individuos con variantes ventajosas; así, las mutaciones hacen posible la evolución y la biodiversidad.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 32",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-b-34",
+   "block": "Genética",
+   "topic": "Mutaciones: definición, clasificación, mutágenos y evolución",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes cuestiones sobre las mutaciones.</b><br>a) Definición y clasificación. <span class=\"redactado\">[0,7]</span><br>b) Agentes mutágenos. <span class=\"redactado\">[0,65]</span><br>c) Relación de las mutaciones con la evolución. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una mutación es un cambio en el material genético. Se clasifican según su extensión en génicas, cromosómicas y genómicas; según la célula afectada, en somáticas y germinales; según su causa, en espontáneas e inducidas; y según su efecto, en perjudiciales, neutras y beneficiosas.</span>",
+    "b) <span class=\"redactado\">Son los factores que aumentan la frecuencia de mutación: físicos (radiaciones ionizantes, como los rayos X y gamma, y radiación ultravioleta), químicos (ácido nitroso, agentes alquilantes, análogos de bases) y biológicos (algunos virus, transposones).</span>",
+    "c) <span class=\"redactado\">Las mutaciones son la fuente primaria de variabilidad genética; junto con la recombinación y la reproducción sexual, aportan la variabilidad sobre la que actúa la selección natural, por lo que son la base de la evolución.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 34",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-b-35",
+   "block": "Genética",
+   "topic": "Mutación por sustitución de una base: tipo, agentes, consecuencias y herencia",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En relación con la figura adjunta, responda las siguientes cuestiones:</b><br>a) ¿De qué tipo de mutación se trata? Sea lo más concreto posible. <span class=\"redactado\">[0,5]</span><br>b) ¿Qué tipos de agentes pueden generar mutaciones? <span class=\"redactado\">[0,5]</span><br>c) Exponga qué consecuencias puede tener una mutación de este tipo en relación con la estructura y funcionalidad de las proteínas codificadas por el fragmento de ADN afectado. Razone la respuesta. <span class=\"redactado\">[0,5]</span><br>d) Suponiendo que la mutación representada, aparece en una célula de un individuo pluricelular, ¿Afectará dicha mutación a su descendencia? Razone la respuesta. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es una mutación génica o puntual por sustitución de una base: una G se sustituye por una A (una purina por otra purina, una transición). La nueva base aparece al replicarse el ADN.</span>",
+    "b) <span class=\"redactado\">Agentes físicos (radiaciones ionizantes y ultravioleta), químicos (ácido nitroso, agentes alquilantes, análogos de bases) y biológicos (virus, transposones). También puede ser espontánea, por un error de la ADN polimerasa durante la replicación no corregido.</span>",
+    "c) <span class=\"redactado\">Cambia un solo codón. Si el nuevo codón codifica el mismo aminoácido (por la degeneración del código), la mutación es silenciosa y la proteína no cambia. Si codifica otro aminoácido (cambio de sentido), la proteína puede seguir funcionando o perder su función, según el lugar y el tipo de aminoácido. Si aparece un codón de terminación (sin sentido), la proteína queda incompleta y suele no ser funcional.</span>",
+    "d) <span class=\"redactado\">Solo si la célula es germinal, porque sus gametos llevarán la mutación. Si es una célula somática, la mutación solo pasa a las células que deriven de ella por mitosis y no se transmite a la descendencia.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 35",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-35.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-35.thumb.webp",
+   "imageDesc": "ADN original y ADN replicado: en la cadena de abajo, una G (marcada) aparece sustituida por una A después de la replicación.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-38",
+   "block": "Genética",
+   "topic": "Mutación génica: biomoléculas afectadas, tipos, agentes y consecuencias",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas referentes a las mutaciones:</b><br>a) Indica qué es una mutación génica, a qué tipo de biomoléculas afecta y en qué tipo de biomoléculas se traduce. <span class=\"redactado\">[0,5]</span><br>b) Menciona diferentes tipos de mutaciones génicas ayudándote de un esquema. <span class=\"redactado\">[0,5]</span><br>c) Indica qué agentes pueden producir una mutación génica y qué consecuencias puede tener la misma. Razona tu respuesta <span class=\"redactado\">[0,5]</span><br>d) Razona si todas las mutaciones son negativas o no en los seres a los que afectan. Si no lo son, indica qué ventaja tienen para el organismo mutado. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un cambio en la secuencia de nucleótidos de un gen. Afecta al ADN (un ácido nucleico) y, al transcribirse y traducirse, se refleja en el ARNm y en la proteína codificada.</span>",
+    "b) <span class=\"redactado\">Sustitución (una base cambia por otra), inserción (se añade uno o varios nucleótidos) y deleción (se pierde uno o varios). Esquema: ATG CCA GGT → sustitución ATG CTA GGT; inserción ATG CCA AGG T…; deleción ATG CAG GT… (las dos últimas desplazan el marco de lectura).</span>",
+    "c) <span class=\"redactado\">Agentes físicos (radiaciones UV, rayos X, rayos gamma), químicos (ácido nitroso, agentes alquilantes, benzopireno) y biológicos (virus, transposones); también se producen espontáneamente por errores de replicación. Consecuencias: pueden no tener efecto (silenciosas), cambiar un aminoácido, acortar la proteína o desplazar el marco de lectura y producir una proteína no funcional; pueden causar enfermedades o, en células somáticas, cáncer.</span>",
+    "d) <span class=\"redactado\">No: muchas son neutras y algunas son beneficiosas. Una mutación beneficiosa produce una proteína con una función nueva o mejor en un ambiente determinado (por ejemplo, la resistencia a un antibiótico en una bacteria), con lo que el organismo sobrevive y se reproduce más, y la mutación se extiende por selección natural.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 38",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-b-39",
+   "block": "Genética",
+   "topic": "Mutación génica, espontánea e inducida, mutágenos y valor evolutivo",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En relación con las mutaciones:</b><br>a) Indica qué es una mutación génica y menciona diferentes tipos de mutaciones génicas. <span class=\"redactado\">[0,5]</span><br>b) Indica la diferencia entre mutación espontánea e inducida. Razona tu respuesta. <span class=\"redactado\">[0,5]</span><br>c) Define qué son los agentes mutagénicos y de qué tipo pueden ser. Pon algún ejemplo. <span class=\"redactado\">[0,5]</span><br>d) Las mutaciones pueden ser letales para el individuo que las sufre, sin embargo, son muy importantes desde el punto de vista evolutivo. Explica razonadamente esta aparente contradicción. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es un cambio en la secuencia de nucleótidos de un gen. Tipos: sustituciones (transiciones y transversiones), inserciones y deleciones de nucleótidos.</span>",
+    "b) <span class=\"redactado\">Las espontáneas se producen sin intervención de agentes externos, por errores naturales en la replicación, la recombinación o la reparación del ADN. Las inducidas las provocan agentes mutágenos externos y son mucho más frecuentes en presencia de ellos.</span>",
+    "c) <span class=\"redactado\">Son los agentes que aumentan la frecuencia de mutación. Físicos: radiación ultravioleta, rayos X y gamma. Químicos: ácido nitroso, agentes alquilantes, análogos de bases, sustancias del humo del tabaco. Biológicos: algunos virus y transposones.</span>",
+    "d) <span class=\"redactado\">Para el individuo, una mutación que altera una proteína esencial puede ser letal. Pero para la especie, las mutaciones son la fuente primaria de variabilidad genética: de vez en cuando aparece una mutación ventajosa en un ambiente concreto, y la selección natural hace que se extienda. Sin mutaciones no habría variabilidad ni, por tanto, evolución.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 39",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-b-42",
+   "block": "Genética",
+   "topic": "Mutaciones de los mamuts de la isla de Wrangel",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Según un artículo publicado en febrero de 2020 en la revista Genome Biology and Evolution, un grupo de científicos ha descubierto en los restos de unos mamuts hallados en la isla de Wrangel, que estos animales acumularon un alto número de mutaciones, responsables de numerosas enfermedades, algunas de ellas graves. Conteste a las siguientes cuestiones:</b><br>a) Defina mutación ¿Qué consecuencias suelen tener para el individuo? <span class=\"redactado\">[0,5]</span><br>b) Explique brevemente los tipos de mutaciones puntuales (o génicas) que conozca. <span class=\"redactado\">[0,5]</span><br>c) Suponga que se produce una mutación en el ADN de una célula, ¿qué repercusión tendrá sobre el ARNm transcrito? ¿Y sobre la proteína codificada por el gen afectado? Razone la respuesta. <span class=\"redactado\">[0,5]</span><br>d) ¿Existe alguna diferencia si la mutación se produce en una célula somática o en una célula germinal? Razone la respuesta. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Una mutación es un cambio en el material genético. Para el individuo, la mayoría son neutras (por ejemplo, las silenciosas o las que ocurren en ADN no codificante) o perjudiciales, porque alteran proteínas necesarias y pueden causar enfermedades; muy pocas son beneficiosas.</span>",
+    "b) <span class=\"redactado\">Sustitución de una base por otra (transición o transversión), que cambia un solo codón; inserción y deleción de uno o varios nucleótidos, que, si no son múltiplos de tres, desplazan el marco de lectura.</span>",
+    "c) <span class=\"redactado\">El ARNm se transcribe a partir del ADN, así que llevará el cambio de bases correspondiente (si la mutación está en el gen). En la proteína, el efecto depende del tipo: puede no cambiar (mutación silenciosa, por la degeneración del código), cambiar un aminoácido, quedar incompleta (codón de terminación) o cambiar por completo a partir de la mutación (desplazamiento del marco de lectura).</span>",
+    "d) <span class=\"redactado\">Sí: si ocurre en una célula somática, solo afecta a ese individuo (y a las células que deriven de ella) y no se hereda; si ocurre en una célula germinal, pasa a los gametos y se transmite a la descendencia, por lo que puede extenderse en la población.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 42",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-43",
+   "block": "Genética",
+   "topic": "Mutaciones somáticas y germinales: consecuencias e importancia evolutiva",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En un reciente estudio sobre el cáncer, los investigadores destacaron cómo las mutaciones en las células somáticas pueden conducir al desarrollo de la enfermedad, mientras que las mutaciones en las células germinales pueden transmitirse a las siguientes generaciones. Estas diferencias son fundamentales para entender cómo las mutaciones afectan tanto la salud individual como la evolución de las especies:</b><br>a) ¿Tienen las mismas consecuencias las mutaciones que se producen en las células somáticas que las que se producen en las células germinales? <span class=\"redactado\">[1]</span><br>b) ¿Tendrán la misma importancia evolutiva? Razone las respuestas. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">No. Las mutaciones somáticas afectan solo al individuo y a las células que deriven de la célula mutada; pueden causar enfermedades como el cáncer, pero no se heredan. Las germinales se producen en las células que originan los gametos y se transmiten a la descendencia, que llevará la mutación en todas sus células.</span>",
+    "b) <span class=\"redactado\">No. Solo las germinales tienen importancia evolutiva, porque pasan a la siguiente generación y aportan nueva variabilidad genética a la población, sobre la que actúa la selección natural. Las somáticas desaparecen con el individuo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 43",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-47",
+   "block": "Genética",
+   "topic": "Polirribosoma: ribosomas, ARNm, cadenas polipeptídicas y ARNt",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Observe el esquema y responda a las cuestiones planteadas:</b><br>a) ¿Qué proceso se representa de forma esquemática? <span class=\"redactado\">[0,4]</span><br>b) Identifique con detalle qué se señala con los números1 y 2, y explique su papel en el proceso. <span class=\"redactado\">[0,4]</span><br>c) ¿Qué se indica con el número 3? <span class=\"redactado\">[0,4]</span><br>d) ¿Qué tipo de enlace es necesario para dar lugar a las moléculas señaladas con el número 3? ¿Dónde ocurre este enlace en el proceso del esquema? <span class=\"redactado\">[0,4]</span><br>e) ¿Qué papel desempeña el RNA de transferencia? <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La traducción (síntesis de proteínas) en un polirribosoma o polisoma: varios ribosomas traducen a la vez el mismo ARNm.</span>",
+    "b) <span class=\"redactado\">1: ribosoma, formado por dos subunidades de ARNr y proteínas; se une al ARNm, lo recorre en sentido 5′→3′ y en él se unen los aminoácidos. 2: ARN mensajero, que lleva la información del gen en codones y determina el orden de los aminoácidos.</span>",
+    "c) <span class=\"redactado\">Cadenas polipeptídicas en formación (con su extremo amino, NH₃⁺, libre); son más largas cuanto más avanzado está el ribosoma hacia el extremo 3′.</span>",
+    "d) <span class=\"redactado\">El enlace peptídico, entre el grupo carboxilo de un aminoácido y el grupo amino del siguiente. Se forma en el ribosoma, en la subunidad mayor, catalizado por la peptidil transferasa (actividad del ARNr), durante la elongación.</span>",
+    "e) <span class=\"redactado\">Transporta cada aminoácido hasta el ribosoma y, mediante su anticodón, se aparea con el codón complementario del ARNm, de modo que el aminoácido se coloca en el lugar correcto de la cadena.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 47",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-47.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-47.thumb.webp",
+   "imageDesc": "Un ARNm (2) con cuatro ribosomas (1) que lo recorren de 5′ a 3′; de cada ribosoma sale una cadena de aminoácidos (3), más larga cuanto más avanzado está.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-48",
+   "block": "Genética",
+   "topic": "Transcripción y maduración del ARNm eucariota",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>El esquema que se adjunta representa un importante proceso celular:</b><br>a) ¿Cómo se llama el proceso? <span class=\"redactado\">[0,7]</span><br>b) Sustituya los números por los nombres correspondientes. <span class=\"redactado\">[0,65]</span><br>c) ¿Cómo se llama la molécula obtenida y para qué se usa en la célula? <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La transcripción y la maduración (procesamiento) del ARNm en una célula eucariota.</span>",
+    "b) <span class=\"redactado\">1: ADN (cadenas molde y codificante). 2: ARN transcrito (pre-ARNm o transcrito primario), que crece en sentido 5′→3′. 3: ARN polimerasa (II). 4: caperuza de 7-metilguanosina (m⁷Gppp), añadida en el extremo 5′. 5: exón. 6: intrón. 7: cola de poli-A, añadida en el extremo 3′. 8: corte y empalme (eliminación de los intrones y unión de los exones).</span>",
+    "c) <span class=\"redactado\">ARNm maduro. Sale del núcleo al citoplasma y se traduce en los ribosomas: sirve de molde para la síntesis de una proteína.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 48",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-48.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-48.thumb.webp",
+   "imageDesc": "Arriba, la ARN polimerasa (3) transcribe el ADN (1) y sale un ARN (2) con caperuza (4); en medio, el pre-ARNm con caperuza Gppp, exones (5), intrones (6) y cola AAAA (7); abajo, tras el paso 8, el ARNm maduro sin intrones.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-49",
+   "block": "Genética",
+   "topic": "Transcripción: cadenas de ADN, ARN y ARN polimerasa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Observe atentamente este esquema, y conteste a las cuestiones planteadas:</b><br>a) ¿Qué proceso representa el esquema? <span class=\"redactado\">[0,5]</span><br>b) Identifique lo señalado con los números 1, 2 y 3. <span class=\"redactado\">[0,5]</span><br>c) Describa con detalle qué es lo que está ocurriendo <span class=\"redactado\">[0,5]</span><br>d) ¿Qué tarea lleva a cabo la enzima que es la principal responsable de que esto ocurra? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La transcripción.</span>",
+    "b) <span class=\"redactado\">1: cadena codificante del ADN (la que no se copia). 2: cadena molde del ADN. 3: ARN (ARNm) en síntesis, que se va separando del molde.</span>",
+    "c) <span class=\"redactado\">La doble hélice se abre en una zona (burbuja de transcripción). La ARN polimerasa recorre la cadena molde en sentido 3′→5′ y une ribonucleótidos complementarios (A con U, T con A, G con C, C con G) al extremo 3′ del ARN, que crece en sentido 5′→3′. Detrás, el ARN se separa y el ADN vuelve a cerrarse.</span>",
+    "d) <span class=\"redactado\">La ARN polimerasa reconoce el promotor, abre la doble hélice, selecciona los ribonucleótidos complementarios al molde y forma los enlaces fosfodiéster entre ellos (en sentido 5′→3′), hasta que llega a la señal de terminación y libera el ARN.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 49",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-49.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-49.thumb.webp",
+   "imageDesc": "Burbuja de ADN abierta: la cadena 1 arriba, la cadena 2 abajo con un ARN (3) emparejado que sale hacia la izquierda; nucleótidos libres se incorporan a su extremo 3′.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-50",
+   "block": "Genética",
+   "topic": "Horquilla de replicación: hebras, cebadores y fragmentos de Okazaki",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Observe el esquema que simplifica un importante proceso y conteste a las siguientes cuestiones:</b><br>a) ¿Qué proceso representa? <span class=\"redactado\">[0,5]</span><br>b) ¿A qué corresponde lo indicado por cada uno de los números 1, 2, 3, 4 y 5? <span class=\"redactado\">[0,5]</span><br>c) Explique de forma esquemática lo que está ocurriendo <span class=\"redactado\">[0,5]</span><br>d) ¿Qué papel desempeñan las moléculas indicadas con el número 4? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La replicación del ADN (una horquilla de replicación).</span>",
+    "b) <span class=\"redactado\">1: hebra molde (cadena original) de la hebra conductora. 2: hebra conductora, que se sintetiza de forma continua, en sentido 5′→3′, hacia la horquilla. 3: hebra molde de la hebra retardada. 4: cebador de ARN. 5: fragmento de Okazaki (con su cebador), un tramo de la hebra retardada.</span>",
+    "c) <span class=\"redactado\">La helicasa separa las dos cadenas y la horquilla avanza (flecha azul). La ADN polimerasa solo sintetiza en sentido 5′→3′ a partir de un cebador: en una hebra lo hace de forma continua, hacia la horquilla (hebra conductora); en la otra, de forma discontinua, en fragmentos de Okazaki que se alejan de la horquilla y empiezan cada uno con un cebador (hebra retardada). Después se eliminan los cebadores, se rellenan los huecos con ADN y la ADN ligasa une los fragmentos.</span>",
+    "d) <span class=\"redactado\">Son cebadores: fragmentos cortos de ARN sintetizados por la primasa, que aportan el extremo 3′-OH que necesita la ADN polimerasa para empezar a añadir nucleótidos (no puede iniciar una cadena por sí misma).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 50",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-50.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-50.thumb.webp",
+   "imageDesc": "Horquilla: arriba, la hebra 1 (molde) con la hebra 2 que se alarga hacia la horquilla; abajo, la hebra 3 (molde) con varios trozos naranjas (4) y tramos sintetizados (5) que se alejan de la horquilla; una flecha azul indica el avance.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-52",
+   "block": "Genética",
+   "topic": "Replicación del ADN: fase, característica, estructuras de la horquilla y orgánulos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda los siguientes apartados:</b><br>a) ¿Cómo se llama el proceso representado? ¿Qué finalidad tiene? <span class=\"redactado\">[0,35]</span><br>b) ¿En qué fase del ciclo celular se produce? <span class=\"redactado\">[0,35]</span><br>c) Cite una característica de dicho proceso. Explíquela en un par de líneas. <span class=\"redactado\">[0,35]</span><br>d) Identifique las estructuras marcadas con letras (a-e) <span class=\"redactado\">[0,35]</span><br>e) ¿Cuál es el motivo de que las estructuras “a” y “b” no se sinteticen de igual manera? Explique brevemente las diferencias. <span class=\"redactado\">[0,3]</span><br>f) ¿En qué orgánulo u orgánulos aparece este proceso? <span class=\"redactado\">[0,3]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La replicación del ADN. Su finalidad es obtener dos copias idénticas del ADN para que cada célula hija reciba la misma información genética en la división celular.</span>",
+    "b) <span class=\"redactado\">En la fase S de la interfase.</span>",
+    "c) <span class=\"redactado\">Por ejemplo, es semiconservativa: cada molécula hija conserva una cadena original y tiene otra nueva, sintetizada usando la original como molde. También es bidireccional, con dos horquillas que avanzan en sentidos opuestos desde cada origen, y la síntesis va en sentido 5′→3′.</span>",
+    "d) <span class=\"redactado\">a: hebra conductora (continua). b: hebra retardada (discontinua). c: hebra molde (cadena original). d: fragmentos de Okazaki con sus cebadores de ARN. e: helicasa, que separa las dos cadenas en la horquilla.</span>",
+    "e) <span class=\"redactado\">Porque las dos cadenas de ADN son antiparalelas y la ADN polimerasa solo sintetiza en sentido 5′→3′. Así, la hebra a crece hacia la horquilla de forma continua, con un solo cebador, mientras que la b crece en sentido contrario al avance de la horquilla, de forma discontinua, en fragmentos de Okazaki que necesitan cada uno su cebador y que después se unen con la ADN ligasa.</span>",
+    "f) <span class=\"redactado\">En el núcleo, las mitocondrias y los cloroplastos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 52",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-52.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-52.thumb.webp",
+   "imageDesc": "Horquilla de replicación que avanza hacia la derecha: a, hebra nueva continua (flecha azul); b, recuadro con la hebra nueva discontinua; c, hebra molde; d, fragmentos con sus cebadores; e, enzima amarilla en la horquilla.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-53",
+   "block": "Genética",
+   "topic": "Transcripción y traducción simultáneas en una célula procariota",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda las siguientes preguntas:</b><br>a) ¿Qué proceso o procesos celulares están representados en la figura? <span class=\"redactado\">[0,7]</span><br>b) Cite el nombre de las estructuras señaladas con las letras A, B, C, D, E y F. <span class=\"redactado\">[0,65]</span><br>c) ¿La figura representada pertenece a una célula eucariota o procariota? Razónelo adecuadamente. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La transcripción y la traducción, que ocurren a la vez.</span>",
+    "b) <span class=\"redactado\">A: ADN. B: ARNm. C: ARN polimerasa. D: ribosoma. E: cadena polipeptídica. F: ARN de transferencia.</span>",
+    "c) <span class=\"redactado\">A una célula procariota: los ribosomas traducen el ARNm mientras todavía se está transcribiendo. Esto solo es posible si no hay núcleo; en las eucariotas la transcripción ocurre en el núcleo, el ARNm madura y sale al citoplasma antes de traducirse.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 53",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-53.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-53.thumb.webp",
+   "imageDesc": "Una doble hélice de ADN (A) con varias ARN polimerasas (C); de cada una sale un ARNm (B) al que ya se han unido ribosomas (D) que forman cadenas de aminoácidos (E); también hay ARNt sueltos (F).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-57",
+   "block": "Genética",
+   "topic": "Expresión génica: transcripción y traducción",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En el esquema se representa un proceso metabólico fundamental, que se realiza en todas las células.</b><br>a) Identifique el proceso, señalando qué representa cada una de las letras. <span class=\"redactado\">[1]</span><br>b) Describa brevemente el proceso representado, indicando las partes de la célula en las que ocurre. <span class=\"redactado\">[1]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">La expresión de la información genética: la transcripción (de a a b) y la traducción (g). a: ADN; h: cadena codificante del ADN; b: ARNm; c: ribosoma; d: ARNt ya descargado que sale del ribosoma; e: ARNt cargado con un aminoácido que entra en el ribosoma; f: cadena polipeptídica en formación; g: traducción.</span>",
+    "b) <span class=\"redactado\">En la transcripción, la ARN polimerasa copia una de las cadenas del ADN (la molde) en un ARNm, uniendo ribonucleótidos complementarios en sentido 5′→3′. En la traducción, el ribosoma se une al ARNm y lo recorre de 5′ a 3′ desde el codón de inicio (AUG); los ARNt llevan los aminoácidos, su anticodón se aparea con cada codón y en el ribosoma se forman los enlaces peptídicos, hasta llegar a un codón de terminación (aquí, UGA), que libera la proteína. En eucariotas, la transcripción ocurre en el núcleo (y en mitocondrias y cloroplastos) y la traducción en los ribosomas del citoplasma (libres o en el retículo endoplasmático rugoso); en procariotas, ambas en el citoplasma.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 57",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-57.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-57.thumb.webp",
+   "imageDesc": "Arriba, una burbuja de ADN (a; h, la cadena que no se copia) de la que sale un ARN (b); la flecha g lleva a un ribosoma (c) sobre el ARNm AAUGGUAUCAGCUACAAAUUGCGAUGA, con un ARNt que sale (d), otro cargado que entra (e) y la cadena de aminoácidos (f).",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-59",
+   "block": "Genética",
+   "topic": "Número de aminoácidos en eucariotas y procariotas; replicación procariota y eucariota",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": true,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Responda las siguientes cuestiones:</b><br>a) Si una cadena de ADN de 300 nucleótidos codifica para una proteína que se sintetiza en el hígado, i) ¿podemos saber el número de aminoácidos que tendrá esa proteína? ii) ¿Y si se trata de un ADN bacteriano? Razone la respuesta en ambos casos. <span class=\"redactado\">[0,5]</span><br>b) Indique qué representan en el dibujo los procesos A y B y razone a qué tipo celular corresponde cada uno de ellos. <span class=\"redactado\">[0,5]</span><br>c) ¿Qué nombre reciben las estructuras C-E? <span class=\"redactado\">[0,5]</span><br>d) Nombre 2 enzimas implicadas en llevar a cabo este proceso celular y mencione su función en el mismo. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">i) No con exactitud: en una célula del hígado (eucariota) el gen tiene intrones, que se eliminan del ARNm, y regiones que no se traducen, de modo que solo podemos decir que tendrá menos de 100 aminoácidos (300/3 codones, menos el de terminación). ii) En una bacteria los genes no tienen intrones, así que se puede calcular mejor: 300/3 = 100 codones; si toda la secuencia es codificante, 99 aminoácidos, ya que el último es el codón de terminación.</span>",
+    "b) <span class=\"redactado\">A: replicación de un ADN circular con un único origen de replicación, del que salen dos horquillas en sentidos opuestos: célula procariota (bacteria). B: replicación de un ADN lineal con varios orígenes de replicación a la vez: célula eucariota, cuyo ADN es mucho más largo.</span>",
+    "c) <span class=\"redactado\">Burbujas u ojos de replicación (cada una formada a partir de un origen de replicación, con dos horquillas).</span>",
+    "d) <span class=\"redactado\">Por ejemplo, la helicasa, que separa las dos cadenas rompiendo los puentes de hidrógeno; la ADN polimerasa, que sintetiza la nueva cadena en sentido 5′→3′ y corrige errores; también la primasa (sintetiza los cebadores), la ADN ligasa (une los fragmentos de Okazaki) o la topoisomerasa (elimina las tensiones de superenrollamiento).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 59",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "imgSrc": "assets/figuras/historico/aragon/aragon-b-59.webp",
+   "imgThumb": "assets/figuras/historico/aragon/aragon-b-59.thumb.webp",
+   "imageDesc": "A: cromosoma circular con una burbuja de replicación y dos horquillas; B: ADN lineal con tres burbujas de replicación (C, D y E) que se abren en ambos sentidos.",
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-60",
+   "block": "Genética",
+   "topic": "Código genético; transcripción y traducción en procariotas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Explique brevemente:</b><br>a) Código genético. <span class=\"redactado\">[0,7]</span><br>b) Mecanismo de transcripción en procariotas. <span class=\"redactado\">[0,65]</span><br>c) Mecanismo de traducción o biosíntesis de proteínas en procariotas. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Correspondencia entre los codones (tripletes de bases) del ARNm y los aminoácidos de las proteínas. Es universal, degenerado, sin solapamiento y continuo, con un codón de inicio (AUG) y tres de terminación (UAA, UAG, UGA).</span>",
+    "b) <span class=\"redactado\">Iniciación: la ARN polimerasa (con el factor sigma) reconoce el promotor, se une a él y abre la doble hélice. Elongación: recorre la cadena molde en sentido 3′→5′ y une ribonucleótidos complementarios, de modo que el ARN crece en sentido 5′→3′. Terminación: al llegar a una señal de terminación se separa del ADN y libera el ARN, que no necesita madurar.</span>",
+    "c) <span class=\"redactado\">Iniciación: la subunidad pequeña del ribosoma se une al ARNm, el ARNt iniciador (con formilmetionina) se aparea con el codón AUG y se une la subunidad grande. Elongación: un ARNt cargado entra en el sitio A, se forma el enlace peptídico con la cadena del sitio P y el ribosoma avanza un codón (translocación), mientras sale el ARNt descargado. Terminación: al llegar a un codón de terminación entra un factor de liberación y se libera la proteína; el ribosoma se separa. En procariotas, la traducción empieza mientras el ARNm aún se está transcribiendo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 60",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-b-63",
+   "block": "Genética",
+   "topic": "Replicación: fase, orgánulos, semiconservativa, fragmentos de Okazaki y ligasa",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda las siguientes preguntas relacionadas con la replicación del ADN:</b><br>a) ¿En qué fase del ciclo celular se produce? ¿En qué orgánulos se produce? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué significa que es un proceso semiconservativo? <span class=\"redactado\">[0,5]</span><br>c) ¿Qué son los fragmentos de Okazaki? ¿Qué finalidad tienen? ¿Cómo se generan? <span class=\"redactado\">[0,5]</span><br>d) ¿Qué función tiene la ADN ligasa? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">En la fase S de la interfase. En el núcleo, y también en las mitocondrias y los cloroplastos, que tienen su propio ADN.</span>",
+    "b) <span class=\"redactado\">Que cada molécula hija de ADN está formada por una cadena original (que sirvió de molde) y una cadena nueva.</span>",
+    "c) <span class=\"redactado\">Son fragmentos cortos de ADN, cada uno iniciado con un cebador de ARN, que forman la hebra retardada. Como la ADN polimerasa solo sintetiza en sentido 5′→3′ y las cadenas son antiparalelas, una de las hebras tiene que sintetizarse de forma discontinua, en sentido contrario al avance de la horquilla: su finalidad es permitir la replicación de esa hebra. Se generan cuando la primasa sintetiza un cebador cerca de la horquilla y la ADN polimerasa lo alarga hasta llegar al fragmento anterior.</span>",
+    "d) <span class=\"redactado\">Une los fragmentos de Okazaki (una vez eliminados los cebadores y rellenados los huecos), formando un enlace fosfodiéster entre ellos, de modo que la hebra retardada queda continua.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 63",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-b-65",
+   "block": "Genética",
+   "topic": "Horquilla de replicación, hebras conductora y retardada, fragmentos de Okazaki y complejo de replicación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>Recientemente, un artículo de una revista científica explicó cómo se han hecho grandes avances en la comprensión de los mecanismos de replicación del ADN, lo que podría tener implicaciones en el tratamiento de enfermedades genéticas. Este estudio detalla cómo el ADN se copia con precisión en las células antes de que se dividan, gracias a la acción de estructuras y procesos clave durante la replicación:</b><br>a) horquilla de replicación, <span class=\"redactado\">[0,4]</span><br>b) hebra conductora, <span class=\"redactado\">[0,4]</span><br>c) hebra retardada, <span class=\"redactado\">[0,4]</span><br>d) fragmentos de Okazaki, y <span class=\"redactado\">[0,4]</span><br>e) complejo de replicación. <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Horquilla de replicación: zona en forma de Y en la que la doble hélice se está abriendo (por la helicasa) y en la que se sintetizan las nuevas cadenas; a partir de cada origen avanzan dos horquillas en sentidos opuestos.</span>",
+    "b) <span class=\"redactado\">Hebra conductora (adelantada): la que se sintetiza de forma continua, en sentido 5′→3′, en la misma dirección en que avanza la horquilla, con un solo cebador.</span>",
+    "c) <span class=\"redactado\">Hebra retardada: la que se sintetiza de forma discontinua, en sentido contrario al avance de la horquilla, en fragmentos que después se unen.</span>",
+    "d) <span class=\"redactado\">Fragmentos de Okazaki: tramos cortos de ADN de la hebra retardada, cada uno iniciado con un cebador de ARN; después se eliminan los cebadores, se rellenan los huecos y la ADN ligasa los une.</span>",
+    "e) <span class=\"redactado\">Complejo de replicación (replisoma): conjunto de enzimas y proteínas que actúan juntas en la horquilla: helicasa, topoisomerasa, proteínas SSB que estabilizan las cadenas separadas, primasa, ADN polimerasas y ADN ligasa.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 65",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-66",
+   "block": "Genética",
+   "topic": "Nucleótidos, pares de bases, características de la replicación y cadena molde de un ARNm",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "Referente al material hereditario, su replicación y expresión:<br>a) Ácidos nucleicos: indique los tres componentes de un nucleótido de ADN. ¿Qué bases se unen por dos puentes de hidrógeno? ¿Qué bases se unen por tres puentes de hidrógeno? ¿Cuáles son las bases púricas? ¿Cuáles las pirimidínicas? <span class=\"redactado\">[0,7]</span><br>b) Indique las tres características de la replicación del ADN y qué significa cada una de ellas. <span class=\"redactado\">[0,65]</span><br>c) Determine la secuencia de nucleótidos y polaridad de la cadena de ADN a partir de la cual se transcribió el siguiente fragmento de ARNm: 5′ AGGUUUAACC 3′. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Un grupo fosfato, una desoxirribosa y una base nitrogenada. A y T se unen por dos puentes de hidrógeno; G y C, por tres. Bases púricas: adenina y guanina. Pirimidínicas: citosina, timina (y uracilo, en el ARN).</span>",
+    "b) <span class=\"redactado\">Semiconservativa: cada molécula hija tiene una cadena original y otra nueva. Bidireccional: desde cada origen avanzan dos horquillas en sentidos opuestos. Semidiscontinua: una hebra se sintetiza de forma continua (conductora) y la otra en fragmentos de Okazaki (retardada), porque la síntesis siempre es en sentido 5′→3′.</span>",
+    "c) <span class=\"redactado\">La cadena molde es complementaria y antiparalela al ARNm: 3′ TCCAAATTGG 5′ (o, escrita al revés, 5′ GGTTAAACCT 3′).</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 66",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-b-67",
+   "block": "Genética",
+   "topic": "Replicación, transcripción y traducción en eucariotas; codón y anticodón",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Respecto a la expresión génica en células eucariotas:</b><br>a) Indique cómo se denomina el proceso de síntesis de ADN, en qué dirección se sintetiza una cadena de ADN, cómo se denomina la enzima que lo realiza y en qué compartimento celular ocurre. <span class=\"redactado\">[0,7]</span><br>b) Defina brevemente los procesos de transcripción y traducción e indique en qué compartimento celular ocurre cada uno de ellos. <span class=\"redactado\">[0,65]</span><br>c) Explique brevemente qué es un codón y un anticodón. <span class=\"redactado\">[0,65]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es la replicación. La nueva cadena se sintetiza en sentido 5′→3′, la enzima es la ADN polimerasa y ocurre en el núcleo (también en las mitocondrias y los cloroplastos).</span>",
+    "b) <span class=\"redactado\">Transcripción: síntesis de un ARN complementario a una de las cadenas de un gen (la molde), por la ARN polimerasa; ocurre en el núcleo. Traducción: síntesis de una proteína a partir de la información del ARNm, en los ribosomas, con la participación de los ARNt; ocurre en el citoplasma (ribosomas libres o del retículo endoplasmático rugoso).</span>",
+    "c) <span class=\"redactado\">Codón: triplete de bases del ARNm que codifica un aminoácido o una señal de inicio o terminación. Anticodón: triplete del ARNt complementario de un codón, que permite colocar el aminoácido en su lugar.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 67",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-b-71",
+   "block": "Genética",
+   "topic": "Cromatina, cromátida, centrómero y cromosomas homólogos",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": true,
+   "q": "<b>En 2024, un documental popular sobre la genética de los seres humanos destacó cómo la comprensión de los cromosomas ha permitido avances importantes en medicina, como el diagnóstico de enfermedades hereditarias y el desarrollo de terapias génicas. El documental también explicó los conceptos fundamentales de la teoría cromosómica de la herencia, esenciales para entender cómo se transmite la información genética. Basado en el documental y los avances en genética, defina los siguientes conceptos relacionados con la teoría cromosómica de la herencia:</b><br>a) Cromatina. <span class=\"redactado\">[0,5]</span><br>b) Cromátida. <span class=\"redactado\">[0,5]</span><br>c) Centrómero. <span class=\"redactado\">[0,5]</span><br>d) Cromosomas homólogos. <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Cromatina: complejo de ADN y proteínas (sobre todo histonas) que forma el material genético del núcleo de las células eucariotas en interfase, más o menos condensado (eucromatina y heterocromatina).</span>",
+    "b) <span class=\"redactado\">Cromátida: cada una de las dos mitades longitudinales de un cromosoma duplicado; las dos cromátidas hermanas son copias idénticas formadas en la replicación y unidas por el centrómero.</span>",
+    "c) <span class=\"redactado\">Centrómero: constricción primaria del cromosoma que une las dos cromátidas hermanas; en él están los cinetocoros, donde se unen los microtúbulos del huso durante la división.</span>",
+    "d) <span class=\"redactado\">Cromosomas homólogos: pareja de cromosomas, uno de origen paterno y otro materno, con la misma forma y tamaño y los mismos genes en los mismos lugares (loci), aunque pueden tener alelos distintos.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 71",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": true
+  },
+  {
+   "id": "pau2025-aragon-b-73",
+   "block": "Genética",
+   "topic": "Bases del ADN y del ARN de los virus; la cápsida",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>En el DNA bicatenario de un virus:</b><br>a) ¿Qué tipos de bases nitrogenadas podríamos encontrar? <span class=\"redactado\">[0,5]</span><br>b) ¿Qué proporciones cuantitativas podría esperar entre dichas bases? <span class=\"redactado\">[0,5]</span><br>c) En el caso de un virus con RNA monocatenario ¿qué tipos bases nitrogenadas esperaría encontrar? <span class=\"redactado\">[0,5]</span><br>d) ¿Qué es la cápsida de un virus? <span class=\"redactado\">[0,5]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Adenina, guanina, citosina y timina.</span>",
+    "b) <span class=\"redactado\">Por la complementariedad de bases, A = T y G = C (y la suma de purinas igual a la de pirimidinas, A + G = T + C), según las reglas de Chargaff.</span>",
+    "c) <span class=\"redactado\">Adenina, guanina, citosina y uracilo; al ser monocatenario no tiene por qué cumplir A = U ni G = C.</span>",
+    "d) <span class=\"redactado\">Es la cubierta de proteína que rodea y protege el ácido nucleico del virus. Está formada por subunidades llamadas capsómeros y puede tener simetría helicoidal, icosaédrica o compleja; interviene en el reconocimiento y la unión a la célula hospedadora.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 73",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-b-75",
+   "block": "Genética",
+   "topic": "Cromosoma, cromatina y cromátidas hermanas",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "puntos": 2,
+   "competencial": false,
+   "q": "<b>Responda a las siguientes cuestiones:</b><br>a) ¿Qué es un cromosoma? <span class=\"redactado\">[0,4]</span><br>b) ¿Cómo se relaciona con la cromatina? <span class=\"redactado\">[0,4]</span><br>c) ¿Cuál es la razón de hablar de cromátidas \"hermanas\"? <span class=\"redactado\">[0,4]</span><br>d) ¿Cuándo se forman las cromátidas hermanas? <span class=\"redactado\">[0,4]</span><br>e) ¿Hay alguna situación en que las cromátidas hermanas puedan ser diferentes? <span class=\"redactado\">[0,4]</span> <span class=\"redactado\"><i>(2 puntos)</i></span>",
+   "c": [
+    "a) <span class=\"redactado\">Es cada una de las estructuras en que se organiza el ADN de una célula, asociado a proteínas. En eucariotas, se ve muy condensado durante la división celular, con su forma característica.</span>",
+    "b) <span class=\"redactado\">Es la misma molécula de ADN y proteínas en distinto grado de condensación: en interfase se encuentra como cromatina, dispersa, y al empezar la división se condensa y forma los cromosomas.</span>",
+    "c) <span class=\"redactado\">Porque son dos copias idénticas de la misma molécula de ADN, obtenidas en la replicación, unidas por el centrómero.</span>",
+    "d) <span class=\"redactado\">En la fase S de la interfase, al replicarse el ADN.</span>",
+    "e) <span class=\"redactado\">Sí: si durante la replicación se produce una mutación que no se repara, o tras el sobrecruzamiento (recombinación) de la profase I de la meiosis, en el que las cromátidas intercambian fragmentos con las del cromosoma homólogo.</span>"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 75",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   },
+   "isNew": false
+  },
+  {
+   "id": "pau2025-aragon-b-25+40",
+   "block": "Genética",
+   "topic": "El código genético: características y el codón · Inserción o deleción de un nucleótido: desplazamiento del marco de lectura",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> <b>El código genético:</b><br>a) Características<br>b) El codón <i>(1 punto)</i><br><br><b>II.</b> Imagine que usted es parte de un equipo de genética que investiga las causas de enfermedades hereditarias. Durante su trabajo, descubre que una mutación en la secuencia codificante de un gen ha provocado la ganancia o pérdida de un nucleótido, y desea comprender cómo esto afecta a la proteína resultante. a) Explique de qué manera la ganancia o pérdida de un nucleótido en la secuencia codificante de un gen, como consecuencia de una mutación, puede alterar la proteína codificada. Razone su respuesta considerando el efecto en el marco de lectura y en la función de la proteína. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> a) <span class=\"redactado\">Universal (con excepciones), degenerado (varios codones por aminoácido), sin solapamiento y continuo o sin comas; tiene un codón de inicio (AUG, metionina) y tres de terminación (UAA, UAG, UGA).</span>",
+    "<b>I.</b> b) <span class=\"redactado\">Triplete de bases consecutivas del ARNm que codifica un aminoácido concreto o una señal de inicio o de terminación de la traducción. Hay 64 codones: 61 codifican aminoácidos y 3 son de terminación.</span>",
+    "<b>II.</b> a) <span class=\"redactado\">El ARNm se lee en tripletes consecutivos, sin comas, desde el codón de inicio. Si se gana o se pierde un nucleótido, se desplaza el marco de lectura: cambian todos los codones a partir de ese punto, de modo que la secuencia de aminoácidos cambia por completo desde la mutación y a menudo aparece un codón de terminación prematuro. La proteína resultante tiene otra secuencia, se pliega de otra forma o queda incompleta, por lo que normalmente pierde su función, lo que puede causar una enfermedad hereditaria. Cuanto más cerca del inicio del gen esté la mutación, mayor es el daño.</span>"
+   ],
+   "isNew": true,
+   "competencial": true,
+   "unida": [
+    "pau2025-aragon-b-25",
+    "pau2025-aragon-b-40"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 25 + Bloque B · Genética molecular y evolución, pregunta 40",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-b-44+61",
+   "block": "Genética",
+   "topic": "Célula sin ARN polimerasa · Transcripción en procariotas: iniciación, elongación y terminación",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> Si debido a una mutación, una célula no tuviera actividad ARN polimerasa, ¿qué proceso no se produciría y por qué? <i>(1 punto)</i><br><br><b>II.</b> Descripción general del proceso de transcripción en procariotas: a) iniciación, elongación y terminación. (No se exigirá el conocimiento de la maduración de RNAs ribosómico y transferente). <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">No se produciría la transcripción, porque la ARN polimerasa es la enzima que sintetiza ARN a partir del molde de ADN. Sin ARN no hay ARNm, ARNt ni ARNr, de modo que tampoco habría traducción ni síntesis de proteínas, y la célula no podría expresar sus genes. Además, la primasa, que es una ARN polimerasa distinta, sintetiza los cebadores de la replicación, de modo que esta seguiría produciéndose.</span>",
+    "<b>II.</b> a) <span class=\"redactado\">Iniciación: la ARN polimerasa, gracias al factor sigma, reconoce el promotor (secuencia de ADN anterior al gen), se une a él y abre la doble hélice. Elongación: la ARN polimerasa recorre la cadena molde en sentido 3′→5′ y añade ribonucleótidos complementarios (A-U, T-A, G-C, C-G), formando enlaces fosfodiéster, de modo que el ARN crece en sentido 5′→3′; detrás, el ADN se cierra. Terminación: al llegar a una secuencia de terminación (por ejemplo, una zona que forma una horquilla en el ARN), la polimerasa se detiene, se separa del ADN y libera el ARN, que en procariotas puede traducirse ya mientras se forma.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-b-44",
+    "pau2025-aragon-b-61"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 44 + Bloque B · Genética molecular y evolución, pregunta 61",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
+    "criterios": null,
+    "examen_anio": 2025,
+    "verificado": true
+   }
+  },
+  {
+   "id": "pau2025-aragon-b-62+64",
+   "block": "Genética",
+   "topic": "La transcripción: descripción global y significado · Dos diferencias en la replicación procariota y eucariota",
+   "anio": 2025,
+   "etiqueta": "Banco Aragón",
+   "hasImg": false,
+   "q": "<b>I.</b> La transcripción: descripción global del proceso y su significado en las células (qué se transcribe y qué papel tienen los transcritos). <i>(1 punto)</i><br><br><b>II.</b> Indique dos diferencias respecto al proceso de replicación entre una célula procariota y una célula eucariota. <i>(1 punto)</i>",
+   "puntos": 2,
+   "c": [
+    "<b>I.</b> <span class=\"redactado\">La transcripción es la síntesis de una molécula de ARN complementaria a un fragmento de una de las cadenas del ADN (la cadena molde), catalizada por la ARN polimerasa, en sentido 5′→3′; tiene lugar en tres etapas: iniciación (en el promotor), elongación y terminación. Se transcriben los genes, es decir, fragmentos concretos del ADN, y no todo el ADN a la vez: cada célula transcribe los genes que necesita. Los transcritos son el ARNm, que lleva la información a los ribosomas para fabricar proteínas; el ARNt, que transporta los aminoácidos; y el ARNr, que forma los ribosomas. Así, la transcripción es el primer paso de la expresión génica; en eucariotas, ocurre en el núcleo y los ARN maduran antes de salir al citoplasma.</span>",
+    "<b>II.</b> <span class=\"redactado\">Por ejemplo: en procariotas hay un único origen de replicación en un ADN circular, mientras que en eucariotas hay muchos orígenes en cada molécula de ADN lineal, porque es mucho más larga; en procariotas la replicación es más rápida y los fragmentos de Okazaki más largos (unos 1000-2000 nucleótidos) que en eucariotas (unos 100-200). También: en eucariotas el ADN está asociado a histonas, que hay que duplicar, y hay más tipos de ADN polimerasas; además, sus extremos (telómeros) tienen un problema especial que resuelve la telomerasa.</span>"
+   ],
+   "isNew": false,
+   "competencial": false,
+   "unida": [
+    "pau2025-aragon-b-62",
+    "pau2025-aragon-b-64"
+   ],
+   "origen": {
+    "documento": "Banco de preguntas de la comisión de Biología de Aragón (PAU 2025) · Bloque B · Genética molecular y evolución",
+    "referencia": "Bloque B · Genética molecular y evolución, pregunta 62 + Bloque B · Genética molecular y evolución, pregunta 64",
+    "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/BANCO DE PREGUNTAS ELABORADO POR LA COMISIÓN DE ARAGÓN/2 PAU 2025_BLOQUE B_Genetica Molecular y Evolucion.pdf",
     "criterios": null,
     "examen_anio": 2025,
     "verificado": true
