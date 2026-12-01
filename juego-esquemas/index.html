@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taller de Esquemas · BioCelia</title>
+<meta name="description" content="Juego para practicar los esquemas y dibujos de Biología de la PAU: rotular estructuras, dibujar y autocorregirse, y reconocer imágenes. Modo individual y modo clase por equipos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Manrope:wght@400;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --tinta:#14212e; --suave:#4f5f6f; --linea:#d9e2ea; --fondo:#f2f6f8; --marca:#0e8f74; --marca2:#0f4c81;
+          --bien:#1e8e4e; --mal:#c8423b; --aviso:#c77d00; --papel:#fff; }
+  * { box-sizing:border-box }
+  body { margin:0; background:var(--fondo); color:var(--tinta); font-family:'Manrope','Segoe UI',system-ui,sans-serif; line-height:1.5 }
+  h1,h2,h3 { font-family:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif; margin:0; text-wrap:balance }
+  button { font:inherit; cursor:pointer }
+  .te { max-width:1120px; margin:0 auto; padding:18px 16px 40px }
+  .te-cab { display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center; justify-content:space-between; margin-bottom:14px }
+  .te-cab h1 { font-size:clamp(1.7rem,4vw,2.4rem); font-weight:800; letter-spacing:-.02em }
+  .te-cab h1 span { color:var(--marca) }
+  .te-eti { font:600 .74rem 'IBM Plex Mono',monospace; letter-spacing:.14em; text-transform:uppercase; color:var(--marca) }
+  .volver { color:var(--marca2); font-weight:700; text-decoration:none }
+  .tarjeta { background:var(--papel); border:1px solid var(--linea); border-radius:16px; padding:18px; box-shadow:0 14px 30px -26px rgba(20,40,60,.5) }
+  .te-intro p { margin:.2rem 0 .8rem; color:var(--suave); max-width:70ch }
+  .modos { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:10px 0 16px }
+  .modo { text-align:left; background:#fff; border:2px solid var(--linea); border-radius:14px; padding:14px; color:var(--tinta) }
+  .modo b { display:block; font-family:'Bricolage Grotesque',sans-serif; font-size:1.12rem; margin-bottom:4px }
+  .modo span { color:var(--suave); font-size:.92rem }
+  .modo[aria-pressed="true"] { border-color:var(--marca); background:#eaf7f3 }
+  .fila { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:10px 0 }
+  .fila label { font-weight:700; font-size:.92rem }
+  select, input[type=text], input[type=number] { font:inherit; padding:8px 10px; border:1px solid #b9c7d3; border-radius:10px; background:#fff; min-width:0 }
+  .boton { background:var(--marca); color:#fff; border:0; border-radius:12px; padding:11px 18px; font-weight:800 }
+  .boton:hover { filter:brightness(1.07) }
+  .boton.sec { background:#fff; color:var(--marca2); border:2px solid #b9c7d3 }
+  .boton:disabled { opacity:.45; cursor:default }
+  .equipos { display:none; gap:8px; flex-wrap:wrap }
+  .equipos.ver { display:flex }
+  .equipos input { width:150px }
+  .marcador { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:10px }
+  .marcador div { background:#fff; border:2px solid var(--linea); border-radius:12px; padding:6px 12px; font-weight:800 }
+  .marcador div.turno { border-color:var(--aviso); background:#fff7e8 }
+  .marcador small { font-weight:600; color:var(--suave) }
+  .barra { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; align-items:center; margin-bottom:8px; color:var(--suave); font-size:.92rem }
+  .barra b { color:var(--tinta) }
+  .enun { font-family:'Bricolage Grotesque',sans-serif; font-size:clamp(1.15rem,2.6vw,1.5rem); font-weight:800; margin:2px 0 10px }
+  .lienzo { position:relative; background:#fff; border:1px solid var(--linea); border-radius:14px; padding:8px; overflow:auto }
+  .lienzo svg { display:block; width:100%; height:auto; max-height:62vh }
+  .hueco { cursor:pointer }
+  .hueco rect { fill:#fff7e8; stroke:var(--aviso); stroke-width:2 }
+  .hueco.sel rect { fill:#ffe8b8; stroke-width:3 }
+  .hueco.ok rect { fill:#e3f6ea; stroke:var(--bien) }
+  .hueco.ko rect { fill:#fde8e6; stroke:var(--mal) }
+  .hueco text { font-family:'Manrope',sans-serif; font-weight:800; fill:var(--tinta) }
+  .fichas { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 }
+  .ficha { background:#fff; border:2px solid #b9c7d3; border-radius:999px; padding:7px 13px; font-weight:700; font-size:.95rem; color:var(--tinta) }
+  .ficha:hover { border-color:var(--marca2) }
+  .ficha.usada { opacity:.35 }
+  .opciones { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:12px 0 }
+  .opcion { text-align:left; background:#fff; border:2px solid #b9c7d3; border-radius:12px; padding:12px 14px; font-weight:700; color:var(--tinta) }
+  .opcion.ok { border-color:var(--bien); background:#e3f6ea }
+  .opcion.ko { border-color:var(--mal); background:#fde8e6 }
+  .lista { list-style:none; padding:0; margin:10px 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:6px }
+  .lista label { display:flex; gap:8px; align-items:flex-start; background:#fff; border:1px solid var(--linea); border-radius:10px; padding:8px 10px; font-weight:600; cursor:pointer }
+  .lista input { margin-top:4px; width:18px; height:18px }
+  .reloj { font:600 1.4rem 'IBM Plex Mono',monospace; color:var(--marca2) }
+  .reloj.fin { color:var(--mal) }
+  .acciones { display:flex; flex-wrap:wrap; gap:10px; margin-top:12px }
+  .msg { margin:10px 0 0; font-weight:700 }
+  .msg.ok { color:var(--bien) } .msg.ko { color:var(--mal) }
+  .oculto { display:none !important }
+  .resumen li { margin:4px 0 }
+  .nota { color:var(--suave); font-size:.85rem }
+  .grande .enun { font-size:clamp(1.5rem,3.4vw,2.2rem) }
+  .grande .ficha, .grande .opcion { font-size:1.15rem }
+  .grande .lienzo svg { max-height:70vh }
+  @media (max-width:720px) {
+    .modos { grid-template-columns:1fr }
+    .opciones { grid-template-columns:1fr }
+  }
+</style>
+</head>
+<body>
+<main class="te" id="app">
+  <header class="te-cab">
+    <div><div class="te-eti">Juegos BioCelia · Dibujos y esquemas</div><h1>Taller de <span>Esquemas</span></h1></div>
+    <a class="volver" href="../juegos.html">← Volver a Juegos</a>
+  </header>
+
+  <!-- Configuración -->
+  <section class="tarjeta te-intro" id="config">
+    <p>En la PAU muchas preguntas piden <b>identificar estructuras</b> en un dibujo o <b>dibujar un esquema</b> con sus partes. Practica con los esquemas de los apuntes de BioCelia.</p>
+    <div class="modos" role="group" aria-label="Modo de juego">
+      <button class="modo" data-modo="rotular" aria-pressed="true"><b>Rotula el esquema</b><span>Las etiquetas están tapadas: pon cada nombre en su número.</span></button>
+      <button class="modo" data-modo="dibujar" aria-pressed="false"><b>Dibuja y compara</b><span>Dibuja en papel con tiempo; después compara con el modelo y marca las partes que tenías.</span></button>
+      <button class="modo" data-modo="adivinar" aria-pressed="false"><b>¿Qué es esta imagen?</b><span>Reconoce el esquema sin etiquetas entre cuatro opciones.</span></button>
+    </div>
+    <div class="fila">
+      <label for="bloque">Bloque</label>
+      <select id="bloque"></select>
+      <label for="tema">Tema</label>
+      <select id="tema"></select>
+      <label for="rondas">Rondas</label>
+      <select id="rondas"><option>5</option><option selected>10</option><option>15</option><option>20</option></select>
+    </div>
+    <div class="fila">
+      <label><input type="radio" name="jug" value="solo" checked> Individual</label>
+      <label><input type="radio" name="jug" value="clase"> Modo clase por equipos</label>
+      <div class="equipos" id="equipos"></div>
+      <span class="fila oculto" id="numEqWrap"><label for="numEq">Equipos</label>
+        <select id="numEq"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option></select></span>
+    </div>
+    <div class="acciones"><button class="boton" id="empezar">Empezar</button></div>
+    <p class="nota" id="disponibles"></p>
+  </section>
+
+  <!-- Juego -->
+  <section class="tarjeta oculto" id="juego">
+    <div class="marcador" id="marcador"></div>
+    <div class="barra"><span id="progreso"></span><span id="temaActual"></span><span class="reloj oculto" id="reloj"></span></div>
+    <h2 class="enun" id="enunciado"></h2>
+    <div class="lienzo" id="lienzo"></div>
+    <div id="zona"></div>
+    <p class="msg" id="msg" aria-live="polite"></p>
+    <div class="acciones" id="acciones"></div>
+  </section>
+
+  <!-- Final -->
+  <section class="tarjeta oculto" id="final">
+    <h2 id="finTitulo"></h2>
+    <div id="finCuerpo"></div>
+    <div class="acciones"><button class="boton" id="otra">Jugar otra vez</button><button class="boton sec" id="cambiar">Cambiar opciones</button></div>
+  </section>
+
+  <p class="nota">Los esquemas son los de los apuntes de BioCelia, revisados con las directrices de la PAU de Andalucía.</p>
+  <p class="aviso-visitas nota">Esta web registra visitas de forma anónima, sin cookies ni datos personales.</p>
+</main>
+
+<script src="datos.js"></script>
+<script src="juego.js"></script>
+<script data-goatcounter="https://biocelia.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
