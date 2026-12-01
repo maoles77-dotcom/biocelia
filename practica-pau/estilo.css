@@ -1,0 +1,39 @@
+/* Estilo de las herramientas de práctica PAU (Contesta y corrígete) */
+:root { --tinta:#14212e; --suave:#4f5f6f; --linea:#d9e2ea; --fondo:#f2f6f8; --marca:#0e8f74; --marca2:#0f4c81;
+        --bien:#1e8e4e; --mal:#c8423b; --aviso:#c77d00; --clave:#fff1b8; }
+* { box-sizing:border-box }
+body { margin:0; background:var(--fondo); color:var(--tinta); font-family:'Manrope','Segoe UI',system-ui,sans-serif; line-height:1.55 }
+h1,h2,h3 { font-family:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif; margin:0; text-wrap:balance }
+button { font:inherit; cursor:pointer }
+.pp { max-width:1040px; margin:0 auto; padding:18px 16px 40px }
+.pp-cab { display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center; justify-content:space-between; margin-bottom:14px }
+.pp-cab h1 { font-size:clamp(1.6rem,4vw,2.3rem); font-weight:800; letter-spacing:-.02em }
+.pp-cab h1 span { color:var(--marca) }
+.pp-eti { font:600 .74rem 'IBM Plex Mono',monospace; letter-spacing:.14em; text-transform:uppercase; color:var(--marca) }
+.volver { color:var(--marca2); font-weight:700; text-decoration:none }
+.tarjeta { background:#fff; border:1px solid var(--linea); border-radius:16px; padding:18px; margin-bottom:14px; box-shadow:0 14px 30px -26px rgba(20,40,60,.5) }
+.intro p { margin:.2rem 0 .7rem; color:var(--suave); max-width:72ch }
+.ponencia { border-left:4px solid var(--aviso); background:#fff8eb; padding:10px 14px; border-radius:0 12px 12px 0; margin:10px 0 }
+.fila { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:10px 0 }
+.fila label { font-weight:700; font-size:.92rem }
+select { font:inherit; padding:8px 10px; border:1px solid #b9c7d3; border-radius:10px; background:#fff; max-width:100% }
+.boton { background:var(--marca); color:#fff; border:0; border-radius:12px; padding:11px 18px; font-weight:800 }
+.boton:hover { filter:brightness(1.07) }
+.boton.sec { background:#fff; color:var(--marca2); border:2px solid #b9c7d3 }
+.boton:disabled { opacity:.45; cursor:default }
+.acciones { display:flex; flex-wrap:wrap; gap:10px; margin-top:14px }
+.barra { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; color:var(--suave); font-size:.92rem; margin-bottom:8px }
+.barra b { color:var(--tinta) }
+.paso { font:600 .78rem 'IBM Plex Mono',monospace; letter-spacing:.1em; text-transform:uppercase; color:var(--marca2) }
+.enun { font-family:'Bricolage Grotesque',sans-serif; font-size:clamp(1.1rem,2.4vw,1.35rem); font-weight:800; margin:4px 0 10px }
+.msg { margin:10px 0 0; font-weight:700 } .msg.ok { color:var(--bien) } .msg.ko { color:var(--mal) }
+.oculto { display:none !important }
+.nota { color:var(--suave); font-size:.85rem }
+.opciones { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:12px 0 }
+.opcion { text-align:left; background:#fff; border:2px solid #b9c7d3; border-radius:12px; padding:11px 14px; font-weight:700; color:var(--tinta) }
+.opcion:hover:not(:disabled) { border-color:var(--marca2) }
+.opcion.ok { border-color:var(--bien); background:#e3f6ea } .opcion.ko { border-color:var(--mal); background:#fde8e6 }
+.numeros { display:flex; gap:10px; flex-wrap:wrap; margin:12px 0 }
+.numeros .opcion { min-width:58px; text-align:center; font-size:1.2rem }
+.resumen li { margin:4px 0 }
+@media (max-width:720px) { .opciones { grid-template-columns:1fr } }

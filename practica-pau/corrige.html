@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contesta y corrígete · BioCelia</title>
+<meta name="description" content="Contesta preguntas reales de la PAU de Biología, por escrito o con una foto de tu hoja, y corrígete con el criterio oficial: palabras clave que has usado, las que te faltan y nota orientativa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Manrope:wght@400;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+  .buscar { font:inherit; padding:8px 12px; border:1px solid #b9c7d3; border-radius:10px; min-width:0; width:min(300px,100%) }
+  .cabq { display:flex; flex-wrap:wrap; gap:6px 14px; align-items:baseline; justify-content:space-between; color:var(--suave); font-size:.9rem }
+  .cabq b { color:var(--tinta) }
+  .codigo { font:500 .78rem 'IBM Plex Mono',monospace; color:var(--suave) }
+  .enunciado { font-size:1.05rem; margin:10px 0 }
+  .enunciado img { display:block; max-width:min(100%,560px); height:auto; margin:10px 0; border:1px solid var(--linea); border-radius:10px; background:#fff }
+  .tiempo { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; font-size:.92rem; color:var(--suave) }
+  .reloj { font:600 1.05rem 'IBM Plex Mono',monospace; color:var(--marca2) }
+  .reloj.pasado { color:var(--mal) }
+  .pestanas { display:flex; flex-wrap:wrap; gap:8px; margin:4px 0 12px }
+  .pestanas button { background:#fff; border:2px solid #b9c7d3; border-radius:999px; padding:8px 16px; font-weight:800; color:var(--marca2) }
+  .pestanas button[aria-selected="true"] { background:var(--marca2); color:#fff; border-color:var(--marca2) }
+  textarea { width:100%; min-height:220px; font:inherit; font-size:1rem; line-height:1.6; padding:12px 14px; border:1px solid #b9c7d3; border-radius:12px; resize:vertical }
+  .ayuda { background:#f4f8fc; border-left:4px solid var(--marca2); border-radius:0 12px 12px 0; padding:8px 14px; font-size:.9rem; color:var(--suave); margin:8px 0 }
+  .ayuda summary { cursor:pointer; font-weight:700; color:var(--marca2) }
+  .subir { display:flex; flex-direction:column; align-items:center; gap:8px; border:2px dashed #b9c7d3; border-radius:14px; padding:22px; text-align:center; color:var(--suave); background:#fbfcfd }
+  .subir input { max-width:100% }
+  .fotos img { display:block; max-width:100%; height:auto; border-radius:10px; border:1px solid var(--linea); margin-bottom:10px }
+  .fotos object { width:100%; height:70vh; border:1px solid var(--linea); border-radius:10px }
+  .doble { display:grid; gap:16px }
+  .doble.con-foto { grid-template-columns:minmax(0,1fr) minmax(0,1fr) }
+  .doble.con-foto .fotos { position:sticky; top:10px; align-self:start; max-height:calc(100vh - 20px); overflow:auto }
+  @media (max-width:820px) { .doble.con-foto { grid-template-columns:minmax(0,1fr) } .doble.con-foto .fotos { position:static; max-height:none } }
+  .nota-final { display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 14px }
+  .nota-final .grande { font-family:'Bricolage Grotesque',sans-serif; font-size:2.2rem; font-weight:800; color:var(--marca2) }
+  .criterio p { margin:.5rem 0; padding:8px 10px; border-radius:10px; background:#fbfcfd; border:1px solid var(--linea) }
+  .criterio .lp { float:right; margin-left:8px; font:600 .78rem 'IBM Plex Mono',monospace; color:var(--suave); background:#eef3f7; border-radius:6px; padding:1px 6px }
+  .criterio .ampl { display:block; margin-top:4px; color:#7c3aed; font-style:italic; font-size:.93rem }
+  mark.k { cursor:pointer; padding:0 3px; border-radius:4px; font-weight:700; background:#eef1f4; color:inherit; outline:2px solid #c9d3dc }
+  mark.k.si { background:#d4f1df; outline-color:var(--bien) }
+  mark.k.no { background:#fde8e6; outline-color:var(--mal) }
+  mark.k.casi { background:#fff1cf; outline:2px dashed var(--aviso) }
+  mark.k:focus-visible { outline-width:3px }
+  .leyenda { display:flex; flex-wrap:wrap; gap:8px 14px; font-size:.85rem; color:var(--suave); margin:6px 0 }
+  .leyenda mark { cursor:default }
+  .respuesta { white-space:pre-wrap; background:#fbfcfd; border:1px solid var(--linea); border-radius:12px; padding:12px 14px; max-height:420px; overflow:auto }
+  .respuesta .hit { background:#d4f1df; border-radius:3px }
+  .repaso li { margin:5px 0 }
+  .repaso a { color:var(--marca2); font-weight:700 }
+  .chip { display:inline-block; font:600 .75rem 'IBM Plex Mono',monospace; background:#fde8e6; color:var(--mal); border-radius:999px; padding:0 8px; margin-left:4px }
+  .enlace { background:none; border:0; padding:0; color:var(--marca2); font-weight:700; text-decoration:underline }
+</style>
+</head>
+<body>
+<main class="pp">
+  <header class="pp-cab">
+    <div><div class="pp-eti">Práctica PAU · autocorrección</div><h1>Contesta y <span>corrígete</span></h1></div>
+    <span><a class="volver" href="../index.html">← Inicio</a> &nbsp;·&nbsp; <a class="volver" href="../Entrenamientopau.html">Entrenamiento</a></span>
+  </header>
+
+  <section class="tarjeta intro" id="config">
+    <p>Contesta una <b>pregunta real de la PAU</b> como en el examen, escribiendo aquí o en papel, y corrígete con el <b>criterio oficial de corrección</b>: verás qué palabras clave has usado, cuáles te faltan y una nota orientativa.</p>
+    <div class="ponencia"><b>Lo que dijo la Ponencia (noviembre de 2026):</b> el profesorado corrector se ciñe a las palabras clave del criterio y la comprensión del enunciado es uno de los fallos más comunes. Contesta todo lo que se pide y usa el término exacto.</div>
+    <div class="fila">
+      <label for="bloque">Bloque</label>
+      <select id="bloque"></select>
+      <input class="buscar" id="buscar" type="search" placeholder="Tema (p. ej. replicación, anticuerpos…)" aria-label="Buscar por tema">
+      <button class="boton" id="empezar">Dame una pregunta</button>
+    </div>
+    <p class="nota" id="disponibles"></p>
+    <div id="repaso"></div>
+  </section>
+
+  <section class="tarjeta oculto" id="pregunta">
+    <div class="cabq"><span><b id="qEti"></b> · <span id="qTema"></span></span><span>Vale <b id="qPuntos"></b> · <span class="codigo" id="qId"></span></span></div>
+    <div class="enunciado" id="qTexto"></div>
+    <div class="tiempo">
+      <span>Tiempo de examen orientativo: <b id="qMin"></b> min</span>
+      <span class="reloj" id="reloj">0:00</span>
+      <button class="boton sec" id="crono">Empezar cronómetro</button>
+    </div>
+  </section>
+
+  <section class="tarjeta oculto" id="contestar">
+    <h2 class="enun">Tu respuesta</h2>
+    <div class="pestanas" role="tablist">
+      <button role="tab" aria-selected="true" data-p="escribir">Escribir aquí</button>
+      <button role="tab" aria-selected="false" data-p="foto">Subir foto o PDF</button>
+    </div>
+    <div id="pEscribir">
+      <textarea id="texto" placeholder="Escribe tu respuesta como en el examen, apartado por apartado: a)…, b)…"></textarea>
+      <details class="ayuda">
+        <summary>¿La tienes escrita a mano? Pásala a texto con el móvil</summary>
+        <p><b>Android:</b> abre la cámara o Google Lens, apunta a tu hoja, toca «Texto» y luego «Copiar todo».<br>
+        <b>iPhone:</b> en la cámara o en la foto, toca el icono de texto (Texto en vivo) y después «Copiar».<br>
+        Pega el texto en el recuadro de arriba y revisa que la lectura sea correcta.</p>
+      </details>
+    </div>
+    <div id="pFoto" class="oculto">
+      <label class="subir" for="archivo">
+        <b>Elige la foto de tu hoja o un PDF</b>
+        <span>Puedes elegir varias fotos. Se quedan en tu dispositivo: no se envían a ningún sitio.</span>
+        <input id="archivo" type="file" accept="image/*,application/pdf" multiple>
+      </label>
+      <p class="nota">Con la foto, la corrección la haces tú: al lado de tu hoja verás el criterio oficial y marcarás cada palabra clave que hayas escrito.</p>
+    </div>
+    <div class="acciones">
+      <button class="boton" id="corregir">Corregir con el criterio oficial</button>
+      <button class="boton sec" id="saltar">Otra pregunta</button>
+    </div>
+    <p class="msg" id="aviso" aria-live="polite"></p>
+  </section>
+
+  <section class="tarjeta oculto" id="correccion">
+    <div class="nota-final"><span class="grande" id="nota"></span><span id="notaTxt"></span></div>
+    <p class="nota">Nota orientativa: cuenta las palabras clave del criterio que aparecen en tu respuesta, como hace el tribunal. No valora si las has relacionado bien; eso tienes que comprobarlo tú leyendo el criterio completo.</p>
+    <div class="leyenda" id="leyenda"></div>
+    <div class="doble" id="doble">
+      <div class="fotos oculto" id="fotos"></div>
+      <div>
+        <h2 class="enun">Criterio oficial de corrección</h2>
+        <p class="nota" id="instr"></p>
+        <div class="criterio" id="criterio"></div>
+        <div id="tuRespuesta"></div>
+      </div>
+    </div>
+    <div class="acciones">
+      <button class="boton" id="otra">Otra pregunta</button>
+      <button class="boton sec" id="repetir">Repetir esta pregunta</button>
+    </div>
+  </section>
+
+  <p class="nota">Preguntas reales de la PAU de Andalucía y de otras comunidades con sus criterios oficiales, tomadas del banco de BioCelia. En morado, explicaciones añadidas por BioCelia que no están en el criterio.</p>
+  <p class="aviso-visitas nota">Esta web registra visitas de forma anónima, sin cookies ni datos personales. Tus respuestas y fotos no salen de tu dispositivo.</p>
+</main>
+<script src="datos-corrige.js"></script>
+<script src="corrige.js"></script>
+<script data-goatcounter="https://biocelia.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
