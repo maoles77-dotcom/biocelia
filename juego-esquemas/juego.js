@@ -276,8 +276,14 @@
   // ───────── Adivinar ─────────
   function rondaAdivinar(e, svg) {
     $('enunciado').textContent = '¿Qué representa este esquema?';
-    // se tapan todos los textos largos (rótulos y títulos internos); quedan los símbolos y fórmulas cortas
-    svg.querySelectorAll('text').forEach((t) => { if (t.textContent.trim().length > 4) t.style.visibility = 'hidden'; });
+    // se tapan los rótulos y títulos internos, también las palabras cortas («Cera», «agua», «Timo») y las siglas
+    // que delatan el esquema; quedan a la vista los símbolos y fórmulas (OH, CH₂, COOH), aminoácidos y codones
+    const rotulos = new Set(e.rotulos.map((r) => r[0]));
+    const SIGLAS = /^(RER|REL|Ig[GMAED]|G[012]|ADN\w*|ARN\w*|STOP)$/;
+    svg.querySelectorAll('text').forEach((t, i) => {
+      const x = t.textContent.trim();
+      if (x.length > 4 || rotulos.has(i) || /[a-záéíóúüñ]{3}/.test(x) || SIGLAS.test(x)) t.style.visibility = 'hidden';
+    });
     const mismos = D.esquemas.filter((x) => x !== e && x.tema[0] === e.tema[0] && x.titulo !== e.titulo);
     const otros = D.esquemas.filter((x) => x !== e && x.titulo !== e.titulo);
     const distractores = barajar(mismos.length >= 3 ? mismos : otros).slice(0, 3).map((x) => x.titulo);
