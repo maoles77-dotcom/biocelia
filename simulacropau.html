@@ -660,6 +660,7 @@ body {
       </select>
     </div>
 
+    <div id="filtroTemas"></div>
     <div class="filter-notice" id="filterNotice"></div>
 
     <div class="action-row">
@@ -722,6 +723,9 @@ body {
 <!-- Preguntas de exámenes PAU de años anteriores con sus criterios oficiales
      (generado por tools/generar_banco_historico.py). -->
 <script src="data/preguntas-historico.js"></script>
+<!-- Tema(s) de cada pregunta para el filtro «Temas que entran» (tools/clasificar_temas.py) -->
+<script src="data/temas-preguntas.js"></script>
+<script src="filtro-temas.js"></script>
 
 <script>
 // ══════════════════════════════════════════════════════════════
@@ -1452,6 +1456,15 @@ let timerSeconds = 90 * 60;
 // Inicializar contadores
 document.getElementById('dbCount').textContent = database.length;
 
+// Filtro de temas dentro del bloque
+if (window.FiltroTemas) {
+  FiltroTemas.montar({
+    contenedor: document.getElementById('filtroTemas'),
+    select: document.getElementById('themeFilter'),
+    preguntas: () => database
+  });
+}
+
 // ══════════════════════════════════════════════════════════════
 //  GENERADOR
 // ══════════════════════════════════════════════════════════════
@@ -1463,29 +1476,36 @@ function generateExam() {
   notice.style.display = 'none';
   notice.textContent = '';
 
-  let compPool, elecPool, usedFallback = false;
+  // Bloque elegido y temas marcados en «Temas que entran» (filtro-temas.js)
+  const enBloque = q => themeFilter === 'all' || q.block === themeFilter;
+  const temaOk   = q => !window.FiltroTemas || FiltroTemas.admite(q);
+  const compPref = compAll.filter(q => enBloque(q) && temaOk(q));
+  const elecPref = elecAll.filter(q => enBloque(q) && temaOk(q));
 
-  if (themeFilter === 'all') {
-    compPool = compAll;
-    elecPool = elecAll;
-  } else {
-    const compFiltered = compAll.filter(q => q.block === themeFilter);
-    const elecFiltered = elecAll.filter(q => q.block === themeFilter);
-    // Necesitamos al menos 2 competenciales y 6 electivas para no repetir
-    if (compFiltered.length >= 2 && elecFiltered.length >= 6) {
-      compPool = compFiltered;
-      elecPool = elecFiltered;
-    } else {
-      compPool = compAll;
-      elecPool = elecAll;
-      usedFallback = true;
-      notice.textContent = `⚠ El bloque "${themeFilter}" no tiene aún preguntas suficientes (necesita 2 competenciales y 6 electivas distintas). Se ha generado un examen del banco completo.`;
-      notice.style.display = 'block';
+  // Si faltan preguntas con ese filtro, se completa con otras: primero del mismo bloque y temas
+  // permitidos, luego del resto del banco, y se avisa.
+  function elegir(pref, todas, n) {
+    const res = getRandom(pref, n);
+    if (res.length < n) {
+      const usadas = new Set(res);
+      const temasOk = todas.filter(q => !usadas.has(q) && temaOk(q));
+      res.push(...getRandom(temasOk, n - res.length));
+      res.forEach(q => usadas.add(q));
+      if (res.length < n) res.push(...getRandom(todas.filter(q => !usadas.has(q)), n - res.length));
     }
+    return res;
   }
-
-  const parte1 = getRandom(compPool, 2);
-  const parte2 = getRandom(elecPool, 6);
+  const parte1 = elegir(compPref, compAll, 2);
+  const parte2 = elegir(elecPref, elecAll, 6);
+  const filtroTemas = window.FiltroTemas && FiltroTemas.activo();
+  if (compPref.length < 2 || elecPref.length < 6) {
+    const que = themeFilter === 'all' ? 'los temas marcados' : `el bloque «${themeFilter}»${filtroTemas ? ' con los temas marcados' : ''}`;
+    const faltas = [];
+    if (compPref.length < 2) faltas.push(`${compPref.length} competencial${compPref.length === 1 ? '' : 'es'} (hacen falta 2)`);
+    if (elecPref.length < 6) faltas.push(`${elecPref.length} de elección (hacen falta 6)`);
+    notice.textContent = `⚠ Con ${que} solo hay ${faltas.join(' y ')}. El examen se ha completado con preguntas de otros temas.`;
+    notice.style.display = 'block';
+  }
 
   // Metadata del examen
   const now   = new Date();

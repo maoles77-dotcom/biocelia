@@ -443,6 +443,7 @@
     <option value="Inmunología">Bloque F: Inmunología</option>
     <option value="Microbiología">Bloque G: Microbiología</option>
   </select>
+  <div id="filtroTemas"></div>
 
   <!-- ══ BARRA DE PROGRESO ══ -->
   <div class="progress-wrap" id="progressWrap" style="display:none">
@@ -513,6 +514,9 @@
 <!-- Preguntas de exámenes PAU de años anteriores con sus criterios oficiales
      (generado por tools/generar_banco_historico.py). -->
 <script src="data/preguntas-historico.js"></script>
+<!-- Tema(s) de cada pregunta para el filtro «Temas que entran» (tools/clasificar_temas.py) -->
+<script src="data/temas-preguntas.js"></script>
+<script src="filtro-temas.js"></script>
 
 <script>
 // ══════════════════════════════════════════════════════════════
@@ -3840,8 +3844,9 @@ let posHist = -1;     // posición de la pregunta que se está viendo
 /** Devuelve el array filtrado y la clave del pool actual */
 function getPool() {
   const f = document.getElementById('filter').value;
-  const pool = (f === 'all') ? database : database.filter(x => x.block === f);
-  return { pool, key: f };
+  let pool = (f === 'all') ? database : database.filter(x => x.block === f);
+  if (window.FiltroTemas) pool = pool.filter(FiltroTemas.admite);
+  return { pool, key: f + (window.FiltroTemas ? '|' + FiltroTemas.firma() : '') };
 }
 
 /** Elige un índice no repetido del pool; si ya se han visto todos, reinicia */
@@ -3898,7 +3903,9 @@ function loadQ() {
   const { pool, key } = getPool();
 
   if (pool.length === 0) {
-    alert('No hay preguntas disponibles para este bloque todavía.');
+    alert(window.FiltroTemas && FiltroTemas.activo()
+      ? 'No hay preguntas con los temas marcados. Marca algún tema más en «Temas que entran».'
+      : 'No hay preguntas disponibles para este bloque todavía.');
     return;
   }
 
@@ -3911,6 +3918,16 @@ function loadQ() {
   document.getElementById('contador').textContent = contadorPreguntas;
 
   mostrarPregunta(pool[idx]);
+}
+
+// Filtro de temas dentro del bloque: al cambiar, «Siguiente» saca preguntas solo de los temas marcados
+if (window.FiltroTemas) {
+  FiltroTemas.montar({
+    contenedor: document.getElementById('filtroTemas'),
+    select: document.getElementById('filter'),
+    preguntas: () => database,
+    alCambiar: () => { historial = historial.slice(0, posHist + 1); if (historial.length) actualizarNavegacion(); }
+  });
 }
 
 // Al cambiar de bloque, «Siguiente» saca una pregunta nueva del bloque elegido (se conserva lo anterior)
