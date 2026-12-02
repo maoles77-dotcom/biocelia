@@ -181,6 +181,15 @@ body {
 
 .sol-body { padding:16px 20px; }
 .sol-items { list-style:none; display:flex; flex-direction:column; gap:9px; margin-bottom:14px; }
+.noticia { background:#f3f7fb; border-left:4px solid var(--info); border-radius:0 10px 10px 0; padding:12px 14px; margin:10px 0 12px; font-size:.93rem; line-height:1.65 }
+.noticia p { margin:0 }
+.noticia-eti { display:inline-block; font-size:.72rem; font-weight:900; letter-spacing:.06em; text-transform:uppercase; color:var(--info); margin-bottom:4px }
+.noticia .fuente { margin-top:6px; font-size:.8rem; color:var(--muted) }
+.noticia .fuente a { color:var(--info) }
+.aviso-modelo { font-size:.8rem; color:#7c3aed; font-style:italic; margin:0 0 8px }
+.sol-items.modelo .sol-item { color:#7c3aed }
+.sol-items.modelo .sol-item b { color:#5b21b6 }
+.pill-actual { font-weight:800 }
 .sol-item { display:flex; gap:10px; align-items:flex-start; font-size:.93rem; line-height:1.65; }
 .sol-item::before { content:'→'; color:var(--accent2); font-weight:700; margin-top:1px; flex-shrink:0; }
 
@@ -280,6 +289,7 @@ body {
     <span class="ctrl-label">Filtrar:</span>
     <div class="filter-pills" role="group" aria-label="Bloques temáticos">
       <button class="pill active" data-filter="all"          onclick="filtrar(this)">Todos</button>
+      <button class="pill pill-actual" data-filter="Actualidad" onclick="filtrar(this)">🗞️ Actualidad</button>
       <button class="pill" data-filter="Metabolismo"         onclick="filtrar(this)">Metabolismo</button>
       <button class="pill" data-filter="Célula"              onclick="filtrar(this)">Célula</button>
       <button class="pill" data-filter="Genética"            onclick="filtrar(this)">Genética</button>
@@ -466,6 +476,62 @@ const casos = [
     f:"Regla: timina sin uracilo → ADN. Uracilo sin timina → ARN. A=U y G=C → doble cadena. A≠U → monocatenario. Fosfolípidos en cubierta → envuelta viral." }
 ];
 
+
+// ══ Ciencia de actualidad: preguntas competenciales a partir de noticias científicas reales (2025-2026) ══
+// El texto de cada noticia solo recoge datos contrastados en la fuente citada. Las respuestas son de BioCelia
+// (no son criterios oficiales) y se ciñen a las directrices de la PAU de Andalucía 2026-27.
+const actualidad = [
+  { actual:true, block:"Biomoléculas", topic:"Nobel de Química 2026: moléculas en espejo", diff:2,
+    texto:"El 7 de octubre de 2026, el Premio Nobel de Química se concedió a Henri B. Kagan (Francia) y Kenso Soai (Japón) «por el descubrimiento de efectos no lineales y la autocatálisis en la síntesis orgánica asimétrica». Muchas moléculas existen en dos formas que son imágenes especulares una de la otra, como la mano izquierda y la derecha. Los seres vivos utilizan casi exclusivamente una sola de esas formas, tanto en los azúcares como en los aminoácidos: es la llamada homoquiralidad. Como explicó un miembro del comité, en un medicamento «la versión izquierda puede tener un efecto y la derecha otro», por lo que se necesitan métodos para fabricar cada una por separado.",
+    fuente:'<a href="https://www.aljazeera.com/news/2026/10/7/henri-kagan-kenso-soai-win-chemistry-nobel-for-mirror-image-breakthrough" target="_blank" rel="noopener">Al Jazeera, 7-10-2026</a> · <a href="https://www.chemistryworld.com/news/the-nobel-prize-in-chemistry-2026-as-it-happened/4024303.article" target="_blank" rel="noopener">Chemistry World</a>',
+    q:"a) <span class='verb'>Defina</span> carbono asimétrico y <span class='verb'>explique</span> qué son los enantiómeros. <span class='verb'>Indique</span> cuántos carbonos asimétricos tiene el gliceraldehído y cuántos estereoisómeros presenta (0,6 puntos).<br>b) Los monosacáridos de los seres vivos son mayoritariamente de la serie D. <span class='verb'>Explique</span> en qué se basa la clasificación de un monosacárido en D o L (0,4 puntos).<br>c) Al ciclarse, la glucosa forma un nuevo carbono asimétrico. <span class='verb'>Indique</span> cómo se llama y <span class='verb'>explique</span> la diferencia entre la α-D-glucopiranosa y la β-D-glucopiranosa (0,5 puntos).<br>d) <span class='verb'>Razone</span> por qué una enzima puede actuar sobre un enantiómero y no sobre el otro, y relaciónelo con lo que dice el texto sobre los medicamentos (0,5 puntos).",
+    c:["a) <b>Carbono asimétrico</b>: carbono unido a <b>cuatro sustituyentes distintos</b>. <b>Enantiómeros</b>: estereoisómeros que son <b>imágenes especulares no superponibles</b> (como las dos manos). El gliceraldehído tiene <b>1 carbono asimétrico</b> (el C2) y, por tanto, <b>2 estereoisómeros</b> (2ⁿ): el D-gliceraldehído y el L-gliceraldehído, que son enantiómeros.",
+       "b) Se fija en el <b>carbono asimétrico más alejado del grupo carbonilo</b>: en la proyección de Fischer, si su grupo <b>–OH queda a la derecha</b> el monosacárido es <b>D</b>; si queda a la izquierda, es <b>L</b>.",
+       "c) Es el <b>carbono anomérico</b> (el C1 en la glucosa), que procede del carbono del grupo carbonilo al formarse el enlace hemiacetal. En la proyección de Haworth, en la <b>α</b> el –OH del carbono anomérico queda <b>hacia abajo</b> (en el lado opuesto al CH₂OH del C6) y en la <b>β</b> queda <b>hacia arriba</b> (en el mismo lado).",
+       "d) Las enzimas son proteínas formadas por <b>L-aminoácidos</b> y su <b>centro activo</b> tiene una forma tridimensional <b>complementaria</b> a la de su sustrato (<b>especificidad</b>). El otro enantiómero tiene sus grupos dispuestos en espejo y no encaja igual en el centro activo, por lo que no se une o no reacciona. Lo mismo ocurre con los receptores sobre los que actúan los fármacos: cada enantiómero puede unirse de forma distinta y producir efectos diferentes, por eso interesa fabricar solo la forma útil."],
+    f:"Clave de las directrices: carbono asimétrico, enantiómeros y carbono anomérico, y los isómeros α y β según la posición del –OH. El Nobel explica cómo pudo surgir que la vida use una sola forma de cada molécula." },
+
+  { actual:true, block:"Célula", topic:"Nobel de Medicina 2026: canales que se abren con la luz", diff:2,
+    texto:"El 5 de octubre de 2026, el Premio Nobel de Fisiología o Medicina fue para Karl Deisseroth (Universidad de Stanford), Peter Hegemann (Universidad Humboldt de Berlín) y Georg Nagel (Universidad de Wurzburgo) por sus descubrimientos sobre los canales iónicos activados por la luz y la optogenética. Esta técnica permite encender o apagar con luz la actividad de neuronas concretas en un cerebro vivo y se usa para estudiar cómo contribuyen distintos tipos de células a conductas como el aprendizaje, el miedo o el movimiento. Para aplicarla, los investigadores hacen que las neuronas fabriquen estos canales introduciendo en ellas el gen que los codifica.",
+    fuente:'<a href="https://www.aljazeera.com/amp/news/2026/10/5/nobel-medicine-prize-honours-us-and-german-scientists-for-optogenetics-work" target="_blank" rel="noopener">Al Jazeera, 5-10-2026</a> · <a href="https://www.thestandard.com.hk/world/article/344630/American-Deisseroth-and-Germans-Hegemann-and-Nagel-win-2026-Nobel-medicine-prize" target="_blank" rel="noopener">The Standard (Reuters)</a>',
+    q:"a) Los canales iónicos son proteínas de la membrana plasmática. <span class='verb'>Indique</span> qué tipo de proteínas de membrana son según su disposición en la bicapa y <span class='verb'>explique</span> por qué los iones no pueden atravesar la bicapa lipídica sin ayuda (0,5 puntos).<br>b) <span class='verb'>Indique</span> el tipo de transporte que se produce a través de un canal iónico y dos de sus características. <span class='verb'>Diferencie</span> las proteínas canal de las proteínas transportadoras (0,7 puntos).<br>c) <span class='verb'>Explique</span> los procesos que deben ocurrir en la neurona desde el gen introducido hasta que el canal queda insertado en la membrana plasmática, indicando los orgánulos que intervienen (0,8 puntos).",
+    c:["a) Son <b>proteínas integrales</b> (<b>transmembrana</b>): atraviesan toda la bicapa. Los iones tienen <b>carga eléctrica</b> y están rodeados de moléculas de agua, por lo que no pueden atravesar el <b>interior hidrófobo</b> de la bicapa, formado por las colas apolares de los fosfolípidos.",
+       "b) <b>Difusión facilitada</b>, un <b>transporte pasivo</b>: se produce <b>a favor de gradiente</b> (de concentración o electroquímico) y <b>sin gasto de energía (ATP)</b>; además es <b>específico</b>. Las <b>proteínas canal</b> forman un <b>poro hidrófilo</b> por el que pasan los iones cuando el canal está abierto (aquí se abre con la luz). Las <b>proteínas transportadoras</b> (permeasas) se <b>unen a la sustancia</b> y <b>cambian de conformación</b> para pasarla al otro lado.",
+       "c) El gen se <b>transcribe</b> en el <b>núcleo</b> a <b>ARNm</b>, que sale al citoplasma. Al ser una proteína de membrana, se <b>traduce</b> en los <b>ribosomas del retículo endoplasmático rugoso</b>, donde la proteína se inserta en la membrana del retículo. Pasa en vesículas al <b>aparato de Golgi</b>, donde se modifica (por ejemplo, se glucosila) y se empaqueta en <b>vesículas</b> que se <b>fusionan con la membrana plasmática</b>, de modo que el canal queda insertado en ella."],
+    f:"Pregunta típica de membrana: integral o periférica, pasivo o activo, canal o transportadora. El apartado c) une la expresión génica con el sistema de endomembranas." },
+
+  { actual:true, block:"Genética", topic:"KJ: la primera edición genética hecha a medida", diff:3,
+    texto:"En febrero de 2025, en el Hospital Infantil de Filadelfia (EE. UU.), un bebé llamado KJ se convirtió en el primer paciente tratado con una edición genética diseñada solo para él. KJ nació con un déficit grave de carbamoil fosfato sintetasa 1 (CPS1), una enzima del hígado necesaria para transformar el amoniaco en urea; sin ella, el amoniaco se acumula hasta niveles tóxicos que dañan sobre todo el cerebro y el hígado. Había heredado dos mutaciones, una de cada progenitor. En unos seis meses, el equipo diseñó y fabricó una terapia de edición de bases, una técnica derivada de CRISPR capaz de hacer cambios dirigidos de una sola letra en el ADN, y se la administró en nanopartículas lipídicas que la llevan al hígado. Tras tres dosis (febrero, marzo y abril), KJ toleraba más proteína en la dieta y necesitaba menos medicación, aunque los investigadores advierten de que hace falta un seguimiento más largo.",
+    fuente:'<a href="https://chop.edu/news/worlds-first-patient-treated-personalized-crispr-gene-editing-therapy-childrens-hospital" target="_blank" rel="noopener">Children\'s Hospital of Philadelphia, 15-5-2025</a> · <a href="https://www.scientificamerican.com/article/first-personalized-crispr-treatment-gives-baby-new-lease-on-life/" target="_blank" rel="noopener">Scientific American</a> · Musunuru et al., <i>N Engl J Med</i> 2025',
+    q:"a) Las mutaciones de KJ se heredaron de sus progenitores. <span class='verb'>Clasifique</span> estas mutaciones según el tipo de célula en que se produjeron y <span class='verb'>razone</span> si la corrección hecha en el hígado de KJ se transmitiría a sus futuros hijos (0,5 puntos).<br>b) <span class='verb'>Indique</span> los tipos de mutaciones puntuales y <span class='verb'>explique</span> cómo el cambio de un solo nucleótido puede impedir que se fabrique una enzima funcional (0,6 puntos).<br>c) <span class='verb'>Explique</span> qué es el sistema CRISPR-Cas y su utilidad como herramienta de ingeniería genética (0,5 puntos).<br>d) <span class='verb'>Defina</span> terapia génica y <span class='verb'>razone</span> si el tratamiento de KJ es un ejemplo de ella (0,4 puntos).",
+    c:["a) Son <b>mutaciones germinales</b>: se produjeron en <b>células reproductoras (gametos)</b> de los progenitores y por eso están en todas las células de KJ. La corrección <b>no se transmitiría</b>: solo se han editado <b>células somáticas del hígado</b>; sus células germinales siguen llevando las mutaciones y podrían pasarlas a su descendencia.",
+       "b) Mutaciones puntuales: <b>sustituciones</b>, <b>inserciones</b> y <b>deleciones</b> de nucleótidos. Un solo cambio altera un <b>codón</b>: puede cambiar un <b>aminoácido</b> por otro (si afecta al centro activo, la enzima deja de funcionar), crear un <b>codón de parada</b> prematuro (proteína incompleta) o, si es una inserción o deleción, <b>desplazar la pauta de lectura</b> y cambiar todos los aminoácidos siguientes.",
+       "c) <b>CRISPR-Cas</b> es un sistema de origen bacteriano formado por una <b>enzima Cas</b> (nucleasa) y un <b>ARN guía</b> que, por <b>complementariedad de bases</b>, la lleva a una <b>secuencia concreta del ADN</b>. Permite <b>editar genes</b> de forma dirigida: cortarlos o inactivarlos, corregir mutaciones o introducir cambios. La edición de bases de KJ es una variante que cambia una sola letra del ADN.",
+       "d) La <b>terapia génica</b> consiste en <b>introducir, modificar o reemplazar material genético</b> en las células de un paciente para <b>tratar una enfermedad</b>. El tratamiento de KJ sí lo es: <b>modifica el ADN de sus células hepáticas</b> para que puedan fabricar la enzima CPS1 funcional."],
+    f:"Germinal frente a somática es una distinción que entra en las directrices y aquí decide la respuesta: lo que se corrige en el hígado no llega a los gametos." },
+
+  { actual:true, block:"Inmunología", topic:"Riñones de cerdo editados genéticamente", diff:2,
+    texto:"En 2025 comenzó en el hospital NYU Langone de Nueva York el primer ensayo clínico de trasplante de riñones de cerdo modificados genéticamente a pacientes con enfermedad renal terminal. Los cerdos donantes llevan 10 modificaciones genéticas: se les han añadido seis genes humanos para que el órgano tenga más posibilidades de ser aceptado por el receptor y se han inactivado cuatro genes del cerdo para reducir el riesgo de rechazo y moderar el crecimiento del órgano. Solo en EE. UU., más de 90.000 personas esperan un trasplante de riñón. En estudios previos, a una paciente que había recibido un riñón de cerdo hubo que retirárselo en abril de 2025 por las complicaciones de una infección no relacionada con el órgano, y volvió a diálisis.",
+    fuente:'<a href="https://nyulangone.org/news/first-gene-edited-pig-kidney-transplant-clinical-trial-begins-nyu-langone-health" target="_blank" rel="noopener">NYU Langone Health, 5-11-2025</a> · <a href="https://www.kidney.org/news-stories/pig-kidney-transplants-humans-xenotransplantation-explained-experts" target="_blank" rel="noopener">National Kidney Foundation</a>',
+    q:"a) <span class='verb'>Indique</span> qué tipo de trasplante se describe según la relación entre donante y receptor y <span class='verb'>defínalo</span>. <span class='verb'>Cite</span> y defina otros dos tipos (0,5 puntos).<br>b) <span class='verb'>Explique</span> por qué el sistema inmunitario del receptor reconoce un órgano trasplantado como extraño, indicando qué moléculas intervienen y qué células participan en el rechazo (0,6 puntos).<br>c) A los pacientes trasplantados se les administran inmunosupresores. <span class='verb'>Explique</span> para qué y <span class='verb'>razone</span> un riesgo de este tratamiento, relacionándolo con lo que le ocurrió a la paciente citada en el texto (0,5 puntos).<br>d) <span class='verb'>Razone</span> por qué inactivar genes del cerdo puede reducir el rechazo e <span class='verb'>indique</span> una técnica de ingeniería genética que permita inactivar genes de forma dirigida (0,4 puntos).",
+    c:["a) Es un <b>xenotrasplante</b>: donante y receptor son de <b>especies distintas</b>. Otros tipos: <b>autotrasplante</b> (el donante es el propio receptor), <b>isotrasplante</b> (entre individuos <b>genéticamente idénticos</b>, como gemelos univitelinos) y <b>alotrasplante</b> (entre individuos de la <b>misma especie</b> genéticamente distintos).",
+       "b) Las células del órgano tienen en su membrana moléculas del <b>Complejo Mayor de Histocompatibilidad (CMH)</b> y otras moléculas distintas de las del receptor, que este reconoce como <b>antígenos extraños</b> (no propios). Los <b>linfocitos T</b> reconocen esas moléculas y desencadenan la <b>respuesta celular</b> (los T citotóxicos destruyen las células del injerto), y los <b>linfocitos B</b> producen <b>anticuerpos</b> contra ellas: es el <b>rechazo</b>.",
+       "c) Los <b>inmunosupresores</b> disminuyen la respuesta inmunitaria para <b>evitar el rechazo</b> del órgano. Su riesgo es que el paciente queda con las defensas debilitadas, con <b>más riesgo de infecciones</b> (y de algunos tumores). Una infección, como la que sufrió la paciente del texto, es más peligrosa en una persona inmunodeprimida; en su caso, las complicaciones obligaron a retirar el órgano.",
+       "d) Si se inactivan genes del cerdo que producen <b>moléculas que el sistema inmunitario humano reconoce como extrañas</b>, el órgano presenta <b>menos antígenos</b> y provoca menos rechazo. Técnica: <b>CRISPR-Cas</b>, que permite cortar e <b>inactivar un gen concreto</b>."],
+    f:"Las directrices piden los cuatro tipos de trasplante y relacionar el rechazo con el reconocimiento de las moléculas del CMH: esta noticia los reúne todos." },
+
+  { actual:true, block:"Microbiología", topic:"Antibióticos diseñados con inteligencia artificial", diff:2,
+    texto:"En agosto de 2025, un equipo del Instituto Tecnológico de Massachusetts (MIT) publicó en la revista Cell que había usado inteligencia artificial generativa para diseñar más de 36 millones de posibles compuestos y seleccionar por ordenador los que podían tener actividad antibacteriana. Dos destacaron: NG1, eficaz contra Neisseria gonorrhoeae (la bacteria de la gonorrea) resistente a fármacos, y DN1, que eliminó en ratones una infección de piel por Staphylococcus aureus resistente a la meticilina (MRSA). NG1 actúa sobre una proteína llamada LptA, que interviene en la síntesis de la membrana externa de la bacteria, y ambos compuestos son estructuralmente distintos de cualquier antibiótico existente. Se estima que las infecciones por bacterias resistentes causan cerca de 5 millones de muertes al año en el mundo.",
+    fuente:'<a href="https://news.mit.edu/2025/using-generative-ai-researchers-design-compounds-kill-drug-resistant-bacteria-0814" target="_blank" rel="noopener">MIT News, 14-8-2025</a> · Krishnan et al., <i>Cell</i> 2025',
+    q:"a) <span class='verb'>Explique</span> qué es un antibiótico y <span class='verb'>razone</span> por qué no sirve para tratar una infección causada por un virus (0,4 puntos).<br>b) <span class='verb'>Cite</span> las envolturas de una célula bacteriana y <span class='verb'>explique</span> la función de la pared celular. <span class='verb'>Razone</span> por qué un compuesto que impide formar la membrana externa, como NG1, puede matar a la bacteria (0,6 puntos).<br>c) <span class='verb'>Explique</span> cómo aparecen y se extienden las resistencias a los antibióticos en una población bacteriana, indicando el papel de los plásmidos (0,6 puntos).<br>d) <span class='verb'>Indique</span> dos medidas de uso responsable de los antibióticos y <span class='verb'>razone</span> por qué es una ventaja que NG1 y DN1 sean estructuralmente distintos de los antibióticos existentes (0,4 puntos).",
+    c:["a) Un <b>antibiótico</b> es una sustancia, producida por un microorganismo o sintetizada, que <b>mata o impide el crecimiento de las bacterias</b> actuando sobre estructuras o procesos propios de ellas (pared, ribosomas 70S, síntesis de ácidos nucleicos…). Los <b>virus no tienen esas estructuras ni metabolismo propio</b>: se multiplican dentro de la célula hospedadora, por lo que el antibiótico no tiene sobre qué actuar.",
+       "b) Envolturas: <b>membrana plasmática</b>, <b>pared celular</b> y, en algunas bacterias, <b>cápsula</b> (y en otras, una membrana externa por fuera de la pared). La <b>pared</b> da <b>forma</b> y <b>rigidez</b> y <b>protege frente a la lisis osmótica</b>. Si no se forma la membrana externa, la envoltura queda incompleta, la bacteria pierde su protección y su barrera frente al medio y <b>muere</b>.",
+       "c) Las resistencias aparecen por <b>mutaciones</b> espontáneas al azar o se adquieren por <b>transferencia horizontal</b> de genes, sobre todo en <b>plásmidos</b> que pasan de una bacteria a otra (por <b>conjugación</b>). Al usar el antibiótico, mueren las bacterias sensibles y <b>sobreviven y se multiplican las resistentes</b> (<b>selección</b>), que acaban predominando en la población.",
+       "d) Medidas: tomar antibióticos <b>solo con prescripción médica</b>, <b>no usarlos contra virus</b>, <b>completar el tratamiento</b> con la dosis y duración indicadas, y evitar su uso innecesario en ganadería. Al ser <b>estructuralmente distintos</b> y actuar sobre <b>dianas nuevas</b>, es menos probable que las bacterias ya tengan mecanismos de resistencia frente a ellos."],
+    f:"Las directrices piden valorar el uso responsable de los tratamientos para evitar resistencias. La clave: el antibiótico no crea la resistencia, la selecciona." }
+];
+casos.push(...actualidad);
+
 let resueltosIds = new Set();
 let filtroActivo = 'all';
 
@@ -474,7 +540,8 @@ function renderCasos() {
   const noRes      = document.getElementById('noResults');
   contenedor.innerHTML = '';
 
-  const visibles = filtroActivo === 'all' ? casos : casos.filter(c => c.block === filtroActivo);
+  const visibles = filtroActivo === 'all' ? casos.filter(c => c.actual).concat(casos.filter(c => !c.actual))
+    : filtroActivo === 'Actualidad' ? casos.filter(c => c.actual) : casos.filter(c => c.block === filtroActivo);
   document.getElementById('totalCasos').textContent = casos.length;
   actualizarProgreso();
 
@@ -496,17 +563,22 @@ function renderCasos() {
 
     const slug      = caso.block.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s/g,'');
     const estrellas = '★'.repeat(caso.diff) + '<span class="dim">' + '★'.repeat(3 - caso.diff) + '</span>';
-    const items     = caso.c.map(x => `<li class="sol-item">${x}</li>`).join('');
+    const items     = caso.c.map(x => `<li class="sol-item"><span>${x}</span></li>`).join('');
+    const nAct      = caso.actual ? casos.filter(c => c.actual).indexOf(caso) + 1 : 0;
+    const etiqueta  = caso.actual ? `ACTUALIDAD · ${String(nAct).padStart(2,'0')}` : `CASO · ${String(idx + 1).padStart(2,'0')}`;
+    const noticia   = caso.actual ? `<div class="noticia"><span class="noticia-eti">🗞️ Ciencia de actualidad</span><p>${caso.texto}</p><p class="fuente">Fuente: ${caso.fuente}</p></div>` : '';
+    const modelo    = caso.actual ? '<p class="aviso-modelo">Respuesta redactada por BioCelia: no es un criterio oficial de corrección. En negrita, las palabras clave.</p>' : '';
 
     card.innerHTML = `
       <div class="reto-head">
-        <span class="case-num">CASO · ${String(idx + 1).padStart(2,'0')}</span>
+        <span class="case-num">${etiqueta}</span>
         <span class="block-tag tag-${slug}">${caso.block}</span>
         <span class="diff-stars" aria-label="Dificultad ${caso.diff} de 3">${estrellas}</span>
         <span class="solved-badge" aria-live="polite">✓ Resuelto</span>
       </div>
       <div class="reto-body">
         <p class="reto-topic">${caso.topic}</p>
+        ${noticia}
         <p class="reto-q">${caso.q}</p>
         <button class="btn-reveal" aria-expanded="false" aria-controls="sol-${idx}">
           Analizar caso y ver solución
@@ -514,7 +586,7 @@ function renderCasos() {
         <div class="solucion-box" id="sol-${idx}" role="region" aria-label="Resolución caso ${idx+1}">
           <div class="sol-header"><h4>✅ Resolución Razonada:</h4></div>
           <div class="sol-body">
-            <ul class="sol-items">${items}</ul>
+            ${modelo}<ul class="sol-items${caso.actual ? ' modelo' : ''}">${items}</ul>
             <div class="tip-pau">💡 ${caso.f}</div>
           </div>
         </div>
