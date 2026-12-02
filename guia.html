@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guía de uso · BioCelia</title>
+<meta name="description" content="Guía rápida de BioCelia para alumnado y profesorado: qué hay en cada sección de la web y cómo sacarle el máximo partido para preparar la PAU de Biología.">
+<link rel="stylesheet" href="pau-theme.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Manrope:wght@400;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --tinta:#14212e; --suave:#4f5f6f; --linea:#d9e2ea; --fondo:#f2f6f8; --verde:#0e8f74; --azul:#0f4c81; --morado:#7c3aed; --ambar:#c77d00 }
+  * { box-sizing:border-box }
+  body { margin:0; background:var(--fondo); color:var(--tinta); font-family:'Manrope','Segoe UI',system-ui,sans-serif; line-height:1.6 }
+  h1,h2,h3 { font-family:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif; line-height:1.2; margin:0; text-wrap:balance }
+  .g { max-width:1000px; margin:0 auto; padding:0 16px 48px }
+  .cab { background:linear-gradient(135deg,#0f4c81,#0e8f74); color:#fff; border-radius:20px; padding:28px 24px; margin-bottom:18px }
+  .cab .eti { font:600 .75rem 'IBM Plex Mono',monospace; letter-spacing:.14em; text-transform:uppercase; opacity:.85 }
+  .cab h1 { font-size:clamp(1.7rem,4.5vw,2.5rem); font-weight:800; margin:6px 0 8px }
+  .cab p { margin:0; max-width:62ch; opacity:.95 }
+  .saltos { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px }
+  .saltos a { background:#fff; color:var(--azul); font-weight:800; text-decoration:none; border-radius:999px; padding:9px 18px }
+  .saltos a:hover { background:#e9f5f1 }
+  section { background:#fff; border:1px solid var(--linea); border-radius:16px; padding:20px; margin-bottom:16px }
+  section > h2 { font-size:1.45rem; font-weight:800; margin-bottom:4px }
+  .sub { color:var(--suave); margin:0 0 14px }
+  .mapa { display:grid; grid-template-columns:repeat(auto-fill,minmax(270px,1fr)); gap:12px }
+  .sec { border:1px solid var(--linea); border-left:5px solid var(--c,#0f4c81); border-radius:12px; padding:12px 14px; background:#fbfcfd }
+  .sec h3 { font-size:1.08rem; font-weight:800 }
+  .sec h3 a { color:inherit; text-decoration:none }
+  .sec h3 a:hover { text-decoration:underline }
+  .sec .que { font:600 .72rem 'IBM Plex Mono',monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--c,#0f4c81) }
+  .sec p { margin:.35rem 0 0; font-size:.94rem }
+  .sec .truco { color:var(--suave); font-size:.88rem }
+  .sec .truco b { color:var(--tinta) }
+  ol.ruta { list-style:none; padding:0; margin:0; counter-reset:paso }
+  ol.ruta li { counter-increment:paso; position:relative; padding:10px 0 10px 52px; border-bottom:1px dashed var(--linea) }
+  ol.ruta li:last-child { border-bottom:0 }
+  ol.ruta li::before { content:counter(paso); position:absolute; left:0; top:10px; width:36px; height:36px; border-radius:50%; background:var(--verde); color:#fff; font-weight:800; display:grid; place-items:center }
+  ol.ruta b a { color:var(--azul) }
+  .claves { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:12px; margin-top:6px }
+  .clave { border-radius:12px; padding:12px 14px; background:#f8fafc; border:1px solid var(--linea); font-size:.94rem }
+  .clave p { margin:.3rem 0 0 }
+  mark { background:#fff1a8; font-weight:700; padding:0 3px; border-radius:3px }
+  .morado { color:var(--morado); font-style:italic }
+  .cod { font:500 .85rem 'IBM Plex Mono',monospace; background:#eef3f7; padding:1px 6px; border-radius:6px }
+  .ideas { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:12px }
+  .idea { border:1px solid var(--linea); border-radius:12px; padding:12px 14px; background:#fbfcfd }
+  .idea h3 { font-size:1.02rem; font-weight:800 }
+  .idea p { margin:.35rem 0 0; font-size:.93rem }
+  details.faq { border-bottom:1px solid var(--linea); padding:10px 0 }
+  details.faq:last-child { border-bottom:0 }
+  details.faq summary { cursor:pointer; font-weight:800 }
+  details.faq p { margin:.5rem 0 0; color:var(--suave) }
+  .aviso { border-left:4px solid var(--ambar); background:#fff8eb; border-radius:0 12px 12px 0; padding:10px 14px; margin:12px 0 0; font-size:.93rem }
+  .pie { color:var(--suave); font-size:.85rem; text-align:center }
+  .imprimir { background:var(--azul); color:#fff; border:0; border-radius:999px; padding:9px 18px; font:inherit; font-weight:800; cursor:pointer }
+  @media print {
+    .site-nav, .skip-link, .saltos, .imprimir { display:none !important }
+    body { background:#fff }
+    section, .cab { break-inside:avoid-page; box-shadow:none }
+    .cab { background:#fff; color:var(--tinta); border:2px solid var(--azul) }
+    a { color:inherit }
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+<nav class="site-nav" aria-label="Navegación principal">
+  <a href="index.html">Inicio</a>
+  <a href="orientacionespau.html">Orientaciones</a>
+  <a href="resumenespau.html">Resúmenes</a>
+  <a href="Entrenamientopau.html">Entrenamiento</a>
+  <a href="simulacropau.html">Simulacro</a>
+  <a href="laboratoriocompetencial.html">Laboratorio</a>
+  <a href="laboratorioinvestigacion.html">Investigación</a>
+  <a href="juegos.html">Juegos</a>
+</nav>
+
+<main class="g" id="main-content">
+  <header class="cab">
+    <div class="eti">Guía de uso · curso 2026-27</div>
+    <h1>Cómo sacarle partido a BioCelia</h1>
+    <p>BioCelia reúne todo lo necesario para preparar la PAU de Biología de Andalucía: apuntes de los 22 temas, más de 2.000 preguntas de exámenes reales con su criterio oficial de corrección, simulacros, casos competenciales y juegos. Esta guía explica qué hay en cada sección y cómo usarla.</p>
+    <div class="saltos">
+      <a href="#mapa">Qué hay en la web</a>
+      <a href="#alumnado">Soy alumno o alumna</a>
+      <a href="#profesorado">Soy profesor o profesora</a>
+      <a href="#dudas">Preguntas frecuentes</a>
+    </div>
+  </header>
+
+  <!-- ══ MAPA ══ -->
+  <section id="mapa">
+    <h2>Qué hay en la web</h2>
+    <p class="sub">Cada sección hace un trabajo distinto en la preparación. Todas funcionan en el ordenador y en el móvil.</p>
+    <div class="mapa">
+      <div class="sec" style="--c:#6a5be2">
+        <div class="que">Saber qué entra</div>
+        <h3><a href="orientacionespau.html">Orientaciones</a></h3>
+        <p>Las directrices oficiales de Andalucía 2026-27: estructura del examen, fechas, cómo se corrige y todos los resultados de aprendizaje de cada bloque.</p>
+        <p class="truco"><b>Truco:</b> léela al principio de curso y vuelve a ella antes del examen.</p>
+      </div>
+      <div class="sec" style="--c:#d98a1c">
+        <div class="que">Estudiar</div>
+        <h3><a href="resumenespau.html">Resúmenes y temas</a></h3>
+        <p>Los 22 temas, ordenados por bloques. Cada uno tiene el <b>tema completo</b> (con esquemas, las directrices que le corresponden y un PDF descargable), un <b>resumen</b> de repaso y una <b>presentación</b>.</p>
+        <p class="truco"><b>Truco:</b> estudia con el tema completo y repasa la víspera con el resumen.</p>
+      </div>
+      <div class="sec" style="--c:#e0457b">
+        <div class="que">Practicar con preguntas reales</div>
+        <h3><a href="Entrenamientopau.html">Entrenamiento</a></h3>
+        <p>Banco de preguntas de exámenes PAU reales (de Andalucía y de otras comunidades), una a una y con su <b>solución según el criterio oficial</b>. Se filtra por bloque y, dentro de cada bloque, por los <b>temas que ya se han dado</b>. Incluye un diccionario técnico.</p>
+        <p class="truco"><b>Truco:</b> intenta contestar antes de abrir la solución.</p>
+      </div>
+      <div class="sec" style="--c:#0e8f74">
+        <div class="que">Corregirte como el tribunal</div>
+        <h3><a href="practica-pau/corrige.html">Contesta y corrígete</a></h3>
+        <p>Contesta una pregunta real escribiendo o con una <b>foto de tu hoja</b>, y compárala con el criterio oficial: palabras clave que has usado, las que faltan y una nota orientativa. Guarda tu lista de palabras para repasar.</p>
+        <p class="truco"><b>Truco:</b> fíjate en las palabras en rojo: son los puntos que se escapan.</p>
+      </div>
+      <div class="sec" style="--c:#0aa3c2">
+        <div class="que">Ensayar el examen</div>
+        <h3><a href="simulacropau.html">Simulacro</a></h3>
+        <p>Genera exámenes completos con la estructura oficial (dos preguntas competenciales obligatorias y tres bloques con opción A o B), con cronómetro de 90 minutos. Se pueden <b>imprimir o guardar en PDF</b>.</p>
+        <p class="truco"><b>Truco:</b> hazlo en papel y con el tiempo real.</p>
+      </div>
+      <div class="sec" style="--c:#139a74">
+        <div class="que">Razonar y aplicar</div>
+        <h3><a href="laboratoriocompetencial.html">Laboratorio competencial</a></h3>
+        <p>Casos que piden aplicar lo estudiado: interpretar datos, justificar y argumentar. La sección <b>🗞️ Actualidad</b> trae preguntas al estilo de las obligatorias a partir de noticias científicas recientes, con sus fuentes.</p>
+        <p class="truco"><b>Truco:</b> buena práctica para las dos preguntas competenciales.</p>
+      </div>
+      <div class="sec" style="--c:#2f62d6">
+        <div class="que">Pensar como científico</div>
+        <h3><a href="laboratorioinvestigacion.html">Laboratorio de investigación</a></h3>
+        <p>Una historia en la que eres becario o becaria de un laboratorio: expedientes con situaciones reales de laboratorio (muestras, geles, controles) centrados en las novedades de la PAU 2026-27.</p>
+        <p class="truco"><b>Truco:</b> trabaja las destrezas experimentales que ahora se preguntan más.</p>
+      </div>
+      <div class="sec" style="--c:#d33a6b">
+        <div class="que">Repasar jugando</div>
+        <h3><a href="juegos.html">Juegos</a></h3>
+        <p>Escape rooms por bloques con tres niveles (Básico, Intermedio y PAU), <b>El Bolígrafo Rojo</b> (corregir respuestas de otros con el criterio oficial) y el <b>Taller de Esquemas</b> (rotular, dibujar y reconocer esquemas, con modo clase por equipos).</p>
+        <p class="truco"><b>Truco:</b> empieza en Básico y sube al pasar del 80 %.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ ALUMNADO ══ -->
+  <section id="alumnado">
+    <h2>Para el alumnado</h2>
+    <p class="sub">Una ruta que funciona para cada tema. No hace falta hacerlo todo cada día: lo importante es pasar de estudiar a contestar y corregirte.</p>
+    <ol class="ruta">
+      <li><b><a href="resumenespau.html">Estudia el tema</a></b> con el tema completo. Mira el recuadro de directrices: es exactamente lo que puede entrar.</li>
+      <li><b><a href="juegos.html">Repasa jugando</a></b> en el escape room de su bloque (nivel Básico) y rotula sus esquemas en el <a href="juego-esquemas/">Taller de Esquemas</a>.</li>
+      <li><b><a href="Entrenamientopau.html">Practica con preguntas reales</a></b>: elige el bloque, deja marcados solo los temas que has estudiado en «📚 Temas que entran» y contesta antes de ver la solución.</li>
+      <li><b><a href="practica-pau/corrige.html">Contesta y corrígete</a></b>: escribe respuestas completas (o hazles una foto) y comprueba qué palabras clave te faltan. Repasa tu lista de palabras olvidadas.</li>
+      <li><b><a href="laboratoriocompetencial.html">Aplica en casos</a></b> del Laboratorio competencial, sobre todo los de Actualidad.</li>
+      <li><b><a href="simulacropau.html">Haz un simulacro</a></b> cuando lleves varios temas: con los temas dados marcados, en papel y con el cronómetro de 90 minutos.</li>
+    </ol>
+
+    <h3 style="margin:18px 0 6px">Cómo leer las soluciones</h3>
+    <div class="claves">
+      <div class="clave"><b><mark>Resaltado en amarillo</mark></b>
+        <p>Palabras clave del <b>criterio oficial de corrección</b>. Son las que busca el tribunal: usa el término exacto. Según la Ponencia, escribir «avanza en dos direcciones» no vale: hay que escribir «bidireccional».</p></div>
+      <div class="clave"><b class="morado">Texto en morado</b>
+        <p>Explicación añadida por BioCelia para entenderlo mejor. <b>No forma parte del criterio oficial.</b> Las preguntas de otras comunidades sin criterio publicado tienen la respuesta entera en morado.</p></div>
+      <div class="clave"><b>Puntos de cada apartado</b>
+        <p>Los números entre corchetes, como [0,5], son la puntuación oficial. Reparte el espacio según lo que vale cada parte y contesta todo lo que se pide: cada orden del enunciado es un punto en juego.</p></div>
+      <div class="clave"><b>Código de la pregunta</b>
+        <p>Debajo de cada pregunta aparece su código, por ejemplo <span class="cod">pau2018-suplente-septiembre-a1</span>. Sirve para comentarla en clase o para avisar de un error.</p></div>
+    </div>
+    <p class="aviso"><b>La nota de «Contesta y corrígete» es orientativa:</b> cuenta las palabras clave que has usado, pero no puede saber si las has relacionado bien. Lee siempre el criterio completo y, si usaste otra forma de decirlo, tócala para revisarla.</p>
+  </section>
+
+  <!-- ══ PROFESORADO ══ -->
+  <section id="profesorado">
+    <h2>Para el profesorado</h2>
+    <p class="sub">Ideas para usar la web en clase y como tarea, sin registros ni cuentas.</p>
+    <div class="ideas">
+      <div class="idea"><h3>📚 Solo lo que ya se ha dado</h3>
+        <p>En Entrenamiento, Simulacro y Contesta y corrígete, despliega «Temas que entran» y desmarca los temas pendientes. La selección se recuerda en ese navegador y vale para las tres secciones. La genética mendeliana, que no entra en 2026-27, aparece aparte para quitarla de un clic.</p></div>
+      <div class="idea"><h3>🖨️ Examen en papel en un minuto</h3>
+        <p>Genera un examen en Simulacro con los bloques y temas trabajados y usa «Imprimir / PDF». Si no hay preguntas suficientes de esos temas, el simulacro lo completa con otros y lo avisa.</p></div>
+      <div class="idea"><h3>✍️ Tarea con autocorrección</h3>
+        <p>Pide que contesten en «Contesta y corrígete» y anoten su nota orientativa y las palabras clave que les faltaron. Pueden subir una foto de la hoja: la foto no sale de su dispositivo.</p></div>
+      <div class="idea"><h3>👥 Esquemas por equipos</h3>
+        <p>El Taller de Esquemas tiene un modo clase para jugar por equipos rotulando o reconociendo los esquemas de los apuntes.</p></div>
+      <div class="idea"><h3>🔴 Corregir para aprender</h3>
+        <p>El Bolígrafo Rojo pone al alumnado en el papel del tribunal: encontrar el error en respuestas de otros y, en modo PAU, ponerles nota con el criterio oficial.</p></div>
+      <div class="idea"><h3>🗞️ Ciencia de actualidad</h3>
+        <p>Los casos de Actualidad del Laboratorio competencial (Nobel 2026, edición genética, xenotrasplantes, antibióticos diseñados con IA…) sirven para iniciar un tema o para un debate, y llevan enlace a la noticia original.</p></div>
+      <div class="idea"><h3>🔗 Una pregunta concreta para todos</h3>
+        <p>En Contesta y corrígete, añadir <span class="cod">#</span> y el código al final de la dirección abre directamente esa pregunta, por ejemplo <span class="cod">practica-pau/corrige.html#pau2018-suplente-septiembre-a1</span>. Así toda la clase contesta la misma.</p></div>
+      <div class="idea"><h3>⚠️ Si encontráis un error</h3>
+        <p>Comunicad el código de la pregunta y qué falla (o el tema en que debería estar) a la autora de la web y se corrige.</p></div>
+    </div>
+  </section>
+
+  <!-- ══ DUDAS ══ -->
+  <section id="dudas">
+    <h2>Preguntas frecuentes</h2>
+    <details class="faq"><summary>¿Las preguntas son reales?</summary>
+      <p>Sí. Proceden de exámenes PAU de Andalucía de años anteriores y de otras comunidades, con sus criterios oficiales cuando se han publicado. Las que tratan contenidos que ya no entran en 2026-27, como la genética mendeliana, aparecen aparte en el filtro de temas para poder quitarlas. Los casos del Laboratorio y las respuestas en morado son de BioCelia.</p></details>
+    <details class="faq"><summary>¿Se guarda mi progreso?</summary>
+      <p>Algunas cosas se guardan en el propio navegador del dispositivo: los temas marcados, la lista de repaso de Contesta y corrígete o el récord de algunos juegos. No se guardan en ningún servidor, así que no pasan de un dispositivo a otro y se pierden si se borran los datos del navegador.</p></details>
+    <details class="faq"><summary>¿Hace falta registrarse o instalar algo?</summary>
+      <p>No. Basta con abrir la web en el navegador, en el ordenador o en el móvil.</p></details>
+    <details class="faq"><summary>¿Qué datos recoge la web?</summary>
+      <p>Solo cuenta visitas de forma anónima, sin cookies ni datos personales. Las respuestas escritas y las fotos de «Contesta y corrígete» no salen del dispositivo.</p></details>
+    <details class="faq"><summary>¿Por qué una pregunta sale en un tema que no esperaba?</summary>
+      <p>Cada pregunta se ha asignado a sus temas comparándola con los apuntes. Algunas mezclan varios temas y solo salen si todos están marcados. Si alguna está mal clasificada, avisad con su código.</p></details>
+  </section>
+
+  <p class="pie"><button class="imprimir" onclick="window.print()">🖨️ Imprimir o guardar esta guía en PDF</button></p>
+  <p class="pie">© 2026 María Dolores Gámez Ortiz · CC BY 4.0 · Esta web registra visitas de forma anónima, sin cookies ni datos personales.</p>
+</main>
+<script data-goatcounter="https://biocelia.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
