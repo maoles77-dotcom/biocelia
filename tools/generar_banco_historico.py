@@ -231,9 +231,19 @@ def texto_puntos(puntos):
 
 
 def unir(p1, p2):
-    """Dos preguntas de 1 punto → una de 2 puntos con apartados I y II."""
-    figura = p1.get('imgSrc') or p2.get('imgSrc')
-    con_fig = p1 if p1.get('imgSrc') else p2
+    """Dos preguntas de 1 punto → una de 2 puntos con apartados I y II.
+
+    La figura de la parte I va arriba, como en cualquier pregunta. Si la parte II tiene su propia figura
+    (distinta), va dentro del enunciado, al empezar la parte II, para que cada parte lleve la suya."""
+    f1, f2 = p1.get('imgSrc'), p2.get('imgSrc')
+    fig_ii = ''
+    if f2 and f2 != f1:
+        fig_ii = (f'<figure class="fig-parte" style="margin:10px 0;text-align:center">'
+                  f'<img src="{f2}" alt="Figura de la parte II" loading="lazy" '
+                  f'style="max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff">'
+                  f'</figure>')
+    figura = f1
+    con_fig = p1
     unida = {
         'id': f"{p1['id']}+{p2['id'].rsplit('-', 1)[-1]}",
         'block': p1['block'],
@@ -243,7 +253,7 @@ def unir(p1, p2):
         'etiqueta': p1['etiqueta'],
         'hasImg': bool(figura),
         'q': (f"<b>I.</b> {p1['q']} <i>({texto_puntos(p1['puntos'])})</i><br><br>"
-              f"<b>II.</b> {p2['q']} <i>({texto_puntos(p2['puntos'])})</i>"),
+              f"<b>II.</b> {fig_ii}{p2['q']} <i>({texto_puntos(p2['puntos'])})</i>"),
         'puntos': p1['puntos'] + p2['puntos'],
         'c': [f'<b>I.</b> {c}' for c in p1['c']] + [f'<b>II.</b> {c}' for c in p2['c']],
         'isNew': p1['competencial'] or p2['competencial'],

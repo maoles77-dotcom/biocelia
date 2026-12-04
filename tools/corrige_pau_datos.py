@@ -137,7 +137,8 @@ def preparar(e):
             p['pts'] = round(e['puntos'] * len(p['k']) / len(claves), 3)
     q = {
         'id': e['id'], 'b': e['block'], 't': e['topic'], 'e': e['etiqueta'],
-        'p': e['puntos'], 'q': e['q'], 'k': claves, 'c': lineas,
+        'p': e['puntos'], 'q': e['q'].replace('src="assets/', 'src="../assets/'),  # figuras dentro del enunciado: la página está en practica-pau/
+        'k': claves, 'c': lineas,
         's': [[p['l'], p['k'], p['need'], round(p['pts'], 3)] for p in partes],
     }
     if e.get('imgSrc'):

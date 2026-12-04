@@ -1,5 +1,5 @@
 /* ══════════════════════════════════════════════════════════════
-   Generado por tools/generar_banco_historico.py el 2026-12-01.
+   Generado por tools/generar_banco_historico.py el 2026-12-04.
    NO editar a mano: se regenera desde data/historico/pau-*.json.
    1894 preguntas para Entrenamiento y 1493 para Simulacro,
    de exámenes PAU oficiales con sus criterios de corrección.
@@ -51792,8 +51792,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Código no universal e insulina de ratón en una bacteria · Mutación silenciosa y desplazamiento de la fase de lectura",
    "anio": 2005,
    "etiqueta": "PAU 2005",
-   "hasImg": true,
-   "q": "<b>I.</b> Si el código genético no fuese universal, ¿qué ocurriría al introducir el gen que codifica la insulina de ratón en una bacteria? [1]. Razone la respuesta. <i>(1 punto)</i><br><br><b>II.</b> Escriba la secuencia de aminoácidos que se puede originar a partir del ARN mensajero siguiente [0,25]. Si en la secuencia de ADN se produjera una alteración que cambiase en este ARN la U señalada con una flecha por una C, ¿cómo se llamaría este fenómeno? [0,25]. ¿Tendría consecuencias para la célula? [0,25]. ¿Qué ocurriría si desaparece la base señalada? [0,25]. Razone las respuestas. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Si el código genético no fuese universal, ¿qué ocurriría al introducir el gen que codifica la insulina de ratón en una bacteria? [1]. Razone la respuesta. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/recopilaciones/gm2005-arnm-codigo.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>Escriba la secuencia de aminoácidos que se puede originar a partir del ARN mensajero siguiente [0,25]. Si en la secuencia de ADN se produjera una alteración que cambiase en este ARN la U señalada con una flecha por una C, ¿cómo se llamaría este fenómeno? [0,25]. ¿Tendría consecuencias para la célula? [0,25]. ¿Qué ocurriría si desaparece la base señalada? [0,25]. Razone las respuestas. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> Se debe razonar que <mark class=\"clave-criterio\">no se produciría proteína</mark> (insulina) alguna o que, en caso de producirse, <mark class=\"clave-criterio\">no sería funcional</mark> (1 p). <span class=\"redactado\">La bacteria asignaría a los codones aminoácidos distintos de los del ratón.</span>",
@@ -51814,10 +51814,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/ACTIVIDADES POR TEMAS/GENÉTICA MOLECULAR/10 PAU Genética molecular.pdf",
     "examen_anio": 2005,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/recopilaciones/gm2005-arnm-codigo.webp",
-   "imgThumb": "assets/figuras/historico/recopilaciones/gm2005-arnm-codigo.thumb.webp",
-   "imageDesc": "ARN mensajero 5′…GAGCGUGGGACUAGCUUUUAUGUC…3′ con una flecha bajo la última U de UUU, y tabla del código genético."
+   }
   },
   {
    "id": "pau2005-gm-5+7",
@@ -51825,8 +51822,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Sustitución de bases y sus cuatro posibles efectos · Dibujo de una cadena de ADN y de su ARN complementario",
    "anio": 2005,
    "etiqueta": "PAU 2005",
-   "hasImg": true,
-   "q": "<b>I.</b> Suponga que en un fragmento de ADN que codifica un polipéptido se produce una mutación que cambia un par de bases por otro. Debido a ello, cuando la célula sintetice de nuevo el polipéptido pueden ocurrir cualquiera de los cuatro hechos siguientes:<br>1. Que se codifique el mismo aminoácido.<br>2. Que se sustituya un aminoácido por otro distinto.<br>3. Que el nuevo polipéptido sintetizado sea más corto.<br>4. Que el nuevo polipéptido sintetizado sea más largo.<br>Basándose en sus conocimientos del código genético, explique cómo se produciría cada uno de estos resultados [1]. <i>(1 punto)</i><br><br><b>II.</b> Usando los símbolos adjuntos, dibuje una cadena de ADN que tenga la secuencia 5′-ATCG-3′ [0,5]. Dibuje también una molécula de ARN con la secuencia complementaria a la molécula de ADN anterior [0,5]. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Suponga que en un fragmento de ADN que codifica un polipéptido se produce una mutación que cambia un par de bases por otro. Debido a ello, cuando la célula sintetice de nuevo el polipéptido pueden ocurrir cualquiera de los cuatro hechos siguientes:<br>1. Que se codifique el mismo aminoácido.<br>2. Que se sustituya un aminoácido por otro distinto.<br>3. Que el nuevo polipéptido sintetizado sea más corto.<br>4. Que el nuevo polipéptido sintetizado sea más largo.<br>Basándose en sus conocimientos del código genético, explique cómo se produciría cada uno de estos resultados [1]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/recopilaciones/gm2005-simbolos.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>Usando los símbolos adjuntos, dibuje una cadena de ADN que tenga la secuencia 5′-ATCG-3′ [0,5]. Dibuje también una molécula de ARN con la secuencia complementaria a la molécula de ADN anterior [0,5]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> 1. La mutación da lugar a un <mark class=\"clave-criterio\">codón diferente que codifica el mismo aminoácido</mark>, posible gracias a que el código genético es <mark class=\"clave-criterio\">degenerado</mark> (0,25 p).",
@@ -51849,10 +51846,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/ACTIVIDADES POR TEMAS/GENÉTICA MOLECULAR/10 PAU Genética molecular.pdf",
     "examen_anio": 2005,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/recopilaciones/gm2005-simbolos.webp",
-   "imgThumb": "assets/figuras/historico/recopilaciones/gm2005-simbolos.thumb.webp",
-   "imageDesc": "Símbolos para dibujar: una ribosa (con OH en el carbono 2′), una desoxirribosa (con H en el carbono 2′), un grupo fosfato (P) y las bases A, T, G, C y U."
+   }
   },
   {
    "id": "pau2005-prot-2",
@@ -62609,8 +62603,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Monóxido de carbono y cadena respiratoria · Traducción de un ARNm poli-UC",
    "anio": 2015,
    "etiqueta": "PAU 2015",
-   "hasImg": true,
-   "q": "<b>I.</b> El monóxido de carbono es un poderoso inhibidor de la citocromo c oxidasa, complejo enzimático de la cadena respiratoria mitocondrial. ¿Qué efectos puede tener la intoxicación con monóxido de carbono sobre el consumo de O2 en la mitocondria? [0,5]. ¿Y sobre la producción de ATP? [0,25]. ¿Podrían las células seguir viviendo? [0,25]. Razone las respuestas. <i>(1 punto)</i><br><br><b>II.</b> Se coloca en un medio un ARN mensajero cuya composición es poli-UC, es decir en el que solo aparecen nucleótidos con uracilo y con citosina y siempre en ese orden, y se sintetiza un determinado polipéptido. Escriba la secuencia de los primeros doce nucleótidos del ARN mensajero [0,1]. Utilizando el cuadro adjunto, indique cuál sería la secuencia de aminoácidos del polipéptido que se formaría al traducir dicho ARNm [0,4]. ¿Cuáles serían los anticodones de los ARNt que portarían estos aminoácidos? [0,5]. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> El monóxido de carbono es un poderoso inhibidor de la citocromo c oxidasa, complejo enzimático de la cadena respiratoria mitocondrial. ¿Qué efectos puede tener la intoxicación con monóxido de carbono sobre el consumo de O2 en la mitocondria? [0,5]. ¿Y sobre la producción de ATP? [0,25]. ¿Podrían las células seguir viviendo? [0,25]. Razone las respuestas. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2015/ua6-b5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>Se coloca en un medio un ARN mensajero cuya composición es poli-UC, es decir en el que solo aparecen nucleótidos con uracilo y con citosina y siempre en ese orden, y se sintetiza un determinado polipéptido. Escriba la secuencia de los primeros doce nucleótidos del ARN mensajero [0,1]. Utilizando el cuadro adjunto, indique cuál sería la secuencia de aminoácidos del polipéptido que se formaría al traducir dicho ARNm [0,4]. ¿Cuáles serían los anticodones de los ARNt que portarían estos aminoácidos? [0,5]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> El <mark class=\"clave-criterio\">consumo de O₂ cesaría</mark>: al bloquearse la cadena, desaparece su papel de <mark class=\"clave-criterio\">aceptor final de electrones</mark> (0,4 p). <span class=\"redactado\">La citocromo oxidasa es la enzima que cede los electrones al O₂ para formar agua; si se bloquea, el O₂ no se consume y el transporte de electrones se detiene.</span>",
@@ -62633,10 +62627,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2015/Ua6BIOLOGÍAcriterios.pdf",
     "examen_anio": 2015,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2015/ua6-b5.webp",
-   "imgThumb": "assets/figuras/historico/2015/ua6-b5.thumb.webp",
-   "imageDesc": "Tabla del código genético: primera letra en filas (U, C, A, G), segunda en columnas y tercera a la derecha, con el aminoácido de cada codón."
+   }
   },
   {
    "id": "pau2016-junio-a1",
@@ -68713,7 +68704,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2020,
    "etiqueta": "PAU 2020",
    "hasImg": true,
-   "q": "<b>I.</b> En relación con la figura adjunta, conteste a las siguientes cuestiones: a) ¿Qué representan las curvas de la gráfica señaladas con las letras A y B? [0,4] b) ¿Cómo se denominan los elementos señalados con las letras C y D? [0,4] c) Indique qué representan las flechas señaladas con Ea1 y Ea2 [0,2]. <i>(1 punto)</i><br><br><b>II.</b> Atendiendo a la imagen adjunta, indique el nombre de las estructuras numeradas del 1 al 10 [1]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> En relación con la figura adjunta, conteste a las siguientes cuestiones: a) ¿Qué representan las curvas de la gráfica señaladas con las letras A y B? [0,4] b) ¿Cómo se denominan los elementos señalados con las letras C y D? [0,4] c) Indique qué representan las flechas señaladas con Ea1 y Ea2 [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2020/ex1-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>Atendiendo a la imagen adjunta, indique el nombre de las estructuras numeradas del 1 al 10 [1]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) La variación de energía de una reacción <mark class=\"clave-criterio\">sin enzima (A)</mark> y <mark class=\"clave-criterio\">con enzima (B)</mark> (0,4 p).",
@@ -68746,7 +68737,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2020,
    "etiqueta": "PAU 2020",
    "hasImg": true,
-   "q": "<b>I.</b> En relación con la figura adjunta, conteste a las siguientes cuestiones: a) ¿Qué proceso se representa en las figuras A y B? [0,2] b) ¿En qué grupos de organismos se produce el proceso representado en la figura A? ¿Y en la B? [0,2] c) Indique qué partes del proceso están señaladas con los números 1 y 2 [0,2]. d) Indique el nombre de la molécula señalada con el número 3 y de la porción señalada con el número 4 [0,4]. <i>(1 punto)</i><br><br><b>II.</b> En relación con la figura adjunta, responda a las siguientes cuestiones: a) ¿Qué microorganismo está representado? [0,2] b) Identifique las estructuras señaladas con los números del 1 al 4 [0,8]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> En relación con la figura adjunta, conteste a las siguientes cuestiones: a) ¿Qué proceso se representa en las figuras A y B? [0,2] b) ¿En qué grupos de organismos se produce el proceso representado en la figura A? ¿Y en la B? [0,2] c) Indique qué partes del proceso están señaladas con los números 1 y 2 [0,2]. d) Indique el nombre de la molécula señalada con el número 3 y de la porción señalada con el número 4 [0,4]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2020/ex1-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>En relación con la figura adjunta, responda a las siguientes cuestiones: a) ¿Qué microorganismo está representado? [0,2] b) Identifique las estructuras señaladas con los números del 1 al 4 [0,8]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Replicación del ADN</mark> (0,2 p).",
@@ -68969,7 +68960,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2020,
    "etiqueta": "PAU 2020",
    "hasImg": true,
-   "q": "<b>I.</b> En relación con las imágenes adjuntas, conteste a las siguientes cuestiones: a) Identifique las moléculas representadas en la imagen A y los fenómenos representados con las letras B, C y D [0,8]. b) En relación con la imagen A, indique el tipo de enlace que se establece entre ambas moléculas [0,2]. <i>(1 punto)</i><br><br><b>II.</b> En un cultivo de células humanas en crecimiento se analiza la cantidad de ADN a distintos tiempos. El resultado se muestra en la siguiente figura: a) Indique el nombre de las fases señaladas con las letras de la A a la E [0,5]. b) Indique qué ocurre en cada una de esas fases [0,5]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> En relación con las imágenes adjuntas, conteste a las siguientes cuestiones: a) Identifique las moléculas representadas en la imagen A y los fenómenos representados con las letras B, C y D [0,8]. b) En relación con la imagen A, indique el tipo de enlace que se establece entre ambas moléculas [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2020/ex2-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>En un cultivo de células humanas en crecimiento se analiza la cantidad de ADN a distintos tiempos. El resultado se muestra en la siguiente figura: a) Indique el nombre de las fases señaladas con las letras de la A a la E [0,5]. b) Indique qué ocurre en cada una de esas fases [0,5]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) A: <mark class=\"clave-criterio\">agua</mark>; B: <mark class=\"clave-criterio\">diálisis</mark>; C: <mark class=\"clave-criterio\">difusión</mark>; D: <mark class=\"clave-criterio\">ósmosis</mark> (0,8 p). <span class=\"redactado\">En la diálisis pasan el agua y los solutos pequeños a través de una membrana, pero no las moléculas grandes; en la difusión, las partículas se mueven desde donde están más concentradas hacia donde lo están menos; en la ósmosis, el agua pasa por una membrana semipermeable desde la disolución más diluida a la más concentrada.</span>",
@@ -69002,7 +68993,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2020,
    "etiqueta": "PAU 2020",
    "hasImg": true,
-   "q": "<b>I.</b> En relación con la figura adjunta, responda a las siguientes cuestiones: a) Indique qué estructura representa la figura [0,2]. b) Nombre las partes señaladas con números del 1 al 4 [0,8]. <i>(1 punto)</i><br><br><b>II.</b> En relación con la figura adjunta, conteste a las siguientes cuestiones: a) Indique el nombre de las estructuras señaladas con los números del 1 al 5 [0,5]. b) Cite una función de cada una de ellas [0,5]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> En relación con la figura adjunta, responda a las siguientes cuestiones: a) Indique qué estructura representa la figura [0,2]. b) Nombre las partes señaladas con números del 1 al 4 [0,8]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2020/ex2-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>En relación con la figura adjunta, conteste a las siguientes cuestiones: a) Indique el nombre de las estructuras señaladas con los números del 1 al 5 [0,5]. b) Cite una función de cada una de ellas [0,5]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Cromosoma (metafásico)</mark> (0,2 p).",
@@ -69224,7 +69215,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2020,
    "etiqueta": "PAU 2020",
    "hasImg": true,
-   "q": "<b>I.</b> La figura representa la conformación tridimensional de una proteína y una zona ampliada (región A) de la misma. a) ¿Qué tipo de estructura presenta la región A? [0,2] b) ¿Qué tipo de fuerzas o relaciones entre átomos mantiene esta estructura? [0,2] c) ¿Qué otros tipos de estructuras debe tener una proteína formada por una sola cadena polipeptídica para ser funcional? ¿Y una que esté formada por dos o más cadenas polipeptídicas? [0,6] <i>(1 punto)</i><br><br><b>II.</b> En relación con la imagen adjunta, en la que se observan dos estructuras presentes en las células eucarióticas, responda a las siguientes cuestiones: a) Indique el nombre de las estructuras señaladas con las letras A y B [0,2]. b) ¿En qué tipo de células eucarióticas se pueden encontrar la estructura A? ¿Y la B? [0,3] c) Identifique las partes de la estructura B señaladas con los números 1, 2 y 3 [0,3]. d) Indique una función de A y otra de B [0,2]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> La figura representa la conformación tridimensional de una proteína y una zona ampliada (región A) de la misma. a) ¿Qué tipo de estructura presenta la región A? [0,2] b) ¿Qué tipo de fuerzas o relaciones entre átomos mantiene esta estructura? [0,2] c) ¿Qué otros tipos de estructuras debe tener una proteína formada por una sola cadena polipeptídica para ser funcional? ¿Y una que esté formada por dos o más cadenas polipeptídicas? [0,6] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2020/ex3-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>En relación con la imagen adjunta, en la que se observan dos estructuras presentes en las células eucarióticas, responda a las siguientes cuestiones: a) Indique el nombre de las estructuras señaladas con las letras A y B [0,2]. b) ¿En qué tipo de células eucarióticas se pueden encontrar la estructura A? ¿Y la B? [0,3] c) Identifique las partes de la estructura B señaladas con los números 1, 2 y 3 [0,3]. d) Indique una función de A y otra de B [0,2]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Lámina β (hoja plegada)</mark> (solo «estructura secundaria»: 0,1 p) (0,2 p). <span class=\"redactado\">Varios tramos de la cadena se extienden en zigzag y se colocan uno junto a otro, paralelos o antiparalelos.</span>",
@@ -69260,7 +69251,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2020,
    "etiqueta": "PAU 2020",
    "hasImg": true,
-   "q": "<b>I.</b> En relación con la figura adjunta, responda a las siguientes cuestiones: a) Nombre las moléculas representadas con los números 1, 2, 4, 5 y 6 [0,5]. b) ¿Cómo se denominan los procesos de la figura que se desarrollan en el núcleo? [0,4] c) ¿Qué representa el número 7? [0,1] <i>(1 punto)</i><br><br><b>II.</b> En relación con la figura adjunta, responda a las siguientes cuestiones: a) ¿De qué microorganismo se trata? [0,1] b) Cite tres características que lo diferencien del resto de microorganismos [0,3]. c) Indique cómo se denominan las estructuras señaladas con las letras A, B y C [0,6]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> En relación con la figura adjunta, responda a las siguientes cuestiones: a) Nombre las moléculas representadas con los números 1, 2, 4, 5 y 6 [0,5]. b) ¿Cómo se denominan los procesos de la figura que se desarrollan en el núcleo? [0,4] c) ¿Qué representa el número 7? [0,1] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2020/ex3-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>En relación con la figura adjunta, responda a las siguientes cuestiones: a) ¿De qué microorganismo se trata? [0,1] b) Cite tres características que lo diferencien del resto de microorganismos [0,3]. c) Indique cómo se denominan las estructuras señaladas con las letras A, B y C [0,6]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) 1: <mark class=\"clave-criterio\">ADN</mark>; 2: <mark class=\"clave-criterio\">ARN polimerasa</mark>; 4: <mark class=\"clave-criterio\">ARNm transcrito primario (pre-ARNm)</mark>; 5: <mark class=\"clave-criterio\">ARNm maduro</mark>; 6: <mark class=\"clave-criterio\">polipéptido</mark> (0,5 p).",
@@ -69483,7 +69474,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2020,
    "etiqueta": "PAU 2020",
    "hasImg": true,
-   "q": "<b>I.</b> En relación con la figura adjunta, conteste a las siguientes preguntas: a) ¿Cómo se llama la molécula representada? [0,2] b) ¿Qué nombre recibe cada uno de los monómeros por los que está formada? [0,2] c) ¿Cómo se denomina el enlace entre los dos monómeros? [0,2] d) Cite dos propiedades de la molécula [0,2]. e) Nombre una función de dicha molécula [0,2]. <i>(1 punto)</i><br><br><b>II.</b> En relación con la figura adjunta: a) ¿Qué estructura está representada? [0,2] b) Identifique los componentes representados con las letras A, B, C, D, E y F [0,6]. c) Indique qué otra estructura, exterior a ésta, presentan algunas células eucarióticas y cuál es su componente principal [0,2]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> En relación con la figura adjunta, conteste a las siguientes preguntas: a) ¿Cómo se llama la molécula representada? [0,2] b) ¿Qué nombre recibe cada uno de los monómeros por los que está formada? [0,2] c) ¿Cómo se denomina el enlace entre los dos monómeros? [0,2] d) Cite dos propiedades de la molécula [0,2]. e) Nombre una función de dicha molécula [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2020/ex4-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>En relación con la figura adjunta: a) ¿Qué estructura está representada? [0,2] b) Identifique los componentes representados con las letras A, B, C, D, E y F [0,6]. c) Indique qué otra estructura, exterior a ésta, presentan algunas células eucarióticas y cuál es su componente principal [0,2]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Sacarosa</mark>; b) <mark class=\"clave-criterio\">glucosa y fructosa</mark>; c) <mark class=\"clave-criterio\">O-glucosídico</mark> <span class=\"redactado\">α1→β2</span>; d) (dos) <mark class=\"clave-criterio\">soluble</mark>, <mark class=\"clave-criterio\">sabor dulce</mark>, <mark class=\"clave-criterio\">sin poder reductor</mark>; e) <mark class=\"clave-criterio\">energética</mark> (0,2 p cada apartado).",
@@ -69516,7 +69507,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2020,
    "etiqueta": "PAU 2020",
    "hasImg": true,
-   "q": "<b>I.</b> Morgan, estudiando la transmisión del carácter color de los ojos en la mosca del vinagre, donde el color rojo es dominante (R, alelo para el color rojo) sobre el color blanco (r, alelo para el color blanco), obtuvo los siguientes resultados representados en los esquemas A y B. A la vista de los mismos conteste a las siguientes cuestiones: a) ¿Qué tipo de herencia presenta el carácter estudiado? [0,4] b) Indique el genotipo para el color de los ojos de las moscas progenitoras de los esquemas A y B [0,6]. <i>(1 punto)</i><br><br><b>II.</b> En relación con la figura adjunta, conteste a las siguientes cuestiones: a) ¿Qué proceso bioquímico está representado? [0,25] b) ¿Qué tipo de microorganismos participan en la obtención del yogur? [0,25] c) ¿Qué papel desempeña la leche en este proceso? [0,25] d) Indique dos ejemplos de otros procesos industriales en los que intervengan microorganismos [0,25]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> Morgan, estudiando la transmisión del carácter color de los ojos en la mosca del vinagre, donde el color rojo es dominante (R, alelo para el color rojo) sobre el color blanco (r, alelo para el color blanco), obtuvo los siguientes resultados representados en los esquemas A y B. A la vista de los mismos conteste a las siguientes cuestiones: a) ¿Qué tipo de herencia presenta el carácter estudiado? [0,4] b) Indique el genotipo para el color de los ojos de las moscas progenitoras de los esquemas A y B [0,6]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2020/ex4-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>En relación con la figura adjunta, conteste a las siguientes cuestiones: a) ¿Qué proceso bioquímico está representado? [0,25] b) ¿Qué tipo de microorganismos participan en la obtención del yogur? [0,25] c) ¿Qué papel desempeña la leche en este proceso? [0,25] d) Indique dos ejemplos de otros procesos industriales en los que intervengan microorganismos [0,25]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Herencia ligada al cromosoma X</mark> <span class=\"redactado\">el blanco solo aparece en machos de la F2</span> (0,4 p).",
@@ -69741,7 +69732,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2020,
    "etiqueta": "PAU 2020",
    "hasImg": true,
-   "q": "<b>I.</b> La figura adjunta muestra la forma típica de representar dos moléculas A y B. a) Indique de qué moléculas se trata [0,2]. b) Indique la composición de 1 y 2 en la molécula A [0,4]. c) Las moléculas A y B forman parte de una estructura celular, indique cuál [0,2]. d) Clasifique las moléculas A y B según su capacidad de reaccionar con una base fuerte [0,2]. <i>(1 punto)</i><br><br><b>II.</b> En relación con las imágenes, que representan los efectos de tres medios acuosos diferentes (A, B y C) sobre una célula eucariótica, conteste a las siguientes cuestiones: a) ¿Qué tipo de célula está representada? [0,2] b) Identifique las estructuras señaladas con los números del 1 al 4 [0,2]. c) Indique cómo son los medios acuosos A, B y C con respecto a las células [0,6]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> La figura adjunta muestra la forma típica de representar dos moléculas A y B. a) Indique de qué moléculas se trata [0,2]. b) Indique la composición de 1 y 2 en la molécula A [0,4]. c) Las moléculas A y B forman parte de una estructura celular, indique cuál [0,2]. d) Clasifique las moléculas A y B según su capacidad de reaccionar con una base fuerte [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2020/ex5-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>En relación con las imágenes, que representan los efectos de tres medios acuosos diferentes (A, B y C) sobre una célula eucariótica, conteste a las siguientes cuestiones: a) ¿Qué tipo de célula está representada? [0,2] b) Identifique las estructuras señaladas con los números del 1 al 4 [0,2]. c) Indique cómo son los medios acuosos A, B y C con respecto a las células [0,6]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) A: <mark class=\"clave-criterio\">fosfolípido</mark>; B: <mark class=\"clave-criterio\">colesterol</mark> (0,2 p).",
@@ -69777,7 +69768,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2020,
    "etiqueta": "PAU 2020",
    "hasImg": true,
-   "q": "<b>I.</b> En relación con la figura adjunta, responda a las siguientes cuestiones: a) Nombre las moléculas A, B y C [0,3]. b) Indique cómo se denominan los monómeros de las moléculas B y C [0,2] y cuál es la composición de los monómeros de la molécula C [0,3]. c) Nombre los procesos por los que se sintetizan las moléculas A y C [0,2]. <i>(1 punto)</i><br><br><b>II.</b> En relación con los dibujos que representan diferentes tipos de microorganismos, conteste a las siguientes cuestiones: a) Para los dibujos A, B, C y D, indique el tipo de microorganismo y el Reino al que pertenecen cada uno [0,8]. b) Indique qué tipo de microorganismo está representado con la letra E [0,2]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> En relación con la figura adjunta, responda a las siguientes cuestiones: a) Nombre las moléculas A, B y C [0,3]. b) Indique cómo se denominan los monómeros de las moléculas B y C [0,2] y cuál es la composición de los monómeros de la molécula C [0,3]. c) Nombre los procesos por los que se sintetizan las moléculas A y C [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2020/ex5-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>En relación con los dibujos que representan diferentes tipos de microorganismos, conteste a las siguientes cuestiones: a) Para los dibujos A, B, C y D, indique el tipo de microorganismo y el Reino al que pertenecen cada uno [0,8]. b) Indique qué tipo de microorganismo está representado con la letra E [0,2]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) A: <mark class=\"clave-criterio\">ADN</mark>; B: <mark class=\"clave-criterio\">ARN polimerasa</mark>; C: <mark class=\"clave-criterio\">ARN</mark> (0,3 p). <span class=\"redactado\">La ARN polimerasa copia una cadena del ADN y sintetiza el ARN en sentido 5'→3', con U en lugar de T.</span>",
@@ -70002,7 +69993,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2020,
    "etiqueta": "PAU 2020",
    "hasImg": true,
-   "q": "<b>I.</b> En relación con la imagen adjunta, conteste a las siguientes cuestiones: a) Nombre las moléculas representadas en los esquemas A y B [0,2]. b) Indique el nombre de los monómeros que constituyen la molécula A [0,1] y la molécula B [0,1]. c) Especifique el nombre del enlace covalente que se establece entre los monómeros que originan estas macromoléculas [0,2]. d) ¿Qué tipo de molécula se une al extremo 3′ de la molécula B? [0,1] e) Escriba el nombre de la región señalada con la letra C en la molécula B [0,1]. f) ¿En qué proceso metabólico interviene la molécula B? [0,2]. <i>(1 punto)</i><br><br><b>II.</b> En relación con la figura adjunta, conteste a las siguientes cuestiones: a) ¿Qué proceso biológico se representa en la figura? [0,2] b) Identifique a qué corresponde cada número del 1 al 8 [0,8]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> En relación con la imagen adjunta, conteste a las siguientes cuestiones: a) Nombre las moléculas representadas en los esquemas A y B [0,2]. b) Indique el nombre de los monómeros que constituyen la molécula A [0,1] y la molécula B [0,1]. c) Especifique el nombre del enlace covalente que se establece entre los monómeros que originan estas macromoléculas [0,2]. d) ¿Qué tipo de molécula se une al extremo 3′ de la molécula B? [0,1] e) Escriba el nombre de la región señalada con la letra C en la molécula B [0,1]. f) ¿En qué proceso metabólico interviene la molécula B? [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2020/ex6-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>En relación con la figura adjunta, conteste a las siguientes cuestiones: a) ¿Qué proceso biológico se representa en la figura? [0,2] b) Identifique a qué corresponde cada número del 1 al 8 [0,8]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) A: <mark class=\"clave-criterio\">ADN</mark>; B: <mark class=\"clave-criterio\">ARN de transferencia</mark> (0,2 p).",
@@ -70039,7 +70030,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2020,
    "etiqueta": "PAU 2020",
    "hasImg": true,
-   "q": "<b>I.</b> El daltonismo es una alteración de origen genético que causa dificultad para distinguir los colores. A la vista del esquema, responda a las siguientes cuestiones utilizando la nomenclatura adecuada al tipo de herencia. a) ¿Cuál es el genotipo de la mujer y del hombre? [0,3] b) ¿Cuál es el genotipo de cada uno de los hijos? [0,3] c) ¿Cuál es el genotipo de los abuelos maternos teniendo en cuenta que ninguno de los dos son daltónicos? [0,4] <i>(1 punto)</i><br><br><b>II.</b> Analice la imagen adjunta y responda a las siguientes cuestiones: a) ¿Qué representa la imagen en su conjunto? [0,2] b) ¿A qué hacen referencia las letras A y B? [0,4] c) ¿Qué señalan los números 1 y 2? [0,4] <i>(1 punto)</i>",
+   "q": "<b>I.</b> El daltonismo es una alteración de origen genético que causa dificultad para distinguir los colores. A la vista del esquema, responda a las siguientes cuestiones utilizando la nomenclatura adecuada al tipo de herencia. a) ¿Cuál es el genotipo de la mujer y del hombre? [0,3] b) ¿Cuál es el genotipo de cada uno de los hijos? [0,3] c) ¿Cuál es el genotipo de los abuelos maternos teniendo en cuenta que ninguno de los dos son daltónicos? [0,4] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2020/ex6-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>Analice la imagen adjunta y responda a las siguientes cuestiones: a) ¿Qué representa la imagen en su conjunto? [0,2] b) ¿A qué hacen referencia las letras A y B? [0,4] c) ¿Qué señalan los números 1 y 2? [0,4] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> (Se admite cualquier nomenclatura válida.) a) Mujer: <mark class=\"clave-criterio\">X<sup>D</sup>X<sup>d</sup></mark>; hombre: <mark class=\"clave-criterio\">X<sup>d</sup>Y</mark> (0,3 p).",
@@ -70073,8 +70064,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Lechones protegidos por la leche materna · Fagocitosis y anticuerpos",
    "anio": 2020,
    "etiqueta": "PAU 2020",
-   "hasImg": true,
-   "q": "<b>I.</b> El mal rojo es una enfermedad de los cerdos que causa rigidez en las articulaciones, problemas en las válvulas cardíacas y erupciones cutáneas. La vacuna suele ser bastante efectiva en cerdos adultos, pero en lechones no es necesaria hasta el destete. ¿Por qué cree que los lechones se mantienen protegidos? [1] <i>(1 punto)</i><br><br><b>II.</b> En relación con las figuras adjuntas, en el contexto del sistema inmunitario, conteste las siguientes cuestiones: a) ¿Qué proceso representa la imagen 1? [0,1] b) ¿Qué células pueden realizar este proceso? [0,2] c) ¿Cuál de ellas actúa como célula presentadora de antígenos? [0,2] d) ¿Cómo se denominan las moléculas señaladas con la flecha en la imagen 2? [0,2] e) Cite dos funciones de estas moléculas [0,3]. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> El mal rojo es una enfermedad de los cerdos que causa rigidez en las articulaciones, problemas en las válvulas cardíacas y erupciones cutáneas. La vacuna suele ser bastante efectiva en cerdos adultos, pero en lechones no es necesaria hasta el destete. ¿Por qué cree que los lechones se mantienen protegidos? [1] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2020/ex1-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>En relación con las figuras adjuntas, en el contexto del sistema inmunitario, conteste las siguientes cuestiones: a) ¿Qué proceso representa la imagen 1? [0,1] b) ¿Qué células pueden realizar este proceso? [0,2] c) ¿Cuál de ellas actúa como célula presentadora de antígenos? [0,2] d) ¿Cómo se denominan las moléculas señaladas con la flecha en la imagen 2? [0,2] e) Cite dos funciones de estas moléculas [0,3]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> Reciben de la madre <mark class=\"clave-criterio\">anticuerpos contra el mal rojo a través de la leche (lactancia)</mark> <span class=\"redactado\">inmunidad natural pasiva, que dura mientras maman</span> (1 p). <span class=\"redactado\">Las IgA de la leche protegen las mucosas del lechón; tras el destete esos anticuerpos desaparecen, y como el lechón no ha formado células de memoria, hay que vacunarlo.</span>",
@@ -70097,10 +70088,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2020/biologia_C_1.pdf",
     "examen_anio": 2020,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2020/ex1-c5.webp",
-   "imgThumb": "assets/figuras/historico/2020/ex1-c5.thumb.webp",
-   "imageDesc": "1: una célula englobando partículas; 2: una célula (A) que da lugar a varias células que liberan moléculas en forma de Y, señaladas por una flecha."
+   }
   },
   {
    "id": "pau2020-ex2-b5+c5",
@@ -70108,8 +70096,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Proteína propia frente a proteína de otra especie · Tipos de inmunidad adquirida",
    "anio": 2020,
    "etiqueta": "PAU 2020",
-   "hasImg": true,
-   "q": "<b>I.</b> Se sabe que el sistema inmunitario reacciona contra todo tipo de moléculas que no reconoce como propias. En un estudio realizado con ratones se les introducen dos proteínas del plasma sanguíneo: 1) un factor de coagulación de ratón; y 2) una proteína transportadora de hierro de caballo. Después de dos semanas se extrae sangre a los ratones. a) Indique si los ratones habrán producido anticuerpos contra cada proteína, razonando la respuesta [0,8] y b) el tipo de célula que los habrá producido [0,2]. <i>(1 punto)</i><br><br><b>II.</b> En relación con la imagen adjunta, conteste a las siguientes cuestiones: a) ¿Qué tipo de inmunidad representa la imagen en su conjunto? [0,2] b) Utilizando los números de la imagen, indique el tipo de inmunidad que representan [0,8]. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Se sabe que el sistema inmunitario reacciona contra todo tipo de moléculas que no reconoce como propias. En un estudio realizado con ratones se les introducen dos proteínas del plasma sanguíneo: 1) un factor de coagulación de ratón; y 2) una proteína transportadora de hierro de caballo. Después de dos semanas se extrae sangre a los ratones. a) Indique si los ratones habrán producido anticuerpos contra cada proteína, razonando la respuesta [0,8] y b) el tipo de célula que los habrá producido [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2020/ex2-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>En relación con la imagen adjunta, conteste a las siguientes cuestiones: a) ¿Qué tipo de inmunidad representa la imagen en su conjunto? [0,2] b) Utilizando los números de la imagen, indique el tipo de inmunidad que representan [0,8]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Solo contra la proteína de caballo</mark>, no contra la de ratón (0,2 p): al proceder de <mark class=\"clave-criterio\">otra especie</mark>, los <mark class=\"clave-criterio\">linfocitos B la reconocen como extraña</mark> y producen anticuerpos (0,8 p en total). <span class=\"redactado\">Durante su maduración, se eliminan los linfocitos que reconocen moléculas propias (tolerancia inmunitaria); la proteína de caballo tiene una secuencia de aminoácidos distinta y actúa como antígeno. En dos semanas da tiempo a que se produzca la respuesta primaria.</span>",
@@ -70130,10 +70118,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2020/biologia_C_2.pdf",
     "examen_anio": 2020,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2020/ex2-c5.webp",
-   "imgThumb": "assets/figuras/historico/2020/ex2-c5.thumb.webp",
-   "imageDesc": "Cuatro viñetas: 1, una niña enferma rodeada de microbios; 2, una niña vacunada con antígenos atenuados; 3, anticuerpos que pasan de la madre al feto por la placenta y al bebé por la lactancia; 4, un frasco de suero con anticuerpos."
+   }
   },
   {
    "id": "pau2020-ex3-b5+c5",
@@ -70141,8 +70126,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Rechazo de trasplantes e inmunosupresores · El anticuerpo y sus clases",
    "anio": 2020,
    "etiqueta": "PAU 2020",
-   "hasImg": true,
-   "q": "<b>I.</b> Los trasplantes permiten a muchas personas continuar su vida tras perder la funcionalidad de alguno de sus propios órganos a causa de diferentes enfermedades. Sin embargo, incluso en el caso de encontrar un donante compatible, existe la posibilidad de que éste resulte rechazado por el receptor. a) Proponga una posible solución para disminuir la probabilidad de aparición de rechazo [0,5]. b) Comente algún riesgo de esta solución [0,5]. <i>(1 punto)</i><br><br><b>II.</b> En relación con la figura adjunta, conteste a las siguientes cuestiones: a) ¿Qué tipo de molécula representa la figura? [0,2] b) ¿Cuál es su naturaleza química? [0,1] c) ¿Qué células la producen? [0,2] d) Cite las distintas clases que existen de este tipo de molécula [0,5]. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Los trasplantes permiten a muchas personas continuar su vida tras perder la funcionalidad de alguno de sus propios órganos a causa de diferentes enfermedades. Sin embargo, incluso en el caso de encontrar un donante compatible, existe la posibilidad de que éste resulte rechazado por el receptor. a) Proponga una posible solución para disminuir la probabilidad de aparición de rechazo [0,5]. b) Comente algún riesgo de esta solución [0,5]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2020/ex3-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>En relación con la figura adjunta, conteste a las siguientes cuestiones: a) ¿Qué tipo de molécula representa la figura? [0,2] b) ¿Cuál es su naturaleza química? [0,1] c) ¿Qué células la producen? [0,2] d) Cite las distintas clases que existen de este tipo de molécula [0,5]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) El uso de <mark class=\"clave-criterio\">inmunosupresores</mark> (0,5 p). <span class=\"redactado\">También se busca el donante con las moléculas HLA (MHC) más parecidas a las del receptor.</span>",
@@ -70165,10 +70150,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2020/biologia_C_3.pdf",
     "examen_anio": 2020,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2020/ex3-c5.webp",
-   "imgThumb": "assets/figuras/historico/2020/ex3-c5.thumb.webp",
-   "imageDesc": "Molécula en forma de Y formada por cuatro cadenas."
+   }
   },
   {
    "id": "pau2020-ex4-b5+c5",
@@ -70176,8 +70158,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Recién nacidos seropositivos de madres con VIH · Linfocitos B de memoria y células plasmáticas",
    "anio": 2020,
    "etiqueta": "PAU 2020",
-   "hasImg": true,
-   "q": "<b>I.</b> El 80-85% de los recién nacidos de madres con SIDA son seropositivos al realizar la prueba tras el parto. Sin embargo, al repetir la prueba pasados unos meses el porcentaje de seropositivos se reducirá al 20-25%. Dé una explicación razonada a esta sucesión de acontecimientos [1]. <i>(1 punto)</i><br><br><b>II.</b> En relación con la figura adjunta, conteste a las siguientes cuestiones: a) Indique el tipo de respuesta que muestra la figura [0,2]. b) ¿Cómo se llaman las células I y II representadas en la línea 3 de la figura? [0,3] c) ¿Qué función desempeña cada una de ellas? [0,5] <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> El 80-85% de los recién nacidos de madres con SIDA son seropositivos al realizar la prueba tras el parto. Sin embargo, al repetir la prueba pasados unos meses el porcentaje de seropositivos se reducirá al 20-25%. Dé una explicación razonada a esta sucesión de acontecimientos [1]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2020/ex4-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>En relación con la figura adjunta, conteste a las siguientes cuestiones: a) Indique el tipo de respuesta que muestra la figura [0,2]. b) ¿Cómo se llaman las células I y II representadas en la línea 3 de la figura? [0,3] c) ¿Qué función desempeña cada una de ellas? [0,5] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> Muchos recién nacidos son seropositivos porque tienen <mark class=\"clave-criterio\">anticuerpos de la madre</mark> en su sangre <span class=\"redactado\">IgG que atravesaron la placenta</span> (0,5 p). Al <mark class=\"clave-criterio\">desaparecer con el tiempo los anticuerpos maternos</mark>, solo siguen seropositivos los <mark class=\"clave-criterio\">realmente infectados</mark> por el virus (0,5 p).",
@@ -70198,10 +70180,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2020/biologia_C_4.pdf",
     "examen_anio": 2020,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2020/ex4-c5.webp",
-   "imgThumb": "assets/figuras/historico/2020/ex4-c5.thumb.webp",
-   "imageDesc": "Un linfocito reconoce un antígeno (1), se activa (2) y origina células I y una célula II que libera anticuerpos (3); ante un nuevo contacto con el antígeno, una célula I origina muchas células productoras de anticuerpos (4)."
+   }
   },
   {
    "id": "pau2020-ex5-b5+c5",
@@ -70209,8 +70188,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Suero de convalecientes frente a la COVID-19 · Opsonización y fagocitosis",
    "anio": 2020,
    "etiqueta": "PAU 2020",
-   "hasImg": true,
-   "q": "<b>I.</b> La COVID-19 es una enfermedad, causada por un virus nuevo, para la que no existen tratamientos efectivos ni vacunas. Entre las estrategias que se están investigando actualmente se encuentra la inoculación a los enfermos de suero sanguíneo de pacientes que han superado la enfermedad. a) Explique de forma razonada la base científica que soporta esta estrategia [0,5]. b) Si se pudiera emplear en toda la población mundial, ¿sería útil este método para erradicar la enfermedad? Razone la respuesta [0,5]. <i>(1 punto)</i><br><br><b>II.</b> En relación con la figura adjunta: a) Identifique las células o moléculas señaladas con los números 1, 2 y 3 [0,3]. b) ¿Qué células producen la molécula señalada con el número 2? [0,2] c) ¿Cómo se denomina a la interacción entre los elementos 1 y 2? [0,3] d) Nombre el proceso que transcurre en la imagen B [0,2]. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> La COVID-19 es una enfermedad, causada por un virus nuevo, para la que no existen tratamientos efectivos ni vacunas. Entre las estrategias que se están investigando actualmente se encuentra la inoculación a los enfermos de suero sanguíneo de pacientes que han superado la enfermedad. a) Explique de forma razonada la base científica que soporta esta estrategia [0,5]. b) Si se pudiera emplear en toda la población mundial, ¿sería útil este método para erradicar la enfermedad? Razone la respuesta [0,5]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2020/ex5-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>En relación con la figura adjunta: a) Identifique las células o moléculas señaladas con los números 1, 2 y 3 [0,3]. b) ¿Qué células producen la molécula señalada con el número 2? [0,2] c) ¿Cómo se denomina a la interacción entre los elementos 1 y 2? [0,3] d) Nombre el proceso que transcurre en la imagen B [0,2]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) El suero de quienes la han superado <mark class=\"clave-criterio\">contiene anticuerpos contra el virus</mark>, que <mark class=\"clave-criterio\">ayudan al sistema inmunitario del enfermo</mark> mientras <mark class=\"clave-criterio\">sintetiza sus propios anticuerpos</mark> (0,5 p).",
@@ -70233,10 +70212,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2020/biologia_C_5.pdf",
     "examen_anio": 2020,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2020/ex5-c5.webp",
-   "imgThumb": "assets/figuras/historico/2020/ex5-c5.thumb.webp",
-   "imageDesc": "A: un antígeno (1) rodeado de anticuerpos (2) junto a una célula (3); B: la célula engloba el complejo antígeno-anticuerpo."
+   }
   },
   {
    "id": "pau2020-ex6-b5+c5",
@@ -70244,8 +70220,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Suero o vacuna antes de un viaje · Estructura de un anticuerpo",
    "anio": 2020,
    "etiqueta": "PAU 2020",
-   "hasImg": true,
-   "q": "<b>I.</b> A partir de la información de los prospectos de los siguientes compuestos:<br><b>Compuesto A</b>, inmunoglobulinas humanas para un amplio espectro de antígenos.<br><b>Compuesto B</b>, antígenos inactivados del virus de la fiebre amarilla.<br>Conteste de forma razonada a las siguientes preguntas: a) ¿cuál de ellos utilizaría si viajara mañana a un país en el que la enfermedad es endémica? [0,5] b) ¿Cuál utilizaría si se está preparando para viajar a ese país dentro de unos meses, y va a vivir allí durante una larga temporada? [0,5] <i>(1 punto)</i><br><br><b>II.</b> En relación con la imagen adjunta, conteste las siguientes cuestiones: a) ¿Qué tipo de molécula representa la imagen? [0,2] b) ¿Cuál es su naturaleza química? [0,1] c) ¿Qué indican los números 1, 2 y 3? [0,3] d) ¿Qué indican las letras C y V? [0,2] e) ¿Qué células la producen? [0,2] <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> A partir de la información de los prospectos de los siguientes compuestos:<br><b>Compuesto A</b>, inmunoglobulinas humanas para un amplio espectro de antígenos.<br><b>Compuesto B</b>, antígenos inactivados del virus de la fiebre amarilla.<br>Conteste de forma razonada a las siguientes preguntas: a) ¿cuál de ellos utilizaría si viajara mañana a un país en el que la enfermedad es endémica? [0,5] b) ¿Cuál utilizaría si se está preparando para viajar a ese país dentro de unos meses, y va a vivir allí durante una larga temporada? [0,5] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2020/ex6-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>En relación con la imagen adjunta, conteste las siguientes cuestiones: a) ¿Qué tipo de molécula representa la imagen? [0,2] b) ¿Cuál es su naturaleza química? [0,1] c) ¿Qué indican los números 1, 2 y 3? [0,3] d) ¿Qué indican las letras C y V? [0,2] e) ¿Qué células la producen? [0,2] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">El compuesto A</mark>: es un <mark class=\"clave-criterio\">suero con anticuerpos</mark> que da <mark class=\"clave-criterio\">protección inmediata</mark> (0,5 p).",
@@ -70269,10 +70245,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2020/biologia_C_6.pdf",
     "examen_anio": 2020,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2020/ex6-c5.webp",
-   "imgThumb": "assets/figuras/historico/2020/ex6-c5.thumb.webp",
-   "imageDesc": "Molécula en forma de Y con dominios V y C, cadenas largas (1) y cortas (3) unidas por puentes S–S y extremos de los brazos recuadrados (2)."
+   }
   },
   {
    "id": "pau2021-junio-a1",
@@ -70465,7 +70438,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2021,
    "etiqueta": "PAU 2021",
    "hasImg": true,
-   "q": "<b>I.</b> <b>A la vista de la imagen, conteste las siguientes cuestiones:</b><br>a) ¿De qué moléculas formarán parte las cadenas A y B? [0,4]<br>b) ¿Cómo se denominan los monómeros que forman las cadenas A y B? [0,1]<br>c) Cite los tres componentes que forman cada uno de esos monómeros [0,3].<br>d) Indique qué dos diferencias fundamentales hay en la composición química de los monómeros de la cadena A y de la B [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la imagen adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué estructura representa? [0,1]<br>b) Indique el nombre de los compuestos A, B, C, D, E y F y de las localizaciones intracelulares G y H [0,8].<br>c) ¿Qué proceso da lugar a la formación del compuesto F? [0,1] <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>A la vista de la imagen, conteste las siguientes cuestiones:</b><br>a) ¿De qué moléculas formarán parte las cadenas A y B? [0,4]<br>b) ¿Cómo se denominan los monómeros que forman las cadenas A y B? [0,1]<br>c) Cite los tres componentes que forman cada uno de esos monómeros [0,3].<br>d) Indique qué dos diferencias fundamentales hay en la composición química de los monómeros de la cadena A y de la B [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2021/junio-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la imagen adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué estructura representa? [0,1]<br>b) Indique el nombre de los compuestos A, B, C, D, E y F y de las localizaciones intracelulares G y H [0,8].<br>c) ¿Qué proceso da lugar a la formación del compuesto F? [0,1] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) Cadena A: <mark class=\"clave-criterio\">ADN</mark>; cadena B: <mark class=\"clave-criterio\">ARN</mark> (0,4 p). <span class=\"redactado\">La cadena A tiene timina; la B, uracilo.</span>",
@@ -70501,7 +70474,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2021,
    "etiqueta": "PAU 2021",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la imagen adjunta conteste a las siguientes cuestiones:</b><br>a) Indique los genotipos de los dos parentales y de la generación F1 [0,3].<br>b) ¿Qué se puede concluir acerca de las relaciones de dominancia de los alelos responsables del fenotipo de la generación F1? [0,2]<br>c) Indique las proporciones genotípicas y fenotípicas de la generación F2 como consecuencia de la autopolinización de F1 [0,5]. <i>(1 punto)</i><br><br><b>II.</b> <b>A la vista de la imagen, conteste las siguientes cuestiones:</b><br>a) ¿Qué tipo de microorganismos representa la imagen? [0,1]<br>b) ¿A qué tipos celulares infectan A y B? [0,2]<br>c) Nombre las estructuras señaladas con los números del 1 al 7 [0,7]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la imagen adjunta conteste a las siguientes cuestiones:</b><br>a) Indique los genotipos de los dos parentales y de la generación F1 [0,3].<br>b) ¿Qué se puede concluir acerca de las relaciones de dominancia de los alelos responsables del fenotipo de la generación F1? [0,2]<br>c) Indique las proporciones genotípicas y fenotípicas de la generación F2 como consecuencia de la autopolinización de F1 [0,5]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2021/junio-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>A la vista de la imagen, conteste las siguientes cuestiones:</b><br>a) ¿Qué tipo de microorganismos representa la imagen? [0,1]<br>b) ¿A qué tipos celulares infectan A y B? [0,2]<br>c) Nombre las estructuras señaladas con los números del 1 al 7 [0,7]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) Parental 1: <mark class=\"clave-criterio\">C1C1</mark>; parental 2: <mark class=\"clave-criterio\">C2C2</mark>; F1: <mark class=\"clave-criterio\">C1C2</mark> (vale otra notación correcta) (0,3 p).",
@@ -70723,7 +70696,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2021,
    "etiqueta": "PAU 2021",
    "hasImg": true,
-   "q": "<b>I.</b> <b>Teniendo en cuenta la figura adjunta indique:</b><br>a) ¿A qué grupo de biomoléculas pertenecen las tres moléculas representadas (A, B y C)? [0,2]<br>b) ¿Cuáles podrían reaccionar con una base fuerte y dar lugar a jabón? [0,3].<br>c) Escriba la fórmula general (o semidesarrollada) de la molécula A [0,3].<br>d) ¿Cuál es la función biológica principal de la molécula B? [0,2] <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) Indique el nombre, la composición química y la función de las estructuras A y B [0,3].<br>b) ¿Cuál es el coeficiente de sedimentación de A y B? [0,2]<br>c) Según su organización celular, ¿en qué tipo de células coexisten las estructuras A y B? [0,2] Indique dos posibles localizaciones de cada una de ellas en estas células [0,2].<br>d) Indique en qué tipo de células sólo es posible encontrar una de las dos estructuras y especifique cuál de ellas (A o B) [0,1]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>Teniendo en cuenta la figura adjunta indique:</b><br>a) ¿A qué grupo de biomoléculas pertenecen las tres moléculas representadas (A, B y C)? [0,2]<br>b) ¿Cuáles podrían reaccionar con una base fuerte y dar lugar a jabón? [0,3].<br>c) Escriba la fórmula general (o semidesarrollada) de la molécula A [0,3].<br>d) ¿Cuál es la función biológica principal de la molécula B? [0,2] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2021/suplente-junio-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) Indique el nombre, la composición química y la función de las estructuras A y B [0,3].<br>b) ¿Cuál es el coeficiente de sedimentación de A y B? [0,2]<br>c) Según su organización celular, ¿en qué tipo de células coexisten las estructuras A y B? [0,2] Indique dos posibles localizaciones de cada una de ellas en estas células [0,2].<br>d) Indique en qué tipo de células sólo es posible encontrar una de las dos estructuras y especifique cuál de ellas (A o B) [0,1]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Lípidos</mark> (0,2 p).",
@@ -70760,7 +70733,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2021,
    "etiqueta": "PAU 2021",
    "hasImg": true,
-   "q": "<b>I.</b> <b>La imagen muestra el cruce entre dos gatos, ambos con pelo de color negro, que da lugar a tres gatitos de color negro y un gatito de color gris. Conteste a las siguientes cuestiones:</b><br>a) Deduzca qué gametos se corresponden con los números 2, 3 y 4 [0,3].<br>b) Indique los genotipos para el color del pelo de los gatos 1, 5, 6 y 7 [0,4].<br>c) ¿En qué proporción se presentan los genotipos de la descendencia? [0,3] <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué proceso metabólico tiene en común la fabricación de estos cuatro productos? [0,2]<br>b) ¿Qué tipo de microorganismo es responsable de la producción de cada uno de ellos? [0,4]<br>c) Para cada uno de los productos, indique cuál es la molécula de partida y la molécula orgánica resultante [0,4]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>La imagen muestra el cruce entre dos gatos, ambos con pelo de color negro, que da lugar a tres gatitos de color negro y un gatito de color gris. Conteste a las siguientes cuestiones:</b><br>a) Deduzca qué gametos se corresponden con los números 2, 3 y 4 [0,3].<br>b) Indique los genotipos para el color del pelo de los gatos 1, 5, 6 y 7 [0,4].<br>c) ¿En qué proporción se presentan los genotipos de la descendencia? [0,3] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2021/suplente-junio-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué proceso metabólico tiene en común la fabricación de estos cuatro productos? [0,2]<br>b) ¿Qué tipo de microorganismo es responsable de la producción de cada uno de ellos? [0,4]<br>c) Para cada uno de los productos, indique cuál es la molécula de partida y la molécula orgánica resultante [0,4]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) 2: <mark class=\"clave-criterio\">A</mark>; 3: <mark class=\"clave-criterio\">a</mark>; 4: <mark class=\"clave-criterio\">a</mark> (0,3 p).",
@@ -70983,7 +70956,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2021,
    "etiqueta": "PAU 2021",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) Indique el nombre de la molécula representada [0,2].<br>b) Cite una función de la misma [0,2].<br>c) Nombre el monómero del recuadro [0,2] y cite su función principal [0,2].<br>d) ¿Qué tipo de enlace señala la flecha? [0,2] <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, conteste las siguientes cuestiones:</b><br>a) ¿Cómo se denominan los orgánulos celulares representados en la figura con los números 1, 2, 3 y 4? [0,4]<br>b) ¿Cuál es el origen del orgánulo señalado con el número 1? [0,2]<br>c) Nombre los procesos que tendrán lugar tras la fusión de 1 con 2 y de 1 con 3 [0,4]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) Indique el nombre de la molécula representada [0,2].<br>b) Cite una función de la misma [0,2].<br>c) Nombre el monómero del recuadro [0,2] y cite su función principal [0,2].<br>d) ¿Qué tipo de enlace señala la flecha? [0,2] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2021/reserva-junio-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, conteste las siguientes cuestiones:</b><br>a) ¿Cómo se denominan los orgánulos celulares representados en la figura con los números 1, 2, 3 y 4? [0,4]<br>b) ¿Cuál es el origen del orgánulo señalado con el número 1? [0,2]<br>c) Nombre los procesos que tendrán lugar tras la fusión de 1 con 2 y de 1 con 3 [0,4]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Almidón</mark> (amilosa) (0,2 p). <span class=\"redactado\">La amilosa es lineal, con enlaces α(1→4), y forma una hélice; la amilopectina, el otro componente del almidón, tiene además ramificaciones α(1→6).</span>",
@@ -71019,7 +70992,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2021,
    "etiqueta": "PAU 2021",
    "hasImg": true,
-   "q": "<b>I.</b> <b>Analice la figura adjunta y responda a las siguientes cuestiones:</b><br>a) ¿Qué proceso se representa en la imagen? [0,1]<br>b) Indique dos compartimentos de la célula eucariótica en los que se desarrolla este proceso [0,1].<br>c) Nombre las enzimas señaladas con las letras A, B, C y D [0,5].<br>d) Indique qué señalan los números 1, 2 y 3 [0,3]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con las figuras adjuntas, responda las siguientes cuestiones:</b><br>a) Identifique los microorganismos representados con las letras A y B [0,2] e indique, en cada caso, a qué Reino pertenecen [0,2] y el tipo de organización celular que poseen [0,2].<br>b) Indique qué está representado con la letra C [0,1] y a qué tipo de células puede parasitar [0,1].<br>c) ¿Cuál de estos microorganismos puede emplearse en la fabricación de cerveza? ¿Y en la de yogur? [0,2] <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>Analice la figura adjunta y responda a las siguientes cuestiones:</b><br>a) ¿Qué proceso se representa en la imagen? [0,1]<br>b) Indique dos compartimentos de la célula eucariótica en los que se desarrolla este proceso [0,1].<br>c) Nombre las enzimas señaladas con las letras A, B, C y D [0,5].<br>d) Indique qué señalan los números 1, 2 y 3 [0,3]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2021/reserva-junio-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con las figuras adjuntas, responda las siguientes cuestiones:</b><br>a) Identifique los microorganismos representados con las letras A y B [0,2] e indique, en cada caso, a qué Reino pertenecen [0,2] y el tipo de organización celular que poseen [0,2].<br>b) Indique qué está representado con la letra C [0,1] y a qué tipo de células puede parasitar [0,1].<br>c) ¿Cuál de estos microorganismos puede emplearse en la fabricación de cerveza? ¿Y en la de yogur? [0,2] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Replicación del ADN</mark> (0,1 p).",
@@ -71242,7 +71215,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2021,
    "etiqueta": "PAU 2021",
    "hasImg": true,
-   "q": "<b>I.</b> <b>Teniendo en cuenta la figura adjunta, indique:</b><br>a) El nombre de cada una de las dos moléculas mostradas [0,3].<br>b) ¿Cómo se denomina la biomolécula que se forma cuando se une a cada una de estas moléculas una base nitrogenada púrica o pirimídica? [0,15]<br>c) ¿Y cuándo se une además la molécula de ácido fosfórico? [0,15]<br>d) Cuando se unen muchas de estas últimas biomoléculas a través de enlaces fosfodiéster, ¿cuál es la función biológica principal del polímero que resulta? [0,2]<br>e) Indique una función para la biomolécula del apartado “c” cuando se encuentra libre no formando parte de un polímero [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) Indique, ordenándolos temporalmente, qué momento del ciclo celular representa cada esquema de la figura [0,6].<br>b) Nombre tres componentes celulares representados en el esquema D [0,3].<br>c) Indique dos características que permitan saber si se trata de una célula procariótica, eucariótica animal o vegetal [0,1]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>Teniendo en cuenta la figura adjunta, indique:</b><br>a) El nombre de cada una de las dos moléculas mostradas [0,3].<br>b) ¿Cómo se denomina la biomolécula que se forma cuando se une a cada una de estas moléculas una base nitrogenada púrica o pirimídica? [0,15]<br>c) ¿Y cuándo se une además la molécula de ácido fosfórico? [0,15]<br>d) Cuando se unen muchas de estas últimas biomoléculas a través de enlaces fosfodiéster, ¿cuál es la función biológica principal del polímero que resulta? [0,2]<br>e) Indique una función para la biomolécula del apartado “c” cuando se encuentra libre no formando parte de un polímero [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2021/julio-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) Indique, ordenándolos temporalmente, qué momento del ciclo celular representa cada esquema de la figura [0,6].<br>b) Nombre tres componentes celulares representados en el esquema D [0,3].<br>c) Indique dos características que permitan saber si se trata de una célula procariótica, eucariótica animal o vegetal [0,1]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) A: <mark class=\"clave-criterio\">desoxirribosa</mark> (β-D-2'-desoxirribosa); B: <mark class=\"clave-criterio\">ribosa</mark> (β-D-ribosa) (0,3 p).",
@@ -71278,7 +71251,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2021,
    "etiqueta": "PAU 2021",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la figura adjunta, conteste las siguientes cuestiones:</b><br>a) Indique el nombre de las moléculas 1, 2 y 3 [0,3].<br>b) ¿Qué representan las letras A y B? [0,2]<br>c) Cite los procesos realizados por A y por B [0,2].<br>d) Indique en qué lugar de la célula eucariótica se produce cada uno de los dos procesos [0,2].<br>e) Nombre una molécula similar a 2 y que forme parte de B [0,1]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, que representa al VIH, indique:</b><br>a) Si se trata de un virus desnudo o envuelto [0,1] y a qué tipo de células puede infectar [0,1].<br>b) Tipo de ácido nucleico representado con el número 1 [0,2].<br>c) Número que se corresponde con la cápsida [0,1] y composición química de dicha estructura [0,1].<br>d) Número que representa la estructura a través de la cual el virus reconoce a sus células dianas [0,1]. ¿Cuál es su composición química? [0,1]<br>e) ¿Qué número representa una enzima esencial en el ciclo de vida de este virus? [0,1] ¿Qué nombre recibe esta enzima? [0,1] <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la figura adjunta, conteste las siguientes cuestiones:</b><br>a) Indique el nombre de las moléculas 1, 2 y 3 [0,3].<br>b) ¿Qué representan las letras A y B? [0,2]<br>c) Cite los procesos realizados por A y por B [0,2].<br>d) Indique en qué lugar de la célula eucariótica se produce cada uno de los dos procesos [0,2].<br>e) Nombre una molécula similar a 2 y que forme parte de B [0,1]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2021/julio-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, que representa al VIH, indique:</b><br>a) Si se trata de un virus desnudo o envuelto [0,1] y a qué tipo de células puede infectar [0,1].<br>b) Tipo de ácido nucleico representado con el número 1 [0,2].<br>c) Número que se corresponde con la cápsida [0,1] y composición química de dicha estructura [0,1].<br>d) Número que representa la estructura a través de la cual el virus reconoce a sus células dianas [0,1]. ¿Cuál es su composición química? [0,1]<br>e) ¿Qué número representa una enzima esencial en el ciclo de vida de este virus? [0,1] ¿Qué nombre recibe esta enzima? [0,1] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) 1: <mark class=\"clave-criterio\">ADN</mark>; 2: <mark class=\"clave-criterio\">ARN mensajero</mark>; 3: <mark class=\"clave-criterio\">proteína</mark> (cadena polipeptídica) (0,3 p). <span class=\"redactado\">La proteína se forma con la secuencia de aminoácidos que indican los codones del ARNm.</span>",
@@ -71504,7 +71477,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2021,
    "etiqueta": "PAU 2021",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la imagen adjunta, conteste las siguientes cuestiones:</b><br>a) ¿Cuáles son los valores óptimos de pH de las enzimas A, B y C? [0,3]<br>b) Indique un lugar del tracto digestivo donde podría funcionar la enzima A y otro donde podría funcionar la enzima C [0,3].<br>c) Cite otros dos factores que influyen sobre la actividad enzimática [0,4]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, conteste las siguientes cuestiones:</b><br>a) Nombre los dos componentes del citoesqueleto que están representados en A y B [0,2].<br>b) Las figuras señaladas con los números del 1 al 4 representan cuatro funciones desempeñadas por el citoesqueleto. Identifique, en cada caso, de qué función se trata y qué elemento del citoesqueleto la realiza [0,8]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la imagen adjunta, conteste las siguientes cuestiones:</b><br>a) ¿Cuáles son los valores óptimos de pH de las enzimas A, B y C? [0,3]<br>b) Indique un lugar del tracto digestivo donde podría funcionar la enzima A y otro donde podría funcionar la enzima C [0,3].<br>c) Cite otros dos factores que influyen sobre la actividad enzimática [0,4]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2021/suplente-julio-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, conteste las siguientes cuestiones:</b><br>a) Nombre los dos componentes del citoesqueleto que están representados en A y B [0,2].<br>b) Las figuras señaladas con los números del 1 al 4 representan cuatro funciones desempeñadas por el citoesqueleto. Identifique, en cada caso, de qué función se trata y qué elemento del citoesqueleto la realiza [0,8]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) Alrededor de <mark class=\"clave-criterio\">3, 7 y 8</mark>, respectivamente (0,3 p).",
@@ -71538,7 +71511,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2021,
    "etiqueta": "PAU 2021",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En la planta del guisante los caracteres que determinan el color de la vaina (oscuro o moteado) y la rugosidad de la misma (lisa o rugosa) se sabe que son rasgos independientes heredables por la descendencia. Atendiendo al cruzamiento mostrado en la imagen, en el que el parental 1 es oscuro y liso, el parental 2 moteado y rugoso, y todos los descendientes 3 oscuros y lisos, responda a las siguientes cuestiones:</b><br>a) ¿Cuál es el genotipo de los parentales 1 y 2? [0,5]<br>b) ¿Y el de la descendencia 3? [0,25]<br>c) Indique el porcentaje de homocigóticos en la descendencia [0,25].<br>Justifique las respuestas con los cruces correspondientes, utilizando la siguiente notación: A para color y B para la rugosidad. <i>(1 punto)</i><br><br><b>II.</b> <b>A la vista del siguiente esquema, que representa el ciclo simplificado del VIH, conteste las siguientes cuestiones:</b><br>a) ¿Qué procesos indican los números del 1 al 8? [0,8]<br>b) ¿Cuál es la naturaleza química de la estructura con la que el virus reconoce a la célula? [0,1]<br>c) Nombre la célula que es infectada por el VIH [0,1]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En la planta del guisante los caracteres que determinan el color de la vaina (oscuro o moteado) y la rugosidad de la misma (lisa o rugosa) se sabe que son rasgos independientes heredables por la descendencia. Atendiendo al cruzamiento mostrado en la imagen, en el que el parental 1 es oscuro y liso, el parental 2 moteado y rugoso, y todos los descendientes 3 oscuros y lisos, responda a las siguientes cuestiones:</b><br>a) ¿Cuál es el genotipo de los parentales 1 y 2? [0,5]<br>b) ¿Y el de la descendencia 3? [0,25]<br>c) Indique el porcentaje de homocigóticos en la descendencia [0,25].<br>Justifique las respuestas con los cruces correspondientes, utilizando la siguiente notación: A para color y B para la rugosidad. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2021/suplente-julio-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>A la vista del siguiente esquema, que representa el ciclo simplificado del VIH, conteste las siguientes cuestiones:</b><br>a) ¿Qué procesos indican los números del 1 al 8? [0,8]<br>b) ¿Cuál es la naturaleza química de la estructura con la que el virus reconoce a la célula? [0,1]<br>c) Nombre la célula que es infectada por el VIH [0,1]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) Parental 1: <mark class=\"clave-criterio\">AABB</mark>; parental 2: <mark class=\"clave-criterio\">aabb</mark> (0,5 p). <span class=\"redactado\">Como toda la descendencia muestra los caracteres dominantes, el parental 1 debe ser homocigoto para los dos genes; el 2, con los dos caracteres recesivos, es aabb.</span>",
@@ -71762,7 +71735,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2021,
    "etiqueta": "PAU 2021",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) Realice una clasificación de las siguientes moléculas en función de sus cadenas R [0,4].<br>b) Escriba la unión entre Ala y Gly [0,4].<br>c) ¿Qué nombre recibe la molécula resultante? [0,1] ¿Qué enlace los mantiene unidos? [0,1] <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿De qué proceso se trata? [0,1]<br>b) Nombre las fases señaladas con las letras D y H [0,2].<br>c) Indique el nombre de las estructuras que aparecen dentro del núcleo en la fase B [0,1].<br>d) ¿Cuál es la primera fase de la figura (indique la letra) en la que se aprecia que se ha producido la replicación del ADN? [0,1]<br>e) ¿Qué proceso tiene lugar en la fase C y qué finalidad tiene? [0,2]<br>f) ¿Cuál es la diferencia entre las fases E e I? [0,1]<br>g) ¿Qué tipo de células se originan al final del proceso y cuál es su dotación cromosómica? [0,2] <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) Realice una clasificación de las siguientes moléculas en función de sus cadenas R [0,4].<br>b) Escriba la unión entre Ala y Gly [0,4].<br>c) ¿Qué nombre recibe la molécula resultante? [0,1] ¿Qué enlace los mantiene unidos? [0,1] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2021/reserva-julio-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿De qué proceso se trata? [0,1]<br>b) Nombre las fases señaladas con las letras D y H [0,2].<br>c) Indique el nombre de las estructuras que aparecen dentro del núcleo en la fase B [0,1].<br>d) ¿Cuál es la primera fase de la figura (indique la letra) en la que se aprecia que se ha producido la replicación del ADN? [0,1]<br>e) ¿Qué proceso tiene lugar en la fase C y qué finalidad tiene? [0,2]<br>f) ¿Cuál es la diferencia entre las fases E e I? [0,1]<br>g) ¿Qué tipo de células se originan al final del proceso y cuál es su dotación cromosómica? [0,2] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) Ala: <mark class=\"clave-criterio\">neutro apolar</mark>; Gly: <mark class=\"clave-criterio\">neutro apolar</mark>; Asp: <mark class=\"clave-criterio\">ácido</mark>; Lys: <mark class=\"clave-criterio\">básico</mark> (0,4 p).",
@@ -71799,7 +71772,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2021,
    "etiqueta": "PAU 2021",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la figura adjunta, responda las siguientes preguntas:</b><br>a) Nombre las moléculas representadas con los números 1, 2 y 3 [0,3].<br>b) Cite el nombre del proceso A que permite la síntesis de la molécula número 2 [0,2].<br>c) ¿Qué se representa con el número 5? [0,2]<br>d) Cite el nombre del proceso B que permite la síntesis de la molécula número 4 [0,2].<br>e) Cite el nombre de la macromolécula representada con el número 4 [0,1]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, conteste las siguientes cuestiones:</b><br>a) ¿Qué proceso representa? [0,2]<br>b) ¿A qué grupo pertenece el organismo representado? [0,2]<br>c) Indique dos características propias de este grupo de organismos [0,4].<br>d) Indique un componente que comparta con otros tipos celulares [0,2]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la figura adjunta, responda las siguientes preguntas:</b><br>a) Nombre las moléculas representadas con los números 1, 2 y 3 [0,3].<br>b) Cite el nombre del proceso A que permite la síntesis de la molécula número 2 [0,2].<br>c) ¿Qué se representa con el número 5? [0,2]<br>d) Cite el nombre del proceso B que permite la síntesis de la molécula número 4 [0,2].<br>e) Cite el nombre de la macromolécula representada con el número 4 [0,1]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2021/reserva-julio-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, conteste las siguientes cuestiones:</b><br>a) ¿Qué proceso representa? [0,2]<br>b) ¿A qué grupo pertenece el organismo representado? [0,2]<br>c) Indique dos características propias de este grupo de organismos [0,4].<br>d) Indique un componente que comparta con otros tipos celulares [0,2]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) 1: <mark class=\"clave-criterio\">ADN</mark>; 2: <mark class=\"clave-criterio\">ARNm inmaduro</mark> (transcrito primario); 3: <mark class=\"clave-criterio\">ARNm maduro</mark> (0,3 p). <span class=\"redactado\">El transcrito primario contiene exones e intrones; en la maduración, en el núcleo, se eliminan los intrones y se unen los exones (corte y empalme), y se añaden la caperuza en 5′ y la cola de poli-A en 3′.</span>",
@@ -71835,8 +71808,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Defensa inespecífica y específica ante picaduras · La IgM",
    "anio": 2021,
    "etiqueta": "PAU 2021",
-   "hasImg": true,
-   "q": "<b>I.</b> En el organismo pueden penetrar diferentes tipos de microorganismos por la picadura de insectos. En ocasiones la picadura produce una infección que no tiene consecuencias graves (por ejemplo, una erupción) y en pocos días se elimina. Otras veces la infección puede producir una enfermedad grave (por ejemplo, la enfermedad causada por el virus del Zika). Explique razonadamente qué tipo de mecanismo de defensa actúa en cada caso [1]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, conteste a las siguientes preguntas:</b><br>a) ¿Qué tipo de molécula representa la imagen? [0,2]<br>b) ¿En qué tipo de respuesta inmunitaria humoral es predominante? [0,2]<br>c) Indique qué cadenas polipeptídicas forman el monómero señalado con el recuadro [0,4].<br>d) Indique, en un organismo, dónde se localiza la molécula representada [0,2]. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> En el organismo pueden penetrar diferentes tipos de microorganismos por la picadura de insectos. En ocasiones la picadura produce una infección que no tiene consecuencias graves (por ejemplo, una erupción) y en pocos días se elimina. Otras veces la infección puede producir una enfermedad grave (por ejemplo, la enfermedad causada por el virus del Zika). Explique razonadamente qué tipo de mecanismo de defensa actúa en cada caso [1]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2021/junio-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, conteste a las siguientes preguntas:</b><br>a) ¿Qué tipo de molécula representa la imagen? [0,2]<br>b) ¿En qué tipo de respuesta inmunitaria humoral es predominante? [0,2]<br>c) Indique qué cadenas polipeptídicas forman el monómero señalado con el recuadro [0,4].<br>d) Indique, en un organismo, dónde se localiza la molécula representada [0,2]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> Primer caso: <mark class=\"clave-criterio\">respuesta inespecífica</mark> (<mark class=\"clave-criterio\">inflamación local</mark> y <mark class=\"clave-criterio\">fagocitosis</mark>), suficiente para aislar y eliminar al agente (0,5 p). <span class=\"redactado\">La respuesta inespecífica es la primera que actúa, de forma inmediata, y es igual frente a cualquier agresor: barreras como la piel, inflamación, fagocitos y complemento.</span>",
@@ -71858,10 +71831,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2021/ORD_TITULAR_Criterios_Biología.pdf",
     "examen_anio": 2021,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2021/junio-c5.webp",
-   "imgThumb": "assets/figuras/historico/2021/junio-c5.thumb.webp",
-   "imageDesc": "Cinco unidades en forma de Y unidas por sus bases formando una estrella; una de ellas está enmarcada con un recuadro discontinuo."
+   }
   },
   {
    "id": "pau2021-suplente-junio-b5+c5",
@@ -71869,8 +71839,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Microorganismos oportunistas e inmunodeficiencia · Formas de adquirir inmunidad",
    "anio": 2021,
    "etiqueta": "PAU 2021",
-   "hasImg": true,
-   "q": "<b>I.</b> En condiciones normales, en nuestro cuerpo habitan más de 400 especies diferentes de microorganismos, inicialmente inocuos. Sin embargo, en algunas personas, ciertos microorganismos proliferan y producen infecciones. ¿Qué personas tienen mayor predisposición para ser infectadas? [1] Razone la respuesta. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la imagen, que representa cuatro formas de adquirir inmunidad, conteste a las siguientes cuestiones:</b><br>a) Tipo de inmunidad que representan A y B [0,2].<br>b) Utilizando los números de la imagen, indique cuáles se corresponden con la adquisición de una inmunidad a largo plazo de tiempo [0,2].<br>c) ¿Y cuáles con una a corto plazo? [0,2]<br>d) ¿En cuáles de ellas se adquiere memoria inmunológica? [0,2]<br>e) Indique si la adquisición de inmunidad en 2 se corresponde con un método con fin curativo o preventivo [0,2]. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> En condiciones normales, en nuestro cuerpo habitan más de 400 especies diferentes de microorganismos, inicialmente inocuos. Sin embargo, en algunas personas, ciertos microorganismos proliferan y producen infecciones. ¿Qué personas tienen mayor predisposición para ser infectadas? [1] Razone la respuesta. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2021/suplente-junio-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la imagen, que representa cuatro formas de adquirir inmunidad, conteste a las siguientes cuestiones:</b><br>a) Tipo de inmunidad que representan A y B [0,2].<br>b) Utilizando los números de la imagen, indique cuáles se corresponden con la adquisición de una inmunidad a largo plazo de tiempo [0,2].<br>c) ¿Y cuáles con una a corto plazo? [0,2]<br>d) ¿En cuáles de ellas se adquiere memoria inmunológica? [0,2]<br>e) Indique si la adquisición de inmunidad en 2 se corresponde con un método con fin curativo o preventivo [0,2]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> Las personas con <mark class=\"clave-criterio\">inmunodeficiencia</mark> (sistema inmunitario incapaz de realizar su función): los <mark class=\"clave-criterio\">patógenos oportunistas</mark> aprovechan esa debilidad para proliferar (1 p). <span class=\"redactado\">Por ejemplo, los enfermos de sida, en los que el VIH destruye los linfocitos T colaboradores; los pacientes con tratamientos inmunosupresores, como los trasplantados, o con quimioterapia; y las personas con inmunodeficiencias congénitas. También los recién nacidos y los ancianos tienen defensas más débiles.</span>",
@@ -71892,10 +71862,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2021/ORD_SUPLENTE_Criterios_Biologia.pdf",
     "examen_anio": 2021,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2021/suplente-junio-c5.webp",
-   "imgThumb": "assets/figuras/historico/2021/suplente-junio-c5.thumb.webp",
-   "imageDesc": "Grupo A: 1, un virus; 2, una jeringa con virus. Grupo B: 3, una madre amamantando a su bebé; 4, una bolsa de suero con anticuerpos."
+   }
   },
   {
    "id": "pau2021-reserva-junio-b5+c5",
@@ -71903,8 +71870,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Vacuna de la tosferina en el embarazo · Opsonización y fagocitosis",
    "anio": 2021,
    "etiqueta": "PAU 2021",
-   "hasImg": true,
-   "q": "<b>I.</b> La tosferina es una enfermedad infecciosa que afecta al aparato respiratorio y que presenta el cuadro clínico más grave en niños lactantes, pudiendo causar su muerte. La medida de prevención más eficaz es la vacunación, pero ésta no resulta efectiva si se aplica a niños de menos de dos meses. Para que el recién nacido también esté protegido durante las primeras semanas de vida se recomienda vacunar a las madres durante el embarazo. Explique qué tipo de respuesta inmune se producirá en: a) la madre [0,25]; b) el recién nacido [0,25]. c) ¿Qué elementos del sistema inmunitario estarán implicados en cada caso? [0,25] d) ¿Será igual de duradera la protección en ambos casos? [0,25] Justifique las respuestas. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, conteste las siguientes cuestiones:</b><br>a) Identifique las células o moléculas indicadas como A, B y C en la imagen 1 [0,3].<br>b) ¿Qué células producen la molécula señalada como B? [0,2]<br>c) Nombre el proceso que transcurre en la imagen 2 [0,25].<br>d) Cite otro proceso en el que interviene la célula A [0,25]. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> La tosferina es una enfermedad infecciosa que afecta al aparato respiratorio y que presenta el cuadro clínico más grave en niños lactantes, pudiendo causar su muerte. La medida de prevención más eficaz es la vacunación, pero ésta no resulta efectiva si se aplica a niños de menos de dos meses. Para que el recién nacido también esté protegido durante las primeras semanas de vida se recomienda vacunar a las madres durante el embarazo. Explique qué tipo de respuesta inmune se producirá en: a) la madre [0,25]; b) el recién nacido [0,25]. c) ¿Qué elementos del sistema inmunitario estarán implicados en cada caso? [0,25] d) ¿Será igual de duradera la protección en ambos casos? [0,25] Justifique las respuestas. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2021/reserva-junio-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, conteste las siguientes cuestiones:</b><br>a) Identifique las células o moléculas indicadas como A, B y C en la imagen 1 [0,3].<br>b) ¿Qué células producen la molécula señalada como B? [0,2]<br>c) Nombre el proceso que transcurre en la imagen 2 [0,25].<br>d) Cite otro proceso en el que interviene la célula A [0,25]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) Madre: respuesta <mark class=\"clave-criterio\">activa</mark> y <mark class=\"clave-criterio\">artificial</mark> (primaria, o secundaria si ya estaba vacunada) (0,25 p).",
@@ -71928,10 +71895,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2021/ORD_RESER_Criterios_Biología.pdf",
     "examen_anio": 2021,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2021/reserva-junio-c5.webp",
-   "imgThumb": "assets/figuras/historico/2021/reserva-junio-c5.thumb.webp",
-   "imageDesc": "Imagen 1: célula grande (A) con receptores (C) y una partícula recubierta de moléculas en forma de Y (B). Imagen 2: la célula rodea la partícula con su membrana."
+   }
   },
   {
    "id": "pau2021-julio-b5+c5",
@@ -71939,8 +71903,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Vacunados sin anticuerpos: memoria inmunológica · Presentación de antígenos",
    "anio": 2021,
    "etiqueta": "PAU 2021",
-   "hasImg": true,
-   "q": "<b>I.</b> Es frecuente que personas vacunadas frente a una enfermedad infecciosa durante la infancia no presenten anticuerpos frente a la misma después de algunos años; a) ¿quiere decir esto necesariamente que han perdido la inmunidad frente a esa enfermedad? [0,5] b) Si inyectamos el antígeno del agente infeccioso a un grupo de personas y se deja transcurrir una semana, ¿cómo se podría distinguir entre las personas que fueron vacunadas con anterioridad y las que no mediante un análisis de sangre? [0,5] Justifique las respuestas. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la imagen adjunta, conteste las siguientes cuestiones:</b><br>a) ¿Qué representa la imagen en su conjunto? [0,2]<br>b) Nombre cada uno de los procesos que tienen lugar en ese momento, indicados en la figura como A, B y C [0,3].<br>c) Nombre las células, moléculas o complejos indicados en la figura como 1, 2, 3, 4 y 5 [0,5]. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Es frecuente que personas vacunadas frente a una enfermedad infecciosa durante la infancia no presenten anticuerpos frente a la misma después de algunos años; a) ¿quiere decir esto necesariamente que han perdido la inmunidad frente a esa enfermedad? [0,5] b) Si inyectamos el antígeno del agente infeccioso a un grupo de personas y se deja transcurrir una semana, ¿cómo se podría distinguir entre las personas que fueron vacunadas con anterioridad y las que no mediante un análisis de sangre? [0,5] Justifique las respuestas. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2021/julio-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la imagen adjunta, conteste las siguientes cuestiones:</b><br>a) ¿Qué representa la imagen en su conjunto? [0,2]<br>b) Nombre cada uno de los procesos que tienen lugar en ese momento, indicados en la figura como A, B y C [0,3].<br>c) Nombre las células, moléculas o complejos indicados en la figura como 1, 2, 3, 4 y 5 [0,5]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">No</mark>: los anticuerpos <mark class=\"clave-criterio\">duran un tiempo limitado</mark>, pero la inmunidad persiste gracias a las <mark class=\"clave-criterio\">células de memoria</mark>, capaces de una <mark class=\"clave-criterio\">respuesta secundaria</mark> (0,5 p).",
@@ -71962,10 +71926,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2021/EXTRA_TITULAR_Criterios_Biología.pdf",
     "examen_anio": 2021,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2021/julio-c5.webp",
-   "imgThumb": "assets/figuras/historico/2021/julio-c5.thumb.webp",
-   "imageDesc": "A: una célula (1) engloba una partícula (2). B: dentro de la célula aparecen fragmentos (3). C: los fragmentos se exponen en la superficie unidos a moléculas (4) y los reconoce otra célula redonda (5)."
+   }
   },
   {
    "id": "pau2021-suplente-julio-b5+c5",
@@ -71973,8 +71934,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "IgG y paso de anticuerpos por la placenta · Respuesta primaria y secundaria tras vacunar",
    "anio": 2021,
    "etiqueta": "PAU 2021",
-   "hasImg": true,
-   "q": "<b>I.</b> Explique razonadamente qué genes que controlan el funcionamiento del sistema inmunológico de la madre deberían verse afectados por una mutación para que el feto no pudiera adquirir inmunidad adaptativa natural y pasiva [1]. <i>(1 punto)</i><br><br><b>II.</b> <b>La gráfica muestra los cambios en la concentración de la molécula C en la sangre tras una primera exposición (inyección) con un virus atenuado (fase A), seguida de una segunda exposición (infección) con el mismo virus pero natural (fase B).</b><br>a) Indique el nombre de la molécula C [0,2].<br>b) Cite la célula que la produce [0,2].<br>c) Indique qué tipo de respuesta inmunológica representa la gráfica en global en función de los elementos que intervienen en la misma [0,2].<br>d) ¿Cómo se denominan las fases A y B señaladas en la gráfica? [0,2]<br>e) Indique el nombre del proceso que da lugar a la fase A [0,2]. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Explique razonadamente qué genes que controlan el funcionamiento del sistema inmunológico de la madre deberían verse afectados por una mutación para que el feto no pudiera adquirir inmunidad adaptativa natural y pasiva [1]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2021/suplente-julio-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>La gráfica muestra los cambios en la concentración de la molécula C en la sangre tras una primera exposición (inyección) con un virus atenuado (fase A), seguida de una segunda exposición (infección) con el mismo virus pero natural (fase B).</b><br>a) Indique el nombre de la molécula C [0,2].<br>b) Cite la célula que la produce [0,2].<br>c) Indique qué tipo de respuesta inmunológica representa la gráfica en global en función de los elementos que intervienen en la misma [0,2].<br>d) ¿Cómo se denominan las fases A y B señaladas en la gráfica? [0,2]<br>e) Indique el nombre del proceso que da lugar a la fase A [0,2]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> Los <mark class=\"clave-criterio\">genes que codifican la inmunoglobulina G</mark>, porque las <mark class=\"clave-criterio\">IgG</mark> son los <mark class=\"clave-criterio\">únicos anticuerpos que atraviesan la placenta</mark> y dan al feto <mark class=\"clave-criterio\">inmunidad natural pasiva</mark> (1 p). <span class=\"redactado\">Las IgG atraviesan la placenta gracias a un receptor específico; protegen al bebé durante sus primeros meses, pero es una inmunidad temporal, que no deja memoria.</span>",
@@ -71997,10 +71958,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2021/EXTRA_SUPLENTE_Criterios_Biologia.pdf",
     "examen_anio": 2021,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2021/suplente-julio-c5.webp",
-   "imgThumb": "assets/figuras/historico/2021/suplente-julio-c5.thumb.webp",
-   "imageDesc": "Gráfica de concentración de la molécula C (escala logarítmica) frente al tiempo: tras el virus atenuado (fase A) sube poco; tras la infección natural (fase B) sube mucho más y más rápido."
+   }
   },
   {
    "id": "pau2021-reserva-julio-b5+c5",
@@ -72008,8 +71966,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Rechazo en auto-, alo- y xenotrasplantes · Vacuna y suero en ratones",
    "anio": 2021,
    "etiqueta": "PAU 2021",
-   "hasImg": true,
-   "q": "<b>I.</b> Partiendo de los siguientes tipos de trasplante: autotrasplante (donante y receptor son el mismo individuo), alotrasplante (donante y receptor son diferentes individuos pero de la misma especie) y xenotrasplante (donante y receptor son de diferente especie) indique, para cada caso y de forma razonada, si es probable que ocurra rechazo inmunológico [1]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta que representa distintos procedimientos experimentales cuya finalidad es evitar la muerte causada por un patógeno, responda a las siguientes cuestiones:</b><br>a) ¿Qué tipo de tratamiento se está utilizando en el caso 2 al inyectar la sustancia A? [0,2]<br>b) En el caso 2, ¿qué células son las que actúan para protegerlo de la acción del patógeno? [0,2]<br>c) ¿De qué otra manera, por vía natural, podría el ratón del caso 2 evitar la muerte? [0,2]<br>d) ¿Qué tipo de tratamiento se utiliza en el caso 3 al inyectar la sustancia B (extraída del ratón vivo del caso 2)? [0,2]<br>e) ¿Qué ocurrirá con los componentes de la sustancia B pasados unos meses? [0,2] <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Partiendo de los siguientes tipos de trasplante: autotrasplante (donante y receptor son el mismo individuo), alotrasplante (donante y receptor son diferentes individuos pero de la misma especie) y xenotrasplante (donante y receptor son de diferente especie) indique, para cada caso y de forma razonada, si es probable que ocurra rechazo inmunológico [1]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2021/reserva-julio-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta que representa distintos procedimientos experimentales cuya finalidad es evitar la muerte causada por un patógeno, responda a las siguientes cuestiones:</b><br>a) ¿Qué tipo de tratamiento se está utilizando en el caso 2 al inyectar la sustancia A? [0,2]<br>b) En el caso 2, ¿qué células son las que actúan para protegerlo de la acción del patógeno? [0,2]<br>c) ¿De qué otra manera, por vía natural, podría el ratón del caso 2 evitar la muerte? [0,2]<br>d) ¿Qué tipo de tratamiento se utiliza en el caso 3 al inyectar la sustancia B (extraída del ratón vivo del caso 2)? [0,2]<br>e) ¿Qué ocurrirá con los componentes de la sustancia B pasados unos meses? [0,2] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> Autotrasplante: <mark class=\"clave-criterio\">no hay rechazo</mark>, el tejido es del mismo individuo (0,3 p). <span class=\"redactado\">Sus moléculas del MHC (en humanos, HLA) son idénticas y el sistema inmunitario las reconoce como propias.</span>",
@@ -72033,10 +71991,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2021/EXTRA_RESERVA_B_Criterios_Biología.pdf",
     "examen_anio": 2021,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2021/reserva-julio-c5.webp",
-   "imgThumb": "assets/figuras/historico/2021/reserva-julio-c5.thumb.webp",
-   "imageDesc": "Caso 1: ratón inyectado con el patógeno, muere. Caso 2: ratón inyectado antes con A y luego con el patógeno, vive. Caso 3: ratón inyectado con el patógeno y con B, vive."
+   }
   },
   {
    "id": "pau2022-junio-a1",
@@ -72233,7 +72188,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2022,
    "etiqueta": "PAU 2022",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la imagen adjunta, responda las siguientes cuestiones:</b><br>a) Identifique la molécula representada [0,2].<br>b) Indique tres criterios utilizados para identificarla [0,3].<br>c) ¿Qué tipo de enlace establecen estas moléculas entre sí? [0,2]<br>d) Indique tres funciones que realiza esta molécula en los seres vivos [0,3]. <i>(1 punto)</i><br><br><b>II.</b> <b>La figura adjunta representa las concentraciones de glucosa, etanol y O₂ presentes en un medio de cultivo celular a lo largo de un periodo de tiempo. En relación con esta imagen conteste a las siguientes cuestiones:</b><br>a) ¿Cómo se denominan los procesos metabólicos que se están produciendo en los periodos t1 y t2? [0,3]<br>b) ¿En qué compartimentos celulares se realizan estos procesos? [0,2]<br>c) Indique en qué proceso se obtiene más energía [0,3].<br>d) ¿Son estos procesos anabólicos o catabólicos? [0,2] <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la imagen adjunta, responda las siguientes cuestiones:</b><br>a) Identifique la molécula representada [0,2].<br>b) Indique tres criterios utilizados para identificarla [0,3].<br>c) ¿Qué tipo de enlace establecen estas moléculas entre sí? [0,2]<br>d) Indique tres funciones que realiza esta molécula en los seres vivos [0,3]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2022/junio-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>La figura adjunta representa las concentraciones de glucosa, etanol y O₂ presentes en un medio de cultivo celular a lo largo de un periodo de tiempo. En relación con esta imagen conteste a las siguientes cuestiones:</b><br>a) ¿Cómo se denominan los procesos metabólicos que se están produciendo en los periodos t1 y t2? [0,3]<br>b) ¿En qué compartimentos celulares se realizan estos procesos? [0,2]<br>c) Indique en qué proceso se obtiene más energía [0,3].<br>d) ¿Son estos procesos anabólicos o catabólicos? [0,2] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Molécula de agua</mark> (0,2 p).",
@@ -72270,7 +72225,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2022,
    "etiqueta": "PAU 2022",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la figura adjunta, responda a las siguientes cuestiones en el contexto de la Teoría de la Evolución:</b><br>a) ¿Qué representa la figura en su conjunto? [0,25]<br>b) Identifique qué representan las imágenes A, B, C, D y E [0,75]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) Identifique de qué forma acelular se trata [0,1].<br>b) Nombre los componentes señalados con las letras A, B, C, D, E y F [0,6].<br>c) Nombre los dos ciclos de vida que puede presentar [0,3]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la figura adjunta, responda a las siguientes cuestiones en el contexto de la Teoría de la Evolución:</b><br>a) ¿Qué representa la figura en su conjunto? [0,25]<br>b) Identifique qué representan las imágenes A, B, C, D y E [0,75]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2022/junio-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) Identifique de qué forma acelular se trata [0,1].<br>b) Nombre los componentes señalados con las letras A, B, C, D, E y F [0,6].<br>c) Nombre los dos ciclos de vida que puede presentar [0,3]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Pruebas de la evolución</mark> (0,25 p).",
@@ -72492,7 +72447,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2022,
    "etiqueta": "PAU 2022",
    "hasImg": true,
-   "q": "<b>I.</b> <b>A la vista de la imagen, conteste a las siguientes cuestiones:</b><br>a) ¿A qué grupo de biomoléculas (o principios inmediatos) pertenecen las moléculas 1 y 3? [0,2]<br>b) ¿Qué molécula se representa en la imagen señalada con el número 1? [0,2]<br>c) ¿Qué nombre recibe la molécula número 2? [0,2]<br>d) ¿Qué nombre genérico recibe la molécula número 3? [0,2]<br>e) ¿Qué tipo de macromolécula representa la imagen 4? [0,2] <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) Nombre los procesos indicados con los números 1, 2 y 3 [0,3].<br>b) Indique tres diferencias entre los procesos 2 y 3 [0,3].<br>c) Nombre los orgánulos señalados con las letras A, B, C y D [0,2].<br>d) Cite dos funciones del orgánulo C [0,2]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>A la vista de la imagen, conteste a las siguientes cuestiones:</b><br>a) ¿A qué grupo de biomoléculas (o principios inmediatos) pertenecen las moléculas 1 y 3? [0,2]<br>b) ¿Qué molécula se representa en la imagen señalada con el número 1? [0,2]<br>c) ¿Qué nombre recibe la molécula número 2? [0,2]<br>d) ¿Qué nombre genérico recibe la molécula número 3? [0,2]<br>e) ¿Qué tipo de macromolécula representa la imagen 4? [0,2] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2022/suplente-junio-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) Nombre los procesos indicados con los números 1, 2 y 3 [0,3].<br>b) Indique tres diferencias entre los procesos 2 y 3 [0,3].<br>c) Nombre los orgánulos señalados con las letras A, B, C y D [0,2].<br>d) Cite dos funciones del orgánulo C [0,2]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Glúcidos</mark> (0,2 p). b) <mark class=\"clave-criterio\">Glucosa</mark> (0,2 p). c) <mark class=\"clave-criterio\">Ribosa</mark> (0,2 p). <span class=\"redactado\">La glucosa es una hexosa y la ribosa, una pentosa: son monosacáridos.</span>",
@@ -72527,7 +72482,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2022,
    "etiqueta": "PAU 2022",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la imagen, conteste a las siguientes preguntas:</b><br>a) Identifique las moléculas y orgánulos numerados del 1 al 6 [0,3].<br>b) ¿Qué representa la imagen en su conjunto? [0,1]<br>c) ¿Cuál es la composición química del elemento 2? [0,3]<br>d) Indique un posible destino de la molécula 4 [0,3]. <i>(1 punto)</i><br><br><b>II.</b> <b>La siguiente figura representa cuatro agentes infecciosos:</b><br>a) Identifique a los agentes A, B, C y D [0,4].<br>b) ¿Qué moléculas portan la información genética en A, B y C? [0,3]<br>c) ¿A qué tipo de célula infecta C? [0,2]<br>d) ¿Qué nombre reciben las unidades estructurales que componen D? [0,1] <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la imagen, conteste a las siguientes preguntas:</b><br>a) Identifique las moléculas y orgánulos numerados del 1 al 6 [0,3].<br>b) ¿Qué representa la imagen en su conjunto? [0,1]<br>c) ¿Cuál es la composición química del elemento 2? [0,3]<br>d) Indique un posible destino de la molécula 4 [0,3]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2022/suplente-junio-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>La siguiente figura representa cuatro agentes infecciosos:</b><br>a) Identifique a los agentes A, B, C y D [0,4].<br>b) ¿Qué moléculas portan la información genética en A, B y C? [0,3]<br>c) ¿A qué tipo de célula infecta C? [0,2]<br>d) ¿Qué nombre reciben las unidades estructurales que componen D? [0,1] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) 1: <mark class=\"clave-criterio\">ARNm</mark>; 2: <mark class=\"clave-criterio\">ribosoma</mark>; 3: <mark class=\"clave-criterio\">retículo endoplasmático rugoso</mark>; 4: <mark class=\"clave-criterio\">proteína</mark> (polipéptido); 5: <mark class=\"clave-criterio\">subunidad menor</mark> (40S); 6: <mark class=\"clave-criterio\">subunidad mayor</mark> (60S) (0,3 p).",
@@ -72756,7 +72711,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2022,
    "etiqueta": "PAU 2022",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la imagen adjunta, responda a las siguientes preguntas:</b><br>a) ¿Qué biomolécula está representada? [0,2]<br>b) Indique los componentes que la forman y que están señalados del 1 al 5 [0,5].<br>c) Identifique qué partes de la biomolécula se corresponden con las zonas polar y apolar [0,3]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué orgánulo está representado? [0,1]<br>b) Identifique los elementos o partes del orgánulo señalados con los números del 1 al 4 [0,4].<br>c) Indique la procedencia y un posible destino de los elementos 3 y 4 [0,4].<br>d) Cite una función de este orgánulo [0,1]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la imagen adjunta, responda a las siguientes preguntas:</b><br>a) ¿Qué biomolécula está representada? [0,2]<br>b) Indique los componentes que la forman y que están señalados del 1 al 5 [0,5].<br>c) Identifique qué partes de la biomolécula se corresponden con las zonas polar y apolar [0,3]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2022/reserva-junio-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué orgánulo está representado? [0,1]<br>b) Identifique los elementos o partes del orgánulo señalados con los números del 1 al 4 [0,4].<br>c) Indique la procedencia y un posible destino de los elementos 3 y 4 [0,4].<br>d) Cite una función de este orgánulo [0,1]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Fosfoglicérido</mark> (0,2 p).",
@@ -72792,7 +72747,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2022,
    "etiqueta": "PAU 2022",
    "hasImg": true,
-   "q": "<b>I.</b> <b>La siguiente imagen representa un caso de herencia de hemofilia, donde el color claro de los individuos representa al sexo femenino y el color oscuro al masculino. Indique:</b><br>a) El genotipo de cada progenitor [0,2].<br>b) El fenotipo y el genotipo de cada descendiente [0,8]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) Nombre las etapas representadas con los números del 1 al 6 [0,6].<br>b) ¿Qué representa A? [0,2]<br>c) ¿Qué representa B? [0,2] <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>La siguiente imagen representa un caso de herencia de hemofilia, donde el color claro de los individuos representa al sexo femenino y el color oscuro al masculino. Indique:</b><br>a) El genotipo de cada progenitor [0,2].<br>b) El fenotipo y el genotipo de cada descendiente [0,8]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2022/reserva-junio-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) Nombre las etapas representadas con los números del 1 al 6 [0,6].<br>b) ¿Qué representa A? [0,2]<br>c) ¿Qué representa B? [0,2] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) Madre: <mark class=\"clave-criterio\">XʰX</mark>; padre: <mark class=\"clave-criterio\">XʰY</mark> (0,2 p). <span class=\"redactado\">La hemofilia es una enfermedad recesiva ligada al cromosoma X. La madre, sana, es portadora; el padre es hemofílico.</span>",
@@ -73018,7 +72973,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2022,
    "etiqueta": "PAU 2022",
    "hasImg": true,
-   "q": "<b>I.</b> <b>La macromolécula representada en la imagen puede contener hasta cuatro niveles estructurales diferentes, tal como se esquematiza.</b><br>a) ¿De qué macromolécula se trata? [0,2]<br>b) ¿Cómo se denominan los diferentes niveles de conformación estructural señalados con los números 1, 2, 3 y 4? [0,4]<br>c) ¿Qué nombre recibe el proceso de pérdida de conformación de la molécula 4? [0,1]<br>d) ¿Qué consecuencia tendría para esta molécula? [0,1]<br>e) Cite dos factores que pueden provocar este proceso [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la imagen adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué nombre recibe el proceso representado? [0,1]<br>b) Indique el nombre de las fases A, B, C, D y E [0,5].<br>c) Ordene estas fases secuencialmente [0,2].<br>d) Indique qué estructura hace posible el proceso representado en B [0,2]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>La macromolécula representada en la imagen puede contener hasta cuatro niveles estructurales diferentes, tal como se esquematiza.</b><br>a) ¿De qué macromolécula se trata? [0,2]<br>b) ¿Cómo se denominan los diferentes niveles de conformación estructural señalados con los números 1, 2, 3 y 4? [0,4]<br>c) ¿Qué nombre recibe el proceso de pérdida de conformación de la molécula 4? [0,1]<br>d) ¿Qué consecuencia tendría para esta molécula? [0,1]<br>e) Cite dos factores que pueden provocar este proceso [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2022/julio-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la imagen adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué nombre recibe el proceso representado? [0,1]<br>b) Indique el nombre de las fases A, B, C, D y E [0,5].<br>c) Ordene estas fases secuencialmente [0,2].<br>d) Indique qué estructura hace posible el proceso representado en B [0,2]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Proteína</mark> (0,2 p).",
@@ -73055,7 +73010,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2022,
    "etiqueta": "PAU 2022",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la imagen adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Cómo se denominan en su conjunto los órganos o estructuras marcados? [0,2]<br>b) ¿A qué tipo de prueba evolutiva proporciona evidencias el estudio de dichas estructuras u órganos? [0,2]<br>c) Indique otras tres pruebas del proceso evolutivo [0,6]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) Indique el tipo de célula que aparece en la imagen [0,2].<br>b) Nombre las estructuras señaladas con los números del 1 al 8 [0,8]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la imagen adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Cómo se denominan en su conjunto los órganos o estructuras marcados? [0,2]<br>b) ¿A qué tipo de prueba evolutiva proporciona evidencias el estudio de dichas estructuras u órganos? [0,2]<br>c) Indique otras tres pruebas del proceso evolutivo [0,6]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2022/julio-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) Indique el tipo de célula que aparece en la imagen [0,2].<br>b) Nombre las estructuras señaladas con los números del 1 al 8 [0,8]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Órganos o estructuras vestigiales</mark> (0,2 p). <span class=\"redactado\">Son restos sin función, o con una función reducida, de órganos que sí eran funcionales en los antepasados; por ejemplo, el apéndice o el coxis en los humanos.</span>",
@@ -73276,7 +73231,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2022,
    "etiqueta": "PAU 2022",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la imagen adjunta, responda las siguientes preguntas:</b><br>a) Nombre la biomolécula representada [0,4].<br>b) ¿Qué moléculas se obtienen de su hidrólisis completa? [0,3]<br>c) ¿Qué función realiza en las células? [0,3] <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, que representa la citocinesis en dos células eucarióticas diferentes, conteste a las siguientes cuestiones:</b><br>a) Indique el tipo celular representado en A y B [0,2].<br>b) Identifique las estructuras señaladas con los números del 1 al 6 [0,3].<br>c) ¿Cuál es la composición de la estructura 2? [0,2]<br>d) ¿Cómo se forma la estructura 5? [0,2]<br>e) Según se muestra en la figura, ¿en qué fase de la mitosis se inicia la citocinesis en la primera célula de la figura B? [0,1] <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la imagen adjunta, responda las siguientes preguntas:</b><br>a) Nombre la biomolécula representada [0,4].<br>b) ¿Qué moléculas se obtienen de su hidrólisis completa? [0,3]<br>c) ¿Qué función realiza en las células? [0,3] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2022/suplente-julio-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, que representa la citocinesis en dos células eucarióticas diferentes, conteste a las siguientes cuestiones:</b><br>a) Indique el tipo celular representado en A y B [0,2].<br>b) Identifique las estructuras señaladas con los números del 1 al 6 [0,3].<br>c) ¿Cuál es la composición de la estructura 2? [0,2]<br>d) ¿Cómo se forma la estructura 5? [0,2]<br>e) Según se muestra en la figura, ¿en qué fase de la mitosis se inicia la citocinesis en la primera célula de la figura B? [0,1] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">ATP</mark> (0,4 p). <span class=\"redactado\">Es un nucleótido: adenina, ribosa y tres fosfatos.</span>",
@@ -73313,7 +73268,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2022,
    "etiqueta": "PAU 2022",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la imagen, conteste las siguientes preguntas:</b><br>a) Identifique las macromoléculas señaladas como A y B [0,2].<br>b) ¿Cómo se denomina el proceso de síntesis de la macromolécula B? [0,2]<br>c) ¿Cómo se denomina la enzima que sintetiza la molécula B? [0,2]<br>d) Indique dos compartimentos de la célula eucariótica donde tenga lugar este proceso [0,4]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta:</b><br>a) Indique el grupo de microorganismos representado [0,2].<br>b) Atendiendo a la forma, ¿cómo se denominan los microorganismos señalados con las letras A, B, C, D y E? [0,5]<br>c) Indique el reino al que pertenecen y el tipo de organización celular que presentan [0,3]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la imagen, conteste las siguientes preguntas:</b><br>a) Identifique las macromoléculas señaladas como A y B [0,2].<br>b) ¿Cómo se denomina el proceso de síntesis de la macromolécula B? [0,2]<br>c) ¿Cómo se denomina la enzima que sintetiza la molécula B? [0,2]<br>d) Indique dos compartimentos de la célula eucariótica donde tenga lugar este proceso [0,4]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2022/suplente-julio-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta:</b><br>a) Indique el grupo de microorganismos representado [0,2].<br>b) Atendiendo a la forma, ¿cómo se denominan los microorganismos señalados con las letras A, B, C, D y E? [0,5]<br>c) Indique el reino al que pertenecen y el tipo de organización celular que presentan [0,3]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) A: <mark class=\"clave-criterio\">ADN</mark>; B: <mark class=\"clave-criterio\">ARN</mark> (0,2 p).",
@@ -73533,7 +73488,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2022,
    "etiqueta": "PAU 2022",
    "hasImg": true,
-   "q": "<b>I.</b> <b>Las gráficas representan la actividad de cuatro enzimas en función de la temperatura y el pH. Conteste a las siguientes cuestiones:</b><br>a) ¿Cuál es la temperatura óptima de reacción de la enzima A? ¿Y de la enzima B? [0,25]<br>b) ¿Cuál es el estado de la enzima A a 0 ºC? ¿Y a 50 ºC? [0,25]<br>c) ¿Podría la enzima D catalizar alguna reacción al pH óptimo de la enzima C? [0,25]<br>d) Si situamos las enzimas C y D en un medio con pH ácido, ¿cuál de las dos presentaría más actividad? [0,25] <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué orgánulo está representado? [0,1]<br>b) Identifique los elementos señalados con los números del 1 al 5 [0,5].<br>c) Indique el nombre de las estructuras A y B y en qué lugar del orgánulo se encuentran cada una de ellas [0,3].<br>d) ¿En qué otra localización de la célula eucariótica se encuentra la estructura B con exactamente las mismas características? [0,1] <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>Las gráficas representan la actividad de cuatro enzimas en función de la temperatura y el pH. Conteste a las siguientes cuestiones:</b><br>a) ¿Cuál es la temperatura óptima de reacción de la enzima A? ¿Y de la enzima B? [0,25]<br>b) ¿Cuál es el estado de la enzima A a 0 ºC? ¿Y a 50 ºC? [0,25]<br>c) ¿Podría la enzima D catalizar alguna reacción al pH óptimo de la enzima C? [0,25]<br>d) Si situamos las enzimas C y D en un medio con pH ácido, ¿cuál de las dos presentaría más actividad? [0,25] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2022/reserva-julio-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué orgánulo está representado? [0,1]<br>b) Identifique los elementos señalados con los números del 1 al 5 [0,5].<br>c) Indique el nombre de las estructuras A y B y en qué lugar del orgánulo se encuentran cada una de ellas [0,3].<br>d) ¿En qué otra localización de la célula eucariótica se encuentra la estructura B con exactamente las mismas características? [0,1] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) Enzima A: <mark class=\"clave-criterio\">40 ºC</mark>; enzima B: <mark class=\"clave-criterio\">80 ºC</mark> (0,25 p).",
@@ -73570,7 +73525,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2022,
    "etiqueta": "PAU 2022",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la imagen adjunta conteste a las siguientes cuestiones:</b><br>a) ¿Qué ley de Mendel aparece representada? [0,3]<br>b) Indique los genotipos [0,2] y los fenotipos [0,2] de los individuos señalados con 1 y 2.<br>c) ¿Cuál es el carácter dominante? [0,1]<br>d) Indique los genotipos y fenotipos de los individuos de la F1 [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la imagen adjunta, responda a las siguientes cuestiones:</b><br>a) ¿Cómo se denomina al proceso que ha ocurrido desde que se elabora la masa del pan y se deja reposar durante 1 h y 30 minutos? [0,2]<br>b) ¿A qué molécula se debe el aumento de tamaño después del reposo? [0,2]<br>c) ¿Qué tipo de microorganismo es responsable de este proceso metabólico? [0,2]<br>d) Cite otros dos productos obtenidos con el mismo proceso metabólico que el utilizado en la fabricación del pan [0,4]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la imagen adjunta conteste a las siguientes cuestiones:</b><br>a) ¿Qué ley de Mendel aparece representada? [0,3]<br>b) Indique los genotipos [0,2] y los fenotipos [0,2] de los individuos señalados con 1 y 2.<br>c) ¿Cuál es el carácter dominante? [0,1]<br>d) Indique los genotipos y fenotipos de los individuos de la F1 [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2022/reserva-julio-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la imagen adjunta, responda a las siguientes cuestiones:</b><br>a) ¿Cómo se denomina al proceso que ha ocurrido desde que se elabora la masa del pan y se deja reposar durante 1 h y 30 minutos? [0,2]<br>b) ¿A qué molécula se debe el aumento de tamaño después del reposo? [0,2]<br>c) ¿Qué tipo de microorganismo es responsable de este proceso metabólico? [0,2]<br>d) Cite otros dos productos obtenidos con el mismo proceso metabólico que el utilizado en la fabricación del pan [0,4]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Primera ley de Mendel</mark> o de la <mark class=\"clave-criterio\">uniformidad de la F1</mark> (0,3 p). <span class=\"redactado\">Al cruzar dos razas puras que se diferencian en un carácter, toda la F1 es igual.</span>",
@@ -73604,8 +73559,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "SIDA y mayor incidencia de cáncer · Vacunación y sueroterapia en cerdos",
    "anio": 2022,
    "etiqueta": "PAU 2022",
-   "hasImg": true,
-   "q": "<b>I.</b> Distintos estudios epidemiológicos demuestran que existe más incidencia de cáncer en pacientes afectados por el virus del SIDA que en el resto de la población, especialmente si la enfermedad vírica no está controlada mediante un tratamiento adecuado. Teniendo en cuenta que el origen del cáncer obedece a multitud de factores (tanto genéticos, como ambientales, o infecciosos), pero no a la propia actuación directa del virus del SIDA, ¿cómo explicaría esta mayor incidencia de cáncer en estos enfermos? [1] Justifique la respuesta. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la imagen adjunta, responda a las siguientes cuestiones.</b><br>a) ¿Qué tipo de tratamiento inmunológico está recibiendo cada uno de los cerdos (A y B)? [0,2]<br>b) ¿Qué tipo de respuesta o actividad inmunológica específica se producirá en cada uno de los animales (A y B)? [0,6]<br>c) ¿Qué tipo de tratamiento inmunológico es el más adecuado para un cerdo que ya está enfermo? [0,2] <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Distintos estudios epidemiológicos demuestran que existe más incidencia de cáncer en pacientes afectados por el virus del SIDA que en el resto de la población, especialmente si la enfermedad vírica no está controlada mediante un tratamiento adecuado. Teniendo en cuenta que el origen del cáncer obedece a multitud de factores (tanto genéticos, como ambientales, o infecciosos), pero no a la propia actuación directa del virus del SIDA, ¿cómo explicaría esta mayor incidencia de cáncer en estos enfermos? [1] Justifique la respuesta. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2022/junio-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la imagen adjunta, responda a las siguientes cuestiones.</b><br>a) ¿Qué tipo de tratamiento inmunológico está recibiendo cada uno de los cerdos (A y B)? [0,2]<br>b) ¿Qué tipo de respuesta o actividad inmunológica específica se producirá en cada uno de los animales (A y B)? [0,6]<br>c) ¿Qué tipo de tratamiento inmunológico es el más adecuado para un cerdo que ya está enfermo? [0,2] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> La <mark class=\"clave-criterio\">inmunidad celular</mark> se encarga de <mark class=\"clave-criterio\">eliminar las células tumorales</mark>, y esa inmunidad está <mark class=\"clave-criterio\">debilitada en los enfermos de SIDA</mark> <span class=\"redactado\">el VIH destruye los linfocitos T colaboradores</span> (1 p).",
@@ -73626,10 +73581,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2022/BIOLOGIA-ORD-TITULAR-CRITERIOS.pdf",
     "examen_anio": 2022,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2022/junio-c5.webp",
-   "imgThumb": "assets/figuras/historico/2022/junio-c5.thumb.webp",
-   "imageDesc": "Cerdo A inyectado con una jeringa que contiene partículas en forma de estrella; cerdo B recibiendo por vía intravenosa un líquido con moléculas en forma de Y."
+   }
   },
   {
    "id": "pau2022-suplente-junio-b5+c5",
@@ -73637,8 +73589,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Protozoos que imitan proteínas del huésped · Presentación de antígenos",
    "anio": 2022,
    "etiqueta": "PAU 2022",
-   "hasImg": true,
-   "q": "<b>I.</b> Muchos protozoos como <i>Plasmodium</i> o <i>Trypanosoma</i> presentan proteínas en sus membranas que se parecen a las proteínas del organismo al que infectan. ¿Por qué de esta manera evitan la acción del sistema inmunológico del organismo infectado? Razone la respuesta [1]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la imagen adjunta, conteste las siguientes cuestiones:</b><br>a) ¿Qué representa la imagen en su conjunto? [0,2]<br>b) Nombre cada uno de los procesos señalados en la figura como A, B y C [0,3].<br>c) Nombre las células o moléculas indicados en la figura como 1, 2, 3, 4 y 5 [0,5]. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Muchos protozoos como <i>Plasmodium</i> o <i>Trypanosoma</i> presentan proteínas en sus membranas que se parecen a las proteínas del organismo al que infectan. ¿Por qué de esta manera evitan la acción del sistema inmunológico del organismo infectado? Razone la respuesta [1]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2022/suplente-junio-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la imagen adjunta, conteste las siguientes cuestiones:</b><br>a) ¿Qué representa la imagen en su conjunto? [0,2]<br>b) Nombre cada uno de los procesos señalados en la figura como A, B y C [0,3].<br>c) Nombre las células o moléculas indicados en la figura como 1, 2, 3, 4 y 5 [0,5]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> Sus proteínas <mark class=\"clave-criterio\">no son reconocidas como antígenos</mark> (se toman como propias), así que <mark class=\"clave-criterio\">el sistema inmunitario no se activa</mark> (1 p). <span class=\"redactado\">El sistema inmunitario tolera lo propio para no atacar el organismo; si las proteínas del parásito se parecen a las del huésped, este no las identifica como extrañas y el parásito puede multiplicarse sin ser destruido.</span>",
@@ -73659,10 +73611,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2022/BIOLOGIA-ORD-SUPLENTE-CRITERIOS.pdf",
     "examen_anio": 2022,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2022/suplente-junio-c5.webp",
-   "imgThumb": "assets/figuras/historico/2022/suplente-junio-c5.thumb.webp",
-   "imageDesc": "A: partículas en forma de estrella (1) junto a una célula (2) que las engloba. B: dentro de la célula aparecen fragmentos (3) que salen a la superficie unidos a moléculas (4). C: otra célula (5) se une a esa superficie."
+   }
   },
   {
    "id": "pau2022-reserva-junio-b5+c5",
@@ -73670,8 +73619,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "IgE alta y segunda dosis de vacuna · Formas de adquirir inmunidad",
    "anio": 2022,
    "etiqueta": "PAU 2022",
-   "hasImg": true,
-   "q": "<b>I.</b> Después de vacunar a dos pacientes, se realizó un análisis de sangre a cada uno. Se observó que el paciente A tenía una alta concentración de anticuerpos IgE, mientras que en el paciente B los anticuerpos que predominaban eran los IgM y en menor medida los IgG. a) ¿A cuál de los dos pacientes no se le recomendaría una segunda dosis de la vacuna? [0,6] b) ¿Qué podría sucederle a ese paciente en caso de recibir una segunda dosis? [0,4] Responda de forma razonada. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la imagen adjunta, conteste a las siguientes cuestiones:</b><br>a) Utilizando los números de la imagen, indique cuáles corresponderían con la adquisición de una inmunidad a largo plazo [0,25].<br>b) ¿Y cuáles con una a corto plazo? [0,25]<br>c) ¿En cuáles de ellas se adquiriría memoria inmunológica? [0,25]<br>d) ¿Las vacunas se emplean como método preventivo o curativo? [0,25]. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Después de vacunar a dos pacientes, se realizó un análisis de sangre a cada uno. Se observó que el paciente A tenía una alta concentración de anticuerpos IgE, mientras que en el paciente B los anticuerpos que predominaban eran los IgM y en menor medida los IgG. a) ¿A cuál de los dos pacientes no se le recomendaría una segunda dosis de la vacuna? [0,6] b) ¿Qué podría sucederle a ese paciente en caso de recibir una segunda dosis? [0,4] Responda de forma razonada. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2022/reserva-junio-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la imagen adjunta, conteste a las siguientes cuestiones:</b><br>a) Utilizando los números de la imagen, indique cuáles corresponderían con la adquisición de una inmunidad a largo plazo [0,25].<br>b) ¿Y cuáles con una a corto plazo? [0,25]<br>c) ¿En cuáles de ellas se adquiriría memoria inmunológica? [0,25]<br>d) ¿Las vacunas se emplean como método preventivo o curativo? [0,25]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) Al <mark class=\"clave-criterio\">paciente A</mark>: los <mark class=\"clave-criterio\">niveles altos de IgE</mark> indican que puede estar en la <mark class=\"clave-criterio\">fase de sensibilización de una alergia</mark> (0,6 p). <span class=\"redactado\">La IgE es la inmunoglobulina de las reacciones alérgicas: se une a los mastocitos y basófilos; la IgM, en cambio, es la primera que aparece en una respuesta primaria normal, como la que produce una vacuna.</span>",
@@ -73692,10 +73641,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2022/BIOLOGIA-ORD-RESERVA-CRITERIOS.pdf",
     "examen_anio": 2022,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2022/reserva-junio-c5.webp",
-   "imgThumb": "assets/figuras/historico/2022/reserva-junio-c5.thumb.webp",
-   "imageDesc": "1: persona enferma con virus alrededor. 2: bebé recibiendo una vacuna. 3: madre amamantando y feto en el útero, con anticuerpos. 4: bolsa de suero con anticuerpos."
+   }
   },
   {
    "id": "pau2022-julio-b5+c5",
@@ -73703,8 +73649,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Suero de caballo y alergias · Respuesta primaria y secundaria: IgM e IgG",
    "anio": 2022,
    "etiqueta": "PAU 2022",
-   "hasImg": true,
-   "q": "<b>I.</b> A mediados del siglo pasado era frecuente utilizar suero procedente de caballos para combatir distintas enfermedades infecciosas humanas. Sin embargo, algunos pacientes presentaban importantes reacciones alérgicas, por lo que en la actualidad se emplean sueros humanos en lugar de sueros de animales. a) ¿Cómo se obtiene en caballo suero específico frente a una enfermedad humana? [0,5] b) ¿Por qué suceden las reacciones alérgicas? [0,5] <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la imagen adjunta, conteste a las siguientes cuestiones:</b><br>a) Indique tres diferencias existentes entre las respuestas inmunológicas representadas en A y B [0,6].<br>b) ¿Qué tipo de células se originan tras la fase A y dan lugar a la respuesta en la fase B? [0,2]<br>c) ¿Qué células son las que producen los anticuerpos? [0,2] <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> A mediados del siglo pasado era frecuente utilizar suero procedente de caballos para combatir distintas enfermedades infecciosas humanas. Sin embargo, algunos pacientes presentaban importantes reacciones alérgicas, por lo que en la actualidad se emplean sueros humanos en lugar de sueros de animales. a) ¿Cómo se obtiene en caballo suero específico frente a una enfermedad humana? [0,5] b) ¿Por qué suceden las reacciones alérgicas? [0,5] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2022/julio-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la imagen adjunta, conteste a las siguientes cuestiones:</b><br>a) Indique tres diferencias existentes entre las respuestas inmunológicas representadas en A y B [0,6].<br>b) ¿Qué tipo de células se originan tras la fase A y dan lugar a la respuesta en la fase B? [0,2]<br>c) ¿Qué células son las que producen los anticuerpos? [0,2] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Inyectando al caballo el antígeno</mark> (microorganismo); el animal <mark class=\"clave-criterio\">genera anticuerpos</mark> <span class=\"redactado\">que se extraen de su suero</span> (0,5 p).",
@@ -73726,10 +73672,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2022/BIOLOGIA-EXTRA-TITULAR-CRITERIOS.pdf",
     "examen_anio": 2022,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2022/julio-c5.webp",
-   "imgThumb": "assets/figuras/historico/2022/julio-c5.thumb.webp",
-   "imageDesc": "Gráfica de concentración de anticuerpos en sangre frente al tiempo: en A, tras el antígeno, sube primero la IgM y después un poco la IgG; en B, tras el mismo antígeno, la IgG sube mucho más y más rápido que la IgM."
+   }
   },
   {
    "id": "pau2022-suplente-julio-b5+c5",
@@ -73737,8 +73680,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Tosferina en recién nacidos · Reacciones antígeno-anticuerpo",
    "anio": 2022,
    "etiqueta": "PAU 2022",
-   "hasImg": true,
-   "q": "<b>I.</b> En una maternidad de un hospital se ha desencadenado un brote de tosferina, una enfermedad infecciosa grave que puede causar la muerte de niños de corta edad. El mismo día nacen dos bebés, uno de una madre vacunada contra la tosferina durante el embarazo y el otro de una madre no vacunada, y ambos se contagian con la bacteria el primer día de vida. a) ¿Tienen los dos bebés el mismo riesgo de morir por la enfermedad? [0,5] b) ¿Sería una buena medida vacunar frente a la tosferina a los bebés contagiados? [0,5] Justifique las respuestas. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con las imágenes adjuntas, responda a las siguientes cuestiones:</b><br>a) ¿Cómo se denominan en general las reacciones inmunológicas representadas? [0,2]<br>b) Indique los nombres de las reacciones representadas en las imágenes A y B [0,6].<br>c) Cite otra reacción de este tipo diferente a las que aparecen en las imágenes [0,2]. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> En una maternidad de un hospital se ha desencadenado un brote de tosferina, una enfermedad infecciosa grave que puede causar la muerte de niños de corta edad. El mismo día nacen dos bebés, uno de una madre vacunada contra la tosferina durante el embarazo y el otro de una madre no vacunada, y ambos se contagian con la bacteria el primer día de vida. a) ¿Tienen los dos bebés el mismo riesgo de morir por la enfermedad? [0,5] b) ¿Sería una buena medida vacunar frente a la tosferina a los bebés contagiados? [0,5] Justifique las respuestas. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2022/suplente-julio-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con las imágenes adjuntas, responda a las siguientes cuestiones:</b><br>a) ¿Cómo se denominan en general las reacciones inmunológicas representadas? [0,2]<br>b) Indique los nombres de las reacciones representadas en las imágenes A y B [0,6].<br>c) Cite otra reacción de este tipo diferente a las que aparecen en las imágenes [0,2]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">No</mark>: el bebé de la madre vacunada tiene <mark class=\"clave-criterio\">inmunidad pasiva</mark> por los <mark class=\"clave-criterio\">anticuerpos recibidos de la madre</mark> y <mark class=\"clave-criterio\">menos riesgo</mark> (0,5 p). <span class=\"redactado\">Las IgG maternas atraviesan la placenta y protegen al recién nacido durante sus primeros meses; el bebé de la madre no vacunada no tiene anticuerpos y su sistema inmunitario aún tiene que responder por primera vez.</span>",
@@ -73760,10 +73703,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2022/BIOLOGIA-EXTRA-SUPLENTE-CRITERIOS.pdf",
     "examen_anio": 2022,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2022/suplente-julio-c5.webp",
-   "imgThumb": "assets/figuras/historico/2022/suplente-julio-c5.thumb.webp",
-   "imageDesc": "A: una bacteria recubierta de moléculas en forma de Y. B: varios virus unidos entre sí por moléculas en forma de Y formando un agregado."
+   }
   },
   {
    "id": "pau2022-reserva-julio-b5+c5",
@@ -73771,8 +73711,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Protozoos que imitan proteínas del huésped · Lactancia materna e inmunidad pasiva",
    "anio": 2022,
    "etiqueta": "PAU 2022",
-   "hasImg": true,
-   "q": "<b>I.</b> Muchos protozoos consiguen evitar la acción del sistema inmunitario produciendo en su membrana proteínas parecidas a las del organismo infectado. Explique de forma razonada este hecho [1]. <i>(1 punto)</i><br><br><b>II.</b> <b>La imagen adjunta representa dos formas diferentes de alimentar a un recién nacido, la lactancia materna y la lactancia artificial con leche de fórmula. La tendencia actual en pediatría es recomendar la lactancia materna:</b><br>a) En relación con el sistema inmunitario, ¿qué sustancias presentes en la leche materna no poseen las leches de fórmula? [0,2] ¿A qué grupo de biomoléculas pertenecen dichas sustancias? [0,2]<br>b) Indique si la inmunidad que adquiere el recién nacido a través de la leche materna es activa o pasiva [0,2].<br>c) ¿Qué otra vía natural permite al recién nacido adquirir este tipo de inmunidad? [0,2]<br>d) ¿Cuál es la diferencia entre las sustancias inmunitarias que recibe el recién nacido por esta otra vía natural y las que recibe con la leche materna? [0,2] <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Muchos protozoos consiguen evitar la acción del sistema inmunitario produciendo en su membrana proteínas parecidas a las del organismo infectado. Explique de forma razonada este hecho [1]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2022/reserva-julio-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>La imagen adjunta representa dos formas diferentes de alimentar a un recién nacido, la lactancia materna y la lactancia artificial con leche de fórmula. La tendencia actual en pediatría es recomendar la lactancia materna:</b><br>a) En relación con el sistema inmunitario, ¿qué sustancias presentes en la leche materna no poseen las leches de fórmula? [0,2] ¿A qué grupo de biomoléculas pertenecen dichas sustancias? [0,2]<br>b) Indique si la inmunidad que adquiere el recién nacido a través de la leche materna es activa o pasiva [0,2].<br>c) ¿Qué otra vía natural permite al recién nacido adquirir este tipo de inmunidad? [0,2]<br>d) ¿Cuál es la diferencia entre las sustancias inmunitarias que recibe el recién nacido por esta otra vía natural y las que recibe con la leche materna? [0,2] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> El sistema inmunitario se activa contra <mark class=\"clave-criterio\">moléculas extrañas</mark>; las proteínas del protozoo <mark class=\"clave-criterio\">no se reconocen como extrañas</mark> y <mark class=\"clave-criterio\">no lo activan</mark> (1 p). <span class=\"redactado\">El sistema inmunitario tolera lo propio para no atacar el organismo; si las proteínas del parásito se parecen a las del huésped, este no las identifica como extrañas y el parásito puede multiplicarse sin ser destruido.</span>",
@@ -73793,10 +73733,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2022/BIOLOGIA-EXTRA-RESERVA-CRITERIOS.pdf",
     "examen_anio": 2022,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2022/reserva-julio-c5.webp",
-   "imgThumb": "assets/figuras/historico/2022/reserva-julio-c5.thumb.webp",
-   "imageDesc": "Dos madres con su bebé: una da el pecho y la otra le da un biberón."
+   }
   },
   {
    "id": "pau2023-junio-a1",
@@ -73998,7 +73935,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2023,
    "etiqueta": "PAU 2023",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué tipo de reacción está representada con la letra A? [0,2]<br>b) Indique qué tipo de moléculas están representadas con los números 1, 2, 3, y 4 [0,4].<br>c) ¿Qué parte de la molécula 1 está representada con el número 5? [0,2]<br>d) ¿Qué complejos están representados con los números 6 y 7? [0,2] <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta:</b><br>a) Identifique los elementos señalados con los números del 1 al 4 [0,4].<br>b) Indique dos funciones de la estructura 1 y otras dos de la estructura 2 [0,4].<br>c) ¿En qué otra localización de la célula eucariótica se encuentran los elementos señalados con el número 3 y que presentan exactamente las mismas características? [0,2] <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué tipo de reacción está representada con la letra A? [0,2]<br>b) Indique qué tipo de moléculas están representadas con los números 1, 2, 3, y 4 [0,4].<br>c) ¿Qué parte de la molécula 1 está representada con el número 5? [0,2]<br>d) ¿Qué complejos están representados con los números 6 y 7? [0,2] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2023/junio-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta:</b><br>a) Identifique los elementos señalados con los números del 1 al 4 [0,4].<br>b) Indique dos funciones de la estructura 1 y otras dos de la estructura 2 [0,4].<br>c) ¿En qué otra localización de la célula eucariótica se encuentran los elementos señalados con el número 3 y que presentan exactamente las mismas características? [0,2] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Reacción enzimática</mark> (unión enzima-sustrato y aparición de productos) (0,2 p).",
@@ -74034,7 +73971,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2023,
    "etiqueta": "PAU 2023",
    "hasImg": true,
-   "q": "<b>I.</b> <b>La siguiente imagen representa un tipo de herencia de grupos sanguíneos. Indique:</b><br>a) El fenotipo (grupo sanguíneo) de cada progenitor [0,2].<br>b) El fenotipo (grupo sanguíneo) y el genotipo de cada descendiente (D1, D2, D3, D4) [0,8]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la imagen adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué agente infeccioso está representado? [0,2]<br>b) ¿Qué indican los números del 1 al 5? [0,5]<br>c) ¿Cómo se denominan estos tipos de agentes infecciosos cuando poseen la estructura señalada con el número 2? ¿Y aquellos que carecen de dicha estructura? [0,3] <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>La siguiente imagen representa un tipo de herencia de grupos sanguíneos. Indique:</b><br>a) El fenotipo (grupo sanguíneo) de cada progenitor [0,2].<br>b) El fenotipo (grupo sanguíneo) y el genotipo de cada descendiente (D1, D2, D3, D4) [0,8]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2023/junio-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la imagen adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué agente infeccioso está representado? [0,2]<br>b) ¿Qué indican los números del 1 al 5? [0,5]<br>c) ¿Cómo se denominan estos tipos de agentes infecciosos cuando poseen la estructura señalada con el número 2? ¿Y aquellos que carecen de dicha estructura? [0,3] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) Progenitor 1: <mark class=\"clave-criterio\">grupo A</mark>; progenitor 2: <mark class=\"clave-criterio\">grupo B</mark> (no vale A0 ni B0 como fenotipo) (0,2 p). <span class=\"redactado\">Los alelos A y B son codominantes y los dos dominan sobre el 0.</span>",
@@ -74255,7 +74192,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2023,
    "etiqueta": "PAU 2023",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la figura adjunta, conteste a las siguientes preguntas:</b><br>a) ¿Qué molécula está representada en la imagen y qué tipo de estructura presenta? [0,3]<br>b) ¿Cómo se denominan los monómeros que la forman? [0,2]<br>c) ¿Qué parte de estos monómeros se encuentra proyectada hacia fuera? [0,2]<br>d) Indique qué enlaces mantienen esta estructura [0,3]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la imagen adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué tipo de transporte de membrana representa la imagen en su conjunto? [0,2]<br>b) ¿Qué procesos específicos se representan con las letras A, B y C? [0,3]<br>c) ¿Cómo se denominan los orgánulos, estructuras o moléculas representadas con los números del 1 al 5? [0,5] <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la figura adjunta, conteste a las siguientes preguntas:</b><br>a) ¿Qué molécula está representada en la imagen y qué tipo de estructura presenta? [0,3]<br>b) ¿Cómo se denominan los monómeros que la forman? [0,2]<br>c) ¿Qué parte de estos monómeros se encuentra proyectada hacia fuera? [0,2]<br>d) Indique qué enlaces mantienen esta estructura [0,3]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2023/julio-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la imagen adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué tipo de transporte de membrana representa la imagen en su conjunto? [0,2]<br>b) ¿Qué procesos específicos se representan con las letras A, B y C? [0,3]<br>c) ¿Cómo se denominan los orgánulos, estructuras o moléculas representadas con los números del 1 al 5? [0,5] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Proteína</mark> con estructura en <mark class=\"clave-criterio\">α-hélice</mark> (0,3 p). <span class=\"redactado\">Es una estructura secundaria: la cadena se enrolla en espiral dextrógira, con unos 3,6 aminoácidos por vuelta.</span>",
@@ -74291,7 +74228,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2023,
    "etiqueta": "PAU 2023",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la figura adjunta:</b><br>a) Identifique las moléculas o estructuras señaladas con los números del 1 al 4 [0,4].<br>b) Señale los procesos indicados con las letras A, B, C y D [0,4].<br>c) Indique en qué compartimentos de la célula eucariótica se producen los procesos A y D [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <b>En la siguiente figura se ilustra la producción de insulina humana por un microorganismo:</b><br>a) Identifique qué tipo de microorganismo está señalado con 1 y cuál es su organización celular [0,2].<br>b) Indique qué representan las estructuras señaladas con 2 y 3 [0,3].<br>c) ¿Qué debe contener la estructura 2 para que se pueda obtener el producto final insulina? [0,2]<br>d) Indique qué proceso se representa en 4 [0,3]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la figura adjunta:</b><br>a) Identifique las moléculas o estructuras señaladas con los números del 1 al 4 [0,4].<br>b) Señale los procesos indicados con las letras A, B, C y D [0,4].<br>c) Indique en qué compartimentos de la célula eucariótica se producen los procesos A y D [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2023/julio-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En la siguiente figura se ilustra la producción de insulina humana por un microorganismo:</b><br>a) Identifique qué tipo de microorganismo está señalado con 1 y cuál es su organización celular [0,2].<br>b) Indique qué representan las estructuras señaladas con 2 y 3 [0,3].<br>c) ¿Qué debe contener la estructura 2 para que se pueda obtener el producto final insulina? [0,2]<br>d) Indique qué proceso se representa en 4 [0,3]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) 1: <mark class=\"clave-criterio\">ADN</mark>; 2: <mark class=\"clave-criterio\">ARNm</mark>; 3: <mark class=\"clave-criterio\">proteína</mark>; 4: <mark class=\"clave-criterio\">ribosoma</mark> (0,4 p).",
@@ -74326,8 +74263,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Anticuerpos frente al SARS-CoV-2 · Reacción alérgica: IgE, mastocitos e histamina",
    "anio": 2023,
    "etiqueta": "PAU 2023",
-   "hasImg": true,
-   "q": "<b>I.</b> Tras la exposición de una población al SARS-CoV-2, se realiza una analítica para detectar la concentración de anticuerpos. Sabiendo que un grupo de personas expuesta al virus ya había pasado la enfermedad (grupo 1), otro grupo había sido vacunado (grupo 2) y para otro era el primer contacto con el virus (grupo 3), indique qué resultados se obtendrían para cada uno de ellos si dicho análisis se realiza: a) a los 7 días [0,5] y b) a los 30 días [0,5]. Razone las respuestas. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con los procesos alérgicos que se muestran en la figura:</b><br>a) Identifique la molécula 1 [0,2].<br>b) Señale el tipo de célula indicada con el número 2 [0,1].<br>c) Indique el nombre de la molécula 3 [0,2].<br>d) Indique el nombre de la sustancia señalada con el número 4 [0,2].<br>e) Señale un efecto en el organismo de la molécula 4 [0,3]. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Tras la exposición de una población al SARS-CoV-2, se realiza una analítica para detectar la concentración de anticuerpos. Sabiendo que un grupo de personas expuesta al virus ya había pasado la enfermedad (grupo 1), otro grupo había sido vacunado (grupo 2) y para otro era el primer contacto con el virus (grupo 3), indique qué resultados se obtendrían para cada uno de ellos si dicho análisis se realiza: a) a los 7 días [0,5] y b) a los 30 días [0,5]. Razone las respuestas. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2023/junio-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con los procesos alérgicos que se muestran en la figura:</b><br>a) Identifique la molécula 1 [0,2].<br>b) Señale el tipo de célula indicada con el número 2 [0,1].<br>c) Indique el nombre de la molécula 3 [0,2].<br>d) Indique el nombre de la sustancia señalada con el número 4 [0,2].<br>e) Señale un efecto en el organismo de la molécula 4 [0,3]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) A los 7 días: grupos 1 y 2 con <mark class=\"clave-criterio\">niveles elevados</mark> (<mark class=\"clave-criterio\">respuesta secundaria</mark> gracias a las <mark class=\"clave-criterio\">células de memoria</mark>); grupo 3 con <mark class=\"clave-criterio\">niveles bajos</mark> (<mark class=\"clave-criterio\">respuesta primaria</mark>) (0,5 p).",
@@ -74349,10 +74286,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2023/CRITERIOS CORRECCIÓN Examen Biología de Andalucía (Ordinaria de 2023) [www.examenesdepau.com].pdf",
     "examen_anio": 2023,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2023/junio-c5.webp",
-   "imgThumb": "assets/figuras/historico/2023/junio-c5.thumb.webp",
-   "imageDesc": "Un marisco libera partículas (3) que se unen a moléculas en forma de Y (1) de la superficie de una célula (2); la célula libera gránulos (4) y la persona presenta síntomas."
+   }
   },
   {
    "id": "pau2023-julio-b5+c5",
@@ -74360,8 +74294,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Gemelos: respuesta primaria y secundaria · Vacuna y suero",
    "anio": 2023,
    "etiqueta": "PAU 2023",
-   "hasImg": true,
-   "q": "<b>I.</b> Al inocular un determinado antígeno a dos gemelos univitelinos (genéticamente idénticos), se observa que el pico máximo de producción de anticuerpos ocurre a los 20 días en el gemelo A y a los 5 días en el gemelo B. a) Proponga una explicación que justifique la diferencia en la respuesta inmune de ambos [0,5]. b) Si se analiza la sangre de cada gemelo en ese pico máximo de producción, ¿existiría alguna diferencia en los tipos de anticuerpos de ambos? Razone la respuesta [0,5]. <i>(1 punto)</i><br><br><b>II.</b> <b>La imagen adjunta representa dos tipos de tratamientos (1 y 2) empleados para conseguir una inmunización artificial:</b><br>a) ¿Qué contiene la vacuna que se administra en el tratamiento 1? [0,1]<br>b) ¿Qué se administra en el tratamiento 2? ¿Qué nombre recibe este tratamiento 2? [0,2]<br>c) Indique, en cada caso, si tras administrar el tratamiento se consigue una inmunidad de tipo humoral o celular [0,3].<br>d) ¿Cuál de ellos es un tratamiento preventivo y cuál curativo? [0,2]<br>e) Cite un proceso natural por el que un organismo pueda desarrollar una respuesta semejante a la que se consigue con el tratamiento 1 y otro que genere una respuesta semejante a la que se consigue cuando se emplea el tratamiento 2 [0,2]. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Al inocular un determinado antígeno a dos gemelos univitelinos (genéticamente idénticos), se observa que el pico máximo de producción de anticuerpos ocurre a los 20 días en el gemelo A y a los 5 días en el gemelo B. a) Proponga una explicación que justifique la diferencia en la respuesta inmune de ambos [0,5]. b) Si se analiza la sangre de cada gemelo en ese pico máximo de producción, ¿existiría alguna diferencia en los tipos de anticuerpos de ambos? Razone la respuesta [0,5]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2023/julio-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>La imagen adjunta representa dos tipos de tratamientos (1 y 2) empleados para conseguir una inmunización artificial:</b><br>a) ¿Qué contiene la vacuna que se administra en el tratamiento 1? [0,1]<br>b) ¿Qué se administra en el tratamiento 2? ¿Qué nombre recibe este tratamiento 2? [0,2]<br>c) Indique, en cada caso, si tras administrar el tratamiento se consigue una inmunidad de tipo humoral o celular [0,3].<br>d) ¿Cuál de ellos es un tratamiento preventivo y cuál curativo? [0,2]<br>e) Cite un proceso natural por el que un organismo pueda desarrollar una respuesta semejante a la que se consigue con el tratamiento 1 y otro que genere una respuesta semejante a la que se consigue cuando se emplea el tratamiento 2 [0,2]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) El gemelo B <mark class=\"clave-criterio\">ya había estado expuesto al antígeno</mark>: tiene una <mark class=\"clave-criterio\">respuesta secundaria</mark>, más rápida; el A, una <mark class=\"clave-criterio\">respuesta primaria</mark>, más lenta (0,5 p). <span class=\"redactado\">El gemelo B tiene linfocitos B y T de memoria frente a ese antígeno, por una infección o vacunación anterior; aunque los dos son genéticamente idénticos, la memoria inmunológica se adquiere con la experiencia de cada uno.</span>",
@@ -74385,10 +74319,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2023/CRITERIOS CORRECCIÓN Examen Biología de Andalucía (Extraordinaria de 2023) [www.examenesdepau.com] (4).pdf",
     "examen_anio": 2023,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2023/julio-c5.webp",
-   "imgThumb": "assets/figuras/historico/2023/julio-c5.thumb.webp",
-   "imageDesc": "1: un frasco de vacuna y una jeringa. 2: una bolsa de suero con moléculas en forma de Y ampliadas."
+   }
   },
   {
    "id": "pau2023-cantabria-ext-1+2",
@@ -74528,8 +74459,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Localización de procesos en la célula eucariota · Célula animal: identificación de orgánulos y funciones",
    "anio": 2023,
    "etiqueta": "EBAU 2023 Cantabria (julio)",
-   "hasImg": true,
-   "q": "<b>I.</b> Indique dónde se localizan las siguientes funciones o procesos en una célula eucariótica:<br>a) síntesis de proteínas; b) glucólisis; c) ciclo de Krebs; d) ciclo de Calvin; e) transformación de energía luminosa en energía química; f) cadena respiratoria; g) oxidación de los ácidos grasos. <i>(1,25 puntos)</i><br><br><b>II.</b> ¿Qué tipo de célula se representa en la figura 3? Razone su respuesta, y nombre los componentes señalados en la misma, así como una función de cada uno de ellos. <i>(1,25 puntos)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Indique dónde se localizan las siguientes funciones o procesos en una célula eucariótica:<br>a) síntesis de proteínas; b) glucólisis; c) ciclo de Krebs; d) ciclo de Calvin; e) transformación de energía luminosa en energía química; f) cadena respiratoria; g) oxidación de los ácidos grasos. <i>(1,25 puntos)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2023-cantabria/cantabria-2023-3.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>¿Qué tipo de célula se representa en la figura 3? Razone su respuesta, y nombre los componentes señalados en la misma, así como una función de cada uno de ellos. <i>(1,25 puntos)</i>",
    "puntos": 2.5,
    "c": [
     "<b>I.</b> <span class=\"redactado\">a) En los ribosomas (libres en el citosol o unidos al retículo endoplasmático rugoso; también en mitocondrias y cloroplastos). b) En el citosol. c) En la matriz mitocondrial. d) En el estroma del cloroplasto. e) En la membrana de los tilacoides de los cloroplastos (fase luminosa). f) En la membrana mitocondrial interna (crestas). g) En la matriz mitocondrial (β-oxidación), y también en los peroxisomas.</span>",
@@ -74549,10 +74480,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": null,
     "examen_anio": 2023,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2023-cantabria/cantabria-2023-3.webp",
-   "imgThumb": "assets/figuras/historico/2023-cantabria/cantabria-2023-3.thumb.webp",
-   "imageDesc": "Figura 3: célula redonda con un núcleo grande, con nucléolo, rodeado de cisternas con gránulos; a su lado, sacos aplanados apilados, mitocondrias, vesículas con gránulos, una vacuola, un centrosoma con fibras radiales y filamentos finos. Diez líneas de rótulo sin texto señalan los componentes."
+   }
   },
   {
    "id": "pau2023-cantabria-ext-11+12",
@@ -74560,8 +74488,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Mitosis y meiosis: diferencias, importancia y anafases · Transcripción, traducción y mutaciones silenciosas",
    "anio": 2023,
    "etiqueta": "EBAU 2023 Cantabria (julio)",
-   "hasImg": true,
-   "q": "<b>I.</b> Señale tres diferencias entre mitosis y meiosis. Respecto a esta última, explique por qué es importante para la reproducción sexual y la variabilidad de las especies. Por último, describa la diferencia fundamental entre anafase I y anafase II de la meiosis. <i>(1,25 puntos)</i><br><br><b>II.</b> Escriba la secuencia de la molécula de ARNm que resulta de la transcripción del siguiente fragmento de ADN, 5'-ATGAACAGGCCATGA-3', y la secuencia de aminoácidos resultante de la traducción de dicho ARNm. Use la información de la figura 4.<br>¿Cuántas mutaciones silenciosas podrían producirse en ese fragmento de ADN? <i>(1,25 puntos)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Señale tres diferencias entre mitosis y meiosis. Respecto a esta última, explique por qué es importante para la reproducción sexual y la variabilidad de las especies. Por último, describa la diferencia fundamental entre anafase I y anafase II de la meiosis. <i>(1,25 puntos)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2023-cantabria/cantabria-2023-4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>Escriba la secuencia de la molécula de ARNm que resulta de la transcripción del siguiente fragmento de ADN, 5'-ATGAACAGGCCATGA-3', y la secuencia de aminoácidos resultante de la traducción de dicho ARNm. Use la información de la figura 4.<br>¿Cuántas mutaciones silenciosas podrían producirse en ese fragmento de ADN? <i>(1,25 puntos)</i>",
    "puntos": 2.5,
    "c": [
     "<b>I.</b> <span class=\"redactado\">Diferencias: la mitosis tiene una división y la meiosis dos; la mitosis da dos células hijas y la meiosis cuatro; en la mitosis las hijas son diploides (2n) y genéticamente iguales a la madre, y en la meiosis son haploides (n) y distintas; en la meiosis hay apareamiento de homólogos y sobrecruzamiento, que no se dan en la mitosis; la mitosis ocurre en células somáticas y la meiosis en las germinales.</span>",
@@ -74583,10 +74511,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": null,
     "examen_anio": 2023,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2023-cantabria/cantabria-2023-4.webp",
-   "imgThumb": "assets/figuras/historico/2023-cantabria/cantabria-2023-4.thumb.webp",
-   "imageDesc": "Figura 4: tabla del código genético con los 64 codones del ARNm ordenados por primera, segunda y tercera base y el aminoácido de cada uno."
+   }
   },
   {
    "id": "pau2023-cantabria-ext-13+14",
@@ -74820,7 +74745,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2024,
    "etiqueta": "PAU 2024",
    "hasImg": true,
-   "q": "<b>I.</b> <b>Atendiendo a la imagen adjunta indique:</b><br>a) ¿Qué molécula o moléculas de las representadas son glúcidos? [0,3] ¿y cuál es su nombre? [0,3]<br>b) De los glúcidos representados, ¿cuál podría formar parte de los ácidos nucleicos? ¿de cuál? [0,3]<br>c) ¿Cuál de ellas tiene función energética? [0,1] <i>(1 punto)</i><br><br><b>II.</b> <b>A la vista de la imagen adjunta:</b><br>a) ¿Qué nombre recibe el proceso celular representado? [0,2]<br>b) Indique si este proceso se realiza en células animales, vegetales o en ambas [0,1].<br>c) Nombre los elementos señalados con las letras A y B [0,3].<br>d) Indique la función del elemento señalado con la letra A [0,3].<br>e) Nombre el orgánulo donde se origina A [0,1]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>Atendiendo a la imagen adjunta indique:</b><br>a) ¿Qué molécula o moléculas de las representadas son glúcidos? [0,3] ¿y cuál es su nombre? [0,3]<br>b) De los glúcidos representados, ¿cuál podría formar parte de los ácidos nucleicos? ¿de cuál? [0,3]<br>c) ¿Cuál de ellas tiene función energética? [0,1] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2024/titular-a-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>A la vista de la imagen adjunta:</b><br>a) ¿Qué nombre recibe el proceso celular representado? [0,2]<br>b) Indique si este proceso se realiza en células animales, vegetales o en ambas [0,1].<br>c) Nombre los elementos señalados con las letras A y B [0,3].<br>d) Indique la función del elemento señalado con la letra A [0,3].<br>e) Nombre el orgánulo donde se origina A [0,1]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">A: glucosa</mark>; <mark class=\"clave-criterio\">C: ribosa</mark>. 0,15 p por molécula y 0,15 p por nombre (0,6 p). <span class=\"redactado\">La glucosa es una aldohexosa y la ribosa, una aldopentosa: los dos son monosacáridos.</span>",
@@ -74855,7 +74780,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2024,
    "etiqueta": "PAU 2024",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la figura adjunta conteste a las siguientes cuestiones:</b><br>a) ¿Qué proceso representa la imagen en su conjunto? [0,1]<br>b) ¿Qué nombre reciben las rutas metabólicas A, B y C? [0,3]<br>c) ¿A qué números corresponden los siguientes compuestos: NADH+H⁺; H₂O; ADP+Pi; O₂; ATP; NAD⁺? [0,6] <i>(1 punto)</i><br><br><b>II.</b> <b>Con relación a la imagen adjunta:</b><br>a) Indique el proceso que representa [0,1].<br>b) Nombre los elementos A, B, C, D y E [0,5].<br>c) ¿Qué tipo de molécula son A, B, C y D? [0,4] <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la figura adjunta conteste a las siguientes cuestiones:</b><br>a) ¿Qué proceso representa la imagen en su conjunto? [0,1]<br>b) ¿Qué nombre reciben las rutas metabólicas A, B y C? [0,3]<br>c) ¿A qué números corresponden los siguientes compuestos: NADH+H⁺; H₂O; ADP+Pi; O₂; ATP; NAD⁺? [0,6] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2024/titular-a-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>Con relación a la imagen adjunta:</b><br>a) Indique el proceso que representa [0,1].<br>b) Nombre los elementos A, B, C, D y E [0,5].<br>c) ¿Qué tipo de molécula son A, B, C y D? [0,4] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Respiración celular</mark> (0,1 p).",
@@ -75078,7 +75003,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2024,
    "etiqueta": "PAU 2024",
    "hasImg": true,
-   "q": "<b>I.</b> <b>Atendiendo a la imagen adjunta:</b><br>a) Indique los números cuyas fórmulas se corresponden con las siguientes moléculas: fructosa, glucosa, triosa, desoxirribosa [0,4].<br>b) Cite dos moléculas, entre las representadas, que podrían formar parte de un disacárido y una de un desoxirribonucleótido [0,3].<br>c) Identifique qué molécula, entre las representadas, podría formar parte de un polisacárido de reserva en células animales e indique el nombre de este polisacárido [0,3]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la imagen adjunta:</b><br>a) Indique el organismo representado y su tipo de organización celular [0,2].<br>b) Nombre los componentes señalados con los números 1, 2, 3, 4 y 5 [0,5].<br>c) Cite una función de 2, 3 y 4 [0,3]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>Atendiendo a la imagen adjunta:</b><br>a) Indique los números cuyas fórmulas se corresponden con las siguientes moléculas: fructosa, glucosa, triosa, desoxirribosa [0,4].<br>b) Cite dos moléculas, entre las representadas, que podrían formar parte de un disacárido y una de un desoxirribonucleótido [0,3].<br>c) Identifique qué molécula, entre las representadas, podría formar parte de un polisacárido de reserva en células animales e indique el nombre de este polisacárido [0,3]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2024/titular-b-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la imagen adjunta:</b><br>a) Indique el organismo representado y su tipo de organización celular [0,2].<br>b) Nombre los componentes señalados con los números 1, 2, 3, 4 y 5 [0,5].<br>c) Cite una función de 2, 3 y 4 [0,3]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) Fructosa: <mark class=\"clave-criterio\">6</mark>; glucosa: <mark class=\"clave-criterio\">2</mark>; triosa: <mark class=\"clave-criterio\">1</mark>; desoxirribosa: <mark class=\"clave-criterio\">4</mark> (0,4 p).",
@@ -75113,7 +75038,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2024,
    "etiqueta": "PAU 2024",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la imagen adjunta, relativa a la fotosíntesis, conteste a las siguientes cuestiones:</b><br>a) ¿Cómo se denomina la fase representada? [0,2]<br>b) ¿Qué representan los números 1, 2, 3 y 4? [0,4]<br>c) ¿Qué molécula está representada con la letra A? [0,2]<br>d) ¿En qué se transforma la energía que incide en la molécula 2? [0,2] <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la imagen adjunta:</b><br>a) ¿Qué moléculas están representadas con los números 1, 2 y 3? [0,3]<br>b) Indique una función de cada una de ellas [0,6].<br>c) Nombre otro tipo de molécula de la misma naturaleza que no esté representada en la imagen [0,1]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la imagen adjunta, relativa a la fotosíntesis, conteste a las siguientes cuestiones:</b><br>a) ¿Cómo se denomina la fase representada? [0,2]<br>b) ¿Qué representan los números 1, 2, 3 y 4? [0,4]<br>c) ¿Qué molécula está representada con la letra A? [0,2]<br>d) ¿En qué se transforma la energía que incide en la molécula 2? [0,2] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2024/titular-b-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la imagen adjunta:</b><br>a) ¿Qué moléculas están representadas con los números 1, 2 y 3? [0,3]<br>b) Indique una función de cada una de ellas [0,6].<br>c) Nombre otro tipo de molécula de la misma naturaleza que no esté representada en la imagen [0,1]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Fase luminosa</mark> (fotoquímica, dependiente de la luz) (0,2 p).",
@@ -75337,7 +75262,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2024,
    "etiqueta": "PAU 2024",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la imagen adjunta:</b><br>a) Indique el tipo de molécula que representa [0,2].<br>b) Nombre los componentes representados por los números 1, 2 y 3 [0,3].<br>c) ¿Qué enlace une a los componentes representados con los números 2 y 3? [0,1]<br>d) Cite dos funciones que pueden realizar las moléculas con este tipo de estructura [0,4]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la imagen adjunta:</b><br>a) Cite las fases representadas con las letras A, B, C, D y E [0,5].<br>b) Nombre las estructuras representadas con los números 1, 2, 3 y 4 [0,4].<br>c) Indique cómo se denominan las células que se obtienen al final del proceso según su dotación cromosómica [0,1]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la imagen adjunta:</b><br>a) Indique el tipo de molécula que representa [0,2].<br>b) Nombre los componentes representados por los números 1, 2 y 3 [0,3].<br>c) ¿Qué enlace une a los componentes representados con los números 2 y 3? [0,1]<br>d) Cite dos funciones que pueden realizar las moléculas con este tipo de estructura [0,4]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2024/suplente-a-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la imagen adjunta:</b><br>a) Cite las fases representadas con las letras A, B, C, D y E [0,5].<br>b) Nombre las estructuras representadas con los números 1, 2, 3 y 4 [0,4].<br>c) Indique cómo se denominan las células que se obtienen al final del proceso según su dotación cromosómica [0,1]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Nucleótido</mark> (ATP) (0,2 p).",
@@ -75373,7 +75298,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2024,
    "etiqueta": "PAU 2024",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la figura adjunta:</b><br>a) Escriba el nombre de la ruta metabólica representada con el número 3 [0,2] y del intermediario metabólico señalado con el número 2 [0,1].<br>b) Nombre la molécula representada con el número 1 [0,1].<br>c) Indique de dónde proceden las moléculas de CO₂ que se obtienen en el proceso 3 [0,2].<br>d) Nombre los destinos (A, B y C) que puede seguir el piruvato [0,3].<br>e) Indique cuál de estos destinos será más rentable desde el punto de vista energético [0,1]. <i>(1 punto)</i><br><br><b>II.</b> <b>A la vista de la imagen, conteste a las siguientes cuestiones:</b><br>a) ¿Qué nombre reciben las moléculas señaladas con los números 1, 2 y 3? [0,3]<br>b) ¿Cómo se denominan los procesos indicados con las letras A, B y C? [0,3]<br>c) ¿Qué orgánulos están implicados en el proceso representado con la letra C? [0,4] <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la figura adjunta:</b><br>a) Escriba el nombre de la ruta metabólica representada con el número 3 [0,2] y del intermediario metabólico señalado con el número 2 [0,1].<br>b) Nombre la molécula representada con el número 1 [0,1].<br>c) Indique de dónde proceden las moléculas de CO₂ que se obtienen en el proceso 3 [0,2].<br>d) Nombre los destinos (A, B y C) que puede seguir el piruvato [0,3].<br>e) Indique cuál de estos destinos será más rentable desde el punto de vista energético [0,1]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2024/suplente-a-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>A la vista de la imagen, conteste a las siguientes cuestiones:</b><br>a) ¿Qué nombre reciben las moléculas señaladas con los números 1, 2 y 3? [0,3]<br>b) ¿Cómo se denominan los procesos indicados con las letras A, B y C? [0,3]<br>c) ¿Qué orgánulos están implicados en el proceso representado con la letra C? [0,4] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) 3: <mark class=\"clave-criterio\">ciclo de Krebs</mark> (0,2 p); 2: <mark class=\"clave-criterio\">acetil-CoA</mark> (0,1 p).",
@@ -75602,7 +75527,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2024,
    "etiqueta": "PAU 2024",
    "hasImg": true,
-   "q": "<b>I.</b> <b>La imagen adjunta representa la velocidad de una reacción enzimática en función de la concentración de sustrato. Teniendo en cuenta que en el medio de reacción se mantiene constante la cantidad de enzima y las condiciones de temperatura y pH, conteste a las siguientes cuestiones:</b><br>a) ¿Qué parámetros cinéticos de la curva A están indicados con las líneas horizontales 1 y 2? [0,4]<br>b) ¿A qué parámetro cinético hacen referencia los números 3 y 4? [0,2]<br>c) La velocidad en la reacción B es menor que en A, pero acaba alcanzando el valor 1 conforme se incrementa la cantidad de sustrato, ¿cómo se denomina la sustancia que ha disminuido la velocidad de reacción de A a B? [0,2]<br>d) ¿Y qué tipo de sustancia ha cambiado la velocidad de reacción de A a C? [0,2] <i>(1 punto)</i><br><br><b>II.</b> <b>Con relación a las figuras adjuntas:</b><br>a) ¿Qué muestra la zona del recuadro en la microfotografía de la izquierda? [0,2]<br>b) ¿En qué tipo de células se puede observar? [0,2]<br>c) Indique una función de esta estructura [0,2].<br>d) ¿Qué representa, en su conjunto, el esquema de la derecha? [0,2]<br>e) Identifique la estructura formada por el conjunto de letras A, B, C [0,2]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>La imagen adjunta representa la velocidad de una reacción enzimática en función de la concentración de sustrato. Teniendo en cuenta que en el medio de reacción se mantiene constante la cantidad de enzima y las condiciones de temperatura y pH, conteste a las siguientes cuestiones:</b><br>a) ¿Qué parámetros cinéticos de la curva A están indicados con las líneas horizontales 1 y 2? [0,4]<br>b) ¿A qué parámetro cinético hacen referencia los números 3 y 4? [0,2]<br>c) La velocidad en la reacción B es menor que en A, pero acaba alcanzando el valor 1 conforme se incrementa la cantidad de sustrato, ¿cómo se denomina la sustancia que ha disminuido la velocidad de reacción de A a B? [0,2]<br>d) ¿Y qué tipo de sustancia ha cambiado la velocidad de reacción de A a C? [0,2] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2024/suplente-b-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>Con relación a las figuras adjuntas:</b><br>a) ¿Qué muestra la zona del recuadro en la microfotografía de la izquierda? [0,2]<br>b) ¿En qué tipo de células se puede observar? [0,2]<br>c) Indique una función de esta estructura [0,2].<br>d) ¿Qué representa, en su conjunto, el esquema de la derecha? [0,2]<br>e) Identifique la estructura formada por el conjunto de letras A, B, C [0,2]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) 1: <mark class=\"clave-criterio\">velocidad máxima (Vmax)</mark>; 2: <mark class=\"clave-criterio\">mitad de la velocidad máxima (½ Vmax)</mark> (0,4 p).",
@@ -75637,7 +75562,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2024,
    "etiqueta": "PAU 2024",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Cómo se denominan los procesos metabólicos o reacciones numerados del 1 al 4? [0,4]<br>b) ¿En qué estructuras u orgánulos de las células eucarióticas se desarrollan los procesos 1, 3 y 4? [0,3]<br>c) ¿Qué nombre general reciben las reacciones señaladas con el número 5 y qué productos finales se muestran con las letras A y B? [0,3] <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué moléculas señalan 1 y 2? [0,2]<br>b) ¿Qué proceso representa 3? [0,2]<br>c) ¿Qué característica del código genético es la responsable de que a partir de la molécula 1 se forme la molécula 2 independientemente del organismo en el que ocurra? [0,3]<br>d) ¿Y cuál es la responsable de que no sea posible predecir la secuencia de la molécula 1 a partir de la de la molécula 2 aunque se disponga de un código genético? [0,3] <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Cómo se denominan los procesos metabólicos o reacciones numerados del 1 al 4? [0,4]<br>b) ¿En qué estructuras u orgánulos de las células eucarióticas se desarrollan los procesos 1, 3 y 4? [0,3]<br>c) ¿Qué nombre general reciben las reacciones señaladas con el número 5 y qué productos finales se muestran con las letras A y B? [0,3] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2024/suplente-b-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué moléculas señalan 1 y 2? [0,2]<br>b) ¿Qué proceso representa 3? [0,2]<br>c) ¿Qué característica del código genético es la responsable de que a partir de la molécula 1 se forme la molécula 2 independientemente del organismo en el que ocurra? [0,3]<br>d) ¿Y cuál es la responsable de que no sea posible predecir la secuencia de la molécula 1 a partir de la de la molécula 2 aunque se disponga de un código genético? [0,3] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) 1: <mark class=\"clave-criterio\">glucólisis</mark>; 2: <mark class=\"clave-criterio\">descarboxilación oxidativa</mark>; 3: <mark class=\"clave-criterio\">β-oxidación</mark>; 4: <mark class=\"clave-criterio\">ciclo de Krebs</mark> (0,4 p).",
@@ -75862,7 +75787,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2024,
    "etiqueta": "PAU 2024",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la figura adjunta:</b><br>a) Indique qué tipo de proceso está representado en el esquema señalado con la letra A [0,1].<br>b) Identifique las moléculas señaladas con los números 1, 2 y 3 [0,3].<br>c) En la gráfica B, indique qué curva (4 o 5) corresponde a una reacción en la que la molécula número 2 está presente [0,2].<br>d) ¿Cómo variará la concentración de la molécula 3 al cabo de cierto tiempo si no está presente la molécula 2? [0,2] ¿Y la de la molécula 1? [0,2] <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, responda a las siguientes cuestiones:</b><br>a) ¿Qué orgánulo está representado? [0,1]<br>b) ¿En qué lugar de la célula eucariótica se localiza? [0,1]<br>c) ¿Qué elementos están señalados con los números del 1 al 5? [0,5]<br>d) Indique dos procesos que se realicen en el compartimento 4 y un proceso que se realice en el 3 [0,3]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la figura adjunta:</b><br>a) Indique qué tipo de proceso está representado en el esquema señalado con la letra A [0,1].<br>b) Identifique las moléculas señaladas con los números 1, 2 y 3 [0,3].<br>c) En la gráfica B, indique qué curva (4 o 5) corresponde a una reacción en la que la molécula número 2 está presente [0,2].<br>d) ¿Cómo variará la concentración de la molécula 3 al cabo de cierto tiempo si no está presente la molécula 2? [0,2] ¿Y la de la molécula 1? [0,2] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2024/reserva-a-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, responda a las siguientes cuestiones:</b><br>a) ¿Qué orgánulo está representado? [0,1]<br>b) ¿En qué lugar de la célula eucariótica se localiza? [0,1]<br>c) ¿Qué elementos están señalados con los números del 1 al 5? [0,5]<br>d) Indique dos procesos que se realicen en el compartimento 4 y un proceso que se realice en el 3 [0,3]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Inhibición enzimática (no competitiva)</mark> (0,1 p).",
@@ -75898,7 +75823,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2024,
    "etiqueta": "PAU 2024",
    "hasImg": true,
-   "q": "<b>I.</b> <b>La imagen representa dos reacciones enzimáticas.</b><br>a) Usando como criterio el flujo de energía, indique qué reacción pertenece a una ruta catabólica y cuál a una ruta anabólica [0,4].<br>b) Indique la naturaleza química del compuesto del recuadro [0,2].<br>c) Nombre el proceso por el que se sintetiza dicho compuesto a través de reacciones como la representada en la figura [0,2].<br>d) Indique otro modo de síntesis de este compuesto [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué nombre reciben las moléculas 1, 2 y 3? [0,3]<br>b) ¿Y las enzimas 4 y 5? [0,2]<br>c) ¿Qué región está indicada con 6? [0,1]<br>d) ¿Cómo se denominan las reacciones representadas con las letras A y B? [0,4] <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>La imagen representa dos reacciones enzimáticas.</b><br>a) Usando como criterio el flujo de energía, indique qué reacción pertenece a una ruta catabólica y cuál a una ruta anabólica [0,4].<br>b) Indique la naturaleza química del compuesto del recuadro [0,2].<br>c) Nombre el proceso por el que se sintetiza dicho compuesto a través de reacciones como la representada en la figura [0,2].<br>d) Indique otro modo de síntesis de este compuesto [0,2]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2024/reserva-a-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué nombre reciben las moléculas 1, 2 y 3? [0,3]<br>b) ¿Y las enzimas 4 y 5? [0,2]<br>c) ¿Qué región está indicada con 6? [0,1]<br>d) ¿Cómo se denominan las reacciones representadas con las letras A y B? [0,4] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) Reacción 1: <mark class=\"clave-criterio\">catabólica</mark> <span class=\"redactado\">libera energía, que forma ATP</span>; reacción 2: <mark class=\"clave-criterio\">anabólica</mark> <span class=\"redactado\">consume ATP</span> (0,4 p).",
@@ -76124,7 +76049,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2024,
    "etiqueta": "PAU 2024",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la imagen, conteste a las siguientes cuestiones:</b><br>a) ¿Cuál es el nombre de la molécula en su conjunto? [0,2]<br>b) ¿Qué moléculas, representadas con los números 1 y 2, la forman? [0,2]<br>c) ¿Cómo se denominan las unidades estructurales que forman estas moléculas, indicadas con las letras A y B? [0,2]<br>d) ¿Por qué tipo de enlace están unidos los monómeros de la molécula 2? [0,2]<br>e) ¿Cuál es el nivel estructural que presenta la molécula 1? [0,2] <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta:</b><br>a) Indique qué tipo de célula eucariótica está representada [0,1].<br>b) Identifique las estructuras señaladas con los números del 1 al 7 [0,7].<br>c) Cite el nombre de dos estructuras que sean exclusivas de este tipo de célula [0,2]. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la imagen, conteste a las siguientes cuestiones:</b><br>a) ¿Cuál es el nombre de la molécula en su conjunto? [0,2]<br>b) ¿Qué moléculas, representadas con los números 1 y 2, la forman? [0,2]<br>c) ¿Cómo se denominan las unidades estructurales que forman estas moléculas, indicadas con las letras A y B? [0,2]<br>d) ¿Por qué tipo de enlace están unidos los monómeros de la molécula 2? [0,2]<br>e) ¿Cuál es el nivel estructural que presenta la molécula 1? [0,2] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2024/reserva-b-c2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta:</b><br>a) Indique qué tipo de célula eucariótica está representada [0,1].<br>b) Identifique las estructuras señaladas con los números del 1 al 7 [0,7].<br>c) Cite el nombre de dos estructuras que sean exclusivas de este tipo de célula [0,2]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Glucoproteína</mark> (0,2 p).",
@@ -76161,7 +76086,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2024,
    "etiqueta": "PAU 2024",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué ruta metabólica aparece representada? [0,3]<br>b) ¿En qué parte de la célula tiene lugar? [0,2]<br>c) ¿Se trata de un proceso anabólico o catabólico? [0,1]<br>d) ¿Cómo se denomina el compuesto representado con el número 1? [0,2]<br>e) ¿Qué nombre recibe el conjunto de reacciones metabólicas a las que se incorpora el compuesto 1? [0,2] <i>(1 punto)</i><br><br><b>II.</b> <b>En relación con la figura adjunta, que representa el primer ciclo de una PCR, conteste a las siguientes cuestiones:</b><br>a) ¿Qué representan los números 1, 2 y 3? [0,3]<br>b) ¿Qué procesos ocurren en A, B y C? [0,6]<br>c) ¿Cómo se denomina la enzima que realiza el proceso C? [0,1] <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con la figura adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué ruta metabólica aparece representada? [0,3]<br>b) ¿En qué parte de la célula tiene lugar? [0,2]<br>c) ¿Se trata de un proceso anabólico o catabólico? [0,1]<br>d) ¿Cómo se denomina el compuesto representado con el número 1? [0,2]<br>e) ¿Qué nombre recibe el conjunto de reacciones metabólicas a las que se incorpora el compuesto 1? [0,2] <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2024/reserva-b-c4.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En relación con la figura adjunta, que representa el primer ciclo de una PCR, conteste a las siguientes cuestiones:</b><br>a) ¿Qué representan los números 1, 2 y 3? [0,3]<br>b) ¿Qué procesos ocurren en A, B y C? [0,6]<br>c) ¿Cómo se denomina la enzima que realiza el proceso C? [0,1] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">β-oxidación de los ácidos grasos</mark> (0,3 p).",
@@ -76196,8 +76121,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Anticuerpos anti-N y anti-S del SARS-CoV-2 · Alergia y rechazo de trasplantes",
    "anio": 2024,
    "etiqueta": "PAU 2024",
-   "hasImg": true,
-   "q": "<b>I.</b> El virus SARS-CoV-2, responsable de la COVID-19, expresa varios antígenos, entre los que se encuentra la nucleoproteína N (antígeno N) y la proteína Spike (antígeno S). Las vacunas utilizadas hasta el momento se basan en el antígeno S. a) ¿Frente a qué tipo de antígeno se encontrarán anticuerpos en una persona vacunada y que ha pasado la infección? [0,25] b) ¿Y en una persona vacunada y que no ha sufrido la infección del virus? [0,25] c) ¿Frente a cuál de los dos antígenos habría que buscar anticuerpos para distinguir si una persona ha adquirido la inmunidad contra el virus de forma natural o mediante vacunación? [0,25] d) Si una persona que no ha sufrido la infección ha sido vacunada por primera vez una hora antes de hacerse el test ¿qué anticuerpos se encontrarán en su sangre? [0,25] Responda razonadamente a todas las cuestiones. <i>(1 punto)</i><br><br><b>II.</b> <b>Observe la siguiente imagen en relación con el funcionamiento del sistema inmunitario y responda a las siguientes cuestiones:</b><br>a) ¿Qué procesos representan las figuras A y B? [0,4]<br>b) ¿Qué tipo de inmunoglobulina se produce en respuesta a la presencia de las partículas señaladas con 1? [0,2]<br>c) ¿Cuál es el nombre de la principal célula implicada en el proceso A? ¿Qué sustancia libera? [0,2]<br>d) ¿Qué tipo de medicamento se puede administrar al paciente para que no ocurra el proceso B? [0,2] <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> El virus SARS-CoV-2, responsable de la COVID-19, expresa varios antígenos, entre los que se encuentra la nucleoproteína N (antígeno N) y la proteína Spike (antígeno S). Las vacunas utilizadas hasta el momento se basan en el antígeno S. a) ¿Frente a qué tipo de antígeno se encontrarán anticuerpos en una persona vacunada y que ha pasado la infección? [0,25] b) ¿Y en una persona vacunada y que no ha sufrido la infección del virus? [0,25] c) ¿Frente a cuál de los dos antígenos habría que buscar anticuerpos para distinguir si una persona ha adquirido la inmunidad contra el virus de forma natural o mediante vacunación? [0,25] d) Si una persona que no ha sufrido la infección ha sido vacunada por primera vez una hora antes de hacerse el test ¿qué anticuerpos se encontrarán en su sangre? [0,25] Responda razonadamente a todas las cuestiones. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2024/titular-a-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>Observe la siguiente imagen en relación con el funcionamiento del sistema inmunitario y responda a las siguientes cuestiones:</b><br>a) ¿Qué procesos representan las figuras A y B? [0,4]<br>b) ¿Qué tipo de inmunoglobulina se produce en respuesta a la presencia de las partículas señaladas con 1? [0,2]<br>c) ¿Cuál es el nombre de la principal célula implicada en el proceso A? ¿Qué sustancia libera? [0,2]<br>d) ¿Qué tipo de medicamento se puede administrar al paciente para que no ocurra el proceso B? [0,2] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) Frente a <mark class=\"clave-criterio\">N</mark> (presente en el virus) y frente a <mark class=\"clave-criterio\">S</mark> (en el virus y en la vacuna) (0,25 p). <span class=\"redactado\">La infección pone en contacto al sistema inmunitario con todos los antígenos del virus; la vacuna, solo con S.</span>",
@@ -76222,10 +76147,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2024/Criterios_Titular-A_BIOLOGÍA.pdf",
     "examen_anio": 2024,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2024/titular-a-c5.webp",
-   "imgThumb": "assets/figuras/historico/2024/titular-a-c5.thumb.webp",
-   "imageDesc": "A: una persona inhala partículas (1) y presenta enrojecimiento, hinchazón y picor. B: un riñón de un donante se implanta en una persona y a los tres días aparece dañado y rodeado de moléculas en forma de Y."
+   }
   },
   {
    "id": "pau2024-titular-b-b5+c5",
@@ -76233,8 +76155,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Vacuna antitetánica en el embarazo · Presentación de antígenos",
    "anio": 2024,
    "etiqueta": "PAU 2024",
-   "hasImg": true,
-   "q": "<b>I.</b> En ciertas regiones del mundo se hacen importantes campañas para fomentar que las mujeres reciban la vacuna antitetánica (compuesta por la toxina tetánica atenuada) durante el embarazo. a) ¿Qué ventaja tendrá para los recién nacidos la vacunación de sus madres durante la gestación? [0,5] b) ¿La vacunación de las madres mantendrá esta ventaja durante la lactancia materna? [0,5] Razone las respuestas. <i>(1 punto)</i><br><br><b>II.</b> <b>Respecto a la imagen:</b><br>a) Indique el proceso que representa C [0,2].<br>b) Nombre las células A y B [0,4].<br>c) ¿Dónde se forma la célula B? [0,2]<br>d) ¿Qué representa la molécula señalada con 1? [0,2] <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> En ciertas regiones del mundo se hacen importantes campañas para fomentar que las mujeres reciban la vacuna antitetánica (compuesta por la toxina tetánica atenuada) durante el embarazo. a) ¿Qué ventaja tendrá para los recién nacidos la vacunación de sus madres durante la gestación? [0,5] b) ¿La vacunación de las madres mantendrá esta ventaja durante la lactancia materna? [0,5] Razone las respuestas. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2024/titular-b-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>Respecto a la imagen:</b><br>a) Indique el proceso que representa C [0,2].<br>b) Nombre las células A y B [0,4].<br>c) ¿Dónde se forma la célula B? [0,2]<br>d) ¿Qué representa la molécula señalada con 1? [0,2] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) El recién nacido estará protegido porque recibe <mark class=\"clave-criterio\">anticuerpos antitetánicos (IgG)</mark> de la madre <mark class=\"clave-criterio\">a través de la placenta</mark> (0,5 p). <span class=\"redactado\">La madre vacunada produce anticuerpos frente a la toxina tetánica, y las IgG son las únicas inmunoglobulinas que atraviesan la placenta. Es una inmunidad pasiva natural: protege desde el nacimiento, pero es temporal y no deja memoria en el bebé.</span>",
@@ -76257,10 +76179,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2024/Criterios_Titular-B_BIOLOGÍA.pdf",
     "examen_anio": 2024,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2024/titular-b-c5.webp",
-   "imgThumb": "assets/figuras/historico/2024/titular-b-c5.thumb.webp",
-   "imageDesc": "Una célula A engloba partículas y expone un fragmento en su superficie unido a una molécula (1), que es reconocido por una célula redonda B (conjunto C)."
+   }
   },
   {
    "id": "pau2024-suplente-a-b5+c5",
@@ -76268,8 +76187,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Inmunosupresores o sueroterapia · Respuesta primaria y secundaria",
    "anio": 2024,
    "etiqueta": "PAU 2024",
-   "hasImg": true,
-   "q": "<b>I.</b> Dos personas acuden al médico con problemas de salud. A una de ellas el médico le prescribe inmunosupresores, mientras que a la segunda le prescribe un tratamiento de sueroterapia. Explique razonadamente, para cada caso y según el tipo de tratamiento que recibirán, qué tipo de enfermedad podría padecer cada una de estas dos personas [1]. <i>(1 punto)</i><br><br><b>II.</b> <b>La siguiente gráfica representa la respuesta del sistema inmune después de dos exposiciones al mismo antígeno. Cada una de estas exposiciones produce un tipo de reacción diferente (A y B). Responda a las siguientes cuestiones:</b><br>a) ¿Con qué tipo de respuesta inmunitaria se relacionan A y B? [0,2].<br>b) ¿Qué nombre reciben las células señaladas con los números 1, 2, 3 y 4? [0,4]<br>c) ¿Cómo se denominan, en general, las moléculas representadas con los números 5 y 6? [0,1] ¿Qué tipo particular de moléculas son la 5 y la 6? [0,3] <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Dos personas acuden al médico con problemas de salud. A una de ellas el médico le prescribe inmunosupresores, mientras que a la segunda le prescribe un tratamiento de sueroterapia. Explique razonadamente, para cada caso y según el tipo de tratamiento que recibirán, qué tipo de enfermedad podría padecer cada una de estas dos personas [1]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2024/suplente-a-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>La siguiente gráfica representa la respuesta del sistema inmune después de dos exposiciones al mismo antígeno. Cada una de estas exposiciones produce un tipo de reacción diferente (A y B). Responda a las siguientes cuestiones:</b><br>a) ¿Con qué tipo de respuesta inmunitaria se relacionan A y B? [0,2].<br>b) ¿Qué nombre reciben las células señaladas con los números 1, 2, 3 y 4? [0,4]<br>c) ¿Cómo se denominan, en general, las moléculas representadas con los números 5 y 6? [0,1] ¿Qué tipo particular de moléculas son la 5 y la 6? [0,3] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> Inmunosupresores: puede padecer una <mark class=\"clave-criterio\">enfermedad autoinmune</mark> (o haber recibido un <mark class=\"clave-criterio\">trasplante</mark>) (0,5 p). <span class=\"redactado\">Los inmunosupresores disminuyen la respuesta inmunitaria: impiden que el sistema inmunitario ataque las células propias o el órgano trasplantado.</span>",
@@ -76291,10 +76210,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2024/Criterios_Suplente-A_BIOLOGÍA.pdf",
     "examen_anio": 2024,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2024/suplente-a-c5.webp",
-   "imgThumb": "assets/figuras/historico/2024/suplente-a-c5.thumb.webp",
-   "imageDesc": "Gráfica de cantidad de anticuerpos frente al tiempo: tras el primer antígeno (A) una célula (1) da otra (2) que libera moléculas (5) y la curva sube poco; tras el segundo antígeno (B) otra célula (3) da varias (4) que liberan muchas moléculas (6) y la curva sube mucho más."
+   }
   },
   {
    "id": "pau2024-suplente-b-b5+c5",
@@ -76302,8 +76218,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "IgG materna e inmunidad del feto · Vacunación frente a sueroterapia",
    "anio": 2024,
    "etiqueta": "PAU 2024",
-   "hasImg": true,
-   "q": "<b>I.</b> a) Explique de forma razonada qué genes del sistema inmunitario de una madre deberían verse afectados por una mutación para que el feto no pudiera adquirir inmunidad natural y pasiva durante la gestación [0,6]. b) En caso de no existir la mutación y que el feto adquiriese la inmunidad natural y pasiva, ¿ésta sería temporal o permanente? Razone la respuesta [0,4]. <i>(1 punto)</i><br><br><b>II.</b> <b>La imagen adjunta representa el proceso que ocurre tras la vacunación.</b><br>a) Identifique los elementos de la imagen numerados del 1 al 5 [0,5].<br>b) Cite el nombre de un tratamiento en el que sólo se administren las sustancias representadas con el número 5 [0,2].<br>c) Indique dos diferencias entre este tratamiento y la vacunación [0,3]. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> a) Explique de forma razonada qué genes del sistema inmunitario de una madre deberían verse afectados por una mutación para que el feto no pudiera adquirir inmunidad natural y pasiva durante la gestación [0,6]. b) En caso de no existir la mutación y que el feto adquiriese la inmunidad natural y pasiva, ¿ésta sería temporal o permanente? Razone la respuesta [0,4]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2024/suplente-b-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>La imagen adjunta representa el proceso que ocurre tras la vacunación.</b><br>a) Identifique los elementos de la imagen numerados del 1 al 5 [0,5].<br>b) Cite el nombre de un tratamiento en el que sólo se administren las sustancias representadas con el número 5 [0,2].<br>c) Indique dos diferencias entre este tratamiento y la vacunación [0,3]. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) Los <mark class=\"clave-criterio\">genes de la inmunoglobulina G</mark>: la <mark class=\"clave-criterio\">IgG</mark> es el <mark class=\"clave-criterio\">único anticuerpo que atraviesa la placenta</mark> (0,6 p). <span class=\"redactado\">Las IgG atraviesan la placenta mediante un receptor específico; si fallaran los genes que codifican las IgG, el feto no recibiría anticuerpos maternos.</span>",
@@ -76325,10 +76241,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2024/Criterios_Suplente-B_BIOLOGÍA.pdf",
     "examen_anio": 2024,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2024/suplente-b-c5.webp",
-   "imgThumb": "assets/figuras/historico/2024/suplente-b-c5.thumb.webp",
-   "imageDesc": "Una vacuna con partículas (1) se inyecta a través de la piel; una célula (2) las reconoce y da otras células (3) y células con mucho retículo (4) que liberan moléculas en forma de Y (5) que se unen a las partículas."
+   }
   },
   {
    "id": "pau2024-reserva-a-b5+c5",
@@ -76336,8 +76249,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Trasplante de páncreas e inmunosupresión · Clases de inmunoglobulinas",
    "anio": 2024,
    "etiqueta": "PAU 2024",
-   "hasImg": true,
-   "q": "<b>I.</b> La vida de una paciente con una forma muy grave de diabetes tipo 1 cambia radicalmente tras recibir un trasplante de páncreas, ya que deja de depender de las inyecciones de insulina. Como contrapartida, debe tomar medicación el resto de su vida. a) Explique de forma razonada por qué debe tomar dicha medicación [0,5]. b) Razone por qué deberá utilizar mascarilla (tipo FFP2, por ejemplo) cuando acuda a lugares muy concurridos o esté en contacto con personas que padezcan algún tipo de infección [0,5]. <i>(1 punto)</i><br><br><b>II.</b> <b>Con relación a la imagen adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué nombre reciben en conjunto las moléculas representadas? [0,1]<br>b) ¿Qué tipo particular de moléculas aparecen representadas con los números 1, 2 y 3? [0,3]<br>c) ¿Cuál de ellas atraviesa la placenta y cuál está presente en la leche materna? [0,3]<br>d) ¿Cuál de ellas es la primera que aparece en la respuesta inmunitaria primaria y cuál es la más abundante en la respuesta inmunitaria secundaria? [0,3] <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> La vida de una paciente con una forma muy grave de diabetes tipo 1 cambia radicalmente tras recibir un trasplante de páncreas, ya que deja de depender de las inyecciones de insulina. Como contrapartida, debe tomar medicación el resto de su vida. a) Explique de forma razonada por qué debe tomar dicha medicación [0,5]. b) Razone por qué deberá utilizar mascarilla (tipo FFP2, por ejemplo) cuando acuda a lugares muy concurridos o esté en contacto con personas que padezcan algún tipo de infección [0,5]. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2024/reserva-a-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>Con relación a la imagen adjunta, conteste a las siguientes cuestiones:</b><br>a) ¿Qué nombre reciben en conjunto las moléculas representadas? [0,1]<br>b) ¿Qué tipo particular de moléculas aparecen representadas con los números 1, 2 y 3? [0,3]<br>c) ¿Cuál de ellas atraviesa la placenta y cuál está presente en la leche materna? [0,3]<br>d) ¿Cuál de ellas es la primera que aparece en la respuesta inmunitaria primaria y cuál es la más abundante en la respuesta inmunitaria secundaria? [0,3] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) Para <mark class=\"clave-criterio\">evitar el rechazo del órgano trasplantado</mark> <span class=\"redactado\">toma inmunosupresores</span> (0,5 p).",
@@ -76360,10 +76273,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2024/Criterios_Reserva-A_BIOLOGÍA.pdf",
     "examen_anio": 2024,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2024/reserva-a-c5.webp",
-   "imgThumb": "assets/figuras/historico/2024/reserva-a-c5.thumb.webp",
-   "imageDesc": "1: una molécula en forma de Y; 2: dos moléculas en Y unidas por la base; 3: cinco moléculas en Y unidas en estrella."
+   }
   },
   {
    "id": "pau2024-reserva-b-b5+c5",
@@ -76371,8 +76281,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Linfocitos T y cáncer · Activación de linfocitos B y memoria",
    "anio": 2024,
    "etiqueta": "PAU 2024",
-   "hasImg": true,
-   "q": "<b>I.</b> En un estudio médico se detectó un grupo de pacientes en los que un tipo de células del sistema inmunitario no era capaz de llevar a cabo sus funciones. Además, se observó que en estos pacientes la tasa de desarrollo de diferentes cánceres era mucho más alta que en el resto de la población. a) Indique de qué tipo de células puede tratarse y razone a qué puede deberse este aumento en la frecuencia de padecer cáncer [0,6]. b) ¿Cree que estos pacientes serán también más propensos a desarrollar enfermedades causadas por virus? [0,4] Razone la respuesta. <i>(1 punto)</i><br><br><b>II.</b> <b>Observe la siguiente imagen en relación con el funcionamiento del sistema inmunitario y responda a las siguientes cuestiones:</b><br>a) ¿Cómo se llama el proceso señalado con la letra A? [0,2]<br>b) ¿Y la célula señalada con el número 1? [0,2]<br>c) ¿Qué moléculas están señaladas con el número 2? [0,2]<br>d) ¿Qué nombre recibe la célula indicada con el número 3? [0,2]<br>e) ¿Qué capacidad del sistema inmunitario se adquiere con las células del tipo 3? [0,2] <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> En un estudio médico se detectó un grupo de pacientes en los que un tipo de células del sistema inmunitario no era capaz de llevar a cabo sus funciones. Además, se observó que en estos pacientes la tasa de desarrollo de diferentes cánceres era mucho más alta que en el resto de la población. a) Indique de qué tipo de células puede tratarse y razone a qué puede deberse este aumento en la frecuencia de padecer cáncer [0,6]. b) ¿Cree que estos pacientes serán también más propensos a desarrollar enfermedades causadas por virus? [0,4] Razone la respuesta. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2024/reserva-b-c5.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>Observe la siguiente imagen en relación con el funcionamiento del sistema inmunitario y responda a las siguientes cuestiones:</b><br>a) ¿Cómo se llama el proceso señalado con la letra A? [0,2]<br>b) ¿Y la célula señalada con el número 1? [0,2]<br>c) ¿Qué moléculas están señaladas con el número 2? [0,2]<br>d) ¿Qué nombre recibe la célula indicada con el número 3? [0,2]<br>e) ¿Qué capacidad del sistema inmunitario se adquiere con las células del tipo 3? [0,2] <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <mark class=\"clave-criterio\">Linfocitos T</mark>, encargados de <mark class=\"clave-criterio\">eliminar células cancerosas</mark> (<mark class=\"clave-criterio\">respuesta celular</mark>); también se aceptan los <mark class=\"clave-criterio\">macrófagos</mark>, necesarios para activarlos (0,6 p). <span class=\"redactado\">Los linfocitos T citotóxicos reconocen las células tumorales por los antígenos anómalos que presentan y las destruyen; si fallan, las células cancerosas escapan a esta vigilancia inmunitaria.</span>",
@@ -76394,10 +76304,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2024/Criterios_Reserva-B_BIOLOGÍA.pdf",
     "examen_anio": 2024,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2024/reserva-b-c5.webp",
-   "imgThumb": "assets/figuras/historico/2024/reserva-b-c5.thumb.webp",
-   "imageDesc": "A: un linfocito T contacta con un linfocito B; este da una célula con mucho retículo (1) que libera moléculas en forma de Y (2) y otra célula (3) con esas moléculas en su superficie."
+   }
   },
   {
    "id": "pau2025-aragon-1",
@@ -77719,8 +77626,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Sales minerales: funciones y solubilidad · Seda de araña: proteínas y conformación β",
    "anio": 2025,
    "etiqueta": "PAU 2025 Navarra",
-   "hasImg": true,
-   "q": "<b>I.</b> Las sales minerales están presentes en todos los seres vivos. a) Describe una de sus funciones en la célula. (0.5 P) b) Relaciona la solubilidad de las sales con las funciones que cumplen en los seres vivos. (0.5 P) <i>(1 punto)</i><br><br><b>II.</b> <b>En la figura 1 se muestra un esquema de la estructura de la seda de araña (Wikipedia).</b> a) ¿De qué tipo de biomoléculas está formada? (0.25 P) b) Explica el tipo de enlace característico de estas biomoléculas. (0.5 P) c) ¿A qué hace referencia el término conformación-β en la figura y qué sentido tiene su presencia en la seda de araña? (0.25 P) <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Las sales minerales están presentes en todos los seres vivos. a) Describe una de sus funciones en la célula. (0.5 P) b) Relaciona la solubilidad de las sales con las funciones que cumplen en los seres vivos. (0.5 P) <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2025/navarra-2.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En la figura 1 se muestra un esquema de la estructura de la seda de araña (Wikipedia).</b> a) ¿De qué tipo de biomoléculas está formada? (0.25 P) b) Explica el tipo de enlace característico de estas biomoléculas. (0.5 P) c) ¿A qué hace referencia el término conformación-β en la figura y qué sentido tiene su presencia en la seda de araña? (0.25 P) <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> <span class=\"redactado\">a) Por ejemplo, mantener el equilibrio osmótico (Na⁺, K⁺, Cl⁻) o regular el pH como tampones (bicarbonato, fosfatos); también intervienen en la transmisión del impulso nervioso o como cofactores enzimáticos (Mg²⁺).</span>",
@@ -77742,10 +77649,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": null,
     "examen_anio": 2025,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2025/navarra-2.webp",
-   "imgThumb": "assets/figuras/historico/2025/navarra-2.thumb.webp",
-   "imageDesc": "De la araña al hilo de seda (1-10 µm), la microestructura con segmentos amorfos ricos en glicina y segmentos cristalinos ricos en alanina, la nanoescala con la conformación β y, a escala molecular, cadenas unidas por puentes de hidrógeno."
+   }
   },
   {
    "id": "pau2025-navarra-a3+a4",
@@ -77913,7 +77817,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2025,
    "etiqueta": "PAU 2025 Navarra",
    "hasImg": true,
-   "q": "<b>I.</b> <b>En relación con el texto de la SEBBM sobre el efecto Warburg (las células tumorales captan más glucosa y generan sobre todo lactato aún en presencia de oxígeno, con una función mitocondrial deficiente):</b> a) En base al texto anterior, explica mediante qué proceso o ruta metabólica obtienen la mayor parte de la energía las células tumorales. (0.5 P) b) En el texto, se hace referencia a la glicolisis aerobia ¿Qué relación tiene con el oxígeno? ¿es necesario el oxígeno para llevarla a cabo? Razona la respuesta. (0.5 P) <i>(1 punto)</i><br><br><b>II.</b> <b>Un modelo computacional publicado en Nature Communications (2018) permite identificar nuevas dianas terapéuticas para atacar a las células cancerosas haciendo más ácido su pH (Figura 3: predicción computacional de la proliferación de células cancerosas y normales).</b> a) Explica el gráfico. (0.5 P) b) ¿Qué importancia tiene en el cáncer la regulación del ciclo celular? (0.25 P) c) ¿Tiene importancia la dieta en la proliferación de tumores? Justifica la respuesta (0.25 P) <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>En relación con el texto de la SEBBM sobre el efecto Warburg (las células tumorales captan más glucosa y generan sobre todo lactato aún en presencia de oxígeno, con una función mitocondrial deficiente):</b> a) En base al texto anterior, explica mediante qué proceso o ruta metabólica obtienen la mayor parte de la energía las células tumorales. (0.5 P) b) En el texto, se hace referencia a la glicolisis aerobia ¿Qué relación tiene con el oxígeno? ¿es necesario el oxígeno para llevarla a cabo? Razona la respuesta. (0.5 P) <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2025/navarra-14.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>Un modelo computacional publicado en Nature Communications (2018) permite identificar nuevas dianas terapéuticas para atacar a las células cancerosas haciendo más ácido su pH (Figura 3: predicción computacional de la proliferación de células cancerosas y normales).</b> a) Explica el gráfico. (0.5 P) b) ¿Qué importancia tiene en el cáncer la regulación del ciclo celular? (0.25 P) c) ¿Tiene importancia la dieta en la proliferación de tumores? Justifica la respuesta (0.25 P) <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> <span class=\"redactado\">a) Mediante la glucólisis seguida de la fermentación láctica (piruvato → lactato): captan mucha glucosa y obtienen 2 ATP por molécula, porque la respiración mitocondrial está reducida y la piruvato deshidrogenasa inactivada.</span>",
@@ -77946,8 +77850,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Funciones de orgánulos y tipos de transporte · Fases de la mitosis en una célula animal",
    "anio": 2025,
    "etiqueta": "PAU 2025 Castilla y León",
-   "hasImg": true,
-   "q": "<b>I.</b> <b>Conteste a las siguientes cuestiones sobre la organización celular:</b><br>a) Cite una función de cada uno de los siguientes orgánulos: lisosomas, retículo endoplasmático liso, aparato de Golgi y nucléolo. (0,8)<br>b) Señale dos diferencias entre el transporte pasivo y el transporte activo, y cite un ejemplo para cada uno de ellos. (0,7) <i>(1,5 puntos)</i><br><br><b>II.</b> <b>Con referencia a los procesos de división celular.</b><br>a) Identifique el tipo de división celular y el nombre de las fases representadas en las figuras. Ordene cronológicamente estas fases e indique si se corresponde con una célula animal o vegetal. (0,7)<br>b) Indique dos acontecimientos que tienen lugar en «B» y en «C». (0,8) <i>(1,5 puntos)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> <b>Conteste a las siguientes cuestiones sobre la organización celular:</b><br>a) Cite una función de cada uno de los siguientes orgánulos: lisosomas, retículo endoplasmático liso, aparato de Golgi y nucléolo. (0,8)<br>b) Señale dos diferencias entre el transporte pasivo y el transporte activo, y cite un ejemplo para cada uno de ellos. (0,7) <i>(1,5 puntos)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2025/castilla-leon-31b.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>Con referencia a los procesos de división celular.</b><br>a) Identifique el tipo de división celular y el nombre de las fases representadas en las figuras. Ordene cronológicamente estas fases e indique si se corresponde con una célula animal o vegetal. (0,7)<br>b) Indique dos acontecimientos que tienen lugar en «B» y en «C». (0,8) <i>(1,5 puntos)</i>",
    "puntos": 3.0,
    "c": [
     "<b>I.</b> <span class=\"redactado\">a) Lisosomas: digestión intracelular. REL: síntesis de lípidos y detoxificación. Aparato de Golgi: maduración, glucosilación y empaquetado de proteínas para su secreción. Nucléolo: síntesis del ARN ribosómico y formación de las subunidades de los ribosomas.</span>",
@@ -77968,10 +77872,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2025/Examen Biología de Castilla y León (Ordinaria de 2025) [www.examenesdepau.com].pdf",
     "examen_anio": 2025,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2025/castilla-leon-31b.webp",
-   "imgThumb": "assets/figuras/historico/2025/castilla-leon-31b.thumb.webp",
-   "imageDesc": "Cuatro células redondeadas con ásteres en los polos: A, cromosomas alineados en el centro; B, núcleo con cromosomas condensándose y dos ásteres; C, célula estrangulada con dos grupos de cromosomas; D, cromosomas separándose hacia los polos."
+   }
   },
   {
    "id": "pau2025-castilla-leon-32a3+32b3",
@@ -78110,8 +78011,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Pimientos picantes y dulces: monohibridismo · Estructura del anticuerpo",
    "anio": 2025,
    "etiqueta": "PAU 2025 Murcia",
-   "hasImg": true,
-   "q": "<b>I.</b> <b>Un agricultor cruzó plantas de pimiento picante con plantas de pimiento dulce y obtuvo una F1 en la que todas las plantas tenían pimientos picantes; del cruce de las plantas de la F1 entre sí obtuvo 31 plantas de pimientos picantes y 10 plantas de pimientos dulces (F2).</b><br>A) Indique, razonando la respuesta, si el carácter dominante es que las plantas tengan pimientos dulces o pimientos picantes y el genotipo de las plantas cruzadas para obtener la F1 (0,4 puntos).<br>B) Represente el cruce entre plantas de la F1 e indique el número aproximado de plantas con pimientos picantes de la F2 que se espera sean homocigóticas y heterocigóticas (0,8 puntos).<br>C) ¿Cómo podría el agricultor averiguar qué plantas de las 31 con pimientos picantes son heterocigóticas? Razone la respuesta (0,3 puntos). <i>(1,5 puntos)</i><br><br><b>II.</b> <b>PREGUNTA 8. INMUNOLOGÍA (1 punto). En relación con el siguiente esquema:</b><br>A) Identifique la molécula representada y nombre las partes que señalan los números del 1 al 4 (0,5 p.).<br>B) Mencione el tipo de respuesta inmunitaria en la que está implicada la molécula (concrete lo máximo posible). ¿Qué función tienen las regiones marcadas con el número 1? (0,25 puntos).<br>C) Nombre las células que forman esta molécula y explique su procedencia (0,25 puntos). <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> <b>Un agricultor cruzó plantas de pimiento picante con plantas de pimiento dulce y obtuvo una F1 en la que todas las plantas tenían pimientos picantes; del cruce de las plantas de la F1 entre sí obtuvo 31 plantas de pimientos picantes y 10 plantas de pimientos dulces (F2).</b><br>A) Indique, razonando la respuesta, si el carácter dominante es que las plantas tengan pimientos dulces o pimientos picantes y el genotipo de las plantas cruzadas para obtener la F1 (0,4 puntos).<br>B) Represente el cruce entre plantas de la F1 e indique el número aproximado de plantas con pimientos picantes de la F2 que se espera sean homocigóticas y heterocigóticas (0,8 puntos).<br>C) ¿Cómo podría el agricultor averiguar qué plantas de las 31 con pimientos picantes son heterocigóticas? Razone la respuesta (0,3 puntos). <i>(1,5 puntos)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2025/murcia-8.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>PREGUNTA 8. INMUNOLOGÍA (1 punto). En relación con el siguiente esquema:</b><br>A) Identifique la molécula representada y nombre las partes que señalan los números del 1 al 4 (0,5 p.).<br>B) Mencione el tipo de respuesta inmunitaria en la que está implicada la molécula (concrete lo máximo posible). ¿Qué función tienen las regiones marcadas con el número 1? (0,25 puntos).<br>C) Nombre las células que forman esta molécula y explique su procedencia (0,25 puntos). <i>(1 punto)</i>",
    "puntos": 2.5,
    "c": [
     "<b>I.</b> <span class=\"redactado\">Problema de herencia con <mark class=\"clave-criterio\">relación de dominancia y recesividad</mark> con un gen.</span>",
@@ -78135,10 +78036,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": "PAU 2025/EXÁMENES AÑOS ANTERIORES/2025/Examen Biología de Murcia (Ordinaria de 2025) [www.examenesdepau.com].pdf",
     "examen_anio": 2025,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2025/murcia-8.webp",
-   "imgThumb": "assets/figuras/historico/2025/murcia-8.thumb.webp",
-   "imageDesc": "Molécula en forma de Y con dos cadenas largas y dos cortas; los extremos de los brazos (1) aparecen en rojo, las cadenas cortas (2), las uniones entre cadenas (3) y las cadenas largas del tallo (4)."
+   }
   },
   {
    "id": "pau2025-tit-a-1",
@@ -86330,8 +86228,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Qué ocurre en la fase S del ciclo celular · Cantidad de ADN a lo largo de una división: la meiosis",
    "anio": 2025,
    "etiqueta": "Banco Aragón",
-   "hasImg": true,
-   "q": "<b>I.</b> ¿Qué ocurre en la fase S del ciclo celular? <i>(1 punto)</i><br><br><b>II.</b> En la siguiente gráfica se representa la cantidad de ADN en un tipo de división celular. Razone de qué tipo de división se trata: <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> ¿Qué ocurre en la fase S del ciclo celular? <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/aragon/aragon-c-87.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>En la siguiente gráfica se representa la cantidad de ADN en un tipo de división celular. Razone de qué tipo de división se trata: <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> <span class=\"redactado\">En la fase S (de síntesis) de la interfase se replica el ADN: cada molécula se duplica de forma semiconservativa, de modo que cada cromosoma pasa a tener dos cromátidas hermanas idénticas, unidas por el centrómero, y la cantidad de ADN se duplica (de 2c a 4c). También se sintetizan las histonas necesarias para empaquetar el nuevo ADN y, en las células animales, empieza la duplicación de los centriolos.</span>",
@@ -86350,10 +86248,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": null,
     "examen_anio": 2025,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/aragon/aragon-c-87.webp",
-   "imgThumb": "assets/figuras/historico/aragon/aragon-c-87.thumb.webp",
-   "imageDesc": "Cantidad de ADN por célula frente al tiempo: 2, sube a 4, baja a 2 y después a 1."
+   }
   },
   {
    "id": "pau2025-aragon-c-95+96",
@@ -86557,8 +86452,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Mitosis y meiosis: células que intervienen y células resultantes · Cromosomas y cromátidas de las células hijas de una meiosis",
    "anio": 2025,
    "etiqueta": "Banco Aragón",
-   "hasImg": true,
-   "q": "<b>I.</b> <b>Indique las diferencias más significativas entre mitosis y meiosis en relación a:</b><br>a) Los tipos de células que intervienen en los procesos.<br>b) El número de células resultantes. <i>(1 punto)</i><br><br><b>II.</b> En el esquema adjunto, describa el número de cromosomas y cromátidas de las células hijas.¿Son idénticos los cromosomas de las células hijas respecto a la célula madre? Justifique la respuesta. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> <b>Indique las diferencias más significativas entre mitosis y meiosis en relación a:</b><br>a) Los tipos de células que intervienen en los procesos.<br>b) El número de células resultantes. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/aragon/aragon-c-182.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>En el esquema adjunto, describa el número de cromosomas y cromátidas de las células hijas.¿Son idénticos los cromosomas de las células hijas respecto a la célula madre? Justifique la respuesta. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> a) <span class=\"redactado\">La mitosis ocurre en las células somáticas (y en eucariotas unicelulares); la meiosis, en las células germinales que forman los gametos (en las gónadas) o las esporas.</span>",
@@ -86578,10 +86473,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": null,
     "examen_anio": 2025,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/aragon/aragon-c-182.webp",
-   "imgThumb": "assets/figuras/historico/aragon/aragon-c-182.thumb.webp",
-   "imageDesc": "Una célula con dos pares de cromosomas (rojos y verdes) pasa por la meiosis I y la II y da cuatro células con dos cromosomas cada una, algunos con fragmentos de los dos colores."
+   }
   },
   {
    "id": "pau2025-aragon-d-1",
@@ -90304,8 +90196,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Genoma; cariotipo humano; mutaciones génicas y genómicas · Traducción con la tabla del código genético; características del código",
    "anio": 2025,
    "etiqueta": "PAU 2025 Canarias",
-   "hasImg": true,
-   "q": "<b>I.</b> <b>Investigadores en EEUU y Reino Unido componen el mayor árbol genealógico de la historia, pues representa a todos los humanos vivos del planeta Tierra. El genoma de cada persona contiene 3.000 millones de letras que compilan todas las instrucciones necesarias para que su organismo funcione correctamente. (Fuente: Elpais.com, 2022)</b><br>a) Define genoma.<br>b) Indica cuál es la dotación genética de la especie humana, especificando cuántos son autosomas.<br>c) Indica la naturaleza química de los millones de letras que conforman el genoma.<br>d) Diferencia entre mutación génica y genómica. <i>(1 punto)</i><br><br><b>II.</b> <b>Dada la siguiente secuencia de unidades constituyentes de un tipo de ácido nucleico 3' TACCCCGCGATACGTATT 5' y teniendo en cuenta la tabla adjunta correspondiente al código genético:</b><br>a) Indica la secuencia de subunidades que constituirán parte del polipéptido.<br>b) Indica qué orgánulo participa en este proceso de síntesis.<br>c) Indica dos características del código genético. <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> <b>Investigadores en EEUU y Reino Unido componen el mayor árbol genealógico de la historia, pues representa a todos los humanos vivos del planeta Tierra. El genoma de cada persona contiene 3.000 millones de letras que compilan todas las instrucciones necesarias para que su organismo funcione correctamente. (Fuente: Elpais.com, 2022)</b><br>a) Define genoma.<br>b) Indica cuál es la dotación genética de la especie humana, especificando cuántos son autosomas.<br>c) Indica la naturaleza química de los millones de letras que conforman el genoma.<br>d) Diferencia entre mutación génica y genómica. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2025-otras/canarias-10.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>Dada la siguiente secuencia de unidades constituyentes de un tipo de ácido nucleico 3' TACCCCGCGATACGTATT 5' y teniendo en cuenta la tabla adjunta correspondiente al código genético:</b><br>a) Indica la secuencia de subunidades que constituirán parte del polipéptido.<br>b) Indica qué orgánulo participa en este proceso de síntesis.<br>c) Indica dos características del código genético. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> <span class=\"redactado\">a) El conjunto de toda la información genética (todo el ADN, con sus genes) de una célula o de un organismo o especie.</span>",
@@ -90329,10 +90221,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": null,
     "examen_anio": 2025,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2025-otras/canarias-10.webp",
-   "imgThumb": "assets/figuras/historico/2025-otras/canarias-10.thumb.webp",
-   "imageDesc": "Tabla del código genético con los 64 codones del ARNm agrupados por aminoácido; AUG (Met) y los codones Stop UAA, UAG y UGA."
+   }
   },
   {
    "id": "pau2025-canarias-11+12",
@@ -90341,7 +90230,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2025,
    "etiqueta": "PAU 2025 Canarias",
    "hasImg": true,
-   "q": "<b>I.</b> <b>La apitoxina es el veneno secretado por las abejas. Cuando el aguijón de una abeja obrera es introducido en la piel, unos 0,1 a 0,3 mg de esta sustancia es inyectada con un efecto citotóxico, provoca la destrucción de las membranas celulares.</b><br>a) La figura corresponde a la estructura vital que es la membrana plasmática, identifica los componentes enumerados en el esquema.<br>b) Con algún componente de la figura relaciona las funciones siguientes: el reconocimiento celular, la fluidez y el transporte de moléculas.<br>c) ¿Qué significa el término de mosaico fluido?<br>d) Ciertas células eucariotas presentan otra estructura externa, además de la representada en el esquema. ¿A qué estructura nos referimos? <i>(1 punto)</i><br><br><b>II.</b> <b>Los camélidos del Viejo y Nuevo Mundo presentan un cariotipo muy conservado, 2n = 74. Las células iniciales (A1 y B1) han sido tomadas de un dromedario (Camelus dromedarius). Cada célula sigue una vía de división diferente.</b><br>a) Identifica los procesos de división A y B.<br>b) Indica el nombre de las fases numeradas como 1, 2, 3 y 4.<br>c) Indica la dotación cromosómica de las células resultantes de cada proceso de división.<br>d) ¿Qué tipo de células sufren cada proceso de división celular? <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>La apitoxina es el veneno secretado por las abejas. Cuando el aguijón de una abeja obrera es introducido en la piel, unos 0,1 a 0,3 mg de esta sustancia es inyectada con un efecto citotóxico, provoca la destrucción de las membranas celulares.</b><br>a) La figura corresponde a la estructura vital que es la membrana plasmática, identifica los componentes enumerados en el esquema.<br>b) Con algún componente de la figura relaciona las funciones siguientes: el reconocimiento celular, la fluidez y el transporte de moléculas.<br>c) ¿Qué significa el término de mosaico fluido?<br>d) Ciertas células eucariotas presentan otra estructura externa, además de la representada en el esquema. ¿A qué estructura nos referimos? <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2025-otras/canarias-12.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>Los camélidos del Viejo y Nuevo Mundo presentan un cariotipo muy conservado, 2n = 74. Las células iniciales (A1 y B1) han sido tomadas de un dromedario (Camelus dromedarius). Cada célula sigue una vía de división diferente.</b><br>a) Identifica los procesos de división A y B.<br>b) Indica el nombre de las fases numeradas como 1, 2, 3 y 4.<br>c) Indica la dotación cromosómica de las células resultantes de cada proceso de división.<br>d) ¿Qué tipo de células sufren cada proceso de división celular? <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> <span class=\"redactado\">a) 1, una monocapa de fosfolípidos; 2, bicapa lipídica; 3, proteína integral (transmembrana); 4, glucolípido (oligosacárido unido a un lípido); 5, glucoproteína (oligosacárido unido a una proteína); 6, proteína periférica (en la cara interna).</span>",
@@ -90415,7 +90304,7 @@ window.BIOCELIA_HISTORICO = {
    "anio": 2025,
    "etiqueta": "PAU 2025 Canarias",
    "hasImg": true,
-   "q": "<b>I.</b> <b>Un tubérculo comestible es Solanum tuberosum, conocido comúnmente como papa o patata. La imagen adjunta esquematiza una parte esencial de un proceso metabólico que se realiza en esta especie.</b><br>a) Indica en qué orgánulo tiene lugar.<br>b) Indica el nombre que recibe este conjunto de reacciones.<br>c) Identifica los elementos (del 1 al 9) que participan en el proceso. (Algunos de los elementos se corresponden con más de un nº).<br>d) Indica qué aporta la molécula correspondiente al nº 8 del esquema a la vía anabólica característica de este orgánulo. <i>(1 punto)</i><br><br><b>II.</b> <b>El picudo (Diocalandra frumenti) es un insecto que amenaza, entre otras especies, a la palmera canaria (Phoenix canariensis), la cual tiene un enorme interés botánico, científico, ecológico, cultural, económico y paisajístico, y por ello está considerada como símbolo vegetal de la Comunidad Autónoma de Canarias.</b><br>a) En el esquema se representan una serie de procesos indicados con los nº 1, 2 y 3. Identifica cada uno de ellos.<br>b) Indica en qué condiciones, aerobia o anaerobia, se requiere para el conjunto de los procesos.<br>c) Indica en el interior de qué orgánulo se están produciendo los procesos.<br>d) Especifica si en su conjunto es una vía anabólica o catabólica. <i>(1 punto)</i>",
+   "q": "<b>I.</b> <b>Un tubérculo comestible es Solanum tuberosum, conocido comúnmente como papa o patata. La imagen adjunta esquematiza una parte esencial de un proceso metabólico que se realiza en esta especie.</b><br>a) Indica en qué orgánulo tiene lugar.<br>b) Indica el nombre que recibe este conjunto de reacciones.<br>c) Identifica los elementos (del 1 al 9) que participan en el proceso. (Algunos de los elementos se corresponden con más de un nº).<br>d) Indica qué aporta la molécula correspondiente al nº 8 del esquema a la vía anabólica característica de este orgánulo. <i>(1 punto)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2025-otras/canarias-16.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>El picudo (Diocalandra frumenti) es un insecto que amenaza, entre otras especies, a la palmera canaria (Phoenix canariensis), la cual tiene un enorme interés botánico, científico, ecológico, cultural, económico y paisajístico, y por ello está considerada como símbolo vegetal de la Comunidad Autónoma de Canarias.</b><br>a) En el esquema se representan una serie de procesos indicados con los nº 1, 2 y 3. Identifica cada uno de ellos.<br>b) Indica en qué condiciones, aerobia o anaerobia, se requiere para el conjunto de los procesos.<br>c) Indica en el interior de qué orgánulo se están produciendo los procesos.<br>d) Especifica si en su conjunto es una vía anabólica o catabólica. <i>(1 punto)</i>",
    "puntos": 2,
    "c": [
     "<b>I.</b> <span class=\"redactado\">a) En el cloroplasto, en la membrana de los tilacoides.</span>",
@@ -90583,8 +90472,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Meiosis de una célula 2n = 4; diferencias entre espermatogénesis y ovogénesis · El núcleo en microfotografía: estructuras y funciones",
    "anio": 2025,
    "etiqueta": "Modelo Cantabria 24-25",
-   "hasImg": true,
-   "q": "<b>I.</b> Dibuje una meiosis completa de una célula 2n=4, nombrando cada una de las fases de las que se compone. Señale una diferencia entre la I división meiótica entre machos y hembras de humanos. <i>(1,25 puntos)</i><br><br><b>II.</b> a) Identifique el orgánulo celular representado en la microfotografía, y b) nombre las estructuras numeradas.<br>c) Nombre dos procesos fundamentales para la célula que tienen lugar en este orgánulo, y d) explique su importancia. <i>(1,25 puntos)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Dibuje una meiosis completa de una célula 2n=4, nombrando cada una de las fases de las que se compone. Señale una diferencia entre la I división meiótica entre machos y hembras de humanos. <i>(1,25 puntos)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2025-otras/cantabria-modelo-6.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>a) Identifique el orgánulo celular representado en la microfotografía, y b) nombre las estructuras numeradas.<br>c) Nombre dos procesos fundamentales para la célula que tienen lugar en este orgánulo, y d) explique su importancia. <i>(1,25 puntos)</i>",
    "puntos": 2.5,
    "c": [
     "<b>I.</b> <span class=\"redactado\">El dibujo debe mostrar dos pares de cromosomas homólogos (cuatro cromosomas de dos cromátidas). Primera división (reduccional): profase I (los homólogos se aparean formando 2 bivalentes y hay sobrecruzamiento), metafase I (los bivalentes en la placa ecuatorial), anafase I (cada homólogo va a un polo) y telofase I: dos células n = 2, con cromosomas de dos cromátidas. Segunda división (ecuacional): profase II, metafase II (2 cromosomas en la placa), anafase II (se separan las cromátidas hermanas) y telofase II: cuatro células n = 2, con cromosomas de una cromátida.</span>",
@@ -90607,10 +90496,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": null,
     "examen_anio": 2025,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2025-otras/cantabria-modelo-6.webp",
-   "imgThumb": "assets/figuras/historico/2025-otras/cantabria-modelo-6.thumb.webp",
-   "imageDesc": "Microfotografía electrónica de un orgánulo esférico grande: 1 recuadra su borde formado por dos membranas; 3 señala una interrupción del borde; 2 y 4 recuadran zonas internas, clara (2) y oscuras (4); 5 rodea una masa oscura y densa del interior."
+   }
   },
   {
    "id": "pau2025-cantabria-modelo-7+8",
@@ -90649,8 +90535,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Glucólisis; respiración y fermentación · Fase luminosa: espacios del cloroplasto, transporte electrónico y fotofosforilación",
    "anio": 2025,
    "etiqueta": "Modelo Cantabria 24-25",
-   "hasImg": true,
-   "q": "<b>I.</b> ¿En qué consiste la glucólisis? Dibuje la reacción global de la glucólisis, indicando el nombre de todos los elementos que forman parte de la reacción. ¿Cuáles son los dos tipos de degradación que puede seguir el producto final de la glucólisis? Compárelos a nivel de productos finales y cantidad de energía generada. <i>(1,25 puntos)</i><br><br><b>II.</b> ¿Qué proceso se encuentra representado en la Figura 1? Nombre los espacios intracelulares A y B, y los compuestos B, C, D, E, F, G y H. ¿Cuál es la fuente de energía que permite la síntesis del compuesto H? <i>(1,25 puntos)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> ¿En qué consiste la glucólisis? Dibuje la reacción global de la glucólisis, indicando el nombre de todos los elementos que forman parte de la reacción. ¿Cuáles son los dos tipos de degradación que puede seguir el producto final de la glucólisis? Compárelos a nivel de productos finales y cantidad de energía generada. <i>(1,25 puntos)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2025-otras/cantabria-modelo-10.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure>¿Qué proceso se encuentra representado en la Figura 1? Nombre los espacios intracelulares A y B, y los compuestos B, C, D, E, F, G y H. ¿Cuál es la fuente de energía que permite la síntesis del compuesto H? <i>(1,25 puntos)</i>",
    "puntos": 2.5,
    "c": [
     "<b>I.</b> <span class=\"redactado\">La glucólisis es la ruta catabólica del citosol, anaerobia, en la que una molécula de glucosa (6 C) se oxida y se rompe en dos de piruvato (3 C), con una ganancia neta de 2 ATP (por fosforilación a nivel de sustrato) y 2 NADH.</span>",
@@ -90673,10 +90559,7 @@ window.BIOCELIA_HISTORICO = {
     "criterios": null,
     "examen_anio": 2025,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2025-otras/cantabria-modelo-10.webp",
-   "imgThumb": "assets/figuras/historico/2025-otras/cantabria-modelo-10.thumb.webp",
-   "imageDesc": "Figura 1: membrana con varios complejos (PS II, PQ, Cyt b₆f, PC, PS I, Fd y un complejo con canal). Arriba el espacio A y abajo el B. La luz llega a PS II, que toma C y libera ½ O₂ + 2 D; los electrones pasan hasta Fd, donde E se transforma en F; D pasa de arriba abajo por Cyt b₆f y de abajo arriba por el último complejo, que transforma G en H."
+   }
   },
   {
    "id": "pau2025-cantabria-modelo-11+12",
@@ -91082,8 +90965,8 @@ window.BIOCELIA_HISTORICO = {
    "topic": "Respuesta primaria y secundaria: escenarios en gemelos univitelinos · Respuesta inmunitaria primaria y secundaria",
    "anio": 2025,
    "etiqueta": "Modelo Cantabria 24-25",
-   "hasImg": true,
-   "q": "<b>I.</b> Los gemelos univitelinos presentan un genoma idéntico. En una pareja de gemelos univitelinos que se infectaron simultáneamente con SARS-CoV2, sin embargo, uno de ellos produjo una gran cantidad de anticuerpos en una semana, que el otro gemelo tardó tres semanas en producir. Razone del modo más completo posible los posibles escenarios que justificarían este comportamiento, dibujando en una gráfica uno de ellos. <i>(1,25 puntos)</i><br><br><b>II.</b> <b>En la gráfica se representa la concentración de anticuerpos en sangre, a lo largo del tiempo, en un individuo que se expone dos veces a un mismo antígeno (antígeno X).</b><br>A) ¿Qué representan las curvas A y B? (0,3 puntos).<br>B) Comente las diferencias en el tiempo necesario para la elevación de la concentración de anticuerpos en sangre y en la concentración de anticuerpos alcanzada tras la primera y la segunda exposición. ¿A qué se deben estas diferencias? (0,7 puntos). <i>(1 punto)</i>",
+   "hasImg": false,
+   "q": "<b>I.</b> Los gemelos univitelinos presentan un genoma idéntico. En una pareja de gemelos univitelinos que se infectaron simultáneamente con SARS-CoV2, sin embargo, uno de ellos produjo una gran cantidad de anticuerpos en una semana, que el otro gemelo tardó tres semanas en producir. Razone del modo más completo posible los posibles escenarios que justificarían este comportamiento, dibujando en una gráfica uno de ellos. <i>(1,25 puntos)</i><br><br><b>II.</b> <figure class=\"fig-parte\" style=\"margin:10px 0;text-align:center\"><img src=\"assets/figuras/historico/2025-otras/murcia-modelo-8.webp\" alt=\"Figura de la parte II\" loading=\"lazy\" style=\"max-width:100%;height:auto;border:1px solid #dfe7ef;border-radius:6px;padding:6px;background:#fff\"></figure><b>En la gráfica se representa la concentración de anticuerpos en sangre, a lo largo del tiempo, en un individuo que se expone dos veces a un mismo antígeno (antígeno X).</b><br>A) ¿Qué representan las curvas A y B? (0,3 puntos).<br>B) Comente las diferencias en el tiempo necesario para la elevación de la concentración de anticuerpos en sangre y en la concentración de anticuerpos alcanzada tras la primera y la segunda exposición. ¿A qué se deben estas diferencias? (0,7 puntos). <i>(1 punto)</i>",
    "puntos": 2.25,
    "c": [
     "<b>I.</b> <span class=\"redactado\">Escenario principal: el gemelo rápido ya había estado en contacto con el antígeno, por una infección anterior o por la vacuna, y tenía linfocitos B y T de memoria; dio una respuesta secundaria, rápida, intensa y con más IgG. El otro tuvo su primer contacto y dio una respuesta primaria, con un periodo de latencia más largo, menos anticuerpos y sobre todo IgM al principio.</span>",
@@ -91099,16 +90982,13 @@ window.BIOCELIA_HISTORICO = {
     "pau2025-murcia-modelo-8"
    ],
    "origen": {
-    "documento": "Modelo de examen PAU 2025 de la Región de Murcia · Modelo de examen 2024-25",
+    "documento": "Ejemplo de examen PAU 2025 de Cantabria (Universidad de Cantabria) · Modelo (ejemplo) 2024-25",
     "referencia": "Modelo (ejemplo) 2024-25, pregunta 13 + Modelo de examen 2024-25, pregunta 8",
     "fuente": "EXÁMENES DE OTRAS COMUNIDADES 2025/CANTABRIA.pdf",
     "criterios": null,
     "examen_anio": 2025,
     "verificado": true
-   },
-   "imgSrc": "assets/figuras/historico/2025-otras/murcia-modelo-8.webp",
-   "imgThumb": "assets/figuras/historico/2025-otras/murcia-modelo-8.thumb.webp",
-   "imageDesc": "Gráfica de la concentración de anticuerpos en sangre frente al tiempo: tras el primer contacto con el antígeno X, una curva A baja y tardía; tras el segundo contacto, una curva B que sube enseguida, mucho más alta, y se mantiene."
+   }
   },
   {
    "id": "pau2026-modelo-1",
