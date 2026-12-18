@@ -490,6 +490,19 @@ body {
   margin-bottom: 14px;
   font-style: italic;
 }
+.codigo-row { display:flex; flex-wrap:wrap; gap:8px 10px; align-items:center; margin:16px 0 4px; padding:12px 14px; border:1px dashed var(--border); border-radius:10px; background:#fbfcfd }
+.codigo-row label { font-weight:700; font-size:.9rem }
+.codigo-row input { flex:1 1 260px; min-width:0; font:600 .95rem 'IBM Plex Mono', ui-monospace, monospace; padding:8px 10px; border:1.5px solid var(--border); border-radius:8px; text-transform:uppercase }
+.btn-codigo { font:inherit; font-weight:700; font-size:.88rem; padding:8px 14px; border-radius:8px; border:0; background:#1a2b4a; color:#fff; cursor:pointer }
+.btn-codigo.sec { background:#fff; color:#1a2b4a; border:1.5px solid #1a2b4a }
+.codigo-aviso { margin:4px 0 0; font-size:.85rem; min-height:1em } .codigo-aviso.ko { color:#c0392b; font-weight:700 }
+.exam-codigo { display:flex; gap:10px; align-items:center; margin-top:10px; text-align:left }
+.exam-codigo small { display:block; font-size:.68rem; opacity:.8 }
+.exam-codigo b { display:block; font:700 .82rem 'IBM Plex Mono', ui-monospace, monospace; letter-spacing:.02em; margin:2px 0 }
+.exam-qr { background:#fff; padding:4px; border-radius:6px; line-height:0 }
+.exam-qr img, .exam-qr canvas { width:96px; height:96px }
+.exam-acciones { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin:18px auto 0; max-width:900px }
+.soluciones-examen { display:none }
 .exam-fig {
   margin: 0 0 14px;
   padding: 12px;
@@ -595,6 +608,11 @@ body {
   .img-placeholder { border: 1pt dashed #888; font-size: 8pt; padding: 8pt; }
   /* La figura debe imprimirse legible y sin partirse entre páginas. */
   .exam-fig { border: 1pt solid #bbb; padding: 6pt; margin-bottom: 8pt; }
+  .exam-acciones, .correccion-examen, .codigo-row, .codigo-aviso, #historialExamenes { display: none !important; }
+  .exam-codigo { color: black; }
+  body.modo-soluciones .exam-wrapper, body.modo-soluciones .control-panel, body.modo-soluciones .timer-bar,
+  body.modo-soluciones header, body.modo-soluciones nav, body.modo-soluciones .aviso-visitas { display: none !important; }
+  body.modo-soluciones .soluciones-examen { display: block !important; }
   .exam-fig img { max-height: 70mm; width: auto; }
   .img-fuente { font-size: 7pt; color: #555; }
   .option-label.a, .option-label.b { border: 1pt solid #aaa; background: none; color: black; }
@@ -661,6 +679,7 @@ body {
     </div>
 
     <div id="filtroTemas"></div>
+    <div id="filtroBancos"></div>
     <div class="filter-notice" id="filterNotice"></div>
 
     <div class="action-row">
@@ -671,6 +690,15 @@ body {
         📄 Imprimir / PDF
       </button>
     </div>
+
+    <div class="codigo-row">
+      <label for="codigoEntrada">¿Tienes el código de un examen?</label>
+      <input id="codigoEntrada" type="text" placeholder="BC-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX" autocomplete="off" spellcheck="false">
+      <button type="button" class="btn-codigo" onclick="abrirPorCodigo(false)">Abrir examen</button>
+      <button type="button" class="btn-codigo sec" onclick="abrirPorCodigo(true)">Corregirlo</button>
+    </div>
+    <p class="codigo-aviso" id="codigoAviso" role="status" aria-live="polite"></p>
+    <div id="historialExamenes"></div>
 
     <div class="session-stats">
       <div class="stat-chip">Exámenes generados: <strong id="genCount">0</strong></div>
@@ -714,7 +742,13 @@ body {
 
     <div class="exam-body" id="examBody"></div>
   </div>
+  <div class="exam-acciones" id="examAcciones">
+    <button type="button" class="btn-generate" onclick="CorrigeExamen.abrir()">✅ Corregir este examen</button>
+    <button type="button" class="btn-print" style="display:inline-flex" onclick="CorrigeExamen.imprimirSoluciones()">📝 Imprimir soluciones</button>
+  </div>
 </div>
+<section id="correccionExamen" class="correccion-examen" aria-label="Corrección del examen"></section>
+<section id="solucionesExamen" class="soluciones-examen" aria-hidden="true"></section>
 
 <!-- Preguntas con figura real extraídas de los documentos PAU.
      Se carga con <script src> y no con fetch a propósito: así la página
@@ -726,6 +760,11 @@ body {
 <!-- Tema(s) de cada pregunta para el filtro «Temas que entran» (tools/clasificar_temas.py) -->
 <script src="data/temas-preguntas.js"></script>
 <script src="filtro-temas.js"></script>
+<script src="filtro-bancos.js"></script>
+<!-- Código de examen: número fijo de cada pregunta (tools/numerar_preguntas.py) y lector/escritor del código -->
+<script src="data/numeros-preguntas.js"></script>
+<script src="codigo-examen.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 
 <script>
 // ══════════════════════════════════════════════════════════════
@@ -1457,13 +1496,22 @@ let timerSeconds = 90 * 60;
 document.getElementById('dbCount').textContent = database.length;
 
 // Filtro de temas dentro del bloque
-if (window.FiltroTemas) {
-  FiltroTemas.montar({
+// y de bancos de preguntas: cada uno recalcula los recuentos del otro
+(function () {
+  const alCambiar = () => { if (ft) ft.pintar(); if (fb) fb.pintar(); };
+  const ft = window.FiltroTemas && FiltroTemas.montar({
     contenedor: document.getElementById('filtroTemas'),
     select: document.getElementById('themeFilter'),
-    preguntas: () => database
+    preguntas: () => window.FiltroBancos ? database.filter(FiltroBancos.admite) : database,
+    alCambiar
   });
-}
+  const fb = window.FiltroBancos && FiltroBancos.montar({
+    contenedor: document.getElementById('filtroBancos'),
+    select: document.getElementById('themeFilter'),
+    preguntas: () => window.FiltroTemas ? database.filter(FiltroTemas.admite) : database,
+    alCambiar
+  });
+})();
 
 // ══════════════════════════════════════════════════════════════
 //  GENERADOR
@@ -1478,7 +1526,7 @@ function generateExam() {
 
   // Bloque elegido y temas marcados en «Temas que entran» (filtro-temas.js)
   const enBloque = q => themeFilter === 'all' || q.block === themeFilter;
-  const temaOk   = q => !window.FiltroTemas || FiltroTemas.admite(q);
+  const temaOk   = q => (!window.FiltroTemas || FiltroTemas.admite(q)) && (!window.FiltroBancos || FiltroBancos.admite(q));
   const compPref = compAll.filter(q => enBloque(q) && temaOk(q));
   const elecPref = elecAll.filter(q => enBloque(q) && temaOk(q));
 
@@ -1497,9 +1545,9 @@ function generateExam() {
   }
   const parte1 = elegir(compPref, compAll, 2);
   const parte2 = elegir(elecPref, elecAll, 6);
-  const filtroTemas = window.FiltroTemas && FiltroTemas.activo();
+  const filtroTemas = (window.FiltroTemas && FiltroTemas.activo()) || (window.FiltroBancos && FiltroBancos.activo());
   if (compPref.length < 2 || elecPref.length < 6) {
-    const que = themeFilter === 'all' ? 'los temas marcados' : `el bloque «${themeFilter}»${filtroTemas ? ' con los temas marcados' : ''}`;
+    const que = themeFilter === 'all' ? 'los temas y bancos marcados' : `el bloque «${themeFilter}»${filtroTemas ? ' con los temas y bancos marcados' : ''}`;
     const faltas = [];
     if (compPref.length < 2) faltas.push(`${compPref.length} competencial${compPref.length === 1 ? '' : 'es'} (hacen falta 2)`);
     if (elecPref.length < 6) faltas.push(`${elecPref.length} de elección (hacen falta 6)`);
@@ -1507,11 +1555,25 @@ function generateExam() {
     notice.style.display = 'block';
   }
 
+  pintarExamen(parte1, parte2);
+}
+
+// ══════════════════════════════════════════════════════════════
+//  PINTAR UN EXAMEN (generado o abierto con su código)
+// ══════════════════════════════════════════════════════════════
+let examenActual = null;
+function pintarExamen(parte1, parte2, opciones = {}) {
+  const ids = [...parte1, ...parte2].map(q => q.id);
+  const codigo = window.CodigoExamen ? CodigoExamen.crear(ids) : null;
+  examenActual = { parte1, parte2, codigo };
+  if (window.CorrigeExamen) CorrigeExamen.cerrar();
   // Metadata del examen
   const now   = new Date();
   const fecha = now.toLocaleDateString('es-ES', { day:'2-digit', month:'long', year:'numeric' });
   document.getElementById('examMeta').innerHTML =
-    `Fecha: ${fecha}<br>Modelo nº ${genCount + 1}<br>Tiempo: 90 min`;
+    `Fecha: ${fecha}<br>Modelo nº ${genCount + 1}<br>Tiempo: 90 min` +
+    (codigo ? `<div class="exam-codigo"><div class="exam-qr" id="examQR"></div><div><small>Código del examen</small><b>${codigo}</b><small>Escanéalo o introdúcelo en el Simulacro para corregirlo</small></div></div>`
+            : '<div class="exam-codigo"><small>Este examen no tiene código (alguna pregunta aún no está numerada).</small></div>');
 
   // ── Parte I ──
   let html = `
@@ -1567,12 +1629,14 @@ function generateExam() {
         <div class="option-pair">
           <div class="option-block">
             <span class="option-label a">OPCIÓN A — ${qa.block}${qa.anio ? ' · ' + (qa.etiqueta || 'PAU ' + qa.anio) : ''}</span>
+            ${figuraDe(qa)}
             <div class="q-text">${formatQ(qa.q)}</div>
             <div class="q-codigo">Código: ${qa.id}</div>
             ${answerLines(6)}
           </div>
           <div class="option-block">
             <span class="option-label b">OPCIÓN B — ${qb.block}${qb.anio ? ' · ' + (qb.etiqueta || 'PAU ' + qb.anio) : ''}</span>
+            ${figuraDe(qb)}
             <div class="q-text">${formatQ(qb.q)}</div>
             <div class="q-codigo">Código: ${qb.id}</div>
             ${answerLines(6)}
@@ -1583,6 +1647,13 @@ function generateExam() {
   }
 
   document.getElementById('examBody').innerHTML  = html;
+  // QR con el enlace directo a la corrección de este examen
+  const qr = document.getElementById('examQR');
+  if (qr && codigo && window.QRCode) {
+    try {
+      new QRCode(qr, { text: location.href.split('#')[0] + '#corregir=' + codigo, width: 96, height: 96, correctLevel: QRCode.CorrectLevel.M });
+    } catch (e) { qr.remove(); }
+  } else if (qr) qr.remove();
   document.getElementById('examWrapper').style.display = 'block';
   document.getElementById('btnPrint').style.display    = 'inline-flex';
   document.getElementById('timerBar').style.display    = 'block';
@@ -1590,14 +1661,36 @@ function generateExam() {
   genCount++;
   document.getElementById('genCount').textContent = genCount;
 
-  // Reiniciar y arrancar temporizador
-  resetTimer(true);
+  // Reiniciar y arrancar temporizador (no al abrir un examen solo para corregirlo)
+  if (!opciones.sinReloj) resetTimer(true);
 
   // Scroll al examen
   setTimeout(() => {
     document.getElementById('timerBar').scrollIntoView({ behavior:'smooth', block:'start' });
   }, 100);
 }
+
+// Abrir un examen por su código (para repetir el mismo examen o corregirlo)
+function abrirPorCodigo(corregir, codigoDado) {
+  const aviso = document.getElementById('codigoAviso');
+  const texto = codigoDado || document.getElementById('codigoEntrada').value;
+  const r = window.CodigoExamen ? CodigoExamen.leer(texto) : { error: 'No se ha podido cargar el lector de códigos.' };
+  const porId = new Map(database.map(q => [q.id, q]));
+  const qs = r.ids ? r.ids.map(id => porId.get(id)) : [];
+  if (r.error || qs.some(q => !q)) {
+    aviso.textContent = '⚠ ' + (r.error || 'Alguna pregunta de ese examen ya no está en el banco.');
+    aviso.className = 'codigo-aviso ko';
+    return false;
+  }
+  aviso.textContent = ''; aviso.className = 'codigo-aviso';
+  pintarExamen(qs.slice(0, 2), qs.slice(2), { sinReloj: corregir });
+  if (corregir && window.CorrigeExamen) CorrigeExamen.abrir();
+  return true;
+}
+window.addEventListener('load', () => {
+  const m = location.hash.match(/^#(examen|corregir)=(.+)$/);
+  if (m) { const c = decodeURIComponent(m[2]); document.getElementById('codigoEntrada').value = c; abrirPorCodigo(m[1] === 'corregir', c); }
+});
 
 // ── Helpers ──
 
@@ -1657,6 +1750,7 @@ function updateTimerUI() {
 }
 </script>
 <style>@media print{.aviso-visitas{display:none!important}}</style>
+<script src="corrige-examen.js"></script>
 <p class="aviso-visitas" style="text-align:center;font:12px/1.4 system-ui,sans-serif;color:#6b7785;margin:28px 16px 18px">Esta web registra visitas de forma anónima, sin cookies ni datos personales.</p>
 <script data-goatcounter="https://biocelia.goatcounter.com/count"
         async src="https://gc.zgo.at/count.js"></script>

@@ -60,12 +60,16 @@
   $('bloque').innerHTML = '<option value="">Todos</option>' + BLOQUES.map((b) => `<option>${escapar(b)}</option>`).join('');
   const disponibles = () => {
     const b = $('bloque').value, t = normal($('buscar').value.trim());
-    return Q.filter((q) => (!b || q.b === b) && (!t || normal(q.t + ' ' + q.q).includes(t)) && (!window.FiltroTemas || FiltroTemas.admite(q)));
+    return Q.filter((q) => (!b || q.b === b) && (!t || normal(q.t + ' ' + q.q).includes(t)) && (!window.FiltroTemas || FiltroTemas.admite(q)) && (!window.FiltroBancos || FiltroBancos.admite(q)));
   };
   const contar = () => { const n = disponibles().length; $('disponibles').textContent = n ? `${n} preguntas disponibles.` : 'Ninguna pregunta con ese filtro.'; };
   $('bloque').addEventListener('change', contar);
   if (window.FiltroTemas) {
-    FiltroTemas.montar({ contenedor: $('filtroTemas'), select: $('bloque'), preguntas: () => Q, bloqueDe: (q) => q.b, alCambiar: contar });
+    const cambia = () => { contar(); if (ft) ft.pintar(); if (fb) fb.pintar(); };
+    const ft = FiltroTemas.montar({ contenedor: $('filtroTemas'), select: $('bloque'), bloqueDe: (q) => q.b, alCambiar: cambia,
+      preguntas: () => window.FiltroBancos ? Q.filter(FiltroBancos.admite) : Q });
+    const fb = window.FiltroBancos && FiltroBancos.montar({ contenedor: $('filtroBancos'), select: $('bloque'), bloqueDe: (q) => q.b, alCambiar: cambia,
+      preguntas: () => Q.filter(FiltroTemas.admite) });
   }
   $('buscar').addEventListener('input', contar);
   contar();

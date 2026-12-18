@@ -106,6 +106,7 @@
     admite,
     temasDe,
     montar,
+    estilos,
     firma: () => [...excluidos].sort().join(','),
     activo: () => excluidos.size > 0,
   };
