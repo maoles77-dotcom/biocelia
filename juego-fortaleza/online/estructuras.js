@@ -192,8 +192,102 @@
     return s + '</g>';
   };
 
+
+  // ══ REINO VEGETAL ══
+  // Cloroplasto · Torre del Sol: doble membrana, tilacoides apilados en grana, estroma con ADN, ribosomas y almidón
+  D.sol = (e = 1) => {
+    let s = `<g transform="scale(${e})">`;
+    s += `<ellipse rx="280" ry="160" fill="#a9d08e"/>` + bicapa(0, 0, 280, 160, 58, 12, 28, '#c2dca4');
+    s += `<ellipse rx="238" ry="120" fill="#d6ecbf" stroke="${T}" stroke-width="4"/>`;
+    for (let g = 0; g < 4; g++) {                                     // grana: pilas de tilacoides (monedas)
+      const x = -150 + g * 100, y = g % 2 ? 25 : -20;
+      for (let k = 0; k < 5; k++) s += `<rect x="${x - 34}" y="${y - 40 + k * 16}" width="68" height="13" rx="6" fill="#3f8a3a" stroke="${T}" stroke-width="2.5"/>`;
+      if (g < 3) s += `<path d="M${x + 34} ${y} L${x + 66} ${g % 2 ? y - 45 : y + 45}" stroke="#3f8a3a" stroke-width="7"/>`;  // tilacoides del estroma
+    }
+    s += `<circle cx="-185" cy="70" r="18" fill="none" stroke="#6b4a8c" stroke-width="5"/>` + ribosoma(170, -70, .6) + ribosoma(195, 55, .6);
+    s += `<ellipse cx="120" cy="80" rx="30" ry="18" fill="#fff6dc" stroke="${T}" stroke-width="3"/>`;   // gránulo de almidón
+    s += `<g transform="translate(0 -230)"><circle r="44" fill="#ffd45a" stroke="${T}" stroke-width="4"/>${[...Array(10)].map((_, i) => `<line x1="0" y1="-56" x2="0" y2="-78" stroke="#e8a317" stroke-width="7" transform="rotate(${i * 36})"/>`).join('')}</g>`;
+    return s + '</g>';
+  };
+  // Vacuola · Gran Aljibe: una membrana (tonoplasto) con jugo vacuolar
+  D.aljibe = (e = 1) => {
+    let s = `<g transform="scale(${e})">`;
+    s += `<ellipse rx="330" ry="150" fill="#cfe6f2"/>` + anillo(0, 0, 330, 150, 70, 11, '#9cc6de');
+    s += `<ellipse rx="310" ry="132" fill="url(#aguaE)"/>`;
+    for (let i = 0; i < 6; i++) s += `<path d="M${-220 + i * 85} ${(i % 2) * 30 - 10} q22 -16 44 0 t44 0" fill="none" stroke="#3d7fa8" stroke-width="5"/>`;
+    s += `<g transform="translate(0 -168)"><path d="M-34 0 h68 l-8 -48 h-52 z" fill="#8a5a2b" stroke="${T}" stroke-width="4"/><path d="M-6 -48 v-26 h12 v26" fill="#5a5a5a" stroke="${T}" stroke-width="3"/></g>`;
+    return s + '</g>';
+  };
+  // Polos del huso: huso acromático SIN centriolos (zona organizadora difusa)
+  D.polos = (e = 1) => {
+    let s = `<g transform="scale(${e})">`;
+    s += `<ellipse rx="230" ry="150" fill="#eee2c4" opacity=".7" stroke="${T}" stroke-width="2" stroke-dasharray="8 10"/>`;
+    [-150, 150].forEach((x) => { s += `<ellipse cx="${x}" cy="0" rx="40" ry="70" fill="#c9b48a" opacity=".85"/>`; });   // zona organizadora sin centriolos
+    for (let k = -4; k <= 4; k++) s += `<path d="M-150 0 Q 0 ${k * 30} 150 0" fill="none" stroke="#6d8fbf" stroke-width="5"/>`;
+    s += `<rect x="-14" y="-60" width="28" height="120" rx="10" fill="#6b4a8c"/>`;     // cromosomas en la placa ecuatorial
+    return s + '</g>';
+  };
+
+  // ══ CAMPAMENTO BACTERIANO ══
+  D.nucleoide = (e = 1) => {
+    let s = `<g transform="scale(${e})"><ellipse rx="260" ry="150" fill="#efe3c4" stroke="${T}" stroke-width="2" stroke-dasharray="10 10"/>`;
+    let d = 'M 0 0'; for (let i = 0; i < 70; i++) { const a = i * 0.5, r = 40 + (i % 9) * 18; d += ` L ${(r * Math.cos(a) * 1.4).toFixed(0)} ${(r * Math.sin(a) * .7).toFixed(0)}`; }
+    s += `<path d="${d} Z" fill="none" stroke="#6b4a8c" stroke-width="7" stroke-linejoin="round"/>`;
+    return s + '</g>';
+  };
+  D.plasmidos = (e = 1) => {
+    let s = `<g transform="scale(${e})">`;
+    [[-120, -40, 60], [60, 30, 48], [170, -60, 36]].forEach(([x, y, r]) => { s += `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#2f62d6" stroke-width="9"/><circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#9cc0ef" stroke-width="3" stroke-dasharray="6 8"/>`; });
+    s += `<g transform="translate(-120 -40)"><rect x="-22" y="-72" width="44" height="22" rx="5" fill="#c0392b" stroke="${T}" stroke-width="2"/><text y="-55" text-anchor="middle" font-family="Cinzel" font-size="16" font-weight="800" fill="#fff">R</text></g>`;
+    return s + '</g>';
+  };
+  D.ribos70 = (e = 1) => {
+    let s = `<g transform="scale(${e})"><ellipse rx="240" ry="120" fill="#e6d2a4" stroke="${T}" stroke-width="3" stroke-dasharray="14 10"/>`;
+    for (let i = 0; i < 9; i++) { const x = -170 + (i % 5) * 85, y = i < 5 ? -35 : 45; s += `<g transform="translate(${x} ${y})"><ellipse cy="-8" rx="24" ry="16" fill="#5b3a1e" stroke="${T}" stroke-width="2.5"/><ellipse cy="12" rx="17" ry="11" fill="#8a5a32" stroke="${T}" stroke-width="2.5"/></g>`; }
+    s += `<text y="105" text-anchor="middle" font-family="Cinzel" font-size="30" font-weight="800" fill="${T}">70S = 50S + 30S</text>`;
+    return s + '</g>';
+  };
+  D.membranaB = (e = 1) => {
+    let s = `<g transform="scale(${e})">`;
+    for (let i = 0; i < 9; i++) { const x = -200 + i * 50; s += `<circle cx="${x}" cy="-40" r="18" fill="${PIEDRA}" stroke="${T}" stroke-width="3"/><circle cx="${x}" cy="40" r="18" fill="${PIEDRA}" stroke="${T}" stroke-width="3"/><path d="M${x - 5} -22 v44 M${x + 5} -22 v44" stroke="#7a5a2a" stroke-width="3"/>`; }
+    [-90, 30, 140].forEach((x) => { s += `<rect x="${x - 22}" y="-62" width="44" height="124" rx="16" fill="#e27b54" stroke="${T}" stroke-width="4"/>`; });
+    s += `<g transform="translate(220 -100)"><circle r="30" fill="#ffd45a" stroke="${T}" stroke-width="4"/><text y="8" text-anchor="middle" font-family="Cinzel" font-size="20" font-weight="800">ATP</text></g>`;
+    return s + '</g>';
+  };
+  D.paredB = (e = 1) => {
+    let s = `<g transform="scale(${e})">`;
+    for (let r = 0; r < 4; r++) for (let c = 0; c < 9; c++) { const x = -200 + c * 50 + (r % 2) * 25, y = -60 + r * 40; s += `<rect x="${x - 20}" y="${y - 12}" width="40" height="24" rx="6" fill="#c9a46a" stroke="${T}" stroke-width="3"/>`; }
+    for (let c = 0; c < 9; c++) s += `<line x1="${-200 + c * 50}" y1="-72" x2="${-200 + c * 50}" y2="68" stroke="#6b4420" stroke-width="4"/>`;   // enlaces peptídicos cruzados
+    s += `<text y="115" text-anchor="middle" font-family="Cinzel" font-size="28" font-weight="800" fill="${T}">peptidoglucano</text>`;
+    return s + '</g>';
+  };
+  D.capsula = (e = 1) => {
+    let s = `<g transform="scale(${e})"><ellipse rx="250" ry="140" fill="#e3d4f2" opacity=".75" stroke="#7b4bb7" stroke-width="4" stroke-dasharray="4 10"/>`;
+    s += `<ellipse rx="190" ry="90" fill="#c9a46a" stroke="${T}" stroke-width="5"/><ellipse rx="170" ry="72" fill="#efe3c4" stroke="${T}" stroke-width="3"/>`;
+    return s + '</g>';
+  };
+  D.flagelo = (e = 1) => {
+    let s = `<g transform="scale(${e})">`;
+    s += `<rect x="-160" y="-30" width="60" height="60" rx="10" fill="#8fb4d9" stroke="${T}" stroke-width="4"/><circle cx="-130" cy="0" r="14" fill="#c8952c"/>`;   // motor en la envoltura
+    s += `<path d="M-100 0 C -40 -70 20 70 80 0 S 200 -70 250 0" fill="none" stroke="${T}" stroke-width="14" stroke-linecap="round"/><path d="M-100 0 C -40 -70 20 70 80 0 S 200 -70 250 0" fill="none" stroke="#c9a46a" stroke-width="8" stroke-linecap="round"/>`;
+    return s + '</g>';
+  };
+  D.pili = (e = 1) => {
+    let s = `<g transform="scale(${e})"><ellipse cx="-60" rx="150" ry="80" fill="#efe3c4" stroke="${T}" stroke-width="5"/>`;
+    for (let i = 0; i < 12; i++) { const a = -1.2 + i * .22; s += `<line x1="${(-60 + 150 * Math.cos(a)).toFixed(0)}" y1="${(80 * Math.sin(a)).toFixed(0)}" x2="${(-60 + 190 * Math.cos(a)).toFixed(0)}" y2="${(110 * Math.sin(a)).toFixed(0)}" stroke="${T}" stroke-width="4"/>`; }
+    s += `<path d="M90 0 L230 -20" stroke="#7b4bb7" stroke-width="12" stroke-linecap="round"/><circle cx="240" cy="-22" r="16" fill="#7b4bb7"/>`;   // pilus sexual
+    return s + '</g>';
+  };
+  D.inclusiones = (e = 1) => {
+    let s = `<g transform="scale(${e})"><ellipse rx="220" ry="120" fill="#e6d2a4" stroke="${T}" stroke-width="3" stroke-dasharray="14 10"/>`;
+    [[-110, -20, 40, '#fff1c4'], [10, 30, 34, '#f2c27a'], [120, -25, 28, '#d9e9f7'], [-30, -55, 22, '#fff1c4']].forEach(([x, y, r, c]) => { s += `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" stroke="${T}" stroke-width="3"/>`; });
+    s += `<path d="M150 50 h50 l-8 -30 h-34 z" fill="#8a5a2b" stroke="${T}" stroke-width="3"/>`;
+    return s + '</g>';
+  };
+
   const DEFS = `<defs>
     <radialGradient id="fuegoE"><stop offset="0" stop-color="#fff1a8"/><stop offset=".5" stop-color="#ffb02e"/><stop offset="1" stop-color="#ff5a14" stop-opacity="0"/></radialGradient>
+    <radialGradient id="aguaE"><stop offset="0" stop-color="#e8f4fb"/><stop offset="1" stop-color="#8fc0dc"/></radialGradient>
     <radialGradient id="acidoE"><stop offset="0" stop-color="#b8ff5a"/><stop offset="1" stop-color="#3d7a14"/></radialGradient>
     <pattern id="perg" width="400" height="400" patternUnits="userSpaceOnUse"><rect width="400" height="400" fill="#ecd8ad"/><circle cx="90" cy="120" r="140" fill="#f4e4c0" opacity=".6"/><circle cx="300" cy="310" r="120" fill="#e0c690" opacity=".5"/></pattern>
     <pattern id="olasE" width="160" height="60" patternUnits="userSpaceOnUse"><path d="M0 30 q40 -26 80 0 t80 0" fill="none" stroke="#7fa9b0" stroke-width="5" opacity=".55"/></pattern>

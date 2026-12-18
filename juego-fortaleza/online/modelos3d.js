@@ -262,8 +262,69 @@
     };
   }
 
+
+  // ── Cloroplasto · Torre del Sol: doble membrana, tilacoides apilados en grana, estroma con ADN, ribosomas y almidón ──
+  function cloroplasto() {
+    const g = new THREE.Group(), esc = new THREE.Vector3(1.55, .7, .85);
+    const ext = new THREE.Mesh(new THREE.SphereGeometry(1, 56, 36), mat({ color: '#8fc26e', clippingPlanes: CORTE() })); ext.scale.copy(esc); g.add(ext);
+    const int = new THREE.Mesh(new THREE.SphereGeometry(.92, 56, 36), mat({ color: '#c9e6b0', clippingPlanes: CORTE() })); int.scale.copy(esc); g.add(int);
+    const tila = mat({ color: '#2f7a33', roughness: .6 }), geo = new THREE.CylinderGeometry(0.17, 0.17, 0.05, 28);
+    [-.95, -.5, -.05, .4, .85].forEach((x, i) => {
+      const y0 = (i % 2 ? .05 : -.1);
+      for (let k = 0; k < 6; k++) { const t = new THREE.Mesh(geo, tila); t.position.set(x, y0 - .15 + k * .065, -.15); g.add(t); }   // granum
+      if (i < 4) { const l = new THREE.Mesh(new THREE.BoxGeometry(.35, .02, .14), tila); l.position.set(x + .22, y0 + .02, -.15); l.rotation.z = i % 2 ? -.35 : .35; g.add(l); }   // tilacoide del estroma
+    });
+    const adn = new THREE.Mesh(new THREE.TorusGeometry(.09, .016, 8, 32), mat({ color: '#6b4a8c' })); adn.position.set(-1.1, -.3, -.2); g.add(adn);
+    const alm = new THREE.Mesh(new THREE.SphereGeometry(.13, 20, 14), mat({ color: '#fff6dc' })); alm.scale.set(1.3, .8, 1); alm.position.set(.95, -.35, -.2); g.add(alm);
+    return { g, rotulos: [['doble membrana', [0, .9, -.1]], ['grana (tilacoides)', [-.5, .45, .1]], ['estroma', [.45, -.6, .1]], ['ADN circular', [-1.15, -.6, 0]], ['almidón', [1.15, -.1, 0]]] };
+  }
+  // ── Vacuola · Gran Aljibe: una membrana (tonoplasto) con jugo vacuolar ──
+  function vacuola() {
+    const g = new THREE.Group();
+    const ton = new THREE.Mesh(new THREE.SphereGeometry(1, 56, 40), mat({ color: '#7fb6d6', clippingPlanes: CORTE() })); ton.scale.set(1.4, .85, .9); g.add(ton);
+    const jugo = new THREE.Mesh(new THREE.SphereGeometry(.97, 48, 32), mat({ color: '#cfe6f2', transparent: true, opacity: .6, clippingPlanes: CORTE() })); jugo.scale.set(1.4, .85, .9); g.add(jugo);
+    for (let i = 0; i < 14; i++) { const d = new THREE.Mesh(new THREE.IcosahedronGeometry(.05), mat({ color: ['#e8a317', '#8e2a1c', '#2f62d6'][i % 3] })); d.position.set((Math.random() - .5) * 2, (Math.random() - .5) * 1.1, -Math.random() * .6); g.add(d); }
+    return { g, rotulos: [['tonoplasto (1 membrana)', [0, 1.0, -.1]], ['jugo vacuolar: agua y solutos', [.2, -.3, .2]]] };
+  }
+  // ── Huso sin centriolos (célula vegetal) ──
+  function husoVegetal() {
+    const g = new THREE.Group(), mt = mat({ color: '#6d8fbf' });
+    [-1.1, 1.1].forEach((x) => { const z = new THREE.Mesh(new THREE.SphereGeometry(.22, 20, 14), mat({ color: '#d8c69a', transparent: true, opacity: .7 })); z.scale.set(.6, 1.4, 1.2); z.position.x = x; g.add(z); });
+    for (let i = 0; i < 16; i++) {
+      const a = i / 16 * Math.PI * 2, r = .45, mid = new THREE.Vector3(0, r * Math.cos(a), r * Math.sin(a));
+      const curva = new THREE.QuadraticBezierCurve3(new THREE.Vector3(-1.1, 0, 0), mid.clone().multiplyScalar(1.3), new THREE.Vector3(1.1, 0, 0));
+      g.add(new THREE.Mesh(new THREE.TubeGeometry(curva, 30, .018, 6, false), mt));
+    }
+    for (let i = 0; i < 4; i++) { const c = new THREE.Mesh(new THREE.CylinderGeometry(.05, .05, .32, 12), mat({ color: '#6b4a8c' })); c.position.set(0, -.3 + i * .2, (i % 2 - .5) * .3); c.rotation.z = Math.PI / 2; g.add(c); }
+    return { g, rotulos: [['polo sin centriolos', [-1.1, .55, 0]], ['microtúbulos del huso', [0, .85, 0]], ['cromosomas en la placa ecuatorial', [0, -.75, 0]]] };
+  }
+  // ── Bacteria (célula procariota) cortada: cápsula, pared, membrana, nucleoide, plásmidos, ribosomas 70S, flagelo, fimbrias y pilus ──
+  function bacteria() {
+    const g = new THREE.Group(), largo = 1.3, r = .55;
+    const capsula = (rad, color, op) => {
+      const m = mat({ color, transparent: op < 1, opacity: op, clippingPlanes: CORTE(), depthWrite: op >= 1 });
+      const c = new THREE.Group();
+      const cil = new THREE.Mesh(new THREE.CylinderGeometry(rad, rad, largo, 40, 1, true), m); cil.rotation.z = Math.PI / 2; c.add(cil);
+      [-1, 1].forEach((s) => { const e = new THREE.Mesh(new THREE.SphereGeometry(rad, 40, 20, 0, Math.PI * 2, 0, Math.PI / 2), m); e.rotation.z = -s * Math.PI / 2; e.position.x = s * largo / 2; c.add(e); });
+      return c;
+    };
+    g.add(capsula(r + .16, '#c9b0e6', .35), capsula(r + .06, '#c9a46a', 1), capsula(r, '#efd9a8', 1));
+    const nuc = [], crv = []; for (let i = 0; i < 40; i++) { const a = i * .7; crv.push(new THREE.Vector3(Math.cos(a) * (.25 + .1 * Math.sin(i)), Math.sin(a * .8) * .2, -.15 - .1 * Math.cos(a))); }
+    g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(crv, true), 200, .018, 6, true), mat({ color: '#6b4a8c' })));
+    [[-.75, .2], [.7, -.25]].forEach(([x, y]) => { const p = new THREE.Mesh(new THREE.TorusGeometry(.07, .014, 8, 24), mat({ color: '#2f62d6' })); p.position.set(x, y, -.2); g.add(p); });
+    for (let i = 0; i < 18; i++) { const rb = new THREE.Mesh(new THREE.SphereGeometry(.03, 10, 8), mat({ color: '#5b3a1e' })); rb.position.set((Math.random() - .5) * 1.6, (Math.random() - .5) * .7, -.1 - Math.random() * .35); g.add(rb); }
+    const flag = new THREE.CatmullRomCurve3([[largo / 2 + .6, 0, 0], [largo / 2 + .9, .25, 0], [largo / 2 + 1.2, -.2, 0], [largo / 2 + 1.5, .2, 0]].map((v) => new THREE.Vector3(...v)));
+    g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([new THREE.Vector3(largo / 2 + .5, 0, 0), ...flag.points]), 60, .025, 8, false), mat({ color: '#8a6a3a' })));
+    for (let i = 0; i < 14; i++) { const a = i / 14 * Math.PI * 2, f = new THREE.Mesh(new THREE.CylinderGeometry(.008, .008, .22, 6), mat({ color: '#2e1f0c' })); const x = (i / 14 - .5) * largo; f.position.set(x, (r + .2) * Math.cos(a), -(r + .2) * Math.abs(Math.sin(a))); f.lookAt(new THREE.Vector3(x, 0, 0)); f.rotateX(Math.PI / 2); g.add(f); }
+    const pilus = new THREE.Mesh(new THREE.CylinderGeometry(.02, .02, .7, 8), mat({ color: '#7b4bb7' })); pilus.position.set(-largo / 2 - .75, .1, 0); pilus.rotation.z = Math.PI / 2; g.add(pilus);
+    g.scale.setScalar(.8);
+    return { g, rotulos: [['cápsula', [0, 1.0, -.2]], ['pared + membrana', [-.6, .78, 0]], ['nucleoide (ADN circular)', [0, -.45, .2]], ['plásmido', [-.85, .45, 0]], ['ribosomas 70S', [.65, .45, 0]], ['flagelo', [1.75, .45, 0]], ['pilus sexual', [-1.55, .4, 0]]] };
+  }
+
   const MODELOS = { biblioteca: nucleo, fragua: mitocondria, golgi, forja: rer, alquimia: rel, mazmorra: lisosoma, centrosoma, citosol,
-    permeasas: membrana('permeasa'), bomba: membrana('bomba'), muelle: membrana('muelle') };
+    permeasas: membrana('permeasa'), bomba: membrana('bomba'), muelle: membrana('muelle'),
+    sol: cloroplasto, aljibe: vacuola, polos: husoVegetal,
+    nucleoide: bacteria, plasmidos: bacteria, ribos70: bacteria, inclusiones: bacteria, membranaB: bacteria, paredB: bacteria, capsula: bacteria, flagelo: bacteria, pili: bacteria };
 
   /** Monta la maqueta del lugar k en el contenedor. Devuelve una función para liberarla. */
   async function montar(contenedor, k) {

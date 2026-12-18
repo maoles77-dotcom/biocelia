@@ -179,6 +179,11 @@
   .hueco-f { display:inline-grid; place-items:center; min-width:96px; padding:4px 10px; border:2px dashed var(--borde); border-radius:999px; background:#f1e3c0; font-weight:800; cursor:pointer }
   .hueco-f.ok { border-style:solid; border-color:var(--verde); background:#dff1df; cursor:default } .hueco-f.ko { border-color:var(--rojo); animation:sacude .35s }
   .vuelta-f { font-style:italic; color:var(--verde); font-weight:700 }
+  /* colonia bacteriana (selección por antibióticos) */
+  .colonia { display:grid; grid-template-columns:repeat(10,1fr); gap:8px; margin:10px 0; padding:12px; background:#e9e2c8; border-radius:12px; border:2px solid var(--borde) }
+  .bac { height:22px; border-radius:11px; background:#b48bd6; border:2px solid #5a2f86; transition:.4s }
+  .bac.resis { box-shadow:0 0 0 3px #c0392b }
+  .bac.muerta { background:#cbc5b0; border-color:#9b9480; opacity:.45; transform:scale(.7) rotate(25deg) }
   /* maqueta 3D */
   .m3d { width:300px; height:260px; border-radius:12px; background:radial-gradient(circle at 50% 35%, #fff6dc, #e6cf9c 70%); border:2px solid var(--borde); overflow:hidden; display:grid; place-items:center }
   .m3d canvas { display:block; cursor:grab; touch-action:none } .m3d canvas:active { cursor:grabbing }
@@ -218,7 +223,7 @@
 <main id="mapa">
   <div class="titulo-mapa">
     <h1>La Fortaleza Celular</h1>
-    <p>Cada célula es una fortaleza: la muralla es la membrana, la Gran Biblioteca guarda los planos del reino y las fraguas producen el ATP. Supera cada pantalla para desbloquear la siguiente.</p>
+    <p>Cada célula es una fortaleza: la muralla es la membrana, la Gran Biblioteca guarda los planos del reino y las fraguas producen el ATP. Elige un reino y supera cada pantalla para desbloquear la siguiente.</p>
   </div>
   <div class="camino-campana" id="pantallas"></div>
 </main>
